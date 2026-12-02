@@ -1,0 +1,37 @@
+name: Update SBP PIB & T-Bill Yields
+
+on:
+  schedule:
+    - cron: "0 13 * * 1-5"  # Runs at 6:00 PM PKT (13:00 UTC), Monday to Friday
+  workflow_dispatch:        # Enables manual one-click runs
+
+permissions:
+  contents: write
+
+jobs:
+  update-yields:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+
+      - name: Install dependencies
+        run: pip install requests
+
+      - name: Fetch latest SBP yields
+        env:
+          SBP_API_KEY: ${{ secrets.SBP_API_KEY }}
+        run: python fetch_yields.py
+
+      - name: Commit updated yields.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add yields.json
+          git diff --staged --quiet || git commit -m "chore: update SBP PIB and T-Bill yields"
+          git push
