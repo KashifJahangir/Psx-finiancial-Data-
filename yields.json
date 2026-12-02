@@ -1,12 +1,15 @@
 {
-  "updated_at_utc": "2026-12-02T17:17:28.531308+00:00",
-  "source": "SBP EasyData API",
-  "yields": {
-    "TBILL_3M_CUTOFF": null,
-    "TBILL_3M_WA": null,
-    "TBILL_6M_CUTOFF": null,
-    "TBILL_6M_WA": null,
-    "TBILL_12M_CUTOFF": null,
-    "TBILL_12M_WA": null
+  "updated_at_utc": "2026-12-02T17:20:26.198968+00:00",
+  "tbill_source": "SBP InvestPak Excel",
+  "tbills": {
+    "12M": 12.4954,
+    "6M": 12.2951,
+    "3M": 11.91
+  },
+  "pib_source": "SBP InvestPak Excel",
+  "pibs": {
+    "10Y": 12.8446,
+    "5Y": 12.7605,
+    "3Y": 12.6208
   }
 }
