@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-04T21:26:37.150357+00:00",
+  "updated_at_utc": "2026-12-05T14:26:26.309666+00:00",
   "tbill_source": "SBP InvestPak Excel",
   "tbills": {
     "12M": 12.4954,
@@ -11,5 +11,14 @@
     "10Y": 12.8446,
     "5Y": 12.7605,
     "3Y": 12.6208
+  },
+  "inflation_source": "SBP EasyData API",
+  "inflation": {},
+  "mpc_source": "https://www.sbp.org.pk/our-operations/monetary-policy",
+  "mpc_monetary_policy": {
+    "policy_rate": 12.0,
+    "ceiling_rate": 13.0,
+    "floor_rate": null,
+    "latest_mps_pdf": "https://www.sbp.org.pk/assets/document/publications/MPS-July-2026-Eng.pdf"
   }
 }
