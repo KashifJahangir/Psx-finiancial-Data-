@@ -3,6 +3,7 @@ import json
 import os
 import re
 from datetime import datetime, timezone
+from urllib.parse import urljoin
 import pandas as pd
 import requests
 
@@ -14,12 +15,12 @@ HEADERS = {
         "AppleWebKit/537.36 (KHTML, like Gecko) "
         "Chrome/131.0.0.0 Safari/537.36"
     ),
-    "Accept": "application/json, text/plain, */*",
+    "Accept": "application/json, text/html, text/plain, */*",
     "Accept-Language": "en-US,en;q=0.9",
     "Referer": "https://easydata.sbp.org.pk/",
 }
 
-EASYDATA_SERIES = {
+TBILL_EASYDATA_SERIES = {
     "TBILL_3M_CUTOFF": "TS_GP_BAM_SIRTBIL_AH.TB0010",
     "TBILL_3M_WA": "TS_GP_BAM_SIRTBIL_AH.TB0040",
     "TBILL_6M_CUTOFF": "TS_GP_BAM_SIRTBIL_AH.TB0020",
@@ -28,8 +29,16 @@ EASYDATA_SERIES = {
     "TBILL_12M_WA": "TS_GP_BAM_SIRTBIL_AH.TB0060",
 }
 
+INFLATION_EASYDATA_SERIES = {
+    "CPI_NATIONAL_YOY": "TS_GP_PT_CPI_M.P00011516",
+    "CPI_NATIONAL_MOM": "TS_GP_PT_CPI_M.P00021516",
+    "CPI_RURAL_YOY": "TS_GP_PT_CPI_M.P00031516",
+    "CPI_URBAN_YOY": "TS_GP_PT_CPI_M.P00051516",
+}
+
 TBILL_XLSX_URL = "https://www.sbp.org.pk/assets/document/tb.xlsx"
 PIB_XLSX_URL = "https://www.sbp.org.pk/assets/document/Pakinvestbonds.xlsx"
+MPC_POLICY_URL = "https://www.sbp.org.pk/our-operations/monetary-policy"
 
 session = requests.Session()
 session.headers.update(HEADERS)
@@ -48,7 +57,6 @@ def _find_rows(payload):
                 nested = _find_rows(val)
                 if nested:
                     return nested
-        # Fallback: pick the longest list value in the response object
         list_candidates = [v for v in payload.values() if isinstance(v, list) and v]
         if list_candidates:
             return max(list_candidates, key=len)
@@ -62,7 +70,6 @@ def parse_easydata_latest(payload, series_key: str):
             print(f"No rows found for {series_key}. Top-level keys: {list(payload.keys())}")
         return None
 
-    # Dict rows (standard Oracle ORDS / EasyData JSON format)
     if isinstance(rows[0], dict):
         date_keys = [k for k in rows[0].keys() if "date" in k.lower() or "period" in k.lower() or "time" in k.lower()]
         val_keys = [k for k in rows[0].keys() if "val" in k.lower() or "rate" in k.lower() or "yield" in k.lower() or "obs" in k.lower()]
@@ -71,7 +78,6 @@ def parse_easydata_latest(payload, series_key: str):
         for r in rows:
             val = r.get(val_keys[0]) if val_keys else None
             if val is None and not val_keys:
-                # Check if any non-date field has a numeric value
                 non_date = [v for k, v in r.items() if k not in date_keys and v is not None]
                 val = non_date[-1] if non_date else None
             if val is not None and str(val).strip() != "":
@@ -88,7 +94,6 @@ def parse_easydata_latest(payload, series_key: str):
         print(f"Latest {series_key}: {latest}")
         return latest
 
-    # List/tuple rows: e.g. ["2026-11-25", 10.49]
     valid_list_rows = [r for r in rows if isinstance(r, (list, tuple)) and len(r) >= 2 and r[1] is not None]
     if valid_list_rows:
         valid_list_rows.sort(key=lambda r: str(r[0]))
@@ -99,9 +104,9 @@ def parse_easydata_latest(payload, series_key: str):
     return None
 
 
-def fetch_from_easydata() -> dict:
+def fetch_easydata_group(series_map: dict[str, str]) -> dict:
     results = {}
-    for label, series_key in EASYDATA_SERIES.items():
+    for label, series_key in series_map.items():
         url = f"https://easydata.sbp.org.pk/api/v1/series/{series_key}/data"
         params = {"format": "json"}
         if API_KEY:
@@ -160,10 +165,56 @@ def extract_from_xlsx(url: str, target_tenors: dict[str, list[str]]) -> dict:
     return results
 
 
-def main():
-    tbills_api = fetch_from_easydata()
+def fetch_mpc_policy_data() -> dict:
+    """Scrape SBP Policy Rate, Ceiling, Floor, and latest MPS link from SBP Monetary Policy page."""
+    try:
+        resp = session.get(MPC_POLICY_URL, timeout=30)
+        resp.raise_for_status()
+        html = resp.text
 
-    # Fallback to SBP T-Bill Excel if EasyData returned nothing
+        # Strip tags and normalize whitespace for clean pattern matching
+        plain_text = re.sub(r"<[^>]+>", " ", html)
+        plain_text = re.sub(r"\s+", " ", plain_text)
+
+        policy_match = re.search(
+            r"SBP\s+Policy\s+Rate\s*[:\-]?\s*(\d+(?:\.\d+)?)\s*%",
+            plain_text,
+            re.IGNORECASE,
+        )
+        ceiling_match = re.search(
+            r"Reverse\s+Repo\s*\(?\s*Ceiling\s*Rate\s*\)?\s*[:\-]?\s*(\d+(?:\.\d+)?)\s*%",
+            plain_text,
+            re.IGNORECASE,
+        )
+        floor_match = re.search(
+            r"Overnight\s+Repo(?:\s+Rate)?\s*\(?\s*Floor\s*Rate\s*\)?\s*[:\-]?\s*(\d+(?:\.\d+)?)\s*%",
+            plain_text,
+            re.IGNORECASE,
+        )
+
+        # Grab the latest Monetary Policy Statement PDF link if listed on the page
+        mps_match = re.search(
+            r'href=["\']([^"\']*MPS[^"\']*\.pdf)["\']',
+            html,
+            re.IGNORECASE,
+        )
+
+        data = {
+            "policy_rate": float(policy_match.group(1)) if policy_match else None,
+            "ceiling_rate": float(ceiling_match.group(1)) if ceiling_match else None,
+            "floor_rate": float(floor_match.group(1)) if floor_match else None,
+            "latest_mps_pdf": urljoin(MPC_POLICY_URL, mps_match.group(1)) if mps_match else None,
+        }
+        print("MPC Policy Data:", data)
+        return data
+    except Exception as exc:
+        print(f"Failed to fetch MPC policy data: {exc}")
+        return {}
+
+
+def main():
+    # 1. T-Bills (EasyData API with InvestPak Excel fallback)
+    tbills_api = fetch_easydata_group(TBILL_EASYDATA_SERIES)
     if not tbills_api:
         tbills_data = extract_from_xlsx(
             TBILL_XLSX_URL,
@@ -178,7 +229,7 @@ def main():
         tbills_data = tbills_api
         tbill_source = "SBP EasyData API"
 
-    # Fetch PIB cut-off yields from SBP InvestPak workbook
+    # 2. PIB Cut-Off Yields (SBP InvestPak Excel)
     pibs_data = extract_from_xlsx(
         PIB_XLSX_URL,
         {
@@ -188,12 +239,22 @@ def main():
         },
     )
 
+    # 3. CPI Inflation (SBP EasyData API)
+    inflation_data = fetch_easydata_group(INFLATION_EASYDATA_SERIES)
+
+    # 4. MPC Monetary Policy Rate & Corridor (SBP Monetary Policy Portal)
+    mpc_data = fetch_mpc_policy_data()
+
     output = {
         "updated_at_utc": datetime.now(timezone.utc).isoformat(),
         "tbill_source": tbill_source,
         "tbills": tbills_data,
         "pib_source": "SBP InvestPak Excel",
         "pibs": pibs_data,
+        "inflation_source": "SBP EasyData API",
+        "inflation": inflation_data,
+        "mpc_source": MPC_POLICY_URL,
+        "mpc_monetary_policy": mpc_data,
     }
 
     with open("yields.json", "w", encoding="utf-8") as f:
