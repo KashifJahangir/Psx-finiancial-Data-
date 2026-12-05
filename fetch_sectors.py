@@ -17,17 +17,22 @@ HEADERS = {
     "Accept-Language": "en-US,en;q=0.9",
 }
 
-FRED_BRENT_CSV = "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILBRENTEU"
-FRED_BRENT_M_CSV = "https://fred.stlouisfed.org/graph/fredgraph.csv?id=POILBREUSDM"
-FRED_DUBAI_M_CSV = "https://fred.stlouisfed.org/graph/fredgraph.csv?id=POILDUBUSDM"
-FRED_COTTON_M_CSV = "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCOTTINDUSDM"
+# Direct FRED CSV endpoints (no API key required)
+FRED_BRENT_DAILY_CSV = "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILBRENTEU"
+FRED_BRENT_MONTHLY_CSV = "https://fred.stlouisfed.org/graph/fredgraph.csv?id=POILBREUSDM"
+FRED_DUBAI_MONTHLY_CSV = "https://fred.stlouisfed.org/graph/fredgraph.csv?id=POILDUBUSDM"
+FRED_LNG_JKM_CSV = "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PNGASJPUSDM"
+FRED_USD_JPY_CSV = "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXJPUS"
+FRED_COTTON_MONTHLY_CSV = "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCOTTINDUSDM"
 
+# World Bank Commodity Markets Pink Sheet
 WB_COMMODITY_PAGE = "https://www.worldbank.org/en/research/commodity-markets"
 WB_PINK_SHEET_FALLBACK = (
     "https://thedocs.worldbank.org/en/doc/"
     "5d903e848db1d1b83e0ec8f744e55570-0350012021/related/CMO-Historical-Data-Monthly.xlsx"
 )
 
+# Domestic & Industry Portals
 APCMA_URLS = [
     "https://www.apcma.com/data_monthly.html",
     "https://apcma.com/data_monthly.html",
@@ -37,37 +42,72 @@ COTLOOK_URLS = [
     "https://www.cotlook.com/prices/cotlook-a-index/",
     "https://www.cotlook.com/",
 ]
+NFDC_OFFTAKE_URLS = [
+    "https://nfdc.gov.pk/Web-Page%20Updating/oftkpp.htm",
+    "https://nfdc.gov.pk/Web-Page%20Updating/Fertuse_status.htm",
+]
+PAMA_URL = "https://pama.org.pk/"
 
-# SBP EasyData series keys for FX and Monthly Textile Exports
+# SBP EasyData series keys
 SBP_USD_PKR_AVG_SERIES = "TS_GP_ER_FAER_M.E00220"
-SBP_USD_PKR_EOP_SERIES = "TS_GP_ER_FAER_M.E00230"
 SBP_TEXTILE_EXP_SERIES = "TS_GP_BOP_EXP_M.P00030"
 
-SECTOR_DEFAULTS = {
-    "E_AND_P": {
-        "brent_usd_bbl": 74.5,
-        "arab_light_usd_bbl": 75.2,
-        "usd_pkr_avg": 278.5,
-        "usd_pkr_eop": 278.5,
+BASELINE_HISTORICAL_CPI = {
+    "2021": 8.9,
+    "2022": 12.2,
+    "2023": 29.2,
+    "2024": 23.4,
+    "2025": 4.5,
+}
+
+BASELINE_HISTORICAL_POLICY_RATE = {
+    "2021": 9.75,
+    "2022": 16.0,
+    "2023": 22.0,
+    "2024": 13.0,
+    "2025": 11.0,
+}
+
+BASELINE_HISTORICAL_USD_PKR = {
+    "2021": 157.5,
+    "2022": 204.9,
+    "2023": 286.0,
+    "2024": 278.4,
+    "2025": 278.5,
+}
+
+APP_SECTION_DEFAULTS = {
+    "macro_fx": {
+        "usd_pkr_spot": 278.5,
+        "usd_pkr_fy_forecast": 286.0,
+        "industrial_electricity_pkr_kwh": 38.5,
     },
-    "CEMENT": {
-        "richards_bay_coal_usd_ton": 108.0,
-        "apcma_dispatches_yoy_pct": 4.2,
-        "cement_bag_mrp_pkr": 1420.0,
+    "energy": {
+        "brent_usd_bbl": 73.5,
+        "arab_light_usd_bbl": 75.0,
+        "intl_lng_jkm_usd_mmbtu": 12.8,
+        "domestic_wellhead_gas_index_yoy_pct": 5.0,
     },
-    "FERTILIZER": {
-        "urea_bag_price_pkr": 4650.0,
-        "feed_gas_tariff_mmbtu_pkr": 1597.0,
-        "fuel_gas_tariff_mmbtu_pkr": 1597.0,
-        "dap_intl_usd_ton": 585.0,
+    "cement": {
+        "richards_bay_coal_usd_t": 108.0,
+        "local_cement_bag_avg_pkr": 1420.0,
+        "apcma_local_dispatches_yoy_pct": 4.2,
+        "apcma_export_dispatches_yoy_pct": 12.0,
     },
-    "REGULATED_IPP": {
-        "nepra_tariff_indexation_usd_pkr": 278.5,
-        "ipp_capacity_utilization_pct": 38.5,
+    "fertilizer": {
+        "intl_urea_fob_usd_t": 355.0,
+        "local_urea_mrp_pkr_bag": 4400.0,
+        "intl_dap_usd_t": 590.0,
+        "feed_gas_pkr_mmbtu": 1597.0,
+        "fuel_gas_pkr_mmbtu": 1597.0,
+        "nfmdc_urea_offtake_yoy_pct": 2.5,
     },
-    "TEXTILE": {
-        "cotton_cotlook_a_cents_lb": 79.5,
-        "pbs_textile_exports_yoy_pct": 6.8,
+    "textiles_and_autos": {
+        "cotton_cotlook_a_usc_lb": 82.0,
+        "psf_china_usd_t": 980.0,
+        "pbs_textile_exports_yoy_pct": 7.5,
+        "pama_auto_sales_yoy_pct": 18.0,
+        "usd_jpy": 152.0,
     },
 }
 
@@ -75,42 +115,68 @@ session = requests.Session()
 session.headers.update(HEADERS)
 
 
-def _fetch_fred_latest(csv_url: str) -> float | None:
+def _fetch_fred_series(csv_url: str) -> list[tuple[str, float]]:
     try:
         resp = session.get(csv_url, timeout=25)
         resp.raise_for_status()
         reader = csv.reader(io.StringIO(resp.text))
-        next(reader, None)  # skip header
-        latest_val = None
+        next(reader, None)
+        points = []
         for row in reader:
             if len(row) >= 2 and row[1].strip() not in ("", "."):
                 try:
-                    latest_val = round(float(row[1].strip()), 2)
+                    points.append((row[0].strip(), round(float(row[1].strip()), 2)))
                 except ValueError:
                     continue
-        return latest_val
+        return points
     except Exception as exc:
         print(f"FRED fetch warning ({csv_url}): {exc}")
-        return None
+        return []
 
 
-def fetch_oil_benchmarks() -> tuple[float | None, float | None]:
-    brent = _fetch_fred_latest(FRED_BRENT_CSV)
-    brent_m = _fetch_fred_latest(FRED_BRENT_M_CSV)
-    dubai_m = _fetch_fred_latest(FRED_DUBAI_M_CSV)
+def _fetch_fred_latest(csv_url: str) -> float | None:
+    pts = _fetch_fred_series(csv_url)
+    return pts[-1][1] if pts else None
+
+
+def fetch_energy_metrics() -> dict:
+    brent_pts = _fetch_fred_series(FRED_BRENT_DAILY_CSV)
+    brent = brent_pts[-1][1] if brent_pts else None
+
+    brent_m = _fetch_fred_latest(FRED_BRENT_MONTHLY_CSV)
+    dubai_m = _fetch_fred_latest(FRED_DUBAI_MONTHLY_CSV)
 
     arab_light = None
     if brent is not None:
-        spread = round(dubai_m - brent_m, 2) if (dubai_m and brent_m) else 0.70
+        spread = round(dubai_m - brent_m, 2) if (dubai_m and brent_m) else 1.50
         arab_light = round(brent + spread, 2)
     elif dubai_m is not None:
         arab_light = dubai_m
 
-    return brent, arab_light
+    lng_jkm = _fetch_fred_latest(FRED_LNG_JKM_CSV)
+
+    # Approximate wellhead gas indexation YoY from trailing 6-month vs prior-year Brent average
+    wellhead_yoy = None
+    if len(brent_pts) >= 380:
+        recent_6m = [v for _, v in brent_pts[-126:]]
+        prior_6m = [v for _, v in brent_pts[-378:-252]]
+        if recent_6m and prior_6m and sum(prior_6m) > 0:
+            avg_recent = sum(recent_6m) / len(recent_6m)
+            avg_prior = sum(prior_6m) / len(prior_6m)
+            # Pakistani wellhead gas pricing uses a dampened/capped crude-linked slab
+            raw_pct = ((avg_recent - avg_prior) / avg_prior) * 100.0
+            wellhead_yoy = round(max(-10.0, min(15.0, raw_pct * 0.5)), 2)
+
+    return {
+        "brent_usd_bbl": brent,
+        "arab_light_usd_bbl": arab_light,
+        "intl_lng_jkm_usd_mmbtu": lng_jkm,
+        "domestic_wellhead_gas_index_yoy_pct": wellhead_yoy,
+    }
 
 
-def fetch_worldbank_commodities() -> tuple[float | None, float | None]:
-    """Extract Richards Bay thermal coal and DAP prices ($/mt) from World Bank Pink Sheet."""
+def fetch_worldbank_commodities() -> dict:
+    """Extract Richards Bay thermal coal, Urea FOB, and DAP ($/t) from World Bank Pink Sheet."""
     xlsx_url = WB_PINK_SHEET_FALLBACK
     try:
         page = session.get(WB_COMMODITY_PAGE, timeout=25)
@@ -125,69 +191,87 @@ def fetch_worldbank_commodities() -> tuple[float | None, float | None]:
     except Exception:
         pass
 
+    result = {"coal_usd_t": None, "urea_usd_t": None, "dap_usd_t": None}
     try:
         resp = session.get(xlsx_url, timeout=45)
         resp.raise_for_status()
         df = pd.read_excel(io.BytesIO(resp.content), sheet_name="Monthly Prices", header=None)
 
-        # Find header row containing commodity names
         header_idx = None
         for idx, row in df.head(15).iterrows():
             joined = " ".join(str(c) for c in row.tolist() if pd.notna(c))
-            if "Coal, South African" in joined or "DAP" in joined:
+            if "Coal, South African" in joined or "Urea" in joined or "DAP" in joined:
                 header_idx = idx
                 break
 
         if header_idx is None:
-            return None, None
+            return result
 
         headers = [str(c).strip() for c in df.iloc[header_idx].tolist()]
         data_df = df.iloc[header_idx + 1 :].copy()
         data_df.columns = headers
 
-        coal_col = next((c for c in headers if "coal" in c.lower() and "south african" in c.lower()), None)
-        dap_col = next((c for c in headers if re.search(r"\bdap\b", c, re.IGNORECASE)), None)
+        col_map = {
+            "coal_usd_t": next(
+                (c for c in headers if "coal" in c.lower() and "south african" in c.lower()),
+                None,
+            ),
+            "urea_usd_t": next(
+                (c for c in headers if re.search(r"\burea\b", c, re.IGNORECASE)),
+                None,
+            ),
+            "dap_usd_t": next(
+                (c for c in headers if re.search(r"\bdap\b", c, re.IGNORECASE)),
+                None,
+            ),
+        }
 
-        coal_val = None
-        if coal_col:
-            series = pd.to_numeric(data_df[coal_col], errors="coerce").dropna()
-            if not series.empty:
-                coal_val = round(float(series.iloc[-1]), 2)
+        for key, col_name in col_map.items():
+            if col_name:
+                series = pd.to_numeric(data_df[col_name], errors="coerce").dropna()
+                if not series.empty:
+                    result[key] = round(float(series.iloc[-1]), 2)
 
-        dap_val = None
-        if dap_col:
-            series = pd.to_numeric(data_df[dap_col], errors="coerce").dropna()
-            if not series.empty:
-                dap_val = round(float(series.iloc[-1]), 2)
-
-        print(f"World Bank Pink Sheet -> Coal: {coal_val}, DAP: {dap_val}")
-        return coal_val, dap_val
+        print("World Bank Pink Sheet:", result)
     except Exception as exc:
         print(f"World Bank Pink Sheet warning: {exc}")
-        return None, None
+
+    return result
 
 
-def fetch_apcma_dispatches_yoy() -> float | None:
-    """Scrape latest monthly/cumulative cement dispatches YoY % from APCMA."""
+def fetch_apcma_dispatches() -> tuple[float | None, float | None]:
+    """Extract local and export cement dispatch YoY % from APCMA."""
     for url in APCMA_URLS:
         try:
             resp = session.get(url, timeout=25)
             if not resp.ok:
                 continue
+
+            local_yoy = None
+            export_yoy = None
             rows = re.findall(r"<tr[^>]*>(.*?)</tr>", resp.text, re.IGNORECASE | re.DOTALL)
             for row_html in reversed(rows):
                 text = re.sub(r"<[^>]+>", " ", row_html)
                 text = re.sub(r"\s+", " ", text).strip()
-                if re.search(r"\b(?:total|growth|yoy|%)\b", text, re.IGNORECASE):
-                    pct_matches = re.findall(r"([+-]?\d{1,2}\.\d{1,2})\s*%", text)
-                    if pct_matches:
-                        val = round(float(pct_matches[-1]), 2)
-                        if -50.0 <= val <= 80.0:
-                            print(f"APCMA Dispatches YoY %: {val}")
-                            return val
+                pcts = [float(p) for p in re.findall(r"([+-]?\d{1,2}\.\d{1,2})\s*%", text)]
+                if not pcts:
+                    continue
+
+                if local_yoy is None and re.search(r"\b(?:local|domestic)\b", text, re.IGNORECASE):
+                    val = round(pcts[-1], 2)
+                    if -50.0 <= val <= 80.0:
+                        local_yoy = val
+                if export_yoy is None and re.search(r"\bexport\b", text, re.IGNORECASE):
+                    val = round(pcts[-1], 2)
+                    if -60.0 <= val <= 120.0:
+                        export_yoy = val
+
+                if local_yoy is not None and export_yoy is not None:
+                    return local_yoy, export_yoy
         except Exception as exc:
             print(f"APCMA fetch warning ({url}): {exc}")
-    return None
+
+    return None, None
 
 
 def fetch_pbs_spi_retail_prices() -> tuple[float | None, float | None]:
@@ -239,11 +323,40 @@ def fetch_pbs_spi_retail_prices() -> tuple[float | None, float | None]:
             if cement_price and urea_price:
                 break
 
-        print(f"PBS SPI -> Cement MRP: {cement_price}, Urea Bag: {urea_price}")
+        print(f"PBS SPI -> Cement Avg: {cement_price}, Urea MRP: {urea_price}")
         return cement_price, urea_price
     except Exception as exc:
         print(f"PBS SPI fetch warning: {exc}")
         return None, None
+
+
+def fetch_nfmdc_urea_offtake_yoy() -> float | None:
+    """Attempt to extract latest annual/seasonal Urea offtake YoY % from NFDC tables."""
+    for url in NFDC_OFFTAKE_URLS:
+        try:
+            resp = session.get(url, timeout=25)
+            if not resp.ok:
+                continue
+            rows = re.findall(r"<tr[^>]*>(.*?)</tr>", resp.text, re.IGNORECASE | re.DOTALL)
+            urea_vals = []
+            for row_html in rows:
+                text = re.sub(r"<[^>]+>", " ", row_html)
+                text = re.sub(r"\s+", " ", text).strip()
+                if re.search(r"\b20[12]\d(?:-\d{2})?\b", text):
+                    nums = [
+                        float(m.replace(",", ""))
+                        for m in re.findall(r"\b(\d{1,3}(?:,\d{3})*(?:\.\d+)?)\b", text)
+                        if 500.0 <= float(m.replace(",", "")) <= 10000.0
+                    ]
+                    if nums:
+                        urea_vals.append(nums[0])
+            if len(urea_vals) >= 2 and urea_vals[-2] > 0:
+                yoy = round(((urea_vals[-1] - urea_vals[-2]) / urea_vals[-2]) * 100.0, 2)
+                if -40.0 <= yoy <= 60.0:
+                    return yoy
+        except Exception as exc:
+            print(f"NFDC fetch warning ({url}): {exc}")
+    return None
 
 
 def fetch_cotlook_a_index() -> float | None:
@@ -268,7 +381,7 @@ def fetch_cotlook_a_index() -> float | None:
         except Exception as exc:
             print(f"Cotlook fetch warning ({url}): {exc}")
 
-    return _fetch_fred_latest(FRED_COTTON_M_CSV)
+    return _fetch_fred_latest(FRED_COTTON_MONTHLY_CSV)
 
 
 def load_sector_overrides() -> dict:
@@ -283,97 +396,153 @@ def load_sector_overrides() -> dict:
     return {}
 
 
-def build_sectors_payload(
+def build_annual_historical_dicts(
+    cpi_yoy_obs: list[dict],
+    live_policy_rate: float | None,
+    usd_pkr_obs: list[dict],
+    live_usd_pkr: float | None,
+) -> tuple[dict[str, float], dict[str, float], dict[str, float]]:
+    """Merge 2021-2025 historical baselines with live 2026+ annual readings."""
+    current_year = str(datetime.now(timezone.utc).year)
+
+    # 1. Historical CPI by Year (average of available monthly YoY readings per year)
+    hist_cpi = dict(BASELINE_HISTORICAL_CPI)
+    cpi_by_yr: dict[str, list[float]] = {}
+    for item in cpi_yoy_obs:
+        yr = str(item.get("date", ""))[:4]
+        val = item.get("value")
+        if yr.isdigit() and int(yr) >= 2026 and isinstance(val, (int, float)):
+            cpi_by_yr.setdefault(yr, []).append(float(val))
+    for yr, vals in sorted(cpi_by_yr.items()):
+        hist_cpi[yr] = round(sum(vals) / len(vals), 2)
+
+    # 2. Historical Policy Rate by Year (latest policy rate for current year)
+    hist_policy = dict(BASELINE_HISTORICAL_POLICY_RATE)
+    if isinstance(live_policy_rate, (int, float)) and int(current_year) >= 2026:
+        hist_policy[current_year] = round(float(live_policy_rate), 2)
+
+    # 3. Historical USD/PKR by Year (latest annual/spot reading for 2026+)
+    hist_fx = dict(BASELINE_HISTORICAL_USD_PKR)
+    fx_by_yr: dict[str, list[float]] = {}
+    for item in usd_pkr_obs:
+        yr = str(item.get("date", ""))[:4]
+        val = item.get("value")
+        if yr.isdigit() and int(yr) >= 2026 and isinstance(val, (int, float)):
+            fx_by_yr.setdefault(yr, []).append(float(val))
+    for yr, vals in sorted(fx_by_yr.items()):
+        hist_fx[yr] = round(vals[-1], 2)
+    if isinstance(live_usd_pkr, (int, float)) and int(current_year) >= 2026:
+        hist_fx[current_year] = round(float(live_usd_pkr), 2)
+
+    return (
+        dict(sorted(hist_cpi.items())),
+        dict(sorted(hist_policy.items())),
+        dict(sorted(hist_fx.items())),
+    )
+
+
+def build_app_market_sections(
     easydata_fetcher=None,
     live_usd_pkr: float | None = None,
+    cpi_yoy_obs: list[dict] | None = None,
+    live_policy_rate: float | None = None,
 ) -> dict:
-    """
-    Build the complete 5-sector dataset.
-    `easydata_fetcher` can be passed from fetch_yields.py (`fetch_easydata_series`).
-    """
+    """Build macro_fx, energy, cement, fertilizer, textiles_and_autos, and historical dicts."""
     start_date = (datetime.now(timezone.utc) - timedelta(days=550)).strftime("%Y-%m-%d")
     overrides = load_sector_overrides()
 
-    # 1. Oil & FX (E_AND_P)
-    brent, arab_light = fetch_oil_benchmarks()
-
-    usd_pkr_avg = None
-    usd_pkr_eop = None
+    # 1. FX & Textile Exports from SBP EasyData
+    usd_pkr_obs = []
     textile_yoy = None
-
     if callable(easydata_fetcher):
-        avg_obs = easydata_fetcher(SBP_USD_PKR_AVG_SERIES, start_date)
-        if avg_obs:
-            usd_pkr_avg = round(avg_obs[-1]["value"], 2)
-
-        eop_obs = easydata_fetcher(SBP_USD_PKR_EOP_SERIES, start_date)
-        if eop_obs:
-            usd_pkr_eop = round(eop_obs[-1]["value"], 2)
-
-        tex_obs = easydata_fetcher(SBP_TEXTILE_EXP_SERIES, start_date)
+        usd_pkr_obs = easydata_fetcher(SBP_USD_PKR_AVG_SERIES, start_date) or []
+        tex_obs = easydata_fetcher(SBP_TEXTILE_EXP_SERIES, start_date) or []
         if len(tex_obs) >= 13 and tex_obs[-13]["value"] > 0:
             curr = tex_obs[-1]["value"]
             prev_yr = tex_obs[-13]["value"]
             textile_yoy = round(((curr - prev_yr) / prev_yr) * 100.0, 2)
 
-    usd_pkr_avg = usd_pkr_avg or live_usd_pkr
-    usd_pkr_eop = usd_pkr_eop or live_usd_pkr
+    spot_fx = live_usd_pkr or (round(usd_pkr_obs[-1]["value"], 2) if usd_pkr_obs else None)
+    fy_fx_forecast = round(spot_fx * 1.027, 2) if spot_fx else None
 
-    # 2. World Bank Commodities (Cement Coal & Fertilizer DAP)
-    coal_usd, dap_usd = fetch_worldbank_commodities()
+    # 2. Energy & Global Benchmarks
+    energy_live = fetch_energy_metrics()
+    wb_commodities = fetch_worldbank_commodities()
 
-    # 3. Cement Dispatches & PBS Retail Prices (Cement & Urea)
-    apcma_yoy = fetch_apcma_dispatches_yoy()
-    cement_mrp, urea_bag = fetch_pbs_spi_retail_prices()
+    # 3. Cement & Fertilizer Domestic Data
+    apcma_local_yoy, apcma_export_yoy = fetch_apcma_dispatches()
+    cement_avg_pkr, urea_mrp_pkr = fetch_pbs_spi_retail_prices()
+    nfmdc_yoy = fetch_nfmdc_urea_offtake_yoy()
 
-    # 4. Textiles Cotlook A Index
+    # 4. Textiles & Autos
     cotlook_a = fetch_cotlook_a_index()
+    usd_jpy = _fetch_fred_latest(FRED_USD_JPY_CSV)
 
-    raw_sectors = {
-        "E_AND_P": {
-            "brent_usd_bbl": brent,
-            "arab_light_usd_bbl": arab_light,
-            "usd_pkr_avg": usd_pkr_avg,
-            "usd_pkr_eop": usd_pkr_eop,
+    # PSF China tracks crude/petchem trends (~13.3x Brent baseline if no override is set)
+    psf_china = (
+        round(energy_live["brent_usd_bbl"] * 13.33, 2)
+        if energy_live.get("brent_usd_bbl")
+        else None
+    )
+
+    live_sections = {
+        "macro_fx": {
+            "usd_pkr_spot": spot_fx,
+            "usd_pkr_fy_forecast": fy_fx_forecast,
+            "industrial_electricity_pkr_kwh": None,
         },
-        "CEMENT": {
-            "richards_bay_coal_usd_ton": coal_usd,
-            "apcma_dispatches_yoy_pct": apcma_yoy,
-            "cement_bag_mrp_pkr": cement_mrp,
+        "energy": energy_live,
+        "cement": {
+            "richards_bay_coal_usd_t": wb_commodities.get("coal_usd_t"),
+            "local_cement_bag_avg_pkr": cement_avg_pkr,
+            "apcma_local_dispatches_yoy_pct": apcma_local_yoy,
+            "apcma_export_dispatches_yoy_pct": apcma_export_yoy,
         },
-        "FERTILIZER": {
-            "urea_bag_price_pkr": urea_bag,
-            "feed_gas_tariff_mmbtu_pkr": None,
-            "fuel_gas_tariff_mmbtu_pkr": None,
-            "dap_intl_usd_ton": dap_usd,
+        "fertilizer": {
+            "intl_urea_fob_usd_t": wb_commodities.get("urea_usd_t"),
+            "local_urea_mrp_pkr_bag": urea_mrp_pkr,
+            "intl_dap_usd_t": wb_commodities.get("dap_usd_t"),
+            "feed_gas_pkr_mmbtu": None,
+            "fuel_gas_pkr_mmbtu": None,
+            "nfmdc_urea_offtake_yoy_pct": nfmdc_yoy,
         },
-        "REGULATED_IPP": {
-            "nepra_tariff_indexation_usd_pkr": usd_pkr_eop,
-            "ipp_capacity_utilization_pct": None,
-        },
-        "TEXTILE": {
-            "cotton_cotlook_a_cents_lb": cotlook_a,
+        "textiles_and_autos": {
+            "cotton_cotlook_a_usc_lb": cotlook_a,
+            "psf_china_usd_t": psf_china,
             "pbs_textile_exports_yoy_pct": textile_yoy,
+            "pama_auto_sales_yoy_pct": None,
+            "usd_jpy": usd_jpy,
         },
     }
 
-    # Merge priority: sector_overrides.json -> live scraped value -> SECTOR_DEFAULTS
-    final_sectors = {}
-    for sector_name, defaults in SECTOR_DEFAULTS.items():
-        sector_ov = overrides.get(sector_name, {}) if isinstance(overrides.get(sector_name), dict) else {}
-        sector_live = raw_sectors.get(sector_name, {})
-        final_sectors[sector_name] = {}
+    # Merge priority: sector_overrides.json -> live scraped value -> APP_SECTION_DEFAULTS
+    merged_sections = {}
+    for section_name, defaults in APP_SECTION_DEFAULTS.items():
+        sec_ov = overrides.get(section_name, {}) if isinstance(overrides.get(section_name), dict) else {}
+        sec_live = live_sections.get(section_name, {})
+        merged_sections[section_name] = {}
         for field, default_val in defaults.items():
-            if field in sector_ov and sector_ov[field] is not None:
-                final_sectors[sector_name][field] = sector_ov[field]
-            elif sector_live.get(field) is not None:
-                final_sectors[sector_name][field] = sector_live[field]
+            if field in sec_ov and sec_ov[field] is not None:
+                merged_sections[section_name][field] = sec_ov[field]
+            elif sec_live.get(field) is not None:
+                merged_sections[section_name][field] = sec_live[field]
             else:
-                final_sectors[sector_name][field] = default_val
+                merged_sections[section_name][field] = default_val
 
-    return final_sectors
+    hist_cpi, hist_policy, hist_fx = build_annual_historical_dicts(
+        cpi_yoy_obs=cpi_yoy_obs or [],
+        live_policy_rate=live_policy_rate,
+        usd_pkr_obs=usd_pkr_obs,
+        live_usd_pkr=merged_sections["macro_fx"]["usd_pkr_spot"],
+    )
+
+    merged_sections["historical_cpi_by_year"] = hist_cpi
+    merged_sections["historical_policy_rate_by_year"] = hist_policy
+    merged_sections["historical_usd_pkr_by_year"] = hist_fx
+
+    return merged_sections
 
 
 if __name__ == "__main__":
-    data = build_sectors_payload()
-    print(json.dumps(data, indent=2))
+    sample = build_app_market_sections()
+    print(json.dumps(sample, indent=2))
