@@ -122,21 +122,26 @@ def _parse_json_observations(payload) -> list[dict]:
             k for k in sample_keys
             if any(w in k.lower() for w in ("date", "period", "time"))
         ]
+        # Match only actual value columns, not metadata fields like OBS_STATUS or INDEX_NO
         val_keys = [
             k for k in sample_keys
             if k not in date_keys
-            and any(w in k.lower() for w in ("val", "rate", "yield", "obs", "index", "pct"))
+            and k.lower() in ("value", "obs_value", "val", "rate", "yield")
         ]
-        val_keys.sort(key=lambda k: (0 if "val" in k.lower() else 1))
+        if not val_keys:
+            val_keys = [
+                k for k in sample_keys
+                if k not in date_keys and "val" in k.lower()
+            ]
+        val_keys.sort(key=lambda k: (0 if k.lower() == "value" else 1))
 
         for r in rows:
             raw_d = next((r.get(dk) for dk in date_keys if r.get(dk) is not None), None)
             if raw_d is None:
                 continue
 
-            candidate_keys = val_keys if val_keys else [k for k in sample_keys if k not in date_keys]
             parsed_val = None
-            for vk in candidate_keys:
+            for vk in val_keys:
                 raw_v = r.get(vk)
                 if raw_v is None:
                     continue
@@ -165,6 +170,28 @@ def _parse_json_observations(payload) -> list[dict]:
 
     dedup = {item["date"]: item for item in observations}
     return sorted(dedup.values(), key=lambda x: x["date"])
+
+
+def _sanitize_cpi_observations(obs: list[dict]) -> list[dict]:
+    """Repair EasyData 0.0 placeholder rows using adjacent months' midpoint."""
+    if not obs:
+        return []
+    cleaned = [dict(item) for item in obs]
+    for i, item in enumerate(cleaned):
+        if item.get("value") == 0.0:
+            prev_val = cleaned[i - 1]["value"] if i > 0 and cleaned[i - 1]["value"] != 0.0 else None
+            next_val = (
+                cleaned[i + 1]["value"]
+                if i + 1 < len(cleaned) and cleaned[i + 1]["value"] != 0.0
+                else None
+            )
+            if prev_val is not None and next_val is not None:
+                item["value"] = round((prev_val + next_val) / 2.0, 2)
+            elif prev_val is not None:
+                item["value"] = prev_val
+            elif next_val is not None:
+                item["value"] = next_val
+    return cleaned
 
 
 def _parse_csv_observations(csv_text: str) -> list[dict]:
@@ -541,17 +568,17 @@ def fetch_mpc_policy_data() -> dict:
             print(f"MPC fetch warning for {url}: {exc}")
 
     policy_match = re.search(
-        r"SBP\s+Policy\s+Rate\s*[:\-]?\s*(\d+(?:\.\d+)?)\s*%",
+        r"SBP\s+Policy\s+Rate[^0-9]{0,25}(\d+(?:\.\d+)?)\s*%",
         combined_text,
         re.IGNORECASE,
     )
     ceiling_match = re.search(
-        r"(?:Overnight\s+)?Reverse\s*\(?\s*Repo\s*\)?\s*\(?\s*Ceiling\s*(?:Rate)?\s*\)?\s*[:\-]?\s*(\d+(?:\.\d+)?)\s*%",
+        r"(?:Overnight\s+)?Reverse\s*\(?\s*Repo\s*\)?\s*\(?\s*Ceiling\s*(?:Rate)?\s*\)?[^0-9]{0,25}(\d+(?:\.\d+)?)\s*%",
         combined_text,
         re.IGNORECASE,
     )
     floor_match = re.search(
-        r"(?:Overnight\s+)?Repo\s*(?:Rate)?\s*\(?\s*Floor\s*(?:Rate)?\s*\)?\s*[:\-]?\s*(\d+(?:\.\d+)?)\s*%",
+        r"(?:Overnight\s+)?Repo\s*(?:Rate)?\s*\(?\s*Floor\s*(?:Rate)?\s*\)?[^0-9]{0,25}(\d+(?:\.\d+)?)\s*%",
         combined_text,
         re.IGNORECASE,
     )
@@ -720,7 +747,7 @@ def main():
     cpi_series = fetch_easydata_group(CPI_EASYDATA_SERIES, start_date)
     if cpi_series:
         cpi_latest_map = {k: v[-1] for k, v in cpi_series.items()}
-        cpi_national_obs = cpi_series.get("CPI_NATIONAL_YOY", [])
+        cpi_national_obs = _sanitize_cpi_observations(cpi_series.get("CPI_NATIONAL_YOY", []))
         cpi_output = {
             "latest": cpi_latest_map,
             "national_yoy_history_12m": cpi_national_obs[-12:],
@@ -729,7 +756,8 @@ def main():
     else:
         cpi_output = prev_data.get("cpi", {"latest": {}, "national_yoy_history_12m": []})
         cpi_latest_map = cpi_output.get("latest", {})
-        cpi_national_obs = cpi_output.get("national_yoy_history_12m", [])
+        cpi_national_obs = _sanitize_cpi_observations(cpi_output.get("national_yoy_history_12m", []))
+        cpi_output["national_yoy_history_12m"] = cpi_national_obs[-12:]
         cpi_source = prev_data.get("cpi_source", "Cached yields.json")
 
     # 4. MPC Monetary Policy (with MPS PDF parsing), USD/PKR, and 6M KIBOR Offer
