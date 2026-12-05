@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-05T14:46:54.454684+00:00",
+  "updated_at_utc": "2026-12-05T15:04:14.160498+00:00",
   "tbill_source": "SBP EasyData API",
   "tbills": {
     "TBILL_3M_CUTOFF": {
@@ -28,13 +28,18 @@
     }
   },
   "pib_source": "SBP InvestPak Excel",
-  "pibs": {},
+  "pibs": {
+    "10Y": 12.8446,
+    "5Y": 12.7605,
+    "3Y": 12.6208
+  },
   "historical_10y_pib_by_year": {
-    "2021": 11.6,
-    "2022": 13.7,
-    "2023": 14.9,
-    "2024": 12.2,
-    "2025": 11.9
+    "2021": 11.46,
+    "2022": 11.0,
+    "2023": 16.92,
+    "2024": 12.47,
+    "2025": 10.75,
+    "2026": 12.79
   },
   "cpi_source": "SBP EasyData API",
   "cpi": {
@@ -125,19 +130,46 @@
   },
   "mpc_source": "https://www.sbp.org.pk/our-operations/monetary-policy",
   "mpc_monetary_policy": {
-    "policy_rate": null,
-    "ceiling_rate": null,
+    "policy_rate": 12.0,
+    "ceiling_rate": 13.0,
     "floor_rate": null,
     "cpi_fy_forecast_pct": null,
     "real_gdp_growth_pct": null,
-    "latest_mps_pdf": null
+    "latest_mps_pdf": "https://www.sbp.org.pk/assets/document/publications/MPS-July-2026-Eng.pdf"
   },
   "macro": {
-    "sbp_policy_rate_pct": 11.0,
+    "sbp_policy_rate_pct": 12.0,
     "cpi_yoy_latest_pct": 9.7,
     "cpi_fy_forecast_pct": 7.5,
     "real_gdp_growth_pct": 3.5,
     "usd_pkr": 278.5,
     "kibor_6m_offer_pct": 12.6
+  },
+  "sectors": {
+    "E_AND_P": {
+      "brent_usd_bbl": 74.5,
+      "arab_light_usd_bbl": 75.2,
+      "usd_pkr_avg": 278.5,
+      "usd_pkr_eop": 278.5
+    },
+    "CEMENT": {
+      "richards_bay_coal_usd_ton": 100.8,
+      "apcma_dispatches_yoy_pct": 4.2,
+      "cement_bag_mrp_pkr": 1420.0
+    },
+    "FERTILIZER": {
+      "urea_bag_price_pkr": 4650.0,
+      "feed_gas_tariff_mmbtu_pkr": 1597.0,
+      "fuel_gas_tariff_mmbtu_pkr": 1597.0,
+      "dap_intl_usd_ton": 779.8
+    },
+    "REGULATED_IPP": {
+      "nepra_tariff_indexation_usd_pkr": 278.5,
+      "ipp_capacity_utilization_pct": 38.5
+    },
+    "TEXTILE": {
+      "cotton_cotlook_a_cents_lb": 79.5,
+      "pbs_textile_exports_yoy_pct": 6.8
+    }
   }
 }
