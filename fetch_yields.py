@@ -70,6 +70,9 @@ DEFAULT_MACRO_FALLBACKS = {
 session = requests.Session()
 session.headers.update(BASE_HEADERS)
 
+# Circuit breaker: avoids hanging on 15+ series if easydata.sbp.org.pk is down
+EASYDATA_DOWN = False
+
 
 def _normalize_date(raw_date: str) -> str:
     text = str(raw_date).strip()
@@ -192,6 +195,10 @@ def _parse_csv_observations(csv_text: str) -> list[dict]:
 
 
 def fetch_easydata_series(series_key: str, start_date: str) -> list[dict]:
+    global EASYDATA_DOWN
+    if EASYDATA_DOWN:
+        return []
+
     url = f"https://easydata.sbp.org.pk/api/v1/series/{series_key}/data"
     json_headers = {"Accept": "application/json"}
     params = {"format": "json", "start_date": start_date, "limit": 500}
@@ -202,43 +209,64 @@ def fetch_easydata_series(series_key: str, start_date: str) -> list[dict]:
     next_url = url
     next_params = params
 
-    for _ in range(5):
-        resp = session.get(next_url, params=next_params, headers=json_headers, timeout=30)
-        if resp.status_code == 403 and API_KEY and next_params and "api_key" in next_params:
-            next_params = {k: v for k, v in next_params.items() if k != "api_key"}
-            resp = session.get(next_url, params=next_params, headers=json_headers, timeout=30)
+    try:
+        for _ in range(5):
+            resp = session.get(
+                next_url,
+                params=next_params,
+                headers=json_headers,
+                timeout=(10, 20),
+            )
+            if resp.status_code == 403 and API_KEY and next_params and "api_key" in next_params:
+                next_params = {k: v for k, v in next_params.items() if k != "api_key"}
+                resp = session.get(
+                    next_url,
+                    params=next_params,
+                    headers=json_headers,
+                    timeout=(10, 20),
+                )
 
-        if not resp.ok:
-            print(f"EasyData HTTP {resp.status_code} for {series_key}")
+            if not resp.ok:
+                print(f"EasyData HTTP {resp.status_code} for {series_key}")
+                break
+
+            try:
+                payload = resp.json()
+            except ValueError:
+                print(f"EasyData returned non-JSON for {series_key}")
+                break
+
+            all_obs.extend(_parse_json_observations(payload))
+
+            if isinstance(payload, dict) and payload.get("hasMore") is True:
+                links = payload.get("links") or []
+                next_link = next((lnk.get("href") for lnk in links if lnk.get("rel") == "next"), None)
+                if next_link:
+                    next_url = next_link
+                    next_params = None
+                    continue
             break
 
-        try:
-            payload = resp.json()
-        except ValueError:
-            print(f"EasyData returned non-JSON for {series_key}")
-            break
+        if all_obs:
+            dedup = {item["date"]: item for item in all_obs}
+            return sorted(dedup.values(), key=lambda x: x["date"])
 
-        all_obs.extend(_parse_json_observations(payload))
+        csv_params = {"format": "csv", "start_date": start_date}
+        if API_KEY:
+            csv_params["api_key"] = API_KEY
+        csv_resp = session.get(
+            url,
+            params=csv_params,
+            headers={"Accept": "text/csv,text/plain"},
+            timeout=(10, 20),
+        )
+        if csv_resp.ok:
+            return _parse_csv_observations(csv_resp.text)
 
-        if isinstance(payload, dict) and payload.get("hasMore") is True:
-            links = payload.get("links") or []
-            next_link = next((lnk.get("href") for lnk in links if lnk.get("rel") == "next"), None)
-            if next_link:
-                next_url = next_link
-                next_params = None
-                continue
-        break
-
-    if all_obs:
-        dedup = {item["date"]: item for item in all_obs}
-        return sorted(dedup.values(), key=lambda x: x["date"])
-
-    csv_params = {"format": "csv", "start_date": start_date}
-    if API_KEY:
-        csv_params["api_key"] = API_KEY
-    csv_resp = session.get(url, params=csv_params, headers={"Accept": "text/csv,text/plain"}, timeout=30)
-    if csv_resp.ok:
-        return _parse_csv_observations(csv_resp.text)
+    except requests.RequestException as exc:
+        print(f"EasyData unreachable/timed out ({series_key}): {exc}. Switching to fallbacks.")
+        EASYDATA_DOWN = True
+        return []
 
     return []
 
@@ -246,6 +274,8 @@ def fetch_easydata_series(series_key: str, start_date: str) -> list[dict]:
 def fetch_easydata_group(series_map: dict[str, str], start_date: str) -> dict[str, list[dict]]:
     grouped = {}
     for label, series_key in series_map.items():
+        if EASYDATA_DOWN:
+            break
         obs = fetch_easydata_series(series_key, start_date)
         if obs:
             print(f"Latest {label} ({series_key}): {obs[-1]}")
@@ -292,7 +322,7 @@ def _extract_row_date_and_year(cells: list) -> tuple[str | None, str | None]:
 
 def extract_from_xlsx(url: str, target_tenors: dict[str, list[str]]) -> dict:
     try:
-        resp = session.get(url, timeout=45)
+        resp = session.get(url, timeout=(10, 45))
         resp.raise_for_status()
         sheets = pd.read_excel(io.BytesIO(resp.content), sheet_name=None, header=None)
     except Exception as exc:
@@ -333,7 +363,7 @@ def extract_pib_and_10y_history(url: str) -> tuple[dict, dict[str, float]]:
     annual_10y_records: dict[str, tuple[str, float]] = {}
 
     try:
-        resp = session.get(url, timeout=45)
+        resp = session.get(url, timeout=(10, 45))
         resp.raise_for_status()
         sheets = pd.read_excel(io.BytesIO(resp.content), sheet_name=None, header=None)
     except Exception as exc:
@@ -399,7 +429,7 @@ def fetch_mpc_policy_data() -> dict:
             resp = session.get(
                 url,
                 headers={"Accept": "text/html,application/xhtml+xml,*/*"},
-                timeout=30,
+                timeout=(10, 25),
             )
             if not resp.ok:
                 continue
@@ -457,7 +487,7 @@ def fetch_usd_pkr() -> float | None:
             resp = session.get(
                 url,
                 headers={"Accept": "text/html,application/xhtml+xml,*/*"},
-                timeout=30,
+                timeout=(10, 25),
             )
             if not resp.ok:
                 continue
@@ -487,7 +517,7 @@ def fetch_kibor_6m_offer() -> float | None:
             resp = session.get(
                 url,
                 headers={"Accept": "text/html,application/xhtml+xml,*/*"},
-                timeout=30,
+                timeout=(10, 25),
             )
             if not resp.ok:
                 continue
@@ -523,16 +553,30 @@ def load_macro_overrides() -> dict:
     return {}
 
 
+def load_previous_yields() -> dict:
+    """Load existing yields.json so cached values survive transient SBP outages."""
+    if os.path.exists("yields.json"):
+        try:
+            with open("yields.json", "r", encoding="utf-8") as f:
+                data = json.load(f)
+                if isinstance(data, dict):
+                    return data
+        except Exception as exc:
+            print(f"Warning reading previous yields.json: {exc}")
+    return {}
+
+
 def main():
     start_date = (datetime.now(timezone.utc) - timedelta(days=550)).strftime("%Y-%m-%d")
+    prev_data = load_previous_yields()
 
-    # 1. T-Bills
+    # 1. T-Bills (EasyData API -> InvestPak Excel -> cached yields.json)
     tbills_series = fetch_easydata_group(TBILL_EASYDATA_SERIES, start_date)
     if tbills_series:
         tbills_data = {k: v[-1] for k, v in tbills_series.items()}
         tbill_source = "SBP EasyData API"
     else:
-        tbills_data = extract_from_xlsx(
+        xlsx_tbills = extract_from_xlsx(
             TBILL_XLSX_URL,
             {
                 "3M": [r"\b3\s*-?\s*Month", r"\b3M\b"],
@@ -540,19 +584,33 @@ def main():
                 "12M": [r"\b12\s*-?\s*Month", r"\b12M\b"],
             },
         )
-        tbill_source = "SBP InvestPak Excel"
+        if xlsx_tbills:
+            tbills_data = xlsx_tbills
+            tbill_source = "SBP InvestPak Excel"
+        else:
+            tbills_data = prev_data.get("tbills", {})
+            tbill_source = prev_data.get("tbill_source", "Cached yields.json")
 
     # 2. PIB Cut-Off Yields + Annual 10Y PIB History
     pibs_data, historical_10y_pib_by_year = extract_pib_and_10y_history(PIB_XLSX_URL)
+    if not pibs_data and prev_data.get("pibs"):
+        pibs_data = prev_data["pibs"]
 
-    # 3. CPI Inflation
+    # 3. CPI Inflation (falls back to previous yields.json if EasyData timed out)
     cpi_series = fetch_easydata_group(CPI_EASYDATA_SERIES, start_date)
-    cpi_latest_map = {k: v[-1] for k, v in cpi_series.items()}
-    cpi_national_obs = cpi_series.get("CPI_NATIONAL_YOY", [])
-    cpi_output = {
-        "latest": cpi_latest_map,
-        "national_yoy_history_12m": cpi_national_obs[-12:],
-    }
+    if cpi_series:
+        cpi_latest_map = {k: v[-1] for k, v in cpi_series.items()}
+        cpi_national_obs = cpi_series.get("CPI_NATIONAL_YOY", [])
+        cpi_output = {
+            "latest": cpi_latest_map,
+            "national_yoy_history_12m": cpi_national_obs[-12:],
+        }
+        cpi_source = "SBP EasyData API"
+    else:
+        cpi_output = prev_data.get("cpi", {"latest": {}, "national_yoy_history_12m": []})
+        cpi_latest_map = cpi_output.get("latest", {})
+        cpi_national_obs = cpi_output.get("national_yoy_history_12m", [])
+        cpi_source = prev_data.get("cpi_source", "Cached yields.json")
 
     # 4. MPC Monetary Policy, USD/PKR, and 6M KIBOR Offer
     mpc_data = fetch_mpc_policy_data()
@@ -614,7 +672,7 @@ def main():
         "pib_source": "SBP InvestPak Excel",
         "pibs": pibs_data,
         "historical_10y_pib_by_year": historical_10y_pib_by_year,
-        "cpi_source": "SBP EasyData API",
+        "cpi_source": cpi_source,
         "cpi": cpi_output,
         "mpc_source": MPC_POLICY_URL,
         "mpc_monetary_policy": mpc_data,
