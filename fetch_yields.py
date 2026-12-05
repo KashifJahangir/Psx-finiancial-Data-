@@ -1,8 +1,9 @@
+import csv
 import io
 import json
 import os
 import re
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from urllib.parse import urljoin
 import pandas as pd
 import requests
@@ -15,7 +16,7 @@ HEADERS = {
         "AppleWebKit/537.36 (KHTML, like Gecko) "
         "Chrome/131.0.0.0 Safari/537.36"
     ),
-    "Accept": "application/json, text/html, text/plain, */*",
+    "Accept": "application/json, text/csv, text/html, text/plain, */*",
     "Accept-Language": "en-US,en;q=0.9",
     "Referer": "https://easydata.sbp.org.pk/",
 }
@@ -29,11 +30,15 @@ TBILL_EASYDATA_SERIES = {
     "TBILL_12M_WA": "TS_GP_BAM_SIRTBIL_AH.TB0060",
 }
 
-INFLATION_EASYDATA_SERIES = {
+CPI_EASYDATA_SERIES = {
     "CPI_NATIONAL_YOY": "TS_GP_PT_CPI_M.P00011516",
     "CPI_NATIONAL_MOM": "TS_GP_PT_CPI_M.P00021516",
-    "CPI_RURAL_YOY": "TS_GP_PT_CPI_M.P00031516",
-    "CPI_URBAN_YOY": "TS_GP_PT_CPI_M.P00051516",
+    "CPI_URBAN_YOY": "TS_GP_PT_CPI_M.P00031516",
+    "CPI_URBAN_MOM": "TS_GP_PT_CPI_M.P00041516",
+    "CPI_RURAL_YOY": "TS_GP_PT_CPI_M.P00051516",
+    "CPI_RURAL_MOM": "TS_GP_PT_CPI_M.P00061516",
+    "CORE_CPI_URBAN_YOY": "TS_GP_PT_CPI_M.P00071516",
+    "CORE_CPI_RURAL_YOY": "TS_GP_PT_CPI_M.P00091516",
 }
 
 TBILL_XLSX_URL = "https://www.sbp.org.pk/assets/document/tb.xlsx"
@@ -44,8 +49,19 @@ session = requests.Session()
 session.headers.update(HEADERS)
 
 
+def _normalize_date(raw_date: str) -> str:
+    text = str(raw_date).strip()
+    if "T" in text:
+        text = text.split("T")[0]
+    for fmt in ("%Y-%m-%d", "%d-%b-%Y", "%d-%m-%Y", "%m/%d/%Y", "%Y/%m/%d"):
+        try:
+            return datetime.strptime(text, fmt).strftime("%Y-%m-%d")
+        except ValueError:
+            continue
+    return text
+
+
 def _find_rows(payload):
-    """Locate the observation list inside any EasyData / ORDS JSON wrapper."""
     if isinstance(payload, list):
         return payload
     if isinstance(payload, dict):
@@ -63,68 +79,115 @@ def _find_rows(payload):
     return []
 
 
-def parse_easydata_latest(payload, series_key: str):
+def _parse_json_observations(payload) -> list[dict]:
     rows = _find_rows(payload)
     if not rows:
-        if isinstance(payload, dict):
-            print(f"No rows found for {series_key}. Top-level keys: {list(payload.keys())}")
-        return None
+        return []
 
+    observations = []
     if isinstance(rows[0], dict):
-        date_keys = [k for k in rows[0].keys() if "date" in k.lower() or "period" in k.lower() or "time" in k.lower()]
-        val_keys = [k for k in rows[0].keys() if "val" in k.lower() or "rate" in k.lower() or "yield" in k.lower() or "obs" in k.lower()]
+        date_keys = [k for k in rows[0].keys() if any(w in k.lower() for w in ("date", "period", "time"))]
+        val_keys = [k for k in rows[0].keys() if any(w in k.lower() for w in ("val", "rate", "yield", "obs"))]
 
-        valid_rows = []
         for r in rows:
-            val = r.get(val_keys[0]) if val_keys else None
-            if val is None and not val_keys:
+            raw_d = r.get(date_keys[0]) if date_keys else None
+            raw_v = r.get(val_keys[0]) if val_keys else None
+            if raw_v is None and not val_keys:
                 non_date = [v for k, v in r.items() if k not in date_keys and v is not None]
-                val = non_date[-1] if non_date else None
-            if val is not None and str(val).strip() != "":
-                valid_rows.append(r)
+                raw_v = non_date[-1] if non_date else None
+            if raw_d is None or raw_v is None:
+                continue
+            try:
+                observations.append({
+                    "date": _normalize_date(raw_d),
+                    "value": round(float(str(raw_v).replace("%", "").strip()), 4),
+                })
+            except ValueError:
+                continue
 
-        if not valid_rows:
-            return None
+    elif isinstance(rows[0], (list, tuple)):
+        for r in rows:
+            if len(r) >= 2 and r[0] is not None and r[1] is not None:
+                try:
+                    observations.append({
+                        "date": _normalize_date(r[0]),
+                        "value": round(float(str(r[1]).replace("%", "").strip()), 4),
+                    })
+                except ValueError:
+                    continue
 
-        if date_keys:
-            dk = date_keys[0]
-            valid_rows.sort(key=lambda r: str(r.get(dk, "")))
-
-        latest = valid_rows[-1]
-        print(f"Latest {series_key}: {latest}")
-        return latest
-
-    valid_list_rows = [r for r in rows if isinstance(r, (list, tuple)) and len(r) >= 2 and r[1] is not None]
-    if valid_list_rows:
-        valid_list_rows.sort(key=lambda r: str(r[0]))
-        latest = {"date": valid_list_rows[-1][0], "value": valid_list_rows[-1][1]}
-        print(f"Latest {series_key}: {latest}")
-        return latest
-
-    return None
+    observations.sort(key=lambda x: x["date"])
+    return observations
 
 
-def fetch_easydata_group(series_map: dict[str, str]) -> dict:
-    results = {}
-    for label, series_key in series_map.items():
-        url = f"https://easydata.sbp.org.pk/api/v1/series/{series_key}/data"
-        params = {"format": "json"}
-        if API_KEY:
-            params["api_key"] = API_KEY
-
-        resp = session.get(url, params=params, timeout=30)
-        if resp.status_code == 403 and API_KEY:
-            resp = session.get(url, params={"format": "json"}, timeout=30)
-
-        if not resp.ok:
-            print(f"EasyData HTTP {resp.status_code} for {series_key}")
+def _parse_csv_observations(csv_text: str) -> list[dict]:
+    observations = []
+    reader = csv.reader(io.StringIO(csv_text))
+    for row in reader:
+        if len(row) < 2:
             continue
+        date_val = None
+        num_val = None
+        for cell in row:
+            c = cell.strip()
+            if not c:
+                continue
+            if re.match(r"^\d{4}-\d{2}-\d{2}", c) or re.match(r"^\d{2}-[A-Za-z]{3}-\d{4}$", c):
+                date_val = _normalize_date(c)
+            else:
+                try:
+                    num_val = round(float(c.replace("%", "")), 4)
+                except ValueError:
+                    continue
+        if date_val and num_val is not None:
+            observations.append({"date": date_val, "value": num_val})
 
-        parsed = parse_easydata_latest(resp.json(), series_key)
-        if parsed is not None:
-            results[label] = parsed
+    observations.sort(key=lambda x: x["date"])
+    return observations
 
-    return results
+
+def fetch_easydata_series(series_key: str, start_date: str) -> list[dict]:
+    url = f"https://easydata.sbp.org.pk/api/v1/series/{series_key}/data"
+
+    # 1. Try JSON with recent start_date so pagination never hides newest rows
+    params = {"format": "json", "start_date": start_date}
+    if API_KEY:
+        params["api_key"] = API_KEY
+
+    resp = session.get(url, params=params, timeout=30)
+    if resp.status_code == 403 and API_KEY:
+        resp = session.get(url, params={"format": "json", "start_date": start_date}, timeout=30)
+
+    if resp.ok:
+        try:
+            payload = resp.json()
+            obs = _parse_json_observations(payload)
+            has_more = isinstance(payload, dict) and payload.get("hasMore") is True
+            if obs and not has_more:
+                return obs
+        except ValueError:
+            pass
+
+    # 2. CSV fallback (returns full unpaginated series cleanly)
+    csv_params = {"format": "csv", "start_date": start_date}
+    if API_KEY:
+        csv_params["api_key"] = API_KEY
+    csv_resp = session.get(url, params=csv_params, timeout=30)
+    if csv_resp.ok:
+        return _parse_csv_observations(csv_resp.text)
+
+    print(f"EasyData failed for {series_key}: HTTP {resp.status_code}")
+    return []
+
+
+def fetch_easydata_group(series_map: dict[str, str], start_date: str) -> dict[str, list[dict]]:
+    grouped = {}
+    for label, series_key in series_map.items():
+        obs = fetch_easydata_series(series_key, start_date)
+        if obs:
+            print(f"Latest {label} ({series_key}): {obs[-1]}")
+            grouped[label] = obs
+    return grouped
 
 
 def extract_from_xlsx(url: str, target_tenors: dict[str, list[str]]) -> dict:
@@ -166,13 +229,11 @@ def extract_from_xlsx(url: str, target_tenors: dict[str, list[str]]) -> dict:
 
 
 def fetch_mpc_policy_data() -> dict:
-    """Scrape SBP Policy Rate, Ceiling, Floor, and latest MPS link from SBP Monetary Policy page."""
     try:
         resp = session.get(MPC_POLICY_URL, timeout=30)
         resp.raise_for_status()
         html = resp.text
 
-        # Strip tags and normalize whitespace for clean pattern matching
         plain_text = re.sub(r"<[^>]+>", " ", html)
         plain_text = re.sub(r"\s+", " ", plain_text)
 
@@ -191,8 +252,6 @@ def fetch_mpc_policy_data() -> dict:
             plain_text,
             re.IGNORECASE,
         )
-
-        # Grab the latest Monetary Policy Statement PDF link if listed on the page
         mps_match = re.search(
             r'href=["\']([^"\']*MPS[^"\']*\.pdf)["\']',
             html,
@@ -213,9 +272,14 @@ def fetch_mpc_policy_data() -> dict:
 
 
 def main():
+    start_date = (datetime.now(timezone.utc) - timedelta(days=550)).strftime("%Y-%m-%d")
+
     # 1. T-Bills (EasyData API with InvestPak Excel fallback)
-    tbills_api = fetch_easydata_group(TBILL_EASYDATA_SERIES)
-    if not tbills_api:
+    tbills_series = fetch_easydata_group(TBILL_EASYDATA_SERIES, start_date)
+    if tbills_series:
+        tbills_data = {k: v[-1] for k, v in tbills_series.items()}
+        tbill_source = "SBP EasyData API"
+    else:
         tbills_data = extract_from_xlsx(
             TBILL_XLSX_URL,
             {
@@ -225,9 +289,6 @@ def main():
             },
         )
         tbill_source = "SBP InvestPak Excel"
-    else:
-        tbills_data = tbills_api
-        tbill_source = "SBP EasyData API"
 
     # 2. PIB Cut-Off Yields (SBP InvestPak Excel)
     pibs_data = extract_from_xlsx(
@@ -239,10 +300,14 @@ def main():
         },
     )
 
-    # 3. CPI Inflation (SBP EasyData API)
-    inflation_data = fetch_easydata_group(INFLATION_EASYDATA_SERIES)
+    # 3. CPI Inflation (Latest readings + 12-month history)
+    cpi_series = fetch_easydata_group(CPI_EASYDATA_SERIES, start_date)
+    cpi_output = {
+        "latest": {k: v[-1] for k, v in cpi_series.items()},
+        "national_yoy_history_12m": cpi_series.get("CPI_NATIONAL_YOY", [])[-12:],
+    }
 
-    # 4. MPC Monetary Policy Rate & Corridor (SBP Monetary Policy Portal)
+    # 4. MPC Monetary Policy Rate & Corridor
     mpc_data = fetch_mpc_policy_data()
 
     output = {
@@ -251,8 +316,8 @@ def main():
         "tbills": tbills_data,
         "pib_source": "SBP InvestPak Excel",
         "pibs": pibs_data,
-        "inflation_source": "SBP EasyData API",
-        "inflation": inflation_data,
+        "cpi_source": "SBP EasyData API",
+        "cpi": cpi_output,
         "mpc_source": MPC_POLICY_URL,
         "mpc_monetary_policy": mpc_data,
     }
