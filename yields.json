@@ -1,31 +1,10 @@
 {
-  "updated_at_utc": "2026-12-05T15:54:59.637820+00:00",
-  "tbill_source": "SBP EasyData API",
+  "updated_at_utc": "2026-12-05T16:20:57.102566+00:00",
+  "tbill_source": "SBP InvestPak Excel",
   "tbills": {
-    "TBILL_3M_CUTOFF": {
-      "date": "2026-11-25",
-      "value": 12.12
-    },
-    "TBILL_3M_WA": {
-      "date": "2026-11-25",
-      "value": 11.91
-    },
-    "TBILL_6M_CUTOFF": {
-      "date": "2026-11-25",
-      "value": 12.3
-    },
-    "TBILL_6M_WA": {
-      "date": "2026-11-25",
-      "value": 12.3
-    },
-    "TBILL_12M_CUTOFF": {
-      "date": "2026-11-25",
-      "value": 12.52
-    },
-    "TBILL_12M_WA": {
-      "date": "2026-11-25",
-      "value": 12.5
-    }
+    "12M": 12.4954,
+    "6M": 12.2951,
+    "3M": 11.91
   },
   "pib_source": "SBP InvestPak Excel",
   "pibs": {
@@ -96,7 +75,7 @@
       },
       {
         "date": "2026-04-30",
-        "value": 0.0
+        "value": 9.5
       },
       {
         "date": "2026-05-31",
@@ -196,7 +175,7 @@
     "2023": 29.2,
     "2024": 23.4,
     "2025": 4.5,
-    "2026": 8.44
+    "2026": 9.3
   },
   "historical_policy_rate_by_year": {
     "2021": 9.75,
