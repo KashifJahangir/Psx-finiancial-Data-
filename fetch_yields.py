@@ -7,7 +7,7 @@ from datetime import datetime, timedelta, timezone
 from urllib.parse import urljoin
 import pandas as pd
 import requests
-from fetch_sectors import build_sectors_payload
+from fetch_sectors import build_app_market_sections
 
 API_KEY = os.environ.get("SBP_API_KEY", "").strip()
 
@@ -324,7 +324,6 @@ def extract_from_xlsx(url: str, target_tenors: dict[str, list[str]]) -> dict:
 
 
 def extract_pib_and_10y_history(url: str) -> tuple[dict, dict[str, float]]:
-    """Extract latest 3Y/5Y/10Y PIB cut-offs and annual 10Y PIB cut-off history."""
     target_tenors = {
         "3Y": [r"\b3\s*-?\s*Year", r"\b3Y\b"],
         "5Y": [r"\b5\s*-?\s*Year", r"\b5Y\b"],
@@ -342,7 +341,6 @@ def extract_pib_and_10y_history(url: str) -> tuple[dict, dict[str, float]]:
         return {}, dict(BASELINE_10Y_PIB_BY_YEAR)
 
     for sheet_name, sheet_df in sheets.items():
-        # Latest cut-offs (bottom-up scan)
         for _, row in sheet_df.iloc[::-1].iterrows():
             raw_cells = [c for c in row.tolist() if pd.notna(c)]
             if not raw_cells:
@@ -357,7 +355,6 @@ def extract_pib_and_10y_history(url: str) -> tuple[dict, dict[str, float]]:
                     if nums:
                         latest_pibs[key] = nums[-1]
 
-        # Full chronological scan for 10Y PIB cut-offs by year
         for _, row in sheet_df.iterrows():
             raw_cells = [c for c in row.tolist() if pd.notna(c)]
             if not raw_cells:
@@ -455,7 +452,6 @@ def fetch_mpc_policy_data() -> dict:
 
 
 def fetch_usd_pkr() -> float | None:
-    """Fetch daily SBP Weighted Average (or M2M) USD/PKR exchange rate."""
     for url in (WAR_FX_URL, M2M_FX_URL):
         try:
             resp = session.get(
@@ -486,7 +482,6 @@ def fetch_usd_pkr() -> float | None:
 
 
 def fetch_kibor_6m_offer() -> float | None:
-    """Fetch daily 6-Month KIBOR Offer rate from SBP."""
     for url in (KIBOR_URL, KIBOR_INDEX_URL):
         try:
             resp = session.get(
@@ -517,7 +512,6 @@ def fetch_kibor_6m_offer() -> float | None:
 
 
 def load_macro_overrides() -> dict:
-    """Optional macro_overrides.json in repo root for manual forecast updates."""
     if os.path.exists("macro_overrides.json"):
         try:
             with open("macro_overrides.json", "r", encoding="utf-8") as f:
@@ -532,7 +526,7 @@ def load_macro_overrides() -> dict:
 def main():
     start_date = (datetime.now(timezone.utc) - timedelta(days=550)).strftime("%Y-%m-%d")
 
-    # 1. T-Bills (EasyData API with InvestPak Excel fallback)
+    # 1. T-Bills
     tbills_series = fetch_easydata_group(TBILL_EASYDATA_SERIES, start_date)
     if tbills_series:
         tbills_data = {k: v[-1] for k, v in tbills_series.items()}
@@ -551,12 +545,13 @@ def main():
     # 2. PIB Cut-Off Yields + Annual 10Y PIB History
     pibs_data, historical_10y_pib_by_year = extract_pib_and_10y_history(PIB_XLSX_URL)
 
-    # 3. CPI Inflation (Latest readings + 12-month history)
+    # 3. CPI Inflation
     cpi_series = fetch_easydata_group(CPI_EASYDATA_SERIES, start_date)
     cpi_latest_map = {k: v[-1] for k, v in cpi_series.items()}
+    cpi_national_obs = cpi_series.get("CPI_NATIONAL_YOY", [])
     cpi_output = {
         "latest": cpi_latest_map,
-        "national_yoy_history_12m": cpi_series.get("CPI_NATIONAL_YOY", [])[-12:],
+        "national_yoy_history_12m": cpi_national_obs[-12:],
     }
 
     # 4. MPC Monetary Policy, USD/PKR, and 6M KIBOR Offer
@@ -604,10 +599,12 @@ def main():
         ),
     }
 
-    # 5. Sector Metrics (E&P, Cement, Fertilizer, Regulated IPP, Textile)
-    sectors = build_sectors_payload(
+    # 5. App Market Sections (macro_fx, energy, cement, fertilizer, textiles_and_autos + historical dicts)
+    app_sections = build_app_market_sections(
         easydata_fetcher=fetch_easydata_series,
         live_usd_pkr=macro["usd_pkr"],
+        cpi_yoy_obs=cpi_national_obs,
+        live_policy_rate=macro["sbp_policy_rate_pct"],
     )
 
     output = {
@@ -622,7 +619,7 @@ def main():
         "mpc_source": MPC_POLICY_URL,
         "mpc_monetary_policy": mpc_data,
         "macro": macro,
-        "sectors": sectors,
+        **app_sections,
     }
 
     with open("yields.json", "w", encoding="utf-8") as f:
