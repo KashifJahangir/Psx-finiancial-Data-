@@ -10,13 +10,12 @@ import requests
 
 API_KEY = os.environ.get("SBP_API_KEY", "").strip()
 
-HEADERS = {
+BASE_HEADERS = {
     "User-Agent": (
         "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
         "AppleWebKit/537.36 (KHTML, like Gecko) "
         "Chrome/131.0.0.0 Safari/537.36"
     ),
-    "Accept": "application/json, text/csv, text/html, text/plain, */*",
     "Accept-Language": "en-US,en;q=0.9",
     "Referer": "https://easydata.sbp.org.pk/",
 }
@@ -46,7 +45,7 @@ PIB_XLSX_URL = "https://www.sbp.org.pk/assets/document/Pakinvestbonds.xlsx"
 MPC_POLICY_URL = "https://www.sbp.org.pk/our-operations/monetary-policy"
 
 session = requests.Session()
-session.headers.update(HEADERS)
+session.headers.update(BASE_HEADERS)
 
 
 def _normalize_date(raw_date: str) -> str:
@@ -86,24 +85,42 @@ def _parse_json_observations(payload) -> list[dict]:
 
     observations = []
     if isinstance(rows[0], dict):
-        date_keys = [k for k in rows[0].keys() if any(w in k.lower() for w in ("date", "period", "time"))]
-        val_keys = [k for k in rows[0].keys() if any(w in k.lower() for w in ("val", "rate", "yield", "obs"))]
+        sample_keys = list(rows[0].keys())
+        date_keys = [
+            k for k in sample_keys
+            if any(w in k.lower() for w in ("date", "period", "time"))
+        ]
+        # Exclude date_keys so OBS_DATE is never mistaken for OBS_VALUE
+        val_keys = [
+            k for k in sample_keys
+            if k not in date_keys
+            and any(w in k.lower() for w in ("val", "rate", "yield", "obs", "index", "pct"))
+        ]
+        # Prioritize explicit "val" columns (e.g., OBS_VALUE) first
+        val_keys.sort(key=lambda k: (0 if "val" in k.lower() else 1))
 
         for r in rows:
-            raw_d = r.get(date_keys[0]) if date_keys else None
-            raw_v = r.get(val_keys[0]) if val_keys else None
-            if raw_v is None and not val_keys:
-                non_date = [v for k, v in r.items() if k not in date_keys and v is not None]
-                raw_v = non_date[-1] if non_date else None
-            if raw_d is None or raw_v is None:
+            raw_d = next((r.get(dk) for dk in date_keys if r.get(dk) is not None), None)
+            if raw_d is None:
                 continue
-            try:
+
+            candidate_keys = val_keys if val_keys else [k for k in sample_keys if k not in date_keys]
+            parsed_val = None
+            for vk in candidate_keys:
+                raw_v = r.get(vk)
+                if raw_v is None:
+                    continue
+                try:
+                    parsed_val = round(float(str(raw_v).replace("%", "").strip()), 4)
+                    break
+                except ValueError:
+                    continue
+
+            if parsed_val is not None:
                 observations.append({
                     "date": _normalize_date(raw_d),
-                    "value": round(float(str(raw_v).replace("%", "").strip()), 4),
+                    "value": parsed_val,
                 })
-            except ValueError:
-                continue
 
     elif isinstance(rows[0], (list, tuple)):
         for r in rows:
@@ -116,67 +133,94 @@ def _parse_json_observations(payload) -> list[dict]:
                 except ValueError:
                     continue
 
-    observations.sort(key=lambda x: x["date"])
-    return observations
+    dedup = {item["date"]: item for item in observations}
+    return sorted(dedup.values(), key=lambda x: x["date"])
 
 
 def _parse_csv_observations(csv_text: str) -> list[dict]:
-    observations = []
-    reader = csv.reader(io.StringIO(csv_text))
-    for row in reader:
-        if len(row) < 2:
-            continue
-        date_val = None
-        num_val = None
-        for cell in row:
-            c = cell.strip()
-            if not c:
-                continue
-            if re.match(r"^\d{4}-\d{2}-\d{2}", c) or re.match(r"^\d{2}-[A-Za-z]{3}-\d{4}$", c):
-                date_val = _normalize_date(c)
-            else:
-                try:
-                    num_val = round(float(c.replace("%", "")), 4)
-                except ValueError:
-                    continue
-        if date_val and num_val is not None:
-            observations.append({"date": date_val, "value": num_val})
+    if not csv_text or csv_text.lstrip().startswith("<"):
+        return []
 
-    observations.sort(key=lambda x: x["date"])
-    return observations
+    observations = []
+    try:
+        reader = csv.reader(io.StringIO(csv_text, newline=""))
+        for row in reader:
+            if len(row) < 2:
+                continue
+            date_val = None
+            num_val = None
+            for cell in row:
+                c = cell.strip()
+                if not c:
+                    continue
+                if re.match(r"^\d{4}-\d{2}-\d{2}", c) or re.match(r"^\d{2}-[A-Za-z]{3}-\d{4}$", c):
+                    date_val = _normalize_date(c)
+                else:
+                    try:
+                        num_val = round(float(c.replace("%", "")), 4)
+                    except ValueError:
+                        continue
+            if date_val and num_val is not None:
+                observations.append({"date": date_val, "value": num_val})
+    except csv.Error as exc:
+        print(f"CSV parse warning (skipped malformed response): {exc}")
+        return []
+
+    dedup = {item["date"]: item for item in observations}
+    return sorted(dedup.values(), key=lambda x: x["date"])
 
 
 def fetch_easydata_series(series_key: str, start_date: str) -> list[dict]:
     url = f"https://easydata.sbp.org.pk/api/v1/series/{series_key}/data"
-
-    # 1. Try JSON with recent start_date so pagination never hides newest rows
-    params = {"format": "json", "start_date": start_date}
+    json_headers = {"Accept": "application/json"}
+    params = {"format": "json", "start_date": start_date, "limit": 500}
     if API_KEY:
         params["api_key"] = API_KEY
 
-    resp = session.get(url, params=params, timeout=30)
-    if resp.status_code == 403 and API_KEY:
-        resp = session.get(url, params={"format": "json", "start_date": start_date}, timeout=30)
+    all_obs = []
+    next_url = url
+    next_params = params
 
-    if resp.ok:
+    # Follow ORDS pagination if needed so newest points are always captured
+    for _ in range(5):
+        resp = session.get(next_url, params=next_params, headers=json_headers, timeout=30)
+        if resp.status_code == 403 and API_KEY and next_params and "api_key" in next_params:
+            next_params = {k: v for k, v in next_params.items() if k != "api_key"}
+            resp = session.get(next_url, params=next_params, headers=json_headers, timeout=30)
+
+        if not resp.ok:
+            print(f"EasyData HTTP {resp.status_code} for {series_key}")
+            break
+
         try:
             payload = resp.json()
-            obs = _parse_json_observations(payload)
-            has_more = isinstance(payload, dict) and payload.get("hasMore") is True
-            if obs and not has_more:
-                return obs
         except ValueError:
-            pass
+            print(f"EasyData returned non-JSON for {series_key}: {resp.text[:120]!r}")
+            break
 
-    # 2. CSV fallback (returns full unpaginated series cleanly)
+        all_obs.extend(_parse_json_observations(payload))
+
+        if isinstance(payload, dict) and payload.get("hasMore") is True:
+            links = payload.get("links") or []
+            next_link = next((lnk.get("href") for lnk in links if lnk.get("rel") == "next"), None)
+            if next_link:
+                next_url = next_link
+                next_params = None
+                continue
+        break
+
+    if all_obs:
+        dedup = {item["date"]: item for item in all_obs}
+        return sorted(dedup.values(), key=lambda x: x["date"])
+
+    # Safe CSV fallback
     csv_params = {"format": "csv", "start_date": start_date}
     if API_KEY:
         csv_params["api_key"] = API_KEY
-    csv_resp = session.get(url, params=csv_params, timeout=30)
+    csv_resp = session.get(url, params=csv_params, headers={"Accept": "text/csv,text/plain"}, timeout=30)
     if csv_resp.ok:
         return _parse_csv_observations(csv_resp.text)
 
-    print(f"EasyData failed for {series_key}: HTTP {resp.status_code}")
     return []
 
 
@@ -191,11 +235,15 @@ def fetch_easydata_group(series_map: dict[str, str], start_date: str) -> dict[st
 
 
 def extract_from_xlsx(url: str, target_tenors: dict[str, list[str]]) -> dict:
-    resp = session.get(url, timeout=45)
-    resp.raise_for_status()
-    sheets = pd.read_excel(io.BytesIO(resp.content), sheet_name=None, header=None)
-    results = {}
+    try:
+        resp = session.get(url, timeout=45)
+        resp.raise_for_status()
+        sheets = pd.read_excel(io.BytesIO(resp.content), sheet_name=None, header=None)
+    except Exception as exc:
+        print(f"Failed to read workbook {url}: {exc}")
+        return {}
 
+    results = {}
     for sheet_name, sheet_df in sheets.items():
         for _, row in sheet_df.iloc[::-1].iterrows():
             cells = [str(c).strip() for c in row.tolist() if pd.notna(c)]
@@ -230,7 +278,11 @@ def extract_from_xlsx(url: str, target_tenors: dict[str, list[str]]) -> dict:
 
 def fetch_mpc_policy_data() -> dict:
     try:
-        resp = session.get(MPC_POLICY_URL, timeout=30)
+        resp = session.get(
+            MPC_POLICY_URL,
+            headers={"Accept": "text/html,application/xhtml+xml,*/*"},
+            timeout=30,
+        )
         resp.raise_for_status()
         html = resp.text
 
