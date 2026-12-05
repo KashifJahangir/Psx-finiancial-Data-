@@ -353,7 +353,11 @@ def extract_from_xlsx(url: str, target_tenors: dict[str, list[str]]) -> dict:
     return results
 
 
-def extract_pib_and_10y_history(url: str) -> tuple[dict, dict[str, float]]:
+def extract_pib_and_10y_history(
+    url: str,
+    previous_history: dict | None = None,
+) -> tuple[dict, dict[str, float]]:
+    """Extract latest 3Y/5Y/10Y PIB cut-offs and cumulatively append annual 10Y PIB history."""
     target_tenors = {
         "3Y": [r"\b3\s*-?\s*Year", r"\b3Y\b"],
         "5Y": [r"\b5\s*-?\s*Year", r"\b5Y\b"],
@@ -362,13 +366,21 @@ def extract_pib_and_10y_history(url: str) -> tuple[dict, dict[str, float]]:
     latest_pibs = {}
     annual_10y_records: dict[str, tuple[str, float]] = {}
 
+    merged_history: dict[str, float] = {
+        str(k): float(v) for k, v in BASELINE_10Y_PIB_BY_YEAR.items()
+    }
+    if isinstance(previous_history, dict):
+        for yr, val in previous_history.items():
+            if str(yr).isdigit() and isinstance(val, (int, float)):
+                merged_history[str(yr)] = round(float(val), 2)
+
     try:
         resp = session.get(url, timeout=(10, 45))
         resp.raise_for_status()
         sheets = pd.read_excel(io.BytesIO(resp.content), sheet_name=None, header=None)
     except Exception as exc:
         print(f"Failed to read PIB workbook {url}: {exc}")
-        return {}, dict(BASELINE_10Y_PIB_BY_YEAR)
+        return {}, dict(sorted(merged_history.items()))
 
     for sheet_name, sheet_df in sheets.items():
         for _, row in sheet_df.iloc[::-1].iterrows():
@@ -403,7 +415,6 @@ def extract_pib_and_10y_history(url: str) -> tuple[dict, dict[str, float]]:
                 if prev is None or (sort_date and sort_date >= prev[0]):
                     annual_10y_records[year_str] = (sort_date or f"{year_str}-12-31", cutoff_yield)
 
-    merged_history = dict(BASELINE_10Y_PIB_BY_YEAR)
     for yr in sorted(annual_10y_records.keys()):
         if int(yr) >= 2021:
             merged_history[yr] = annual_10y_records[yr][1]
@@ -554,7 +565,7 @@ def load_macro_overrides() -> dict:
 
 
 def load_previous_yields() -> dict:
-    """Load existing yields.json so cached values survive transient SBP outages."""
+    """Load existing yields.json so cached values and historical years are never lost."""
     if os.path.exists("yields.json"):
         try:
             with open("yields.json", "r", encoding="utf-8") as f:
@@ -591,8 +602,11 @@ def main():
             tbills_data = prev_data.get("tbills", {})
             tbill_source = prev_data.get("tbill_source", "Cached yields.json")
 
-    # 2. PIB Cut-Off Yields + Annual 10Y PIB History
-    pibs_data, historical_10y_pib_by_year = extract_pib_and_10y_history(PIB_XLSX_URL)
+    # 2. PIB Cut-Off Yields + Cumulative Annual 10Y PIB History
+    pibs_data, historical_10y_pib_by_year = extract_pib_and_10y_history(
+        PIB_XLSX_URL,
+        previous_history=prev_data.get("historical_10y_pib_by_year"),
+    )
     if not pibs_data and prev_data.get("pibs"):
         pibs_data = prev_data["pibs"]
 
@@ -657,12 +671,13 @@ def main():
         ),
     }
 
-    # 5. App Market Sections (macro_fx, energy, cement, fertilizer, textiles_and_autos + historical dicts)
+    # 5. App Market Sections + Cumulative Annual Historical Dicts
     app_sections = build_app_market_sections(
         easydata_fetcher=fetch_easydata_series,
         live_usd_pkr=macro["usd_pkr"],
         cpi_yoy_obs=cpi_national_obs,
         live_policy_rate=macro["sbp_policy_rate_pct"],
+        previous_sections=prev_data,
     )
 
     output = {
