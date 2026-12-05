@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-05T14:35:03.270565+00:00",
+  "updated_at_utc": "2026-12-05T14:46:54.454684+00:00",
   "tbill_source": "SBP EasyData API",
   "tbills": {
     "TBILL_3M_CUTOFF": {
@@ -28,10 +28,13 @@
     }
   },
   "pib_source": "SBP InvestPak Excel",
-  "pibs": {
-    "10Y": 12.8446,
-    "5Y": 12.7605,
-    "3Y": 12.6208
+  "pibs": {},
+  "historical_10y_pib_by_year": {
+    "2021": 11.6,
+    "2022": 13.7,
+    "2023": 14.9,
+    "2024": 12.2,
+    "2025": 11.9
   },
   "cpi_source": "SBP EasyData API",
   "cpi": {
@@ -122,9 +125,19 @@
   },
   "mpc_source": "https://www.sbp.org.pk/our-operations/monetary-policy",
   "mpc_monetary_policy": {
-    "policy_rate": 12.0,
-    "ceiling_rate": 13.0,
+    "policy_rate": null,
+    "ceiling_rate": null,
     "floor_rate": null,
-    "latest_mps_pdf": "https://www.sbp.org.pk/assets/document/publications/MPS-July-2026-Eng.pdf"
+    "cpi_fy_forecast_pct": null,
+    "real_gdp_growth_pct": null,
+    "latest_mps_pdf": null
+  },
+  "macro": {
+    "sbp_policy_rate_pct": 11.0,
+    "cpi_yoy_latest_pct": 9.7,
+    "cpi_fy_forecast_pct": 7.5,
+    "real_gdp_growth_pct": 3.5,
+    "usd_pkr": 278.5,
+    "kibor_6m_offer_pct": 12.6
   }
 }
