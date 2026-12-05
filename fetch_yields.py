@@ -9,6 +9,11 @@ import pandas as pd
 import requests
 from fetch_sectors import build_app_market_sections
 
+try:
+    from pypdf import PdfReader
+except ImportError:
+    PdfReader = None
+
 API_KEY = os.environ.get("SBP_API_KEY", "").strip()
 
 BASE_HEADERS = {
@@ -43,6 +48,7 @@ CPI_EASYDATA_SERIES = {
 
 TBILL_XLSX_URL = "https://www.sbp.org.pk/assets/document/tb.xlsx"
 PIB_XLSX_URL = "https://www.sbp.org.pk/assets/document/Pakinvestbonds.xlsx"
+SBP_HOME_URL = "https://www.sbp.org.pk/"
 MPC_POLICY_URL = "https://www.sbp.org.pk/our-operations/monetary-policy"
 MPC_LEGACY_URL = "https://www.sbp.org.pk/m_policy/index.asp"
 WAR_FX_URL = "https://www.sbp.org.pk/ecodata/rates/war/WAR-Current.asp"
@@ -59,12 +65,12 @@ BASELINE_10Y_PIB_BY_YEAR = {
 }
 
 DEFAULT_MACRO_FALLBACKS = {
-    "sbp_policy_rate_pct": 11.0,
-    "cpi_yoy_latest_pct": 6.5,
-    "cpi_fy_forecast_pct": 7.5,
-    "real_gdp_growth_pct": 3.5,
+    "sbp_policy_rate_pct": 12.0,
+    "cpi_yoy_latest_pct": 9.6,
+    "cpi_fy_forecast_pct": 8.5,
+    "real_gdp_growth_pct": 3.75,
     "usd_pkr": 278.5,
-    "kibor_6m_offer_pct": 12.6,
+    "kibor_6m_offer_pct": 12.51,
 }
 
 session = requests.Session()
@@ -428,14 +434,93 @@ def _extract_range_or_value(pattern: str, text: str) -> float | None:
         return None
     low = float(match.group(1))
     high = float(match.group(2)) if match.lastindex and match.lastindex >= 2 and match.group(2) else None
-    return round((low + high) / 2.0, 2) if high is not None else round(low, 2)
+    val = round((low + high) / 2.0, 2) if high is not None else round(low, 2)
+    return val if 0.5 <= val <= 45.0 else None
+
+
+def _candidate_mps_pdf_urls(discovered_url: str | None) -> list[str]:
+    """Build ordered list of candidate SBP Monetary Policy Statement PDF URLs."""
+    urls = []
+    if discovered_url:
+        urls.append(discovered_url)
+
+    now = datetime.now(timezone.utc)
+    month_abbrs = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
+    for offset in range(0, 8):
+        dt = now - timedelta(days=offset * 28)
+        mon = month_abbrs[dt.month - 1]
+        yr = dt.year
+        for slug in (f"MPS-{mon}-{yr}-Eng.pdf", f"MPS-{dt.strftime('%B')}-{yr}-Eng.pdf"):
+            candidate = f"https://www.sbp.org.pk/assets/document/publications/{slug}"
+            if candidate not in urls:
+                urls.append(candidate)
+    return urls
+
+
+def _parse_mps_pdf(pdf_url: str) -> dict:
+    """Download and parse SBP's Monetary Policy Statement PDF for rate, CPI, and GDP forecasts."""
+    if PdfReader is None:
+        print("pypdf not installed; skipping MPS PDF text extraction.")
+        return {}
+
+    try:
+        resp = session.get(pdf_url, timeout=(10, 25))
+        if not resp.ok or not resp.content.startswith(b"%PDF"):
+            return {}
+
+        reader = PdfReader(io.BytesIO(resp.content))
+        raw_text = " ".join(page.extract_text() or "" for page in reader.pages)
+        clean_text = re.sub(r"\s+", " ", raw_text).strip()
+        if not clean_text:
+            return {}
+
+        policy_match = (
+            re.search(
+                r"policy\s+rate\s+(?:by\s+\d+\s*bps\s+)?to\s+(\d+(?:\.\d+)?)\s*(?:%|percent)",
+                clean_text,
+                re.IGNORECASE,
+            )
+            or re.search(
+                r"policy\s+rate\s+(?:unchanged\s+)?at\s+(\d+(?:\.\d+)?)\s*(?:%|percent)",
+                clean_text,
+                re.IGNORECASE,
+            )
+        )
+
+        cpi_forecast = (
+            _extract_range_or_value(
+                r"(?:headline\s+)?inflation\s+(?:is\s+)?(?:projected|expected|assessed|to\s+remain)[^.]{0,65}?(\d+(?:\.\d+)?)\s*(?:-|to|–)\s*(\d+(?:\.\d+)?)\s*(?:%|percent)",
+                clean_text,
+            )
+            or _extract_range_or_value(
+                r"inflation\s+target\s+(?:range\s+)?of\s+(\d+(?:\.\d+)?)\s*(?:-|to|–)\s*(\d+(?:\.\d+)?)\s*(?:%|percent)",
+                clean_text,
+            )
+        )
+
+        gdp_growth = _extract_range_or_value(
+            r"real\s+GDP\s+growth\s+(?:for\s+FY\d{2}\s+)?(?:is\s+)?(?:projected|expected|assessed|to\s+remain)[^.]{0,65}?(\d+(?:\.\d+)?)\s*(?:-|to|–)\s*(\d+(?:\.\d+)?)\s*(?:%|percent)",
+            clean_text,
+        )
+
+        parsed = {
+            "policy_rate": float(policy_match.group(1)) if policy_match else None,
+            "cpi_fy_forecast_pct": cpi_forecast,
+            "real_gdp_growth_pct": gdp_growth,
+            "resolved_pdf_url": pdf_url,
+        }
+        print(f"Parsed MPS PDF ({pdf_url}):", parsed)
+        return parsed
+    except Exception as exc:
+        print(f"MPS PDF parse warning ({pdf_url}): {exc}")
+        return {}
 
 
 def fetch_mpc_policy_data() -> dict:
     combined_text = ""
-    latest_mps_pdf = None
+    discovered_mps_pdf = None
 
-    for url in (MPC_POLICY_URL, MPC_LEGACY_URL):
+    for url in (SBP_HOME_URL, MPC_POLICY_URL, MPC_LEGACY_URL):
         try:
             resp = session.get(
                 url,
@@ -445,10 +530,10 @@ def fetch_mpc_policy_data() -> dict:
             if not resp.ok:
                 continue
             html = resp.text
-            if not latest_mps_pdf:
+            if not discovered_mps_pdf:
                 mps_match = re.search(r'href=["\']([^"\']*MPS[^"\']*\.pdf)["\']', html, re.IGNORECASE)
                 if mps_match:
-                    latest_mps_pdf = urljoin(url, mps_match.group(1))
+                    discovered_mps_pdf = urljoin(url, mps_match.group(1))
 
             plain = re.sub(r"<[^>]+>", " ", html)
             combined_text += " " + re.sub(r"\s+", " ", plain)
@@ -461,12 +546,12 @@ def fetch_mpc_policy_data() -> dict:
         re.IGNORECASE,
     )
     ceiling_match = re.search(
-        r"Reverse\s+Repo\s*\(?\s*Ceiling\s*Rate\s*\)?\s*[:\-]?\s*(\d+(?:\.\d+)?)\s*%",
+        r"(?:Overnight\s+)?Reverse\s*\(?\s*Repo\s*\)?\s*\(?\s*Ceiling\s*(?:Rate)?\s*\)?\s*[:\-]?\s*(\d+(?:\.\d+)?)\s*%",
         combined_text,
         re.IGNORECASE,
     )
     floor_match = re.search(
-        r"Overnight\s+Repo(?:\s+Rate)?\s*\(?\s*Floor\s*Rate\s*\)?\s*[:\-]?\s*(\d+(?:\.\d+)?)\s*%",
+        r"(?:Overnight\s+)?Repo\s*(?:Rate)?\s*\(?\s*Floor\s*(?:Rate)?\s*\)?\s*[:\-]?\s*(\d+(?:\.\d+)?)\s*%",
         combined_text,
         re.IGNORECASE,
     )
@@ -480,13 +565,34 @@ def fetch_mpc_policy_data() -> dict:
         combined_text,
     )
 
+    # Parse latest MPS PDF to fill live forecasts and policy rate
+    pdf_data = {}
+    for candidate_url in _candidate_mps_pdf_urls(discovered_mps_pdf):
+        pdf_data = _parse_mps_pdf(candidate_url)
+        if pdf_data:
+            break
+
+    policy_rate = (
+        (float(policy_match.group(1)) if policy_match else None)
+        or pdf_data.get("policy_rate")
+    )
+    ceiling_rate = (
+        (float(ceiling_match.group(1)) if ceiling_match else None)
+        or (round(policy_rate + 1.0, 2) if policy_rate is not None else None)
+    )
+    floor_rate = (
+        (float(floor_match.group(1)) if floor_match else None)
+        or (round(policy_rate - 1.0, 2) if policy_rate is not None else None)
+    )
+
     data = {
-        "policy_rate": float(policy_match.group(1)) if policy_match else None,
-        "ceiling_rate": float(ceiling_match.group(1)) if ceiling_match else None,
-        "floor_rate": float(floor_match.group(1)) if floor_match else None,
-        "cpi_fy_forecast_pct": cpi_forecast,
-        "real_gdp_growth_pct": gdp_growth,
-        "latest_mps_pdf": latest_mps_pdf,
+        "policy_rate": policy_rate,
+        "ceiling_rate": ceiling_rate,
+        "floor_rate": floor_rate,
+        "cpi_fy_forecast_pct": pdf_data.get("cpi_fy_forecast_pct") or cpi_forecast,
+        "real_gdp_growth_pct": pdf_data.get("real_gdp_growth_pct") or gdp_growth,
+        "latest_mps_pdf": pdf_data.get("resolved_pdf_url") or discovered_mps_pdf,
+        "mps_pdf_parsed": bool(pdf_data),
     }
     print("MPC Policy Data:", data)
     return data
@@ -626,7 +732,7 @@ def main():
         cpi_national_obs = cpi_output.get("national_yoy_history_12m", [])
         cpi_source = prev_data.get("cpi_source", "Cached yields.json")
 
-    # 4. MPC Monetary Policy, USD/PKR, and 6M KIBOR Offer
+    # 4. MPC Monetary Policy (with MPS PDF parsing), USD/PKR, and 6M KIBOR Offer
     mpc_data = fetch_mpc_policy_data()
     usd_pkr_rate = fetch_usd_pkr()
     kibor_6m_offer = fetch_kibor_6m_offer()
@@ -671,12 +777,25 @@ def main():
         ),
     }
 
-    # 5. App Market Sections + Cumulative Annual Historical Dicts
+    # Ensure mpc_monetary_policy fields never stay null when macro fallbacks exist
+    if mpc_data.get("policy_rate") is None:
+        mpc_data["policy_rate"] = macro["sbp_policy_rate_pct"]
+    if mpc_data.get("ceiling_rate") is None:
+        mpc_data["ceiling_rate"] = round(mpc_data["policy_rate"] + 1.0, 2)
+    if mpc_data.get("floor_rate") is None:
+        mpc_data["floor_rate"] = round(mpc_data["policy_rate"] - 1.0, 2)
+    if mpc_data.get("cpi_fy_forecast_pct") is None:
+        mpc_data["cpi_fy_forecast_pct"] = macro["cpi_fy_forecast_pct"]
+    if mpc_data.get("real_gdp_growth_pct") is None:
+        mpc_data["real_gdp_growth_pct"] = macro["real_gdp_growth_pct"]
+
+    # 5. App Market Sections (including power, steel_and_engineering, and historical_kibor_6m_by_year)
     app_sections = build_app_market_sections(
         easydata_fetcher=fetch_easydata_series,
         live_usd_pkr=macro["usd_pkr"],
         cpi_yoy_obs=cpi_national_obs,
         live_policy_rate=macro["sbp_policy_rate_pct"],
+        live_kibor_6m=macro["kibor_6m_offer_pct"],
         previous_sections=prev_data,
     )
 
