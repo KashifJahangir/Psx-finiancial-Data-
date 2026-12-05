@@ -504,13 +504,13 @@ def build_annual_historical_dicts(
     prev = previous_sections or {}
     current_year = str(datetime.now(timezone.utc).year)
 
-    # 1. Historical CPI by Year
+    # 1. Historical CPI by Year (ignore 0.0 EasyData placeholder rows)
     live_cpi_updates: dict[str, float] = {}
     cpi_by_yr: dict[str, list[float]] = {}
     for item in cpi_yoy_obs:
         yr = str(item.get("date", ""))[:4]
         val = item.get("value")
-        if yr.isdigit() and int(yr) >= 2026 and isinstance(val, (int, float)):
+        if yr.isdigit() and int(yr) >= 2026 and isinstance(val, (int, float)) and val > 0:
             cpi_by_yr.setdefault(yr, []).append(float(val))
     for yr, vals in sorted(cpi_by_yr.items()):
         live_cpi_updates[yr] = round(sum(vals) / len(vals), 2)
@@ -538,7 +538,7 @@ def build_annual_historical_dicts(
     for item in usd_pkr_obs:
         yr = str(item.get("date", ""))[:4]
         val = item.get("value")
-        if yr.isdigit() and int(yr) >= 2026 and isinstance(val, (int, float)):
+        if yr.isdigit() and int(yr) >= 2026 and isinstance(val, (int, float)) and val > 0:
             fx_by_yr.setdefault(yr, []).append(float(val))
     for yr, vals in sorted(fx_by_yr.items()):
         live_fx_updates[yr] = round(vals[-1], 2)
@@ -557,7 +557,7 @@ def build_annual_historical_dicts(
     for item in kibor_6m_obs:
         yr = str(item.get("date", ""))[:4]
         val = item.get("value")
-        if yr.isdigit() and int(yr) >= 2026 and isinstance(val, (int, float)):
+        if yr.isdigit() and int(yr) >= 2026 and isinstance(val, (int, float)) and val > 0:
             kibor_by_yr.setdefault(yr, []).append(float(val))
     for yr, vals in sorted(kibor_by_yr.items()):
         live_kibor_updates[yr] = round(sum(vals) / len(vals), 2)
