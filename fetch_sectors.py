@@ -46,7 +46,6 @@ NFDC_OFFTAKE_URLS = [
     "https://nfdc.gov.pk/Web-Page%20Updating/oftkpp.htm",
     "https://nfdc.gov.pk/Web-Page%20Updating/Fertuse_status.htm",
 ]
-PAMA_URL = "https://pama.org.pk/"
 
 # SBP EasyData series keys
 SBP_USD_PKR_AVG_SERIES = "TS_GP_ER_FAER_M.E00220"
@@ -117,7 +116,7 @@ session.headers.update(HEADERS)
 
 def _fetch_fred_series(csv_url: str) -> list[tuple[str, float]]:
     try:
-        resp = session.get(csv_url, timeout=25)
+        resp = session.get(csv_url, timeout=(10, 25))
         resp.raise_for_status()
         reader = csv.reader(io.StringIO(resp.text))
         next(reader, None)
@@ -155,7 +154,6 @@ def fetch_energy_metrics() -> dict:
 
     lng_jkm = _fetch_fred_latest(FRED_LNG_JKM_CSV)
 
-    # Approximate wellhead gas indexation YoY from trailing 6-month vs prior-year Brent average
     wellhead_yoy = None
     if len(brent_pts) >= 380:
         recent_6m = [v for _, v in brent_pts[-126:]]
@@ -163,7 +161,6 @@ def fetch_energy_metrics() -> dict:
         if recent_6m and prior_6m and sum(prior_6m) > 0:
             avg_recent = sum(recent_6m) / len(recent_6m)
             avg_prior = sum(prior_6m) / len(prior_6m)
-            # Pakistani wellhead gas pricing uses a dampened/capped crude-linked slab
             raw_pct = ((avg_recent - avg_prior) / avg_prior) * 100.0
             wellhead_yoy = round(max(-10.0, min(15.0, raw_pct * 0.5)), 2)
 
@@ -179,7 +176,7 @@ def fetch_worldbank_commodities() -> dict:
     """Extract Richards Bay thermal coal, Urea FOB, and DAP ($/t) from World Bank Pink Sheet."""
     xlsx_url = WB_PINK_SHEET_FALLBACK
     try:
-        page = session.get(WB_COMMODITY_PAGE, timeout=25)
+        page = session.get(WB_COMMODITY_PAGE, timeout=(10, 25))
         if page.ok:
             match = re.search(
                 r'href=["\']([^"\']*CMO-Historical-Data-Monthly\.xlsx[^"\']*)["\']',
@@ -193,7 +190,7 @@ def fetch_worldbank_commodities() -> dict:
 
     result = {"coal_usd_t": None, "urea_usd_t": None, "dap_usd_t": None}
     try:
-        resp = session.get(xlsx_url, timeout=45)
+        resp = session.get(xlsx_url, timeout=(10, 45))
         resp.raise_for_status()
         df = pd.read_excel(io.BytesIO(resp.content), sheet_name="Monthly Prices", header=None)
 
@@ -243,7 +240,7 @@ def fetch_apcma_dispatches() -> tuple[float | None, float | None]:
     """Extract local and export cement dispatch YoY % from APCMA."""
     for url in APCMA_URLS:
         try:
-            resp = session.get(url, timeout=25)
+            resp = session.get(url, timeout=(10, 25))
             if not resp.ok:
                 continue
 
@@ -277,7 +274,7 @@ def fetch_apcma_dispatches() -> tuple[float | None, float | None]:
 def fetch_pbs_spi_retail_prices() -> tuple[float | None, float | None]:
     """Download latest PBS weekly SPI Excel sheet and extract Cement & Urea retail prices."""
     try:
-        page = session.get(PBS_SPI_PAGE, timeout=25)
+        page = session.get(PBS_SPI_PAGE, timeout=(10, 25))
         if not page.ok:
             return None, None
 
@@ -286,7 +283,7 @@ def fetch_pbs_spi_retail_prices() -> tuple[float | None, float | None]:
             return None, None
 
         spi_url = urljoin(PBS_SPI_PAGE, links[0])
-        resp = session.get(spi_url, timeout=40)
+        resp = session.get(spi_url, timeout=(10, 40))
         resp.raise_for_status()
         sheets = pd.read_excel(io.BytesIO(resp.content), sheet_name=None, header=None)
 
@@ -334,7 +331,7 @@ def fetch_nfmdc_urea_offtake_yoy() -> float | None:
     """Attempt to extract latest annual/seasonal Urea offtake YoY % from NFDC tables."""
     for url in NFDC_OFFTAKE_URLS:
         try:
-            resp = session.get(url, timeout=25)
+            resp = session.get(url, timeout=(10, 25))
             if not resp.ok:
                 continue
             rows = re.findall(r"<tr[^>]*>(.*?)</tr>", resp.text, re.IGNORECASE | re.DOTALL)
@@ -363,7 +360,7 @@ def fetch_cotlook_a_index() -> float | None:
     """Scrape Cotlook A Index (US cents/lb) with FRED global cotton fallback."""
     for url in COTLOOK_URLS:
         try:
-            resp = session.get(url, timeout=25)
+            resp = session.get(url, timeout=(10, 25))
             if not resp.ok:
                 continue
             plain = re.sub(r"<[^>]+>", " ", resp.text)
@@ -396,17 +393,44 @@ def load_sector_overrides() -> dict:
     return {}
 
 
+def _merge_yearly_dict(
+    baseline: dict[str, float],
+    previous_saved: dict | None,
+    live_updates: dict[str, float],
+) -> dict[str, float]:
+    """
+    Cumulative yearly merge:
+      1. Seed with 2021-2025 baseline values.
+      2. Preserve all previously saved years from yields.json (so 2026 stays when 2027 arrives).
+      3. Add or update only the newly fetched year(s) without removing older ones.
+    """
+    merged: dict[str, float] = {str(k): float(v) for k, v in baseline.items()}
+
+    if isinstance(previous_saved, dict):
+        for yr, val in previous_saved.items():
+            if str(yr).isdigit() and isinstance(val, (int, float)):
+                merged[str(yr)] = round(float(val), 2)
+
+    for yr, val in live_updates.items():
+        if str(yr).isdigit() and isinstance(val, (int, float)):
+            merged[str(yr)] = round(float(val), 2)
+
+    return dict(sorted(merged.items()))
+
+
 def build_annual_historical_dicts(
     cpi_yoy_obs: list[dict],
     live_policy_rate: float | None,
     usd_pkr_obs: list[dict],
     live_usd_pkr: float | None,
+    previous_sections: dict | None = None,
 ) -> tuple[dict[str, float], dict[str, float], dict[str, float]]:
-    """Merge 2021-2025 historical baselines with live 2026+ annual readings."""
+    """Cumulatively append new yearly values while keeping all historical years intact."""
+    prev = previous_sections or {}
     current_year = str(datetime.now(timezone.utc).year)
 
-    # 1. Historical CPI by Year (average of available monthly YoY readings per year)
-    hist_cpi = dict(BASELINE_HISTORICAL_CPI)
+    # 1. Historical CPI by Year
+    live_cpi_updates: dict[str, float] = {}
     cpi_by_yr: dict[str, list[float]] = {}
     for item in cpi_yoy_obs:
         yr = str(item.get("date", ""))[:4]
@@ -414,15 +438,27 @@ def build_annual_historical_dicts(
         if yr.isdigit() and int(yr) >= 2026 and isinstance(val, (int, float)):
             cpi_by_yr.setdefault(yr, []).append(float(val))
     for yr, vals in sorted(cpi_by_yr.items()):
-        hist_cpi[yr] = round(sum(vals) / len(vals), 2)
+        live_cpi_updates[yr] = round(sum(vals) / len(vals), 2)
 
-    # 2. Historical Policy Rate by Year (latest policy rate for current year)
-    hist_policy = dict(BASELINE_HISTORICAL_POLICY_RATE)
+    hist_cpi = _merge_yearly_dict(
+        BASELINE_HISTORICAL_CPI,
+        prev.get("historical_cpi_by_year"),
+        live_cpi_updates,
+    )
+
+    # 2. Historical Policy Rate by Year
+    live_policy_updates: dict[str, float] = {}
     if isinstance(live_policy_rate, (int, float)) and int(current_year) >= 2026:
-        hist_policy[current_year] = round(float(live_policy_rate), 2)
+        live_policy_updates[current_year] = round(float(live_policy_rate), 2)
 
-    # 3. Historical USD/PKR by Year (latest annual/spot reading for 2026+)
-    hist_fx = dict(BASELINE_HISTORICAL_USD_PKR)
+    hist_policy = _merge_yearly_dict(
+        BASELINE_HISTORICAL_POLICY_RATE,
+        prev.get("historical_policy_rate_by_year"),
+        live_policy_updates,
+    )
+
+    # 3. Historical USD/PKR by Year
+    live_fx_updates: dict[str, float] = {}
     fx_by_yr: dict[str, list[float]] = {}
     for item in usd_pkr_obs:
         yr = str(item.get("date", ""))[:4]
@@ -430,15 +466,17 @@ def build_annual_historical_dicts(
         if yr.isdigit() and int(yr) >= 2026 and isinstance(val, (int, float)):
             fx_by_yr.setdefault(yr, []).append(float(val))
     for yr, vals in sorted(fx_by_yr.items()):
-        hist_fx[yr] = round(vals[-1], 2)
+        live_fx_updates[yr] = round(vals[-1], 2)
     if isinstance(live_usd_pkr, (int, float)) and int(current_year) >= 2026:
-        hist_fx[current_year] = round(float(live_usd_pkr), 2)
+        live_fx_updates[current_year] = round(float(live_usd_pkr), 2)
 
-    return (
-        dict(sorted(hist_cpi.items())),
-        dict(sorted(hist_policy.items())),
-        dict(sorted(hist_fx.items())),
+    hist_fx = _merge_yearly_dict(
+        BASELINE_HISTORICAL_USD_PKR,
+        prev.get("historical_usd_pkr_by_year"),
+        live_fx_updates,
     )
+
+    return hist_cpi, hist_policy, hist_fx
 
 
 def build_app_market_sections(
@@ -446,8 +484,18 @@ def build_app_market_sections(
     live_usd_pkr: float | None = None,
     cpi_yoy_obs: list[dict] | None = None,
     live_policy_rate: float | None = None,
+    previous_sections: dict | None = None,
 ) -> dict:
-    """Build macro_fx, energy, cement, fertilizer, textiles_and_autos, and historical dicts."""
+    """Build macro_fx, energy, cement, fertilizer, textiles_and_autos, and cumulative historical dicts."""
+    if previous_sections is None and os.path.exists("yields.json"):
+        try:
+            with open("yields.json", "r", encoding="utf-8") as f:
+                loaded = json.load(f)
+                if isinstance(loaded, dict):
+                    previous_sections = loaded
+        except Exception:
+            previous_sections = {}
+
     start_date = (datetime.now(timezone.utc) - timedelta(days=550)).strftime("%Y-%m-%d")
     overrides = load_sector_overrides()
 
@@ -478,7 +526,6 @@ def build_app_market_sections(
     cotlook_a = fetch_cotlook_a_index()
     usd_jpy = _fetch_fred_latest(FRED_USD_JPY_CSV)
 
-    # PSF China tracks crude/petchem trends (~13.3x Brent baseline if no override is set)
     psf_china = (
         round(energy_live["brent_usd_bbl"] * 13.33, 2)
         if energy_live.get("brent_usd_bbl")
@@ -534,6 +581,7 @@ def build_app_market_sections(
         live_policy_rate=live_policy_rate,
         usd_pkr_obs=usd_pkr_obs,
         live_usd_pkr=merged_sections["macro_fx"]["usd_pkr_spot"],
+        previous_sections=previous_sections,
     )
 
     merged_sections["historical_cpi_by_year"] = hist_cpi
