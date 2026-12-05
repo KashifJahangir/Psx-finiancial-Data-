@@ -7,6 +7,7 @@ from datetime import datetime, timedelta, timezone
 from urllib.parse import urljoin
 import pandas as pd
 import requests
+from fetch_sectors import build_sectors_payload
 
 API_KEY = os.environ.get("SBP_API_KEY", "").strip()
 
@@ -465,7 +466,6 @@ def fetch_usd_pkr() -> float | None:
             if not resp.ok:
                 continue
 
-            # Parse table rows containing US Dollar / USD
             rows = re.findall(r"<tr[^>]*>(.*?)</tr>", resp.text, re.IGNORECASE | re.DOTALL)
             for row_html in rows:
                 row_text = re.sub(r"<[^>]+>", " ", row_html)
@@ -507,7 +507,6 @@ def fetch_kibor_6m_offer() -> float | None:
                         for m in re.findall(r"\b(\d{1,2}\.\d{2})\b", row_text)
                         if 2.0 <= float(m) <= 35.0
                     ]
-                    # SBP KIBOR table lists Bid first and Offer second
                     if len(rates) >= 2:
                         offer = round(rates[-1], 2)
                         print(f"6M KIBOR Offer from {url}: {offer}")
@@ -605,6 +604,12 @@ def main():
         ),
     }
 
+    # 5. Sector Metrics (E&P, Cement, Fertilizer, Regulated IPP, Textile)
+    sectors = build_sectors_payload(
+        easydata_fetcher=fetch_easydata_series,
+        live_usd_pkr=macro["usd_pkr"],
+    )
+
     output = {
         "updated_at_utc": datetime.now(timezone.utc).isoformat(),
         "tbill_source": tbill_source,
@@ -617,6 +622,7 @@ def main():
         "mpc_source": MPC_POLICY_URL,
         "mpc_monetary_policy": mpc_data,
         "macro": macro,
+        "sectors": sectors,
     }
 
     with open("yields.json", "w", encoding="utf-8") as f:
