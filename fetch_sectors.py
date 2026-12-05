@@ -24,6 +24,7 @@ FRED_DUBAI_MONTHLY_CSV = "https://fred.stlouisfed.org/graph/fredgraph.csv?id=POI
 FRED_LNG_JKM_CSV = "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PNGASJPUSDM"
 FRED_USD_JPY_CSV = "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXJPUS"
 FRED_COTTON_MONTHLY_CSV = "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCOTTINDUSDM"
+FRED_HRC_PPI_CSV = "https://fred.stlouisfed.org/graph/fredgraph.csv?id=WPS101704"
 
 # World Bank Commodity Markets Pink Sheet
 WB_COMMODITY_PAGE = "https://www.worldbank.org/en/research/commodity-markets"
@@ -46,10 +47,18 @@ NFDC_OFFTAKE_URLS = [
     "https://nfdc.gov.pk/Web-Page%20Updating/oftkpp.htm",
     "https://nfdc.gov.pk/Web-Page%20Updating/Fertuse_status.htm",
 ]
+NEPRA_TARIFF_URL = "https://nepra.org.pk/tariff/Generation%20IPPs.php"
 
 # SBP EasyData series keys
 SBP_USD_PKR_AVG_SERIES = "TS_GP_ER_FAER_M.E00220"
 SBP_TEXTILE_EXP_SERIES = "TS_GP_BOP_EXP_M.P00030"
+SBP_KIBOR_6M_DAILY_SERIES = "TS_GP_BAM_SIRKIBOR_D.KIB0050"
+SBP_KIBOR_6M_MONTHLY_SERIES = "TS_GP_BAM_KIBOR_M.KIB0050"
+
+# Calibration anchors for FRED Hot Rolled Steel PPI -> FOB China HRC (USD/t)
+HRC_PPI_ANCHOR = 319.68
+HRC_USD_T_ANCHOR = 487.50
+NEPRA_REF_USD_PKR = 278.50
 
 BASELINE_HISTORICAL_CPI = {
     "2021": 8.9,
@@ -75,6 +84,14 @@ BASELINE_HISTORICAL_USD_PKR = {
     "2025": 278.5,
 }
 
+BASELINE_HISTORICAL_KIBOR_6M = {
+    "2021": 11.45,
+    "2022": 17.04,
+    "2023": 21.49,
+    "2024": 12.16,
+    "2025": 11.18,
+}
+
 APP_SECTION_DEFAULTS = {
     "macro_fx": {
         "usd_pkr_spot": 278.5,
@@ -86,6 +103,12 @@ APP_SECTION_DEFAULTS = {
         "arab_light_usd_bbl": 75.0,
         "intl_lng_jkm_usd_mmbtu": 12.8,
         "domestic_wellhead_gas_index_yoy_pct": 5.0,
+    },
+    "power": {
+        "ipp_capacity_factor_pct": 42.5,
+        "nepra_tariff_indexation_usd_pkr": 278.5,
+        "nepra_fx_indexation_multiplier": 1.0,
+        "circular_debt_pkr_bln": 1675.0,
     },
     "cement": {
         "richards_bay_coal_usd_t": 108.0,
@@ -101,12 +124,18 @@ APP_SECTION_DEFAULTS = {
         "fuel_gas_pkr_mmbtu": 1597.0,
         "nfmdc_urea_offtake_yoy_pct": 2.5,
     },
+    "steel_and_engineering": {
+        "hrc_steel_usd_t": 487.5,
+        "iron_ore_usd_t": 104.0,
+        "local_rebar_pkr_t": 248000.0,
+    },
     "textiles_and_autos": {
         "cotton_cotlook_a_usc_lb": 82.0,
         "psf_china_usd_t": 980.0,
         "pbs_textile_exports_yoy_pct": 7.5,
         "pama_auto_sales_yoy_pct": 18.0,
         "usd_jpy": 152.0,
+        "hrc_steel_usd_t": 487.5,
     },
 }
 
@@ -173,7 +202,7 @@ def fetch_energy_metrics() -> dict:
 
 
 def fetch_worldbank_commodities() -> dict:
-    """Extract Richards Bay thermal coal, Urea FOB, and DAP ($/t) from World Bank Pink Sheet."""
+    """Extract Richards Bay coal, Urea FOB, DAP, and Iron Ore ($/t) from World Bank Pink Sheet."""
     xlsx_url = WB_PINK_SHEET_FALLBACK
     try:
         page = session.get(WB_COMMODITY_PAGE, timeout=(10, 25))
@@ -188,7 +217,7 @@ def fetch_worldbank_commodities() -> dict:
     except Exception:
         pass
 
-    result = {"coal_usd_t": None, "urea_usd_t": None, "dap_usd_t": None}
+    result = {"coal_usd_t": None, "urea_usd_t": None, "dap_usd_t": None, "iron_ore_usd_t": None}
     try:
         resp = session.get(xlsx_url, timeout=(10, 45))
         resp.raise_for_status()
@@ -221,6 +250,10 @@ def fetch_worldbank_commodities() -> dict:
                 (c for c in headers if re.search(r"\bdap\b", c, re.IGNORECASE)),
                 None,
             ),
+            "iron_ore_usd_t": next(
+                (c for c in headers if "iron ore" in c.lower()),
+                None,
+            ),
         }
 
         for key, col_name in col_map.items():
@@ -234,6 +267,46 @@ def fetch_worldbank_commodities() -> dict:
         print(f"World Bank Pink Sheet warning: {exc}")
 
     return result
+
+
+def fetch_hrc_steel_usd_t() -> float | None:
+    """Compute FOB China HRC Steel (USD/t) scaled dynamically via FRED Hot Rolled Steel PPI."""
+    ppi_latest = _fetch_fred_latest(FRED_HRC_PPI_CSV)
+    if ppi_latest and ppi_latest > 0:
+        scaled = round(HRC_USD_T_ANCHOR * (ppi_latest / HRC_PPI_ANCHOR), 2)
+        if 300.0 <= scaled <= 1600.0:
+            return scaled
+    return None
+
+
+def fetch_power_metrics(spot_usd_pkr: float | None) -> dict:
+    """Build IPP capacity factor, NEPRA FX tariff indexation, and circular debt metrics."""
+    fx_val = spot_usd_pkr if isinstance(spot_usd_pkr, (int, float)) else NEPRA_REF_USD_PKR
+    capacity_factor = None
+
+    try:
+        resp = session.get(NEPRA_TARIFF_URL, timeout=(10, 20))
+        if resp.ok:
+            plain = re.sub(r"<[^>]+>", " ", resp.text)
+            plain = re.sub(r"\s+", " ", plain)
+            cf_match = re.search(
+                r"(?:capacity|plant)\s+factor[^0-9]{0,25}(\d{2}(?:\.\d+)?)\s*%",
+                plain,
+                re.IGNORECASE,
+            )
+            if cf_match:
+                val = round(float(cf_match.group(1)), 2)
+                if 20.0 <= val <= 90.0:
+                    capacity_factor = val
+    except Exception as exc:
+        print(f"NEPRA power fetch warning: {exc}")
+
+    return {
+        "ipp_capacity_factor_pct": capacity_factor,
+        "nepra_tariff_indexation_usd_pkr": round(float(fx_val), 2),
+        "nepra_fx_indexation_multiplier": round(float(fx_val) / NEPRA_REF_USD_PKR, 4),
+        "circular_debt_pkr_bln": None,
+    }
 
 
 def fetch_apcma_dispatches() -> tuple[float | None, float | None]:
@@ -423,8 +496,10 @@ def build_annual_historical_dicts(
     live_policy_rate: float | None,
     usd_pkr_obs: list[dict],
     live_usd_pkr: float | None,
+    kibor_6m_obs: list[dict],
+    live_kibor_6m: float | None,
     previous_sections: dict | None = None,
-) -> tuple[dict[str, float], dict[str, float], dict[str, float]]:
+) -> tuple[dict[str, float], dict[str, float], dict[str, float], dict[str, float]]:
     """Cumulatively append new yearly values while keeping all historical years intact."""
     prev = previous_sections or {}
     current_year = str(datetime.now(timezone.utc).year)
@@ -476,7 +551,26 @@ def build_annual_historical_dicts(
         live_fx_updates,
     )
 
-    return hist_cpi, hist_policy, hist_fx
+    # 4. Historical 6M KIBOR Offer by Year
+    live_kibor_updates: dict[str, float] = {}
+    kibor_by_yr: dict[str, list[float]] = {}
+    for item in kibor_6m_obs:
+        yr = str(item.get("date", ""))[:4]
+        val = item.get("value")
+        if yr.isdigit() and int(yr) >= 2026 and isinstance(val, (int, float)):
+            kibor_by_yr.setdefault(yr, []).append(float(val))
+    for yr, vals in sorted(kibor_by_yr.items()):
+        live_kibor_updates[yr] = round(sum(vals) / len(vals), 2)
+    if isinstance(live_kibor_6m, (int, float)) and int(current_year) >= 2026:
+        live_kibor_updates[current_year] = round(float(live_kibor_6m), 2)
+
+    hist_kibor = _merge_yearly_dict(
+        BASELINE_HISTORICAL_KIBOR_6M,
+        prev.get("historical_kibor_6m_by_year"),
+        live_kibor_updates,
+    )
+
+    return hist_cpi, hist_policy, hist_fx, hist_kibor
 
 
 def build_app_market_sections(
@@ -484,9 +578,10 @@ def build_app_market_sections(
     live_usd_pkr: float | None = None,
     cpi_yoy_obs: list[dict] | None = None,
     live_policy_rate: float | None = None,
+    live_kibor_6m: float | None = None,
     previous_sections: dict | None = None,
 ) -> dict:
-    """Build macro_fx, energy, cement, fertilizer, textiles_and_autos, and cumulative historical dicts."""
+    """Build sector sections (including power & steel_and_engineering) and cumulative historical dicts."""
     if previous_sections is None and os.path.exists("yields.json"):
         try:
             with open("yields.json", "r", encoding="utf-8") as f:
@@ -499,11 +594,17 @@ def build_app_market_sections(
     start_date = (datetime.now(timezone.utc) - timedelta(days=550)).strftime("%Y-%m-%d")
     overrides = load_sector_overrides()
 
-    # 1. FX & Textile Exports from SBP EasyData
+    # 1. FX, Textile Exports & 6M KIBOR series from SBP EasyData
     usd_pkr_obs = []
+    kibor_6m_obs = []
     textile_yoy = None
     if callable(easydata_fetcher):
         usd_pkr_obs = easydata_fetcher(SBP_USD_PKR_AVG_SERIES, start_date) or []
+        kibor_6m_obs = (
+            easydata_fetcher(SBP_KIBOR_6M_MONTHLY_SERIES, start_date)
+            or easydata_fetcher(SBP_KIBOR_6M_DAILY_SERIES, start_date)
+            or []
+        )
         tex_obs = easydata_fetcher(SBP_TEXTILE_EXP_SERIES, start_date) or []
         if len(tex_obs) >= 13 and tex_obs[-13]["value"] > 0:
             curr = tex_obs[-1]["value"]
@@ -513,8 +614,9 @@ def build_app_market_sections(
     spot_fx = live_usd_pkr or (round(usd_pkr_obs[-1]["value"], 2) if usd_pkr_obs else None)
     fy_fx_forecast = round(spot_fx * 1.027, 2) if spot_fx else None
 
-    # 2. Energy & Global Benchmarks
+    # 2. Energy, Power/IPPs & Global Commodities
     energy_live = fetch_energy_metrics()
+    power_live = fetch_power_metrics(spot_fx)
     wb_commodities = fetch_worldbank_commodities()
 
     # 3. Cement & Fertilizer Domestic Data
@@ -522,7 +624,8 @@ def build_app_market_sections(
     cement_avg_pkr, urea_mrp_pkr = fetch_pbs_spi_retail_prices()
     nfmdc_yoy = fetch_nfmdc_urea_offtake_yoy()
 
-    # 4. Textiles & Autos
+    # 4. Steel, Textiles & Autos
+    hrc_steel = fetch_hrc_steel_usd_t()
     cotlook_a = fetch_cotlook_a_index()
     usd_jpy = _fetch_fred_latest(FRED_USD_JPY_CSV)
 
@@ -539,6 +642,7 @@ def build_app_market_sections(
             "industrial_electricity_pkr_kwh": None,
         },
         "energy": energy_live,
+        "power": power_live,
         "cement": {
             "richards_bay_coal_usd_t": wb_commodities.get("coal_usd_t"),
             "local_cement_bag_avg_pkr": cement_avg_pkr,
@@ -553,12 +657,18 @@ def build_app_market_sections(
             "fuel_gas_pkr_mmbtu": None,
             "nfmdc_urea_offtake_yoy_pct": nfmdc_yoy,
         },
+        "steel_and_engineering": {
+            "hrc_steel_usd_t": hrc_steel,
+            "iron_ore_usd_t": wb_commodities.get("iron_ore_usd_t"),
+            "local_rebar_pkr_t": None,
+        },
         "textiles_and_autos": {
             "cotton_cotlook_a_usc_lb": cotlook_a,
             "psf_china_usd_t": psf_china,
             "pbs_textile_exports_yoy_pct": textile_yoy,
             "pama_auto_sales_yoy_pct": None,
             "usd_jpy": usd_jpy,
+            "hrc_steel_usd_t": hrc_steel,
         },
     }
 
@@ -576,17 +686,20 @@ def build_app_market_sections(
             else:
                 merged_sections[section_name][field] = default_val
 
-    hist_cpi, hist_policy, hist_fx = build_annual_historical_dicts(
+    hist_cpi, hist_policy, hist_fx, hist_kibor = build_annual_historical_dicts(
         cpi_yoy_obs=cpi_yoy_obs or [],
         live_policy_rate=live_policy_rate,
         usd_pkr_obs=usd_pkr_obs,
         live_usd_pkr=merged_sections["macro_fx"]["usd_pkr_spot"],
+        kibor_6m_obs=kibor_6m_obs,
+        live_kibor_6m=live_kibor_6m,
         previous_sections=previous_sections,
     )
 
     merged_sections["historical_cpi_by_year"] = hist_cpi
     merged_sections["historical_policy_rate_by_year"] = hist_policy
     merged_sections["historical_usd_pkr_by_year"] = hist_fx
+    merged_sections["historical_kibor_6m_by_year"] = hist_kibor
 
     return merged_sections
 
