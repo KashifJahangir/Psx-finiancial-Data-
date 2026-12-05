@@ -1,10 +1,31 @@
 {
-  "updated_at_utc": "2026-12-05T15:26:37.796711+00:00",
-  "tbill_source": "SBP InvestPak Excel",
+  "updated_at_utc": "2026-12-05T15:54:59.637820+00:00",
+  "tbill_source": "SBP EasyData API",
   "tbills": {
-    "12M": 12.4954,
-    "6M": 12.2951,
-    "3M": 11.91
+    "TBILL_3M_CUTOFF": {
+      "date": "2026-11-25",
+      "value": 12.12
+    },
+    "TBILL_3M_WA": {
+      "date": "2026-11-25",
+      "value": 11.91
+    },
+    "TBILL_6M_CUTOFF": {
+      "date": "2026-11-25",
+      "value": 12.3
+    },
+    "TBILL_6M_WA": {
+      "date": "2026-11-25",
+      "value": 12.3
+    },
+    "TBILL_12M_CUTOFF": {
+      "date": "2026-11-25",
+      "value": 12.52
+    },
+    "TBILL_12M_WA": {
+      "date": "2026-11-25",
+      "value": 12.5
+    }
   },
   "pib_source": "SBP InvestPak Excel",
   "pibs": {
@@ -111,18 +132,19 @@
   "mpc_monetary_policy": {
     "policy_rate": 12.0,
     "ceiling_rate": 13.0,
-    "floor_rate": null,
-    "cpi_fy_forecast_pct": null,
-    "real_gdp_growth_pct": null,
-    "latest_mps_pdf": "https://www.sbp.org.pk/assets/document/publications/MPS-July-2026-Eng.pdf"
+    "floor_rate": 11.0,
+    "cpi_fy_forecast_pct": 8.5,
+    "real_gdp_growth_pct": 4.0,
+    "latest_mps_pdf": "https://www.sbp.org.pk/assets/document/publications/MPS-Oct-2026-Eng.pdf",
+    "mps_pdf_parsed": true
   },
   "macro": {
     "sbp_policy_rate_pct": 12.0,
     "cpi_yoy_latest_pct": 9.7,
-    "cpi_fy_forecast_pct": 7.5,
-    "real_gdp_growth_pct": 3.5,
+    "cpi_fy_forecast_pct": 8.5,
+    "real_gdp_growth_pct": 4.0,
     "usd_pkr": 278.5,
-    "kibor_6m_offer_pct": 12.6
+    "kibor_6m_offer_pct": 12.51
   },
   "macro_fx": {
     "usd_pkr_spot": 278.5,
@@ -134,6 +156,12 @@
     "arab_light_usd_bbl": 75.0,
     "intl_lng_jkm_usd_mmbtu": 12.8,
     "domestic_wellhead_gas_index_yoy_pct": 5.0
+  },
+  "power": {
+    "ipp_capacity_factor_pct": 42.5,
+    "nepra_tariff_indexation_usd_pkr": 278.5,
+    "nepra_fx_indexation_multiplier": 1.0,
+    "circular_debt_pkr_bln": 1675.0
   },
   "cement": {
     "richards_bay_coal_usd_t": 100.8,
@@ -149,12 +177,18 @@
     "fuel_gas_pkr_mmbtu": 1597.0,
     "nfmdc_urea_offtake_yoy_pct": 2.5
   },
+  "steel_and_engineering": {
+    "hrc_steel_usd_t": 487.5,
+    "iron_ore_usd_t": 90.6,
+    "local_rebar_pkr_t": 248000.0
+  },
   "textiles_and_autos": {
     "cotton_cotlook_a_usc_lb": 82.0,
     "psf_china_usd_t": 980.0,
     "pbs_textile_exports_yoy_pct": 7.5,
     "pama_auto_sales_yoy_pct": 18.0,
-    "usd_jpy": 152.0
+    "usd_jpy": 152.0,
+    "hrc_steel_usd_t": 487.5
   },
   "historical_cpi_by_year": {
     "2021": 8.9,
@@ -179,5 +213,13 @@
     "2024": 278.4,
     "2025": 278.5,
     "2026": 278.5
+  },
+  "historical_kibor_6m_by_year": {
+    "2021": 11.45,
+    "2022": 17.04,
+    "2023": 21.49,
+    "2024": 12.16,
+    "2025": 11.18,
+    "2026": 12.51
   }
 }
