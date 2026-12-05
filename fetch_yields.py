@@ -43,6 +43,28 @@ CPI_EASYDATA_SERIES = {
 TBILL_XLSX_URL = "https://www.sbp.org.pk/assets/document/tb.xlsx"
 PIB_XLSX_URL = "https://www.sbp.org.pk/assets/document/Pakinvestbonds.xlsx"
 MPC_POLICY_URL = "https://www.sbp.org.pk/our-operations/monetary-policy"
+MPC_LEGACY_URL = "https://www.sbp.org.pk/m_policy/index.asp"
+WAR_FX_URL = "https://www.sbp.org.pk/ecodata/rates/war/WAR-Current.asp"
+M2M_FX_URL = "https://www.sbp.org.pk/ecodata/rates/m2m/M2M-Current.asp"
+KIBOR_URL = "https://www.sbp.org.pk/ecodata/kibor/KIBOR-Current.asp"
+KIBOR_INDEX_URL = "https://www.sbp.org.pk/ecodata/kibor_index.asp"
+
+BASELINE_10Y_PIB_BY_YEAR = {
+    "2021": 11.6,
+    "2022": 13.7,
+    "2023": 14.9,
+    "2024": 12.2,
+    "2025": 11.9,
+}
+
+DEFAULT_MACRO_FALLBACKS = {
+    "sbp_policy_rate_pct": 11.0,
+    "cpi_yoy_latest_pct": 6.5,
+    "cpi_fy_forecast_pct": 7.5,
+    "real_gdp_growth_pct": 3.5,
+    "usd_pkr": 278.5,
+    "kibor_6m_offer_pct": 12.6,
+}
 
 session = requests.Session()
 session.headers.update(BASE_HEADERS)
@@ -90,13 +112,11 @@ def _parse_json_observations(payload) -> list[dict]:
             k for k in sample_keys
             if any(w in k.lower() for w in ("date", "period", "time"))
         ]
-        # Exclude date_keys so OBS_DATE is never mistaken for OBS_VALUE
         val_keys = [
             k for k in sample_keys
             if k not in date_keys
             and any(w in k.lower() for w in ("val", "rate", "yield", "obs", "index", "pct"))
         ]
-        # Prioritize explicit "val" columns (e.g., OBS_VALUE) first
         val_keys.sort(key=lambda k: (0 if "val" in k.lower() else 1))
 
         for r in rows:
@@ -181,7 +201,6 @@ def fetch_easydata_series(series_key: str, start_date: str) -> list[dict]:
     next_url = url
     next_params = params
 
-    # Follow ORDS pagination if needed so newest points are always captured
     for _ in range(5):
         resp = session.get(next_url, params=next_params, headers=json_headers, timeout=30)
         if resp.status_code == 403 and API_KEY and next_params and "api_key" in next_params:
@@ -195,7 +214,7 @@ def fetch_easydata_series(series_key: str, start_date: str) -> list[dict]:
         try:
             payload = resp.json()
         except ValueError:
-            print(f"EasyData returned non-JSON for {series_key}: {resp.text[:120]!r}")
+            print(f"EasyData returned non-JSON for {series_key}")
             break
 
         all_obs.extend(_parse_json_observations(payload))
@@ -213,7 +232,6 @@ def fetch_easydata_series(series_key: str, start_date: str) -> list[dict]:
         dedup = {item["date"]: item for item in all_obs}
         return sorted(dedup.values(), key=lambda x: x["date"])
 
-    # Safe CSV fallback
     csv_params = {"format": "csv", "start_date": start_date}
     if API_KEY:
         csv_params["api_key"] = API_KEY
@@ -234,6 +252,43 @@ def fetch_easydata_group(series_map: dict[str, str], start_date: str) -> dict[st
     return grouped
 
 
+def _extract_row_yields(cells: list) -> list[float]:
+    nums = []
+    for c in cells:
+        if isinstance(c, (datetime, pd.Timestamp)):
+            continue
+        text = str(c).strip().replace("%", "")
+        try:
+            val = float(text)
+            if 0.01 <= val <= 0.40:
+                nums.append(round(val * 100, 4))
+            elif 1.0 <= val <= 35.0:
+                nums.append(round(val, 4))
+        except ValueError:
+            continue
+    return nums
+
+
+def _extract_row_date_and_year(cells: list) -> tuple[str | None, str | None]:
+    for c in cells:
+        if isinstance(c, (datetime, pd.Timestamp)):
+            if 2000 <= c.year <= 2035:
+                return c.strftime("%Y-%m-%d"), str(c.year)
+        text = str(c).strip()
+        for fmt in ("%Y-%m-%d", "%d-%b-%Y", "%d-%m-%Y", "%d/%m/%Y", "%m/%d/%Y", "%b %d, %Y"):
+            try:
+                dt = datetime.strptime(text.split(" ")[0], fmt)
+                if 2000 <= dt.year <= 2035:
+                    return dt.strftime("%Y-%m-%d"), str(dt.year)
+            except ValueError:
+                continue
+        year_match = re.search(r"\b(20[0-3]\d)\b", text)
+        if year_match:
+            yr = year_match.group(1)
+            return f"{yr}-12-31", yr
+    return None, None
+
+
 def extract_from_xlsx(url: str, target_tenors: dict[str, list[str]]) -> dict:
     try:
         resp = session.get(url, timeout=45)
@@ -246,11 +301,11 @@ def extract_from_xlsx(url: str, target_tenors: dict[str, list[str]]) -> dict:
     results = {}
     for sheet_name, sheet_df in sheets.items():
         for _, row in sheet_df.iloc[::-1].iterrows():
-            cells = [str(c).strip() for c in row.tolist() if pd.notna(c)]
-            if not cells:
+            raw_cells = [c for c in row.tolist() if pd.notna(c)]
+            if not raw_cells:
                 continue
 
-            row_text = f"{sheet_name} " + " ".join(cells)
+            row_text = f"{sheet_name} " + " ".join(str(c).strip() for c in raw_cells)
             if "REJECTED" in row_text.upper():
                 continue
 
@@ -258,16 +313,7 @@ def extract_from_xlsx(url: str, target_tenors: dict[str, list[str]]) -> dict:
                 if key in results:
                     continue
                 if any(re.search(pat, row_text, re.IGNORECASE) for pat in patterns):
-                    nums = []
-                    for c in cells:
-                        try:
-                            val = float(c.replace("%", ""))
-                            if 0.01 <= val <= 0.40:
-                                nums.append(round(val * 100, 4))
-                            elif 1.0 <= val <= 35.0:
-                                nums.append(round(val, 4))
-                        except ValueError:
-                            continue
+                    nums = _extract_row_yields(raw_cells)
                     if nums:
                         results[key] = nums[-1]
 
@@ -276,51 +322,212 @@ def extract_from_xlsx(url: str, target_tenors: dict[str, list[str]]) -> dict:
     return results
 
 
-def fetch_mpc_policy_data() -> dict:
+def extract_pib_and_10y_history(url: str) -> tuple[dict, dict[str, float]]:
+    """Extract latest 3Y/5Y/10Y PIB cut-offs and annual 10Y PIB cut-off history."""
+    target_tenors = {
+        "3Y": [r"\b3\s*-?\s*Year", r"\b3Y\b"],
+        "5Y": [r"\b5\s*-?\s*Year", r"\b5Y\b"],
+        "10Y": [r"\b10\s*-?\s*Year", r"\b10Y\b"],
+    }
+    latest_pibs = {}
+    annual_10y_records: dict[str, tuple[str, float]] = {}
+
     try:
-        resp = session.get(
-            MPC_POLICY_URL,
-            headers={"Accept": "text/html,application/xhtml+xml,*/*"},
-            timeout=30,
-        )
+        resp = session.get(url, timeout=45)
         resp.raise_for_status()
-        html = resp.text
-
-        plain_text = re.sub(r"<[^>]+>", " ", html)
-        plain_text = re.sub(r"\s+", " ", plain_text)
-
-        policy_match = re.search(
-            r"SBP\s+Policy\s+Rate\s*[:\-]?\s*(\d+(?:\.\d+)?)\s*%",
-            plain_text,
-            re.IGNORECASE,
-        )
-        ceiling_match = re.search(
-            r"Reverse\s+Repo\s*\(?\s*Ceiling\s*Rate\s*\)?\s*[:\-]?\s*(\d+(?:\.\d+)?)\s*%",
-            plain_text,
-            re.IGNORECASE,
-        )
-        floor_match = re.search(
-            r"Overnight\s+Repo(?:\s+Rate)?\s*\(?\s*Floor\s*Rate\s*\)?\s*[:\-]?\s*(\d+(?:\.\d+)?)\s*%",
-            plain_text,
-            re.IGNORECASE,
-        )
-        mps_match = re.search(
-            r'href=["\']([^"\']*MPS[^"\']*\.pdf)["\']',
-            html,
-            re.IGNORECASE,
-        )
-
-        data = {
-            "policy_rate": float(policy_match.group(1)) if policy_match else None,
-            "ceiling_rate": float(ceiling_match.group(1)) if ceiling_match else None,
-            "floor_rate": float(floor_match.group(1)) if floor_match else None,
-            "latest_mps_pdf": urljoin(MPC_POLICY_URL, mps_match.group(1)) if mps_match else None,
-        }
-        print("MPC Policy Data:", data)
-        return data
+        sheets = pd.read_excel(io.BytesIO(resp.content), sheet_name=None, header=None)
     except Exception as exc:
-        print(f"Failed to fetch MPC policy data: {exc}")
-        return {}
+        print(f"Failed to read PIB workbook {url}: {exc}")
+        return {}, dict(BASELINE_10Y_PIB_BY_YEAR)
+
+    for sheet_name, sheet_df in sheets.items():
+        # Latest cut-offs (bottom-up scan)
+        for _, row in sheet_df.iloc[::-1].iterrows():
+            raw_cells = [c for c in row.tolist() if pd.notna(c)]
+            if not raw_cells:
+                continue
+            row_text = f"{sheet_name} " + " ".join(str(c).strip() for c in raw_cells)
+            if "REJECTED" in row_text.upper():
+                continue
+
+            for key, patterns in target_tenors.items():
+                if key not in latest_pibs and any(re.search(p, row_text, re.IGNORECASE) for p in patterns):
+                    nums = _extract_row_yields(raw_cells)
+                    if nums:
+                        latest_pibs[key] = nums[-1]
+
+        # Full chronological scan for 10Y PIB cut-offs by year
+        for _, row in sheet_df.iterrows():
+            raw_cells = [c for c in row.tolist() if pd.notna(c)]
+            if not raw_cells:
+                continue
+            row_text = f"{sheet_name} " + " ".join(str(c).strip() for c in raw_cells)
+            if "REJECTED" in row_text.upper():
+                continue
+            if not any(re.search(p, row_text, re.IGNORECASE) for p in target_tenors["10Y"]):
+                continue
+
+            sort_date, year_str = _extract_row_date_and_year(raw_cells)
+            nums = _extract_row_yields(raw_cells)
+            if year_str and nums:
+                cutoff_yield = round(nums[-1], 2)
+                prev = annual_10y_records.get(year_str)
+                if prev is None or (sort_date and sort_date >= prev[0]):
+                    annual_10y_records[year_str] = (sort_date or f"{year_str}-12-31", cutoff_yield)
+
+    merged_history = dict(BASELINE_10Y_PIB_BY_YEAR)
+    for yr in sorted(annual_10y_records.keys()):
+        if int(yr) >= 2021:
+            merged_history[yr] = annual_10y_records[yr][1]
+
+    return latest_pibs, dict(sorted(merged_history.items()))
+
+
+def _extract_range_or_value(pattern: str, text: str) -> float | None:
+    match = re.search(pattern, text, re.IGNORECASE)
+    if not match:
+        return None
+    low = float(match.group(1))
+    high = float(match.group(2)) if match.lastindex and match.lastindex >= 2 and match.group(2) else None
+    return round((low + high) / 2.0, 2) if high is not None else round(low, 2)
+
+
+def fetch_mpc_policy_data() -> dict:
+    combined_text = ""
+    latest_mps_pdf = None
+
+    for url in (MPC_POLICY_URL, MPC_LEGACY_URL):
+        try:
+            resp = session.get(
+                url,
+                headers={"Accept": "text/html,application/xhtml+xml,*/*"},
+                timeout=30,
+            )
+            if not resp.ok:
+                continue
+            html = resp.text
+            if not latest_mps_pdf:
+                mps_match = re.search(r'href=["\']([^"\']*MPS[^"\']*\.pdf)["\']', html, re.IGNORECASE)
+                if mps_match:
+                    latest_mps_pdf = urljoin(url, mps_match.group(1))
+
+            plain = re.sub(r"<[^>]+>", " ", html)
+            combined_text += " " + re.sub(r"\s+", " ", plain)
+        except Exception as exc:
+            print(f"MPC fetch warning for {url}: {exc}")
+
+    policy_match = re.search(
+        r"SBP\s+Policy\s+Rate\s*[:\-]?\s*(\d+(?:\.\d+)?)\s*%",
+        combined_text,
+        re.IGNORECASE,
+    )
+    ceiling_match = re.search(
+        r"Reverse\s+Repo\s*\(?\s*Ceiling\s*Rate\s*\)?\s*[:\-]?\s*(\d+(?:\.\d+)?)\s*%",
+        combined_text,
+        re.IGNORECASE,
+    )
+    floor_match = re.search(
+        r"Overnight\s+Repo(?:\s+Rate)?\s*\(?\s*Floor\s*Rate\s*\)?\s*[:\-]?\s*(\d+(?:\.\d+)?)\s*%",
+        combined_text,
+        re.IGNORECASE,
+    )
+
+    cpi_forecast = _extract_range_or_value(
+        r"inflation\s+(?:to\s+remain|projected|expected)[^.%]{0,40}?(\d+(?:\.\d+)?)(?:\s*(?:-|to|–)\s*(\d+(?:\.\d+)?))?\s*%",
+        combined_text,
+    )
+    gdp_growth = _extract_range_or_value(
+        r"real\s+GDP\s+growth[^.%]{0,40}?(\d+(?:\.\d+)?)(?:\s*(?:-|to|–)\s*(\d+(?:\.\d+)?))?\s*%",
+        combined_text,
+    )
+
+    data = {
+        "policy_rate": float(policy_match.group(1)) if policy_match else None,
+        "ceiling_rate": float(ceiling_match.group(1)) if ceiling_match else None,
+        "floor_rate": float(floor_match.group(1)) if floor_match else None,
+        "cpi_fy_forecast_pct": cpi_forecast,
+        "real_gdp_growth_pct": gdp_growth,
+        "latest_mps_pdf": latest_mps_pdf,
+    }
+    print("MPC Policy Data:", data)
+    return data
+
+
+def fetch_usd_pkr() -> float | None:
+    """Fetch daily SBP Weighted Average (or M2M) USD/PKR exchange rate."""
+    for url in (WAR_FX_URL, M2M_FX_URL):
+        try:
+            resp = session.get(
+                url,
+                headers={"Accept": "text/html,application/xhtml+xml,*/*"},
+                timeout=30,
+            )
+            if not resp.ok:
+                continue
+
+            # Parse table rows containing US Dollar / USD
+            rows = re.findall(r"<tr[^>]*>(.*?)</tr>", resp.text, re.IGNORECASE | re.DOTALL)
+            for row_html in rows:
+                row_text = re.sub(r"<[^>]+>", " ", row_html)
+                row_text = re.sub(r"\s+", " ", row_text).strip()
+                if re.search(r"\b(?:US\s*Dollar|U\.S\.\s*Dollar|USD)\b", row_text, re.IGNORECASE):
+                    candidates = [
+                        float(m)
+                        for m in re.findall(r"\b(\d{3}\.\d{2,4})\b", row_text)
+                        if 150.0 <= float(m) <= 600.0
+                    ]
+                    if candidates:
+                        rate = round(candidates[-1], 2)
+                        print(f"USD/PKR from {url}: {rate}")
+                        return rate
+        except Exception as exc:
+            print(f"USD/PKR fetch warning for {url}: {exc}")
+    return None
+
+
+def fetch_kibor_6m_offer() -> float | None:
+    """Fetch daily 6-Month KIBOR Offer rate from SBP."""
+    for url in (KIBOR_URL, KIBOR_INDEX_URL):
+        try:
+            resp = session.get(
+                url,
+                headers={"Accept": "text/html,application/xhtml+xml,*/*"},
+                timeout=30,
+            )
+            if not resp.ok:
+                continue
+
+            rows = re.findall(r"<tr[^>]*>(.*?)</tr>", resp.text, re.IGNORECASE | re.DOTALL)
+            for row_html in rows:
+                row_text = re.sub(r"<[^>]+>", " ", row_html)
+                row_text = re.sub(r"\s+", " ", row_text).strip()
+                if re.search(r"\b6\s*-?\s*Month\b", row_text, re.IGNORECASE):
+                    rates = [
+                        float(m)
+                        for m in re.findall(r"\b(\d{1,2}\.\d{2})\b", row_text)
+                        if 2.0 <= float(m) <= 35.0
+                    ]
+                    # SBP KIBOR table lists Bid first and Offer second
+                    if len(rates) >= 2:
+                        offer = round(rates[-1], 2)
+                        print(f"6M KIBOR Offer from {url}: {offer}")
+                        return offer
+        except Exception as exc:
+            print(f"KIBOR fetch warning for {url}: {exc}")
+    return None
+
+
+def load_macro_overrides() -> dict:
+    """Optional macro_overrides.json in repo root for manual forecast updates."""
+    if os.path.exists("macro_overrides.json"):
+        try:
+            with open("macro_overrides.json", "r", encoding="utf-8") as f:
+                data = json.load(f)
+                if isinstance(data, dict):
+                    return data
+        except Exception as exc:
+            print(f"Warning reading macro_overrides.json: {exc}")
+    return {}
 
 
 def main():
@@ -342,25 +549,61 @@ def main():
         )
         tbill_source = "SBP InvestPak Excel"
 
-    # 2. PIB Cut-Off Yields (SBP InvestPak Excel)
-    pibs_data = extract_from_xlsx(
-        PIB_XLSX_URL,
-        {
-            "3Y": [r"\b3\s*-?\s*Year", r"\b3Y\b"],
-            "5Y": [r"\b5\s*-?\s*Year", r"\b5Y\b"],
-            "10Y": [r"\b10\s*-?\s*Year", r"\b10Y\b"],
-        },
-    )
+    # 2. PIB Cut-Off Yields + Annual 10Y PIB History
+    pibs_data, historical_10y_pib_by_year = extract_pib_and_10y_history(PIB_XLSX_URL)
 
     # 3. CPI Inflation (Latest readings + 12-month history)
     cpi_series = fetch_easydata_group(CPI_EASYDATA_SERIES, start_date)
+    cpi_latest_map = {k: v[-1] for k, v in cpi_series.items()}
     cpi_output = {
-        "latest": {k: v[-1] for k, v in cpi_series.items()},
+        "latest": cpi_latest_map,
         "national_yoy_history_12m": cpi_series.get("CPI_NATIONAL_YOY", [])[-12:],
     }
 
-    # 4. MPC Monetary Policy Rate & Corridor
+    # 4. MPC Monetary Policy, USD/PKR, and 6M KIBOR Offer
     mpc_data = fetch_mpc_policy_data()
+    usd_pkr_rate = fetch_usd_pkr()
+    kibor_6m_offer = fetch_kibor_6m_offer()
+    overrides = load_macro_overrides()
+
+    latest_cpi_yoy = (
+        cpi_latest_map.get("CPI_NATIONAL_YOY", {}).get("value")
+        if isinstance(cpi_latest_map.get("CPI_NATIONAL_YOY"), dict)
+        else None
+    )
+
+    macro = {
+        "sbp_policy_rate_pct": (
+            overrides.get("sbp_policy_rate_pct")
+            or mpc_data.get("policy_rate")
+            or DEFAULT_MACRO_FALLBACKS["sbp_policy_rate_pct"]
+        ),
+        "cpi_yoy_latest_pct": (
+            overrides.get("cpi_yoy_latest_pct")
+            or latest_cpi_yoy
+            or DEFAULT_MACRO_FALLBACKS["cpi_yoy_latest_pct"]
+        ),
+        "cpi_fy_forecast_pct": (
+            overrides.get("cpi_fy_forecast_pct")
+            or mpc_data.get("cpi_fy_forecast_pct")
+            or DEFAULT_MACRO_FALLBACKS["cpi_fy_forecast_pct"]
+        ),
+        "real_gdp_growth_pct": (
+            overrides.get("real_gdp_growth_pct")
+            or mpc_data.get("real_gdp_growth_pct")
+            or DEFAULT_MACRO_FALLBACKS["real_gdp_growth_pct"]
+        ),
+        "usd_pkr": (
+            overrides.get("usd_pkr")
+            or usd_pkr_rate
+            or DEFAULT_MACRO_FALLBACKS["usd_pkr"]
+        ),
+        "kibor_6m_offer_pct": (
+            overrides.get("kibor_6m_offer_pct")
+            or kibor_6m_offer
+            or DEFAULT_MACRO_FALLBACKS["kibor_6m_offer_pct"]
+        ),
+    }
 
     output = {
         "updated_at_utc": datetime.now(timezone.utc).isoformat(),
@@ -368,10 +611,12 @@ def main():
         "tbills": tbills_data,
         "pib_source": "SBP InvestPak Excel",
         "pibs": pibs_data,
+        "historical_10y_pib_by_year": historical_10y_pib_by_year,
         "cpi_source": "SBP EasyData API",
         "cpi": cpi_output,
         "mpc_source": MPC_POLICY_URL,
         "mpc_monetary_policy": mpc_data,
+        "macro": macro,
     }
 
     with open("yields.json", "w", encoding="utf-8") as f:
