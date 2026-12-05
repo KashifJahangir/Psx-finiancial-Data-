@@ -1,31 +1,10 @@
 {
-  "updated_at_utc": "2026-12-05T15:04:14.160498+00:00",
-  "tbill_source": "SBP EasyData API",
+  "updated_at_utc": "2026-12-05T15:26:37.796711+00:00",
+  "tbill_source": "SBP InvestPak Excel",
   "tbills": {
-    "TBILL_3M_CUTOFF": {
-      "date": "2026-11-25",
-      "value": 12.12
-    },
-    "TBILL_3M_WA": {
-      "date": "2026-11-25",
-      "value": 11.91
-    },
-    "TBILL_6M_CUTOFF": {
-      "date": "2026-11-25",
-      "value": 12.3
-    },
-    "TBILL_6M_WA": {
-      "date": "2026-11-25",
-      "value": 12.3
-    },
-    "TBILL_12M_CUTOFF": {
-      "date": "2026-11-25",
-      "value": 12.52
-    },
-    "TBILL_12M_WA": {
-      "date": "2026-11-25",
-      "value": 12.5
-    }
+    "12M": 12.4954,
+    "6M": 12.2951,
+    "3M": 11.91
   },
   "pib_source": "SBP InvestPak Excel",
   "pibs": {
@@ -145,31 +124,60 @@
     "usd_pkr": 278.5,
     "kibor_6m_offer_pct": 12.6
   },
-  "sectors": {
-    "E_AND_P": {
-      "brent_usd_bbl": 74.5,
-      "arab_light_usd_bbl": 75.2,
-      "usd_pkr_avg": 278.5,
-      "usd_pkr_eop": 278.5
-    },
-    "CEMENT": {
-      "richards_bay_coal_usd_ton": 100.8,
-      "apcma_dispatches_yoy_pct": 4.2,
-      "cement_bag_mrp_pkr": 1420.0
-    },
-    "FERTILIZER": {
-      "urea_bag_price_pkr": 4650.0,
-      "feed_gas_tariff_mmbtu_pkr": 1597.0,
-      "fuel_gas_tariff_mmbtu_pkr": 1597.0,
-      "dap_intl_usd_ton": 779.8
-    },
-    "REGULATED_IPP": {
-      "nepra_tariff_indexation_usd_pkr": 278.5,
-      "ipp_capacity_utilization_pct": 38.5
-    },
-    "TEXTILE": {
-      "cotton_cotlook_a_cents_lb": 79.5,
-      "pbs_textile_exports_yoy_pct": 6.8
-    }
+  "macro_fx": {
+    "usd_pkr_spot": 278.5,
+    "usd_pkr_fy_forecast": 286.02,
+    "industrial_electricity_pkr_kwh": 38.5
+  },
+  "energy": {
+    "brent_usd_bbl": 73.5,
+    "arab_light_usd_bbl": 75.0,
+    "intl_lng_jkm_usd_mmbtu": 12.8,
+    "domestic_wellhead_gas_index_yoy_pct": 5.0
+  },
+  "cement": {
+    "richards_bay_coal_usd_t": 100.8,
+    "local_cement_bag_avg_pkr": 1420.0,
+    "apcma_local_dispatches_yoy_pct": 4.2,
+    "apcma_export_dispatches_yoy_pct": 12.0
+  },
+  "fertilizer": {
+    "intl_urea_fob_usd_t": 414.4,
+    "local_urea_mrp_pkr_bag": 4400.0,
+    "intl_dap_usd_t": 779.8,
+    "feed_gas_pkr_mmbtu": 1597.0,
+    "fuel_gas_pkr_mmbtu": 1597.0,
+    "nfmdc_urea_offtake_yoy_pct": 2.5
+  },
+  "textiles_and_autos": {
+    "cotton_cotlook_a_usc_lb": 82.0,
+    "psf_china_usd_t": 980.0,
+    "pbs_textile_exports_yoy_pct": 7.5,
+    "pama_auto_sales_yoy_pct": 18.0,
+    "usd_jpy": 152.0
+  },
+  "historical_cpi_by_year": {
+    "2021": 8.9,
+    "2022": 12.2,
+    "2023": 29.2,
+    "2024": 23.4,
+    "2025": 4.5,
+    "2026": 8.44
+  },
+  "historical_policy_rate_by_year": {
+    "2021": 9.75,
+    "2022": 16.0,
+    "2023": 22.0,
+    "2024": 13.0,
+    "2025": 11.0,
+    "2026": 12.0
+  },
+  "historical_usd_pkr_by_year": {
+    "2021": 157.5,
+    "2022": 204.9,
+    "2023": 286.0,
+    "2024": 278.4,
+    "2025": 278.5,
+    "2026": 278.5
   }
 }
