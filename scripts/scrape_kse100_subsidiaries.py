@@ -178,6 +178,7 @@ BUILTIN_KSE100 = [
 BUILTIN_PSX_NAMES = dict(BUILTIN_KSE100) | {
     "ACPL": "Attock Cement Pakistan Limited",
     "AGHA": "Agha Steel Industries Limited",
+    "AGIL": "Agriauto Industries Limited",
     "AGTL": "Al-Ghazi Tractors Limited",
     "AHL": "Arif Habib Limited",
     "ASML": "Aisha Steel Mills Limited",
@@ -185,38 +186,56 @@ BUILTIN_PSX_NAMES = dict(BUILTIN_KSE100) | {
     "BCL": "Bolan Castings Limited",
     "BFBIO": "BF Biosciences Limited",
     "BGL": "Balochistan Glass Limited",
+    "CEPB": "Century Paper & Board Mills Limited",
     "CPPL": "Cherat Packaging Limited",
     "CSAP": "Crescent Steel & Allied Products Limited",
+    "DOL": "Descon Oxychem Limited",
     "EFUL": "EFU Life Assurance Limited",
     "EPQL": "Engro Powergen Qadirpur Limited",
+    "EXIDE": "Exide Pakistan Limited",
     "FEROZ": "Ferozsons Laboratories Limited",
     "HSM": "Habib Sugar Mills Limited",
     "IBLHL": "IBL HealthCare Limited",
     "IGIHL": "IGI Holdings Limited",
     "IGIL": "IGI Life Insurance Limited",
     "JLICL": "Jubilee Life Insurance Company Limited",
+    "JSBL": "JS Bank Limited",
+    "JSCL": "Jahangir Siddiqui & Co. Ltd.",
+    "JSGCL": "JS Global Capital Limited",
+    "JSIL": "JS Investments Limited",
+    "LOTCHEM": "Lotte Chemical Pakistan Limited",
+    "LPL": "Lalpir Power Limited",
     "MACFL": "Macpac Films Limited",
+    "MERIT": "Merit Packaging Limited",
     "MIRKS": "Mirpurkhas Sugar Mills Limited",
     "NCL": "Nishat (Chunian) Limited",
     "NETSOL": "NetSol Technologies Limited",
     "NRL": "National Refinery Limited",
+    "OCTOPUS": "Octopus Digital Limited",
     "PAKRI": "Pakistan Reinsurance Company Limited",
     "PCAL": "Pakistan Cables Limited",
     "PICT": "Pakistan International Container Terminal Limited",
+    "PKGP": "Pakgen Power Limited",
     "PNSC": "Pakistan National Shipping Corporation",
     "PRL": "Pakistan Refinery Limited",
+    "RPL": "Roshan Packages Limited",
+    "SEPL": "Security Papers Limited",
+    "SFL": "Sapphire Fibres Limited",
     "SMCL": "Safe Mix Concrete Limited",
+    "SNBL": "Soneri Bank Limited",
     "SPEL": "Synthetic Products Enterprises Limited",
     "STCL": "Shabbir Tiles & Ceramics Limited",
+    "THCCL": "Thatta Cement Company Limited",
     "TPL": "TPL Corp Limited",
     "TPLI": "TPL Insurance Limited",
     "TPLP": "TPL Properties Limited",
     "TPLT": "TPL Trakker Limited",
+    "TREET": "Treet Corporation Limited",
     "TRIBL": "Tri-Pack Films Limited",
     "UNITY": "Unity Foods Limited",
+    "WTL": "WorldCall Telecom Limited",
 }
 
-# Strict corporate suffixes: "Co." requires a period so it never clips "Concrete", "Coal", "Computer", "Core"
 STRICT_CORP_SUFFIX = (
     r"(?:\(Private\)\s+Limited|\(Pvt\.?\)\s+Limited|\(Pvt\.?\)\s+Ltd\.?|"
     r"\(SMC-Private\)\s+Limited|Limited|Ltd\.?|Corporation|Corp\.?|Company|Co\.|"
@@ -234,10 +253,11 @@ SECTOR_OR_CORP_SUFFIX = (
 
 LEGAL_ENDING_RE = re.compile(rf"\b{SECTOR_OR_CORP_SUFFIX}(?=\s|$|[,\.\)])", re.I)
 
-# Greedy match up through the FINAL strict corporate suffix so "Javedan Corporation Limited" isn't clipped at "Corporation"
 FULL_ENTITY_EXTRACT_RE = re.compile(
-    rf"^([A-Z][A-Za-z0-9&\.\-\(\)',\s]{{3,85}}\b{STRICT_CORP_SUFFIX})(?=\s|$|[,\.\)])"
+    rf"^([A-Z][A-Za-z0-9&\.\-\(\)',\s]{{3,95}}\b{STRICT_CORP_SUFFIX})(?=\s|$|[,\.\)])"
 )
+
+ALLOWED_LOWER_CONNECTORS = {"of", "and", "for", "in", "the", "al", "ul", "bin", "de", "la"}
 
 NOISE_WORDS = {
     "total", "sub-total", "subtotal", "balance", "balances", "carrying", "cost",
@@ -260,7 +280,7 @@ NOISE_WORDS = {
     "provident", "gratuity", "pension", "superannuation", "retirement", "benefit",
     "employees", "staff", "foundation", "trust", "scheme", "merged", "stands",
     "common", "management", "directorship", "received", "fees", "tons", "various",
-    "gain", "losses", "charges", "contingencies", "commitments",
+    "gain", "losses", "charges", "contingencies", "commitments", "self", "credit",
 }
 
 BANNED_PAGE_PHRASES = (
@@ -282,6 +302,8 @@ BANNED_PAGE_PHRASES = (
     "six months period ended",
     "nine months period ended",
     "quarter ended",
+    "concentration of credit risk",
+    "balances with banks",
 )
 
 
@@ -393,16 +415,22 @@ def parse_report_links_from_html(html: str, base_url: str, mode: str = "annual")
 
         for a in row.find_all("a", href=True):
             href = a["href"].strip()
-            if "DownloadPDF.php" in href or "/download/document/" in href or ".pdf" in href.lower():
+            if (
+                "DownloadPDF.php" in href
+                or "/download/document/" in href
+                or "/download/attachment/" in href
+                or ".pdf" in href.lower()
+            ):
                 full_url = urljoin(base_url, href)
                 year = extract_year_from_text(row_text)
-                # Prefer entries explicitly containing "Annual" over generic "Year Ended" result sheets
-                is_explicit_annual = 1 if re.search(r"\bAnnual\b", row_text, re.I) else 0
+                priority = 2 if re.search(r"\bAnnual\s+Report\b", row_text, re.I) else (
+                    1 if re.search(r"\bAnnual\b", row_text, re.I) else 0
+                )
                 found.append({
                     "url": full_url,
                     "label": row_text[:120],
                     "year": year,
-                    "priority": is_explicit_annual,
+                    "priority": priority,
                 })
 
     dedup = {}
@@ -429,20 +457,21 @@ def fetch_company_annual_pdfs(symbol: str) -> list[dict]:
             for item in parse_report_links_from_html(resp.text, url, mode=mode):
                 combined.setdefault(item["url"], item)
 
-    # Also query PSX Announcements with empty query (avoids missing Dec-31 filings)
-    resp = safe_request(
-        "POST",
-        "https://dps.psx.com.pk/announcements",
-        data={"type": "C", "symbol": symbol, "query": "", "count": "60", "offset": "0"},
-        headers={"X-Requested-With": "XMLHttpRequest"},
-        timeout=25,
-    )
-    if resp and resp.status_code == 200 and resp.text.strip():
-        for mode in ("annual", "year_ended"):
-            for item in parse_report_links_from_html(
-                resp.text, "https://dps.psx.com.pk/announcements", mode=mode
-            ):
-                combined.setdefault(item["url"], item)
+    # Query both Financials ("F") and Company Announcements ("C") endpoints
+    for ann_type in ("F", "C"):
+        resp = safe_request(
+            "POST",
+            "https://dps.psx.com.pk/announcements",
+            data={"type": ann_type, "symbol": symbol, "query": "", "count": "80", "offset": "0"},
+            headers={"X-Requested-With": "XMLHttpRequest"},
+            timeout=25,
+        )
+        if resp and resp.status_code == 200 and resp.text.strip():
+            for mode in ("annual", "year_ended"):
+                for item in parse_report_links_from_html(
+                    resp.text, "https://dps.psx.com.pk/announcements", mode=mode
+                ):
+                    combined.setdefault(item["url"], item)
 
     return sorted(combined.values(), key=lambda x: (x["year"], x["priority"]), reverse=True)
 
@@ -465,15 +494,17 @@ def clean_entity_name(raw: str) -> str:
     if full_match:
         name = full_match.group(1).strip()
 
-    # Strip trailing footnote markers like "1 &"
     name = re.sub(r"\s+\d+\s*&?$", "", name).strip()
     return name.strip(" ,;:-–—•*·|")
 
 
 def is_valid_entity_name(name: str, parent_name: str) -> bool:
-    if len(name) < 7 or len(name) > 85:
+    if len(name) < 7 or len(name) > 90:
         return False
     if not name[0].isupper():
+        return False
+    # Reject unbalanced parentheses like "Electricity (solar power"
+    if name.count("(") != name.count(")"):
         return False
     if normalize_name(name) == normalize_name(parent_name):
         return False
@@ -490,9 +521,9 @@ def is_valid_entity_name(name: str, parent_name: str) -> bool:
     if re.match(
         r"^(?:The\s+|This\s+|During\s+|As\s+at\s+|On\s+|In\s+|For\s+|Note\s+|Total|Subtotal|"
         r"Average|Cash|Bank|Revenue|Turnover|Cement|Energy|Purchase|Dividend|Borrowing|"
-        r"Nil\b|Private\)|Limited\b|Company\b|Holdings\b|Liabilities\b|Tons\b|Sales\b|"
+        r"Nil\b|Private\)|Limited\b|Ltd\b|Company\b|Holdings\b|Liabilities\b|Tons\b|Sales\b|"
         r"Gain\b|Loss\b|Profit\b|Financial\b|Other\b|Net\b|Wholly\b|Shareholdings\b|"
-        r"Contingencies\b|Service\s+fees|Tax\s+received|Investment\s+made|Proportion\b|"
+        r"Contingencies\b|Self\b|Service\s+fees|Tax\s+received|Investment\s+made|Proportion\b|"
         r"Related\s+Parties|Information\s+Memorandum|Address\b|Rupees\b|Production\b|"
         r"Generation\b|CDC|MCBFSL|DCCL|Trustee|Central\s+Depository|"
         r"National\s+Investment\s+Trust|Share\s*holders?|Unit\s*holders?|"
@@ -503,8 +534,10 @@ def is_valid_entity_name(name: str, parent_name: str) -> bool:
     ):
         return False
 
+    # Reject foreign parent / shareholder descriptors (e.g. "Honda Motor Co Ltd. Japan")
     if re.search(
-        r"\b(?:Provident|Gratuity|Pension|Superannuation|Retirement|Employees'|Staff\s+Fund|"
+        r"\b(?:Japan|Korea|Germany|Switzerland|Netherlands|United\s+Kingdom|United\s+States|"
+        r"Provident|Gratuity|Pension|Superannuation|Retirement|Employees'|Staff\s+Fund|"
         r"Foundation|Trust\s+Company|Rs\.?|PKR|USD|KIBOR|million|billion|percentage|shareholding|note\s+\d)\b",
         name,
         re.I,
@@ -514,10 +547,18 @@ def is_valid_entity_name(name: str, parent_name: str) -> bool:
     if len(re.findall(r"\d", name)) > 2:
         return False
 
-    words = [w.lower() for w in re.findall(r"[A-Za-z]+", name)]
-    if len(words) < 2 or len(words) > 10:
+    tokens = re.findall(r"[A-Za-z]+", name)
+    if len(tokens) < 2 or len(tokens) > 11:
         return False
-    if sum(1 for w in words if w in NOISE_WORDS) > len(words) * 0.35:
+
+    # Require at least 2 Title-Case/uppercase words and disallow random lowercase prose words
+    cap_words = [t for t in tokens if t[0].isupper()]
+    bad_lower = [t for t in tokens[1:] if t[0].islower() and t.lower() not in ALLOWED_LOWER_CONNECTORS]
+    if len(cap_words) < 2 or len(bad_lower) > 0:
+        return False
+
+    words_lower = [t.lower() for t in tokens]
+    if sum(1 for w in words_lower if w in NOISE_WORDS) > len(words_lower) * 0.35:
         return False
 
     return bool(LEGAL_ENDING_RE.search(name))
@@ -559,22 +600,21 @@ def classify_relationship(holding_pct: float, local_row_text: str) -> str:
     return "Associate"
 
 
-def parse_pct_token(tok: str, allow_bare: bool, require_decimal_if_bare: bool = True) -> float | None:
+def parse_pct_token(tok: str, allow_bare: bool) -> float | None:
     raw = tok.strip()
+    if "," in raw:  # Reject formatted monetary amounts like 1,000 or 25,000
+        return None
     has_pct = raw.endswith("%")
     txt = raw.rstrip("%").strip() if has_pct else raw
     if not has_pct and not allow_bare:
         return None
 
-    # When '%' sign is omitted in a table column, require decimal precision (e.g. 56.27, 51.00) or 100
-    # so face values like "Rs. 10" are never misread as 10%
-    if not has_pct and require_decimal_if_bare:
-        m = re.fullmatch(r"(100(?:\.0{1,4})?|[1-9]?\d\.\d{1,4})", txt)
-    else:
-        m = re.fullmatch(r"(100(?:\.0{1,4})?|[1-9]?\d\.\d{1,4}|[1-9]\d)", txt)
-
+    m = re.fullmatch(r"(100(?:\.0{1,4})?|[1-9]?\d(?:\.\d{1,4})?)", txt)
     if m:
         val = float(m.group(1))
+        # When bare (no '%'), exclude 10.0 exact unless decimal is explicit (10.00) to avoid Rs. 10 par value
+        if not has_pct and txt == "10":
+            return None
         return val if 0.01 <= val <= 100.0 else None
     return None
 
@@ -625,11 +665,17 @@ def extract_from_tables(
             continue
 
         header_text = " ".join(str(c or "") for r in rows[:3] for c in r).lower()
+        if any(bad_hdr in header_text for bad_hdr in ("bank balance", "deposit", "markup", "mark-up", "rating")):
+            continue
+
         pct_col_indices = set()
         for r in rows[:3]:
             for col_i, cell in enumerate(r):
                 c_low = str(cell or "").lower()
-                if any(k in c_low for k in ("%", "holding", "shareholding", "ownership", "interest", "equity")):
+                if any(
+                    k in c_low
+                    for k in ("%", "%age", "holding", "shareholding", "ownership", "interest", "equity")
+                ):
                     pct_col_indices.add(col_i)
 
         allow_bare_in_table = bool(pct_col_indices) or ("%" in header_text)
@@ -656,7 +702,7 @@ def extract_from_tables(
                         continue
 
                 allow_bare = allow_bare_in_table and (not pct_col_indices or col_i in pct_col_indices)
-                val = parse_pct_token(cell, allow_bare=allow_bare, require_decimal_if_bare=True)
+                val = parse_pct_token(cell, allow_bare=allow_bare)
                 if val is not None and pct_candidate is None:
                     pct_candidate = val
 
@@ -690,20 +736,19 @@ def extract_from_visual_lines(
     table_window_countdown = 0
 
     for idx, line in enumerate(lines):
-        prev_line = lines[idx - 1] if idx > 0 else ""
-        two_line_header = f"{prev_line} {line}".lower()
+        # 3-line header window catches wrapped headers like "Effective\n%age of\nholding"
+        header_window = " ".join(lines[max(0, idx - 2): idx + 1]).lower()
 
         if any(
-            k in two_line_header
+            k in header_window
             for k in (
                 "percentage of holding", "effective holding", "holding %",
-                "% holding", "shareholding", "ownership interest",
+                "% holding", "%age", "% age", "shareholding", "ownership interest",
                 "voting interest", "% of shares", "direct holding", "equity held",
             )
         ):
             in_holding_table = True
-            table_window_countdown = 40
-            continue
+            table_window_countdown = 45
 
         if table_window_countdown > 0:
             table_window_countdown -= 1
@@ -712,12 +757,26 @@ def extract_from_visual_lines(
 
         cols = [c.strip() for c in line.split("|") if c.strip()]
         if len(cols) >= 2:
-            first_col_clean = clean_entity_name(cols[0])
+            raw_first = cols[0]
+            # Check if previous visual line was the top half of a wrapped 2-line company name
+            if idx > 0 and "|" not in lines[idx - 1]:
+                prev_txt = lines[idx - 1].strip()
+                if (
+                    prev_txt
+                    and prev_txt[0].isupper()
+                    and not re.search(r"\d", prev_txt)
+                    and len(prev_txt.split()) <= 5
+                ):
+                    combined_first = clean_entity_name(f"{prev_txt} {raw_first}")
+                    if is_valid_entity_name(combined_first, parent_name):
+                        raw_first = combined_first
+
+            first_col_clean = clean_entity_name(raw_first)
             if is_valid_entity_name(first_col_clean, parent_name):
                 pct_val = None
                 for c in cols[1:]:
                     for tok in c.split():
-                        val = parse_pct_token(tok, allow_bare=in_holding_table, require_decimal_if_bare=True)
+                        val = parse_pct_token(tok, allow_bare=in_holding_table)
                         if val is not None:
                             pct_val = val
                             break
@@ -738,7 +797,7 @@ def extract_from_visual_lines(
                             continue
 
         m_inline = re.search(
-            r"([A-Z][A-Za-z0-9\s\(\)\.\-&',]{6,85}?)\s+(\d{1,3}(?:\.\d{1,4})?)\s*%",
+            r"([A-Z][A-Za-z0-9\s\(\)\.\-&',]{6,90}?)\s+(\d{1,3}(?:\.\d{1,4})?)\s*%",
             line,
         )
         if m_inline:
@@ -775,8 +834,6 @@ def parse_company_annual_report(
     try:
         doc = fitz.open(stream=resp.content, filetype="pdf")
 
-        # Full Annual Reports with Notes to Financial Statements are 25+ pages;
-        # skip short 3-15 page PSX Financial Result announcements
         if len(doc) < 25:
             doc.close()
             return [], "", False
@@ -786,7 +843,10 @@ def parse_company_annual_report(
 
         if any(
             interim_kw in front_lower
-            for interim_kw in ("half yearly", "condensed interim", "six months period ended", "nine months period ended", "quarter ended")
+            for interim_kw in (
+                "half yearly", "condensed interim", "six months period ended",
+                "nine months period ended", "quarter ended",
+            )
         ):
             doc.close()
             return [], "", False
@@ -811,8 +871,9 @@ def parse_company_annual_report(
                 kw in lower_txt
                 for kw in (
                     "subsidiar", "associated", "effective holding",
-                    "percentage of holding", "long-term investment", "long term investment",
-                    "ownership interest", "voting interest", "group structure"
+                    "percentage of holding", "%age", "long-term investment",
+                    "long term investment", "ownership interest",
+                    "voting interest", "group structure",
                 )
             ):
                 continue
