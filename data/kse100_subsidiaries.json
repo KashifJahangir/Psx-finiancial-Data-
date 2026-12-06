@@ -1,8 +1,2495 @@
 {
-  "last_updated_utc": "2026-12-06T17:55:28.023557+00:00",
+  "last_updated_utc": "2026-12-06T18:13:39.086533+00:00",
   "index": "KSE-100",
-  "total_kse100_companies": 0,
-  "companies_with_subsidiaries": 0,
-  "total_subsidiaries_and_associates": 0,
-  "companies": {}
+  "total_kse100_companies": 97,
+  "companies_with_subsidiaries": 42,
+  "total_subsidiaries_and_associates": 278,
+  "companies": {
+    "ABL": {
+      "symbol": "ABL",
+      "company_name": "Allied Bank Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/273212.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "ABOT": {
+      "symbol": "ABOT",
+      "company_name": "Abbott Laboratories (Pakistan) Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/276263.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "AGP": {
+      "symbol": "AGP",
+      "company_name": "AGP Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/277846.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "AHCL": {
+      "symbol": "AHCL",
+      "company_name": "Arif Habib Corporation Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/285237.pdf",
+      "total_holdings_count": 13,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Black Gold Power",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "Sachal Energy",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 85.83
+        },
+        {
+          "name": "Subsidiaries - Arif Habib Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 74.32
+        },
+        {
+          "name": "REIT scheme which constitutes",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 61.61
+        },
+        {
+          "name": "Javedan Corporation",
+          "listed_symbol": "JVDC",
+          "relationship": "Associate",
+          "holding_pct": 34.13
+        },
+        {
+          "name": "Safe Mix Concrete Limited",
+          "listed_symbol": "SMCL",
+          "relationship": "Associate",
+          "holding_pct": 27.63
+        },
+        {
+          "name": "Power Cement",
+          "listed_symbol": "POWER",
+          "relationship": "Associate",
+          "holding_pct": 26.7
+        },
+        {
+          "name": "Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 25.68
+        },
+        {
+          "name": "Aisha Steel",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 22.04
+        },
+        {
+          "name": "Ali Habib, Chief Executive of AHL, subsidiary company",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 17.0
+        },
+        {
+          "name": "Fatima Fertilizer",
+          "listed_symbol": "FATIMA",
+          "relationship": "Associate",
+          "holding_pct": 15.19
+        },
+        {
+          "name": "TDRs are held with Faisal Bank",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 10.35
+        },
+        {
+          "name": "Gain on sale of securities",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 0.01
+        }
+      ]
+    },
+    "AICL": {
+      "symbol": "AICL",
+      "company_name": "Adamjee Insurance Company Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/277727.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "AIRLINK": {
+      "symbol": "AIRLINK",
+      "company_name": "Air Link Communication Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/284668.pdf",
+      "total_holdings_count": 2,
+      "subsidiaries_and_associates": [
+        {
+          "name": "AirFin Consumer Finance (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "Nil customers) of the Company",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 10.0
+        }
+      ]
+    },
+    "AKBL": {
+      "symbol": "AKBL",
+      "company_name": "Askari Bank Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/272667.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "APL": {
+      "symbol": "APL",
+      "company_name": "Attock Petroleum Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/283611.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "ATLH": {
+      "symbol": "ATLH",
+      "company_name": "Atlas Honda Limited",
+      "report_period": "March 31, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/278319.pdf",
+      "total_holdings_count": 3,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Motor Company",
+          "listed_symbol": null,
+          "relationship": "Joint Venture",
+          "holding_pct": 35.0
+        },
+        {
+          "name": "Honda Motor Company",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 35.0
+        },
+        {
+          "name": "Atlas Hitec (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 29.23
+        }
+      ]
+    },
+    "ATRL": {
+      "symbol": "ATRL",
+      "company_name": "Attock Refinery Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/283523.pdf",
+      "total_holdings_count": 9,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Attock Hospital (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "Refinery Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 61.06
+        },
+        {
+          "name": "Attock Gen Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 30.0
+        },
+        {
+          "name": "Jet Petroleum",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 26.0
+        },
+        {
+          "name": "National Refinery",
+          "listed_symbol": "NRL",
+          "relationship": "Associate",
+          "holding_pct": 25.0
+        },
+        {
+          "name": "UK - Pakistan Branch Office) 2 National Refinery",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 25.0
+        },
+        {
+          "name": "Refinery Upgradation Account up to",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 24.5
+        },
+        {
+          "name": "Attock Petroleum",
+          "listed_symbol": "APL",
+          "relationship": "Associate",
+          "holding_pct": 21.88
+        },
+        {
+          "name": "Attock Information Technology Services",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 10.0
+        }
+      ]
+    },
+    "BAFL": {
+      "symbol": "BAFL",
+      "company_name": "Bank Alfalah Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/273082.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "BAHL": {
+      "symbol": "BAHL",
+      "company_name": "Bank AL Habib Limited",
+      "report_period": "December 31, 2025",
+      "source_pdf": "https://dps.psx.com.pk/download/document/273176.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "BML": {
+      "symbol": "BML",
+      "company_name": "Bank Makramah Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/attachment/288294-1.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "BNWM": {
+      "symbol": "BNWM",
+      "company_name": "Bannu Woollen Mills Limited",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/284094.pdf",
+      "total_holdings_count": 1,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Janana De Malucho Textile",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 25.24
+        }
+      ]
+    },
+    "BOP": {
+      "symbol": "BOP",
+      "company_name": "The Bank of Punjab",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/285845.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "BWCL": {
+      "symbol": "BWCL",
+      "company_name": "Bestway Cement Limited",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/281047.pdf",
+      "total_holdings_count": 7,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Pakistan, Bestway Automotive (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "is a subsidiary of Bestway International Holdings",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 56.43
+        },
+        {
+          "name": "BCL is a subsidiary of Bestway International Holdings",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 56.43
+        },
+        {
+          "name": "Bestway International Holdings",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 56.43
+        },
+        {
+          "name": "Company with",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 25.0
+        },
+        {
+          "name": "Karachi Inter Bank",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 0.5
+        },
+        {
+          "name": "United Bank",
+          "listed_symbol": "UBL",
+          "relationship": "Associate",
+          "holding_pct": 0.0
+        }
+      ]
+    },
+    "CHCC": {
+      "symbol": "CHCC",
+      "company_name": "Cherat Cement Company Limited",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/283180.pdf",
+      "total_holdings_count": 6,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Faruque (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "Cherat Packaging Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 2.76
+        },
+        {
+          "name": "Greaves Pakistan (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 1.25
+        },
+        {
+          "name": "Mirpurkhas Sugar Mills",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 0.59
+        },
+        {
+          "name": "Retirement benefit fund",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 0.27
+        },
+        {
+          "name": "Zensoft (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 0.01
+        }
+      ]
+    },
+    "CNERGY": {
+      "symbol": "CNERGY",
+      "company_name": "Cnergyico PK Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/284880.pdf",
+      "total_holdings_count": 2,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Bosicorco International Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 70.73
+        },
+        {
+          "name": "Castockco PK (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 5.88
+        }
+      ]
+    },
+    "COLG": {
+      "symbol": "COLG",
+      "company_name": "Colgate-Palmolive (Pakistan) Limited",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/282181.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "CPHL": {
+      "symbol": "CPHL",
+      "company_name": "Citi Pharma Limited",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/285175.pdf",
+      "total_holdings_count": 1,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Citi Veterinary Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        }
+      ]
+    },
+    "DCR": {
+      "symbol": "DCR",
+      "company_name": "Dolmen City REIT",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/287435.pdf",
+      "total_holdings_count": 11,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Dubai Islamic Bank",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 81.96
+        },
+        {
+          "name": "Dolmen (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 37.5
+        },
+        {
+          "name": "Al-Feroz (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 37.5
+        },
+        {
+          "name": "Limited Associated company",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 37.5
+        },
+        {
+          "name": "Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 37.5
+        },
+        {
+          "name": "Askari Bank",
+          "listed_symbol": "AKBL",
+          "relationship": "Associate",
+          "holding_pct": 10.33
+        },
+        {
+          "name": "Information Memorandum. The Management Company",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 3.0
+        },
+        {
+          "name": "National Bank",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 2.35
+        },
+        {
+          "name": "Habib Bank",
+          "listed_symbol": "HBL",
+          "relationship": "Associate",
+          "holding_pct": 1.22
+        },
+        {
+          "name": "Meezan Bank",
+          "listed_symbol": "MEBL",
+          "relationship": "Associate",
+          "holding_pct": 0.83
+        },
+        {
+          "name": "Faysal Bank",
+          "listed_symbol": "FABL",
+          "relationship": "Associate",
+          "holding_pct": 0.01
+        }
+      ]
+    },
+    "DGKC": {
+      "symbol": "DGKC",
+      "company_name": "D.G. Khan Cement Company Limited",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/287025.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "EFERT": {
+      "symbol": "EFERT",
+      "company_name": "Engro Fertilizers Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/280877.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "ENGROH": {
+      "symbol": "ENGROH",
+      "company_name": "Engro Holdings Limited",
+      "report_period": "DECEMBER 31, 2025",
+      "source_pdf": "https://dps.psx.com.pk/download/document/277625.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "FABL": {
+      "symbol": "FABL",
+      "company_name": "Faysal Bank Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/290045.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "FATIMA": {
+      "symbol": "FATIMA",
+      "company_name": "Fatima Fertilizer Company Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/283241.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "FCCL": {
+      "symbol": "FCCL",
+      "company_name": "Fauji Cement Company Limited",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/282314.pdf",
+      "total_holdings_count": 1,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Attock Cement",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 46.02
+        }
+      ]
+    },
+    "FFC": {
+      "symbol": "FFC",
+      "company_name": "Fauji Fertilizer Company Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/276355.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "FFL": {
+      "symbol": "FFL",
+      "company_name": "Fauji Foods Limited",
+      "report_period": "December 31, 2025",
+      "source_pdf": "https://dps.psx.com.pk/download/document/277944.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "FHAM": {
+      "symbol": "FHAM",
+      "company_name": "First Habib Modaraba",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/282703.pdf",
+      "total_holdings_count": 6,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Habib Metropolitan Bank",
+          "listed_symbol": "HMB",
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "PERFORMANCE OF THE MODARABA",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 20.0
+        },
+        {
+          "name": "Habib Metropolitan Modaraba",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 10.0
+        },
+        {
+          "name": "Wholly owned subsidiary of Holding",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 10.0
+        },
+        {
+          "name": "H4 MANAGEMENT (PRIVATE) LIMITED",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 10.0
+        },
+        {
+          "name": "Common Management - Associate Common Management - Habib Metropolitan Bank",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 4.43
+        }
+      ]
+    },
+    "GADT": {
+      "symbol": "GADT",
+      "company_name": "Gadoon Textile Mills Limited",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/283558.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "GAL": {
+      "symbol": "GAL",
+      "company_name": "Ghandhara Automobiles Limited",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/283777.pdf",
+      "total_holdings_count": 2,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Bibojee Services",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 56.0
+        },
+        {
+          "name": "Ghandhara Industries",
+          "listed_symbol": "GHNI",
+          "relationship": "Associate",
+          "holding_pct": 17.91
+        }
+      ]
+    },
+    "GHGL": {
+      "symbol": "GHGL",
+      "company_name": "Ghani Glass Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/285037.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "GHNI": {
+      "symbol": "GHNI",
+      "company_name": "Ghandhara Industries Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/283092.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "GLAXO": {
+      "symbol": "GLAXO",
+      "company_name": "GlaxoSmithKline Pakistan Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/276236.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "HALEON": {
+      "symbol": "HALEON",
+      "company_name": "Haleon Pakistan Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/275465.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "HBL": {
+      "symbol": "HBL",
+      "company_name": "Habib Bank Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/278725.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "HCAR": {
+      "symbol": "HCAR",
+      "company_name": "Honda Atlas Cars (Pakistan) Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/278279.pdf",
+      "total_holdings_count": 1,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Honda Motor Co",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 51.0
+        }
+      ]
+    },
+    "HGFA": {
+      "symbol": "HGFA",
+      "company_name": "HBL Growth Fund",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/attachment/286013-1.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "HINOON": {
+      "symbol": "HINOON",
+      "company_name": "Highnoon Laboratories Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/276193.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "HMB": {
+      "symbol": "HMB",
+      "company_name": "Habib Metropolitan Bank Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/286574.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "HUBC": {
+      "symbol": "HUBC",
+      "company_name": "The Hub Power Company Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/283369.pdf",
+      "total_holdings_count": 27,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Narowal Energy",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "HUBCO Green (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "Laraib Energy",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 74.95
+        },
+        {
+          "name": "New Dhoki Copper Mines (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 73.68
+        },
+        {
+          "name": "Thar Block Il namely Thar Energy",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 60.0
+        },
+        {
+          "name": "Thar Energy",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 60.0
+        },
+        {
+          "name": "Ark Metals (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 53.0
+        },
+        {
+          "name": "Limited (HPSL). Oil & Gas Beyond power",
+          "listed_symbol": null,
+          "relationship": "Joint Venture",
+          "holding_pct": 50.0
+        },
+        {
+          "name": "MCPL) and Mega Motor Company",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 50.0
+        },
+        {
+          "name": "Mega Motor Company",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 50.0
+        },
+        {
+          "name": "Prime International Oil & Gas Company",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 50.0
+        },
+        {
+          "name": "China Power",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 49.0
+        },
+        {
+          "name": "Hub Generation",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 47.5
+        },
+        {
+          "name": "Power Hub Generation",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 47.5
+        },
+        {
+          "name": "Thar Block II, Thar Coal",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 38.3
+        },
+        {
+          "name": "ThalNova Power",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 38.3
+        },
+        {
+          "name": "Project) at Thar Block II, Thar Coal",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 38.3
+        },
+        {
+          "name": "Limited (FFCL) and China Machinery Engineering Corporation",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 30.0
+        },
+        {
+          "name": "TEL, Fauji Fertilizer",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 30.0
+        },
+        {
+          "name": "Fauji Fertilizer",
+          "listed_symbol": "FFC",
+          "relationship": "Associate",
+          "holding_pct": 30.0
+        },
+        {
+          "name": "Coate & Co",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 23.8
+        },
+        {
+          "name": "Thar Foundation Common Directorship - Coate & Co",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 23.8
+        },
+        {
+          "name": "to Thar Energy",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 13.0
+        },
+        {
+          "name": "CMEC TEL Power",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 10.0
+        },
+        {
+          "name": "Common Directorship - CMEC TEL Power",
+          "listed_symbol": null,
+          "relationship": "Joint Venture",
+          "holding_pct": 10.0
+        },
+        {
+          "name": "Sindh Engro Coal",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 8.0
+        },
+        {
+          "name": "Power International (Pakistan) Investment Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 3.0
+        }
+      ]
+    },
+    "IBFL": {
+      "symbol": "IBFL",
+      "company_name": "Ibrahim Fibres Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/275140.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "ILP": {
+      "symbol": "ILP",
+      "company_name": "Interloop Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/283123.pdf",
+      "total_holdings_count": 2,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Address and Country of Incorporation Top Circle Hosiery Mills",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 64.0
+        },
+        {
+          "name": "Top Circle Hosiery Mills",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 64.0
+        }
+      ]
+    },
+    "INDU": {
+      "symbol": "INDU",
+      "company_name": "Indus Motor Company Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/283653.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "INIL": {
+      "symbol": "INIL",
+      "company_name": "International Industries Limited",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/282774.pdf",
+      "total_holdings_count": 11,
+      "subsidiaries_and_associates": [
+        {
+          "name": "IIL Trading (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "ISL Chinoy Engineering & Construction (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 34.0
+        },
+        {
+          "name": "Chinoy Engineering & Construction (Pvt) Ltd.",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 33.33
+        },
+        {
+          "name": "CFS Minerals (Pvt.) Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 33.33
+        },
+        {
+          "name": "International Steels Limited",
+          "listed_symbol": "ISL",
+          "relationship": "Associate",
+          "holding_pct": 17.12
+        },
+        {
+          "name": "IIL Construction Solutions",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 17.12
+        },
+        {
+          "name": "Proportion of Company's interest in associate",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 17.12
+        },
+        {
+          "name": "Pakistan Cables Limited",
+          "listed_symbol": "PCAL",
+          "relationship": "Associate",
+          "holding_pct": 17.12
+        },
+        {
+          "name": "Inc., IIL Trading (Pvt) Ltd.",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 17.0
+        },
+        {
+          "name": "As a result, the Company",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 13.0
+        },
+        {
+          "name": "Sumitomo Corporation",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 9.08
+        }
+      ]
+    },
+    "ISL": {
+      "symbol": "ISL",
+      "company_name": "International Steels Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/282594.pdf",
+      "total_holdings_count": 1,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Sumitomo Corporation",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 9.08
+        }
+      ]
+    },
+    "JDWS": {
+      "symbol": "JDWS",
+      "company_name": "JDW Sugar Mills Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/280101.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "JVDC": {
+      "symbol": "JVDC",
+      "company_name": "Javedan Corporation Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/283427.pdf",
+      "total_holdings_count": 3,
+      "subsidiaries_and_associates": [
+        {
+          "name": "namely Sapphire Bay Development Company",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "NN Maintenance Company",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "Sapphire Bay Development Company",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        }
+      ]
+    },
+    "KAPCO": {
+      "symbol": "KAPCO",
+      "company_name": "Kot Addu Power Company Limited",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/284500.pdf",
+      "total_holdings_count": 1,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Common management Attock Cement",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 46.02
+        }
+      ]
+    },
+    "KEL": {
+      "symbol": "KEL",
+      "company_name": "K-Electric Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/287501.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "KOHC": {
+      "symbol": "KOHC",
+      "company_name": "Kohat Cement Company Limited",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/284063.pdf",
+      "total_holdings_count": 2,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Ultra Properties",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "KCCL are subsidiaries of ANS Capital (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 76.0
+        }
+      ]
+    },
+    "KTML": {
+      "symbol": "KTML",
+      "company_name": "Kohinoor Textile Mills Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/281775.pdf",
+      "total_holdings_count": 15,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Kohinoor Textile",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 82.92
+        },
+        {
+          "name": "Rupees 10 each of Maple Leaf Capital Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 82.92
+        },
+        {
+          "name": "Maple Leaf Capital Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 82.92
+        },
+        {
+          "name": "Production and sale of cement",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 82.92
+        },
+        {
+          "name": "Generation, sale and supply of electricity Novacare Hospitals (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 58.84
+        },
+        {
+          "name": "Rupees 10 each of Maple Leaf Cement",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 57.9
+        },
+        {
+          "name": "Maple Leaf Cement",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 57.9
+        },
+        {
+          "name": "Maple Leaf Power",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 57.9
+        },
+        {
+          "name": "Novacare Hospitals (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 57.9
+        },
+        {
+          "name": "Pioneer Cement",
+          "listed_symbol": "PIOC",
+          "relationship": "Subsidiary",
+          "holding_pct": 45.54
+        },
+        {
+          "name": "Agritech Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 25.22
+        },
+        {
+          "name": "Novacare Hos- pitals (Private) Limited), of the MLCFL with a",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 20.0
+        },
+        {
+          "name": "MLCL. The current average borrowing cost of the Company",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 4.94
+        },
+        {
+          "name": "RY COMPANIES Maple Leaf Cement",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 2.6
+        },
+        {
+          "name": "A The Company",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 0.8
+        }
+      ]
+    },
+    "LCI": {
+      "symbol": "LCI",
+      "company_name": "Lucky Core Industries Limited",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/282189.pdf",
+      "total_holdings_count": 24,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Lucky Core Foundation (a Section 42 Company",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "Soda Ash Business, investment in alternate energy",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "Lucky Core PowerGen Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "Lucky Cement",
+          "listed_symbol": "LUCK",
+          "relationship": "Subsidiary",
+          "holding_pct": 55.0
+        },
+        {
+          "name": "Equity investment Nil Lucky Cement",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 55.0
+        },
+        {
+          "name": "Financial charges/ Exchange",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 30.0
+        },
+        {
+          "name": "Lucky TG (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 26.5
+        },
+        {
+          "name": "Yunus Textile",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 11.61
+        },
+        {
+          "name": "Holdings Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 11.61
+        },
+        {
+          "name": "Gadoon Textile",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 7.21
+        },
+        {
+          "name": "Lucky Textile",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 6.23
+        },
+        {
+          "name": "YB Pakistan Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 1.16
+        },
+        {
+          "name": "National Bank",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 0.88
+        },
+        {
+          "name": "Heart Institute Associated company",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 0.88
+        },
+        {
+          "name": "HBL Zarai Services",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 0.8
+        },
+        {
+          "name": "Lucky Core Management Staff Provident Fund",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 0.02
+        },
+        {
+          "name": "SSSuperannuation Fund",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 0.02
+        },
+        {
+          "name": "Nil Lucky Core Management Staff Provident Fund",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 0.02
+        },
+        {
+          "name": "Staff retirement benefit fund",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 0.02
+        },
+        {
+          "name": "Defined Contribution Superannuation Fund",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 0.02
+        },
+        {
+          "name": "Lucky Core Management Staff Gratuity Fund",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 0.01
+        },
+        {
+          "name": "Lucky Core Management Staff Pension Fund",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 0.01
+        },
+        {
+          "name": "Nil Lucky Core Management Staff Pension Fund",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 0.01
+        },
+        {
+          "name": "Limited Associated company",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 0.01
+        }
+      ]
+    },
+    "LUCK": {
+      "symbol": "LUCK",
+      "company_name": "Lucky Cement Limited",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/282262.pdf",
+      "total_holdings_count": 15,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Lucky Rawji Holdings",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "Lucky Al Shumookh Holdings",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "Summit Enterprise Solutions",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Joint Venture",
+          "holding_pct": 70.0
+        },
+        {
+          "name": "Lucky Al Shumookh Rawji FZCO",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 34.0
+        },
+        {
+          "name": "Animal Health and Pharmaceuticals",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 20.0
+        },
+        {
+          "name": "Yunus Textile",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 7.89
+        },
+        {
+          "name": "Lucky Energy",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 3.92
+        },
+        {
+          "name": "Limited Subsidiary Nil 6 Lucky Energy",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 3.92
+        },
+        {
+          "name": "1 Lucky Energy",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 3.92
+        },
+        {
+          "name": "Grandcres Investment Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 3.33
+        },
+        {
+          "name": "Limited Associated Company",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 2.96
+        },
+        {
+          "name": "Islamic asset management",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 2.75
+        },
+        {
+          "name": "YB Pakistan Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 2.57
+        },
+        {
+          "name": "B Pakistan Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 2.57
+        }
+      ]
+    },
+    "MARI": {
+      "symbol": "MARI",
+      "company_name": "Mari Energies Limited",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/282238.pdf",
+      "total_holdings_count": 10,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Mari Minerals (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Joint Venture",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "Mari Technologies",
+          "listed_symbol": null,
+          "relationship": "Joint Venture",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "SKY47 Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 60.0
+        },
+        {
+          "name": "wholly owns Mari Minerals (Pvt) Ltd",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 51.0
+        },
+        {
+          "name": "Sanjrani Mining",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 33.0
+        },
+        {
+          "name": "GHG Emissions Mitigation Ltd",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 25.0
+        },
+        {
+          "name": "Pakistan International Oil Limited",
+          "listed_symbol": null,
+          "relationship": "Joint Venture",
+          "holding_pct": 25.0
+        },
+        {
+          "name": "Related Parties. Mari Energies Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 20.0
+        },
+        {
+          "name": "Oil and Gas Development Company",
+          "listed_symbol": "OGDC",
+          "relationship": "Subsidiary",
+          "holding_pct": 20.0
+        },
+        {
+          "name": "National Bank",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 0.98
+        }
+      ]
+    },
+    "MCB": {
+      "symbol": "MCB",
+      "company_name": "MCB Bank Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/273086.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "MEBL": {
+      "symbol": "MEBL",
+      "company_name": "Meezan Bank Limited",
+      "report_period": "December 31, 2025",
+      "source_pdf": "https://dps.psx.com.pk/download/document/273091.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "MLCF": {
+      "symbol": "MLCF",
+      "company_name": "Maple Leaf Cement Factory Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/281787.pdf",
+      "total_holdings_count": 9,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Maple Leaf Power",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "Novacare Hospitals (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "Pioneer Cement",
+          "listed_symbol": "PIOC",
+          "relationship": "Subsidiary",
+          "holding_pct": 77.38
+        },
+        {
+          "name": "Maple Leaf Cement",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 77.38
+        },
+        {
+          "name": "Kohinoor Textile",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 57.89
+        },
+        {
+          "name": "Novacare, including holding",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 29.0
+        },
+        {
+          "name": "Novacare Hospitals (Private) Limited) of the Company",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 20.0
+        },
+        {
+          "name": "Maple Leaf Capital Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 1.15
+        },
+        {
+          "name": "Limited Subsidiary Company",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 1.15
+        }
+      ]
+    },
+    "MTL": {
+      "symbol": "MTL",
+      "company_name": "Millat Tractors Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/284695.pdf",
+      "total_holdings_count": 9,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Centre (FZE) Authority, is a subsidiary of Millat Tractors Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 75.0
+        },
+        {
+          "name": "TIPEG Intertrade DMCC",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 75.0
+        },
+        {
+          "name": "Pakistan June 30 TIPEG Intertrade DMCC",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 75.0
+        },
+        {
+          "name": "Millat Industrial Products Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 64.09
+        },
+        {
+          "name": "Pakistan Stock Exchange",
+          "listed_symbol": "PSX",
+          "relationship": "Subsidiary",
+          "holding_pct": 46.26
+        },
+        {
+          "name": "Bolan Castings Limited",
+          "listed_symbol": "BCL",
+          "relationship": "Associate",
+          "holding_pct": 46.26
+        },
+        {
+          "name": "Pakistan June 30 Bolan Castings Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 46.26
+        },
+        {
+          "name": "Hyundai Nishat Motors",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 15.86
+        },
+        {
+          "name": "Arabian Sea Country Club Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 6.45
+        }
+      ]
+    },
+    "MUREB": {
+      "symbol": "MUREB",
+      "company_name": "Murree Brewery Company Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/284177.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "NATF": {
+      "symbol": "NATF",
+      "company_name": "National Foods Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/284419.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "NBP": {
+      "symbol": "NBP",
+      "company_name": "National Bank of Pakistan",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/286635.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "NCPL": {
+      "symbol": "NCPL",
+      "company_name": "Nishat Chunian Power Limited",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/284017.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "NESTLE": {
+      "symbol": "NESTLE",
+      "company_name": "Nestle Pakistan Limited",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/289929.pdf",
+      "total_holdings_count": 1,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Waters and Premium Beverages PK (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        }
+      ]
+    },
+    "NML": {
+      "symbol": "NML",
+      "company_name": "Nishat Mills Limited",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/287336.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "NOVENTRA": {
+      "symbol": "NOVENTRA",
+      "company_name": "Noventra Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "NPL": {
+      "symbol": "NPL",
+      "company_name": "Nishat Power Limited",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/284085.pdf",
+      "total_holdings_count": 3,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Nishat Mills",
+          "listed_symbol": "NML",
+          "relationship": "Subsidiary",
+          "holding_pct": 51.01
+        },
+        {
+          "name": "Nexgen Auto (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 33.33
+        },
+        {
+          "name": "Adamjee Insurance",
+          "listed_symbol": "AICL",
+          "relationship": "Associate",
+          "holding_pct": 0.26
+        }
+      ]
+    },
+    "OGDC": {
+      "symbol": "OGDC",
+      "company_name": "Oil & Gas Development Company Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/283468.pdf",
+      "total_holdings_count": 5,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Pirkoh Gas Company",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "OREL - Subsidiary company",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "PMPL - Associated company",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 33.33
+        },
+        {
+          "name": "Pakistan. The Company",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 20.0
+        },
+        {
+          "name": "MEL - Associated company",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 20.0
+        }
+      ]
+    },
+    "PAEL": {
+      "symbol": "PAEL",
+      "company_name": "Pak Elektron Limited",
+      "report_period": "December 31, 2025",
+      "source_pdf": "https://dps.psx.com.pk/download/document/273655.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "PAKT": {
+      "symbol": "PAKT",
+      "company_name": "Pakistan Tobacco Company Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/275473.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "PGLC": {
+      "symbol": "PGLC",
+      "company_name": "Pak-Gulf Leasing Company Limited",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/284920.pdf",
+      "total_holdings_count": 4,
+      "subsidiaries_and_associates": [
+        {
+          "name": "or of the Company",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 15.68
+        },
+        {
+          "name": "Unibro Industries",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 5.91
+        },
+        {
+          "name": "Mid-East Agencies (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 5.07
+        },
+        {
+          "name": "Pasha Chief Executive Officer of the Company",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 0.0
+        }
+      ]
+    },
+    "PIBTL": {
+      "symbol": "PIBTL",
+      "company_name": "Pakistan International Bulk Terminal Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/284760.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "PIOC": {
+      "symbol": "PIOC",
+      "company_name": "Pioneer Cement Limited",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/281695.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "PKGS": {
+      "symbol": "PKGS",
+      "company_name": "Packages Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/286368.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "POL": {
+      "symbol": "POL",
+      "company_name": "Pakistan Oilfields Limited",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/283669.pdf",
+      "total_holdings_count": 4,
+      "subsidiaries_and_associates": [
+        {
+          "name": "company - Capgas (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 51.0
+        },
+        {
+          "name": "Attock Refinery",
+          "listed_symbol": "ATRL",
+          "relationship": "Associate",
+          "holding_pct": 25.0
+        },
+        {
+          "name": "System for Power",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 10.0
+        },
+        {
+          "name": "Tons of various petroleum",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 7.02
+        }
+      ]
+    },
+    "POWER": {
+      "symbol": "POWER",
+      "company_name": "Power Cement Limited",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/283792.pdf",
+      "total_holdings_count": 5,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Liabilities The Company's non-current liabilities decreased significantly by",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 54.0
+        },
+        {
+          "name": "Arif Habib Corporation",
+          "listed_symbol": "AHL",
+          "relationship": "Associate",
+          "holding_pct": 26.7
+        },
+        {
+          "name": "Nil 3 Arif Habib Corporation",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 26.7
+        },
+        {
+          "name": "Habib Sugar Mills",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 0.01
+        },
+        {
+          "name": "Nil 11 Habib Sugar Mills",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 0.01
+        }
+      ]
+    },
+    "PPL": {
+      "symbol": "PPL",
+      "company_name": "Pakistan Petroleum Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/284662.pdf",
+      "total_holdings_count": 3,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Fund Trust Company",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 50.0
+        },
+        {
+          "name": "IOL), an associated company",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 33.33
+        },
+        {
+          "name": "Pakistan Minerals (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 25.0
+        }
+      ]
+    },
+    "PSEL": {
+      "symbol": "PSEL",
+      "company_name": "Pakistan Services Limited",
+      "report_period": "June 30, 2025",
+      "source_pdf": "https://dps.psx.com.pk/download/document/265437.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "PSO": {
+      "symbol": "PSO",
+      "company_name": "Pakistan State Oil Company Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/284943.pdf",
+      "total_holdings_count": 7,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Cerisma (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "PSO Renewable Energy",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "PSO Venture Capital (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "Shareholdings Pakistan Refinery",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 63.56
+        },
+        {
+          "name": "Asia Petroleum",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 49.0
+        },
+        {
+          "name": "Pak Grease Manufacturing Company",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 22.0
+        },
+        {
+          "name": "Pak-Arab Pipeline Company",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 12.0
+        }
+      ]
+    },
+    "PSX": {
+      "symbol": "PSX",
+      "company_name": "Pakistan Stock Exchange Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/282570.pdf",
+      "total_holdings_count": 5,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Exchange Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "National Clearing Company",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 49.71
+        },
+        {
+          "name": "Pakistan Mercantile Exchange",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 28.41
+        },
+        {
+          "name": "Eclear Services",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 25.0
+        },
+        {
+          "name": "Exchange, Shanghai Stock Exchange",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 20.0
+        }
+      ]
+    },
+    "PTC": {
+      "symbol": "PTC",
+      "company_name": "Pakistan Telecommunication Company Limited",
+      "report_period": "JUNE 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/282825.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "SAZEW": {
+      "symbol": "SAZEW",
+      "company_name": "Sazgar Engineering Works Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/282274.pdf",
+      "total_holdings_count": 1,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Electricity (solar power",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 14.8
+        }
+      ]
+    },
+    "SCBPL": {
+      "symbol": "SCBPL",
+      "company_name": "Standard Chartered Bank (Pakistan) Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/273120.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "SEARL": {
+      "symbol": "SEARL",
+      "company_name": "The Searle Company Limited",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/284561.pdf",
+      "total_holdings_count": 14,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Searle Pharmaceuticals",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "Searle Laboratories (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "Searle Biosciences (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "IBL Future Technologies",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "Searle IV Solutions",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "Stellar Ventures",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "Prime Health (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "IBL Frontier Markets (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "Searle Biopharma (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 87.2
+        },
+        {
+          "name": "IBL Healthcare Limited",
+          "listed_symbol": "IBLHL",
+          "relationship": "Subsidiary",
+          "holding_pct": 74.19
+        },
+        {
+          "name": "International Brands (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 50.03
+        },
+        {
+          "name": "Karachi. Subsidiary companies - Companies in which the Parent Company",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 50.0
+        },
+        {
+          "name": "Mycart (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 50.0
+        },
+        {
+          "name": "Al Baraka Bank",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 11.41
+        }
+      ]
+    },
+    "SHFA": {
+      "symbol": "SHFA",
+      "company_name": "Shifa International Hospitals Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/284297.pdf",
+      "total_holdings_count": 11,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Shifa National Hospital Faisalabad (Pvt.) Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 60.0
+        },
+        {
+          "name": "Shifa Development Services",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 55.0
+        },
+        {
+          "name": "Limited Stands merged with & into SIHL - Shifa Development Services",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 55.0
+        },
+        {
+          "name": "SIHT (Pvt.) Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 50.0
+        },
+        {
+          "name": "Shifa CARE (Pvt.) Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 50.0
+        },
+        {
+          "name": "SIHT, a JCIA- accredited home health company",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 50.0
+        },
+        {
+          "name": "Nil 8 Shifa CARE (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 50.0
+        },
+        {
+          "name": "Nil 9 SIHT (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 50.0
+        },
+        {
+          "name": "International Finance Corporation",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 12.0
+        },
+        {
+          "name": "Nil 10 International Finance Corporation",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 12.0
+        },
+        {
+          "name": "SIHL Employees' Gratuity Fund",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 0.12
+        }
+      ]
+    },
+    "SRVI": {
+      "symbol": "SRVI",
+      "company_name": "Service Industries Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/290562.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "SSGC": {
+      "symbol": "SSGC",
+      "company_name": "Sui Southern Gas Company Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/288782.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "SSOM": {
+      "symbol": "SSOM",
+      "company_name": "S.S. Oil Mills Limited",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/285264.pdf",
+      "total_holdings_count": 1,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Sikandar Commodities (Pvt.) Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 14.61
+        }
+      ]
+    },
+    "SYS": {
+      "symbol": "SYS",
+      "company_name": "Systems Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/290196.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "TGL": {
+      "symbol": "TGL",
+      "company_name": "Tariq Glass Industries Limited",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/284469.pdf",
+      "total_holdings_count": 1,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Baluchistan Glass Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 42.17
+        }
+      ]
+    },
+    "THALL": {
+      "symbol": "THALL",
+      "company_name": "Thal Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/283678.pdf",
+      "total_holdings_count": 19,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Thal Grainfoods (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "Thal Power",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "Noble Computer Services",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "Pakistan Industrial Aids (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "Thal Electrical (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "Makro-Habib Pakistan Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "Service fees (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "Metro Cash & Carry International Holding",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "Habib METRO Pakistan (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 60.0
+        },
+        {
+          "name": "Thal Boshoku Pakistan (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 55.0
+        },
+        {
+          "name": "Tax received Pakistan Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 55.0
+        },
+        {
+          "name": "Sindh Engro Coal",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 11.9
+        },
+        {
+          "name": "Investment made (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 11.9
+        },
+        {
+          "name": "Limited associated company",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 11.9
+        },
+        {
+          "name": "Agriauto Industries",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 7.35
+        },
+        {
+          "name": "Sales and rent received Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 7.35
+        },
+        {
+          "name": "Indus Motor Company",
+          "listed_symbol": "INDU",
+          "relationship": "Subsidiary",
+          "holding_pct": 6.22
+        },
+        {
+          "name": "Shabbir Tiles & Ceramics Limited",
+          "listed_symbol": "STCL",
+          "relationship": "Subsidiary",
+          "holding_pct": 1.3
+        }
+      ]
+    },
+    "TPLRF1": {
+      "symbol": "TPLRF1",
+      "company_name": "TPL REIT Fund I",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/287461.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "TRG": {
+      "symbol": "TRG",
+      "company_name": "TRG Pakistan Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/288285.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "UBL": {
+      "symbol": "UBL",
+      "company_name": "United Bank Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/290553.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "UPFL": {
+      "symbol": "UPFL",
+      "company_name": "Unilever Pakistan Foods Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/274945.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "YOUW": {
+      "symbol": "YOUW",
+      "company_name": "Yousaf Weaving Mills Limited",
+      "report_period": "JUNE 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/284958.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    }
+  }
 }
