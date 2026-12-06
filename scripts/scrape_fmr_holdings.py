@@ -9,7 +9,6 @@ import requests
 import urllib3
 from bs4 import BeautifulSoup
 
-# Many Pakistani AMC websites have misconfigured intermediate SSL certificates
 urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
 
 HEADERS = {
@@ -17,7 +16,6 @@ HEADERS = {
                   "(KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36"
 }
 
-# Major Pakistani AMCs representing >90% of PSX equity mutual fund AUM
 AMC_SOURCES = [
     {"amc": "NBP Funds", "url": "https://www.nbpfunds.com/type/fund-manager-reports/"},
     {"amc": "UBL Funds", "url": "https://www.ublfunds.com.pk/download/performance-reports/"},
@@ -33,67 +31,135 @@ AMC_SOURCES = [
     {"amc": "Faysal Funds", "url": "https://www.faysalfunds.com/"},
 ]
 
+# Common aliases / renamed companies in Pakistani FMRs -> Official PSX Ticker
+COMPANY_ALIASES = {
+    "mari petroleum": "MARI",
+    "mari energies": "MARI",
+    "engro holdings": "ENGROH",
+    "engro corporation": "ENGROH",
+    "hub power": "HUBC",
+    "oil gas development": "OGDC",
+    "pakistan petroleum": "PPL",
+    "pakistan state oil": "PSO",
+    "fauji fertilizer": "FFC",
+    "fauji fertilizer bin qasim": "FFBL",
+    "engro fertilizers": "EFERT",
+    "meezan bank": "MEBL",
+    "united bank": "UBL",
+    "habib bank": "HBL",
+    "mcb bank": "MCB",
+    "national bank of pakistan": "NBP",
+    "bank al falah": "BAFL",
+    "bank alfalah": "BAFL",
+    "bank al habib": "BAHL",
+    "faysal bank": "FABL",
+    "askari bank": "AKBL",
+    "lucky cement": "LUCK",
+    "maple leaf cement": "MLCF",
+    "d g khan cement": "DGKC",
+    "cherat cement": "CHCC",
+    "fauji cement": "FCCL",
+    "pioneer cement": "PIOC",
+    "kohat cement": "KOHC",
+    "systems": "SYS",
+    "sui northern gas pipelines": "SNGP",
+    "sui southern gas": "SSGC",
+    "attock refinery": "ATRL",
+    "national refinery": "NRL",
+    "pakistan refinery": "PRL",
+    "cynergyico pk": "CNERGY",
+    "k electric": "KEL",
+    "nishat mills": "NML",
+    "nishat chunian": "NCL",
+    "interloop": "ILP",
+    "indus motor": "INDU",
+    "pak suzuki motor": "PSMC",
+    "millat tractors": "MTL",
+    "sazgar engineering": "SAZEW",
+    "ferozsons laboratories": "FEROZ",
+    "glaxosmithkline": "GLAXO",
+    "the searle": "SEARL",
+    "highnoon laboratories": "HINOON",
+    "bf biosciences": "BFBIO",
+    "adamjee insurance": "AICL",
+    "pakistan reinsurance": "PAKRI",
+    "ghani chemical": "GCIL",
+    "tpl trakker": "TPLT",
+    "tpl properties": "TPLP",
+    "tpl corp": "TPL",
+    "tpl life insurance": "TPLI",
+    "tpl insurance": "TPLI",
+    "tpl reit fund i": "TPLRF1",
+}
+
 
 def normalize_company_name(name: str) -> str:
-    """Normalizes legal company names for reliable PSX ticker matching."""
     name = name.lower()
-    name = re.sub(r"\(.*?\)", "", name)  # Remove parentheticals like (Pvt) or XD
+    # Strip leading date/table headers like "ETS) September 30, 2026 October 31, 2026 "
+    name = re.sub(r"^.*?\b20\d{2}\b\s*", "", name)
+    name = re.sub(r"\(.*?\)", " ", name)
     replacements = [
         "limited", "ltd.", "ltd", "corporation", "corp.", "corp",
         "company", "co.", "pakistan", "industries", "mills",
-        "holdings", "enterprises", "the ", "&", "and", ".", ","
+        "holdings", "enterprises", "the ", "&", "and", ".", ",", "-"
     ]
     for word in replacements:
         name = name.replace(word, " ")
     return re.sub(r"\s+", " ", name).strip()
 
 
-def fetch_psx_symbol_map() -> dict:
+def fetch_psx_symbol_map() -> tuple[dict, dict]:
     """
-    Fetches live PSX listed company names & tickers from PSX Data Portal
-    so legal names in PDFs (e.g., 'Meezan Bank Limited') map to 'MEBL'.
+    Fetches official PSX listed companies from PSX's JSON symbols endpoint.
+    Returns (normalized_name -> symbol, symbol -> official_company_name).
     """
-    symbol_map = {}
+    norm_to_symbol = dict(COMPANY_ALIASES)
+    symbol_to_name = {}
+
     try:
-        resp = requests.get("https://dps.psx.com.pk/market-watch", headers=HEADERS, timeout=25, verify=False)
-        soup = BeautifulSoup(resp.text, "html.parser")
-        for row in soup.select("table tbody tr"):
-            cols = [c.get_text(" ", strip=True) for c in row.find_all("td")]
-            if len(cols) >= 2:
-                ticker = cols[0].split()[0].strip().upper()
-                full_name = cols[1].strip()
-                if ticker.isalnum() and len(ticker) <= 10 and full_name:
-                    norm = normalize_company_name(full_name)
-                    symbol_map[norm] = {"symbol": ticker, "company_name": full_name}
+        resp = requests.get("https://dps.psx.com.pk/symbols", headers=HEADERS, timeout=25, verify=False)
+        data = resp.json()
+        for item in data:
+            if item.get("isDebt"):
+                continue
+            sym = item.get("symbol", "").strip().upper()
+            comp_name = item.get("name", "").strip()
+            if sym and comp_name and "-" not in sym:
+                symbol_to_name[sym] = comp_name
+                norm = normalize_company_name(comp_name)
+                if norm:
+                    norm_to_symbol[norm] = sym
     except Exception as e:
-        print(f"[WARN] Could not fetch live PSX symbol map: {e}")
-    return symbol_map
+        print(f"[WARN] Could not fetch PSX symbols JSON: {e}")
+
+    return norm_to_symbol, symbol_to_name
 
 
-def match_ticker(raw_company_name: str, symbol_map: dict) -> tuple[str, str]:
-    """Matches an extracted FMR company name to its PSX ticker."""
+def match_ticker(raw_company_name: str, norm_to_symbol: dict, symbol_to_name: dict) -> tuple[str | None, str]:
+    """Matches an FMR company string strictly to a valid PSX ticker; returns None if not a stock."""
     norm = normalize_company_name(raw_company_name)
-    if norm in symbol_map:
-        return symbol_map[norm]["symbol"], symbol_map[norm]["company_name"]
+    if not norm or len(norm) < 3:
+        return None, ""
 
-    # Partial token overlap fallback
-    raw_tokens = set(norm.split())
-    if len(raw_tokens) >= 2:
-        for known_norm, meta in symbol_map.items():
-            known_tokens = set(known_norm.split())
-            if raw_tokens.issubset(known_tokens) or known_tokens.issubset(raw_tokens):
-                return meta["symbol"], meta["company_name"]
+    # 1. Exact normalized match
+    if norm in norm_to_symbol:
+        sym = norm_to_symbol[norm]
+        return sym, symbol_to_name.get(sym, raw_company_name.strip())
 
-    return "UNKNOWN", raw_company_name.strip()
+    # 2. Suffix/substring match against known PSX companies (handles prefix bleed)
+    for known_norm, sym in sorted(norm_to_symbol.items(), key=lambda x: len(x[0]), reverse=True):
+        if len(known_norm) >= 6 and (norm == known_norm or norm.endswith(" " + known_norm)):
+            return sym, symbol_to_name.get(sym, raw_company_name.strip())
+
+    return None, ""
 
 
-def discover_latest_fmr_pdfs(amc_name: str, page_url: str, max_pdfs: int = 4) -> list[str]:
-    """Finds the most recent FMR PDF links on an AMC's downloads page without downloading them."""
+def discover_latest_fmr_pdfs(amc_name: str, page_url: str, max_pdfs: int = 2) -> list[str]:
+    """Finds only the newest FMR PDFs on an AMC's downloads page."""
     pdf_urls = []
     try:
         resp = requests.get(page_url, headers=HEADERS, timeout=25, verify=False)
-        html = resp.text
-        soup = BeautifulSoup(html, "html.parser")
+        soup = BeautifulSoup(resp.text, "lxml")
 
         candidates = []
         for a in soup.find_all("a", href=True):
@@ -101,16 +167,9 @@ def discover_latest_fmr_pdfs(amc_name: str, page_url: str, max_pdfs: int = 4) ->
             text = a.get_text(" ", strip=True).lower()
             if ".pdf" in href.lower():
                 full_url = urljoin(page_url, href)
-                # Filter out non-FMR files (e.g., offering documents, financial statements)
-                if any(k in full_url.lower() or k in text for k in ["fmr", "fund-manager", "fund_manager", "performance", "conventional", "islamic", "equity", "stock"]):
+                if any(k in full_url.lower() or k in text for k in ["fmr", "fund-manager", "fund_manager", "performance"]):
                     candidates.append(full_url)
 
-        # Fallback regex for JS-rendered links
-        if not candidates:
-            raw_links = re.findall(r'https?://[^\s"\'<>]+?\.pdf', html, re.I)
-            candidates = [u for u in raw_links if any(k in u.lower() for k in ["fmr", "report", "2026", "2025"])]
-
-        # Deduplicate preserving top-of-page order (AMCs list newest reports first)
         seen = set()
         for url in candidates:
             if url not in seen:
@@ -125,33 +184,40 @@ def discover_latest_fmr_pdfs(amc_name: str, page_url: str, max_pdfs: int = 4) ->
 
 
 def parse_fund_size_pkr(text: str) -> float:
-    """Extracts Fund Size / Net Assets in PKR (handles both 'million' and 'Crore' units)."""
-    m_million = re.search(r"(?:Fund Size|Net Assets)[^\d]{0,25}(?:Rs\.?|PKR)?\s*([\d,\.]+)\s*(?:mn|million)", text, re.I)
-    if m_million:
-        return float(m_million.group(1).replace(",", "")) * 1_000_000
-
-    m_crore = re.search(r"(?:Fund Size|Net Assets)[^\d]{0,25}(?:Rs\.?|PKR)?\s*([\d,\.]+)\s*crore", text, re.I)
-    if m_crore:
-        return float(m_crore.group(1).replace(",", "")) * 10_000_000
-
+    """Extracts Fund Size / Net Assets across Million, Billion, and Crore formats."""
+    # Pattern 1: "Net Assets (Rs. in millions) 4,520.15" or "Fund Size: Rs. 2,762 mn"
+    m_mn = re.search(
+        r"(?:Fund Size|Net Assets)[^\d]{0,45}?(?:Rs\.?|PKR)?\s*([\d,\.]+)\s*(?:mn|million)?",
+        text,
+        re.I
+    )
+    if m_mn:
+        val = float(m_mn.group(1).replace(",", ""))
+        snippet = text[m_mn.start(): m_mn.end() + 15].lower()
+        if "billion" in snippet or " bn" in snippet:
+            return round(val * 1_000_000_000, 2)
+        if "crore" in snippet:
+            return round(val * 10_000_000, 2)
+        if val > 10:  # Standard MUFAP tables report in PKR Millions
+            return round(val * 1_000_000, 2)
     return 0.0
 
 
 def extract_fund_name(page_text: str, amc_name: str) -> str:
-    """Extracts the specific mutual fund name from the top lines of an FMR page."""
-    lines = [ln.strip() for ln in page_text.splitlines() if ln.strip()]
-    for line in lines[:12]:
-        if re.search(r"\b(Fund|ETF|Plan|Scheme)\b", line, re.I) and len(line) < 95:
-            if not any(skip in line.lower() for skip in ["fund manager", "monthly report", "objective", "benchmark"]):
-                return re.sub(r"\s+", " ", line)
+    """Extracts the clean mutual fund title while ignoring table labels like 'Fund Type'."""
+    bad_phrases = [
+        "fund manager", "monthly report", "objective", "benchmark",
+        "fund type", "open end", "closed end", "scheme", "category", "risk profile"
+    ]
+    lines = [re.sub(r"\s+", " ", ln).strip() for ln in page_text.splitlines() if ln.strip()]
+    for line in lines[:15]:
+        if re.search(r"\b(Fund|ETF|Plan)\b", line, re.I) and 6 <= len(line) <= 85:
+            if not any(bad in line.lower() for bad in bad_phrases):
+                return line
     return f"{amc_name} Equity Fund"
 
 
-def parse_pdf_in_memory(pdf_url: str, amc_name: str, symbol_map: dict) -> list[dict]:
-    """
-    Streams a PDF into RAM and parses equity holdings page-by-page.
-    Nothing is written to disk.
-    """
+def parse_pdf_in_memory(pdf_url: str, amc_name: str, norm_to_symbol: dict, symbol_to_name: dict) -> list[dict]:
     extracted_funds = []
     try:
         resp = requests.get(pdf_url, headers=HEADERS, timeout=35, verify=False)
@@ -163,7 +229,6 @@ def parse_pdf_in_memory(pdf_url: str, amc_name: str, symbol_map: dict) -> list[d
         for page_num in range(len(doc)):
             page_text = doc[page_num].get_text("text")
 
-            # Only process pages containing Top 10 Equity Holdings
             header_match = re.search(
                 r"Top\s+(?:Ten|10)\s+(?:Equity\s+|Stock\s+)?Holdings",
                 page_text,
@@ -176,10 +241,9 @@ def parse_pdf_in_memory(pdf_url: str, amc_name: str, symbol_map: dict) -> list[d
             fund_size_pkr = parse_fund_size_pkr(page_text)
             is_shariah = bool(re.search(r"\b(Islamic|Shariah|Meezan|Alhamra|Al-Ameen)\b", fund_name + " " + amc_name, re.I))
 
-            # Slice text immediately following the Top Ten Holdings heading
-            section_text = page_text[header_match.end(): header_match.end() + 1800]
+            # Tighter slice (1,100 chars) so we don't bleed into narrative paragraphs below the table
+            section_text = page_text[header_match.end(): header_match.end() + 1100]
 
-            # Match rows like: "Meezan Bank Limited   14.25%" or "14.25%   Meezan Bank Limited"
             pattern_name_first = re.findall(
                 r"([A-Za-z][A-Za-z0-9\s\(\)\.\-&',]{3,65}?)\s+(\d{1,2}\.\d{1,2})\s*%",
                 section_text
@@ -192,21 +256,18 @@ def parse_pdf_in_memory(pdf_url: str, amc_name: str, symbol_map: dict) -> list[d
             raw_pairs = [(n, p) for n, p in pattern_name_first] if len(pattern_name_first) >= len(pattern_pct_first) else [(n, p) for p, n in pattern_pct_first]
 
             holdings = []
-            seen_companies = set()
+            seen_symbols = set()
             for raw_name, pct_str in raw_pairs:
-                clean_name = re.sub(r"\s+", " ", raw_name).strip(" -–:•\t\n")
                 weight_pct = float(pct_str)
-
-                # Filter out non-company table headers/footers and unrealistic weights
-                if weight_pct <= 0 or weight_pct > 35 or len(clean_name) < 4:
-                    continue
-                if any(bad in clean_name.lower() for bad in ["total", "asset", "cash", "bank balance", "sukuk", "t-bill", "pib", "others", "sector"]):
-                    continue
-                if clean_name.lower() in seen_companies:
+                if weight_pct <= 0 or weight_pct > 30:
                     continue
 
-                seen_companies.add(clean_name.lower())
-                ticker, official_name = match_ticker(clean_name, symbol_map)
+                # Strict validation: discard anything that is not a real PSX stock
+                ticker, official_name = match_ticker(raw_name, norm_to_symbol, symbol_to_name)
+                if not ticker or ticker in seen_symbols:
+                    continue
+
+                seen_symbols.add(ticker)
                 est_value_pkr = round(fund_size_pkr * (weight_pct / 100.0), 2) if fund_size_pkr > 0 else 0.0
 
                 holdings.append({
@@ -237,28 +298,28 @@ def parse_pdf_in_memory(pdf_url: str, amc_name: str, symbol_map: dict) -> list[d
 
 
 def build_stock_centric_index(all_funds: list[dict]) -> dict:
-    """Inverts Fund -> Stocks into Stock Ticker -> Mutual Funds for your Android app."""
     stocks_index = {}
-    seen_fund_stock = set()
+    seen_fund_pages = set()
 
     for fund in all_funds:
-        for h in fund["holdings"]:
-            key = h["symbol"] if h["symbol"] != "UNKNOWN" else h["company_name"]
-            dedup_id = f"{fund['amc']}::{fund['fund_name']}::{key}"
-            if dedup_id in seen_fund_stock:
-                continue
-            seen_fund_stock.add(dedup_id)
+        # Deduplicate so each mutual fund is counted once (latest report only)
+        fund_uid = f"{fund['amc']}::{fund['fund_name']}"
+        if fund_uid in seen_fund_pages:
+            continue
+        seen_fund_pages.add(fund_uid)
 
-            if key not in stocks_index:
-                stocks_index[key] = {
-                    "symbol": h["symbol"],
+        for h in fund["holdings"]:
+            sym = h["symbol"]
+            if sym not in stocks_index:
+                stocks_index[sym] = {
+                    "symbol": sym,
                     "company_name": h["company_name"],
                     "total_funds_holding": 0,
                     "total_est_value_pkr": 0.0,
                     "funds": [],
                 }
 
-            stocks_index[key]["funds"].append({
+            stocks_index[sym]["funds"].append({
                 "amc": fund["amc"],
                 "fund_name": fund["fund_name"],
                 "is_shariah": fund["is_shariah"],
@@ -266,12 +327,11 @@ def build_stock_centric_index(all_funds: list[dict]) -> dict:
                 "fund_size_pkr": fund["fund_size_pkr"],
                 "est_value_pkr": h["est_value_pkr"],
             })
-            stocks_index[key]["total_funds_holding"] += 1
-            stocks_index[key]["total_est_value_pkr"] = round(
-                stocks_index[key]["total_est_value_pkr"] + h["est_value_pkr"], 2
+            stocks_index[sym]["total_funds_holding"] += 1
+            stocks_index[sym]["total_est_value_pkr"] = round(
+                stocks_index[sym]["total_est_value_pkr"] + h["est_value_pkr"], 2
             )
 
-    # Sort each stock's holders by estimated PKR exposure descending
     for stock in stocks_index.values():
         stock["funds"].sort(key=lambda x: (x["est_value_pkr"], x["portfolio_weight_pct"]), reverse=True)
 
@@ -279,18 +339,18 @@ def build_stock_centric_index(all_funds: list[dict]) -> dict:
 
 
 def main():
-    print("1. Fetching live PSX symbol lookup table...")
-    symbol_map = fetch_psx_symbol_map()
-    print(f"   Loaded {len(symbol_map)} PSX tickers.")
+    print("1. Fetching official PSX symbols JSON...")
+    norm_to_symbol, symbol_to_name = fetch_psx_symbol_map()
+    print(f"   Loaded {len(symbol_to_name)} PSX symbols.")
 
     all_funds = []
     for source in AMC_SOURCES:
         amc = source["amc"]
-        print(f"2. Discovering FMR PDFs for {amc}...")
-        pdf_urls = discover_latest_fmr_pdfs(amc, source["url"], max_pdfs=3)
+        print(f"2. Discovering latest FMR PDFs for {amc}...")
+        pdf_urls = discover_latest_fmr_pdfs(amc, source["url"], max_pdfs=2)
         for pdf_url in pdf_urls:
             print(f"   Streaming in-memory: {pdf_url}")
-            funds = parse_pdf_in_memory(pdf_url, amc, symbol_map)
+            funds = parse_pdf_in_memory(pdf_url, amc, norm_to_symbol, symbol_to_name)
             all_funds.extend(funds)
 
     stocks_index = build_stock_centric_index(all_funds)
@@ -298,16 +358,15 @@ def main():
     os.makedirs("data", exist_ok=True)
     output_payload = {
         "last_updated_utc": datetime.now(timezone.utc).isoformat(),
-        "total_equity_funds_parsed": len(all_funds),
+        "total_equity_funds_parsed": len(stocks_index),
         "total_stocks_covered": len(stocks_index),
         "stocks": stocks_index,
     }
 
-    output_path = "data/fund_holdings.json"
-    with open(output_path, "w", encoding="utf-8") as f:
+    with open("data/fund_holdings.json", "w", encoding="utf-8") as f:
         json.dump(output_payload, f, indent=2, ensure_ascii=False)
 
-    print(f"Done! Extracted {len(all_funds)} funds covering {len(stocks_index)} stocks -> {output_path}")
+    print(f"Done! Clean index saved for {len(stocks_index)} verified PSX tickers.")
 
 
 if __name__ == "__main__":
