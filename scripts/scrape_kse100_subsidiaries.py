@@ -21,7 +21,6 @@ HEADERS = {
 SESSION = requests.Session()
 SESSION.headers.update(HEADERS)
 
-# Words that indicate a matched line is NOT a subsidiary/associate company name
 NOISE_WORDS = {
     "total", "sub-total", "subtotal", "balance", "carrying", "cost", "rupees",
     "assets", "liabilities", "equity", "shareholding", "percentage", "holding",
@@ -32,13 +31,13 @@ NOISE_WORDS = {
     "august", "october", "november", "page", "report", "annual", "financial",
     "statements", "consolidated", "unconsolidated", "separate", "group", "parent",
     "subsidiary", "subsidiaries", "associate", "associates", "associated",
-    "undertaking", "undertakings", "joint venture", "investment", "investments",
+    "undertaking", "undertakings", "joint", "venture", "investment", "investments",
     "shares", "ordinary", "voting", "interest", "ownership", "control", "board",
     "directors", "auditors", "chartered", "accountants", "pakistan", "karachi",
     "lahore", "islamabad", "peshawar", "rawalpindi", "faisalabad", "multan",
+    "impairment", "provision", "dividend", "profit", "loss", "capital", "paid",
 }
 
-# Suffixes that strongly confirm a real corporate entity name
 ENTITY_SUFFIXES = re.compile(
     r"\b(?:Limited|Ltd\.?|Corporation|Corp\.?|Company|Co\.?|Holdings?|Industries|"
     r"Bank|Modaraba|Fund|REIT|Trust|Enterprises|Ventures|Energy|Power|Cement|"
@@ -62,7 +61,6 @@ def normalize_name(name: str) -> str:
 
 
 def fetch_all_psx_symbols() -> tuple[dict, dict]:
-    """Maps normalized company names -> PSX symbol so listed subsidiaries are cross-linked."""
     norm_to_symbol = {}
     symbol_to_name = {}
     try:
@@ -83,7 +81,6 @@ def fetch_all_psx_symbols() -> tuple[dict, dict]:
 
 
 def fetch_kse100_constituents(symbol_to_name: dict) -> list[dict]:
-    """Scrapes live KSE-100 constituents from PSX Data Portal."""
     constituents = []
     seen = set()
 
@@ -97,7 +94,7 @@ def fetch_kse100_constituents(symbol_to_name: dict) -> list[dict]:
                 if len(cols) >= 2:
                     sym = cols[0].strip().upper()
                     name = cols[1].strip()
-                    if re.fullmatch(r"[A-Z0-9]{2,10}", sym) and sym not in {"SYMBOL", "INDEX", "KSE100"}:
+                    if re.fullmatch(r"[A-Z0-9]{2,12}", sym) and sym not in {"SYMBOL", "INDEX", "KSE100"}:
                         if sym not in seen and len(name) >= 4:
                             seen.add(sym)
                             constituents.append({
@@ -112,101 +109,97 @@ def fetch_kse100_constituents(symbol_to_name: dict) -> list[dict]:
     return constituents[:100]
 
 
-def fetch_annual_report_index() -> dict[str, list[dict]]:
-    """
-    Crawls financials.psx.com.pk across recent years to map each PSX symbol
-    to its latest Annual Report PDF URLs.
-    """
-    symbol_reports: dict[str, list[dict]] = {}
-
-    for year in [2026, 2025, 2024]:
-        try:
-            # PSX Financials accepts POST with year filter or default GET
-            resp = SESSION.post(
-                "https://financials.psx.com.pk/",
-                data={"year": str(year), "report_type": "Annual"},
-                timeout=30,
-                verify=False,
-            )
-            if resp.status_code != 200 or "DownloadPDF.php" not in resp.text:
-                resp = SESSION.get("https://financials.psx.com.pk/", timeout=30, verify=False)
-
-            soup = BeautifulSoup(resp.text, "lxml")
-            for row in soup.select("table tr"):
-                cells = row.find_all("td")
-                if len(cells) < 3:
-                    continue
-
-                row_text = [c.get_text(" ", strip=True) for c in cells]
-                sym = ""
-                for cell_txt in row_text[:3]:
-                    candidate = cell_txt.strip().upper()
-                    if re.fullmatch(r"[A-Z0-9]{2,10}", candidate) and not candidate.isdigit():
-                        sym = candidate
-                        break
-                if not sym:
-                    continue
-
-                for a in row.find_all("a", href=True):
-                    href = a["href"].strip()
-                    link_txt = a.get_text(" ", strip=True)
-                    if "DownloadPDF.php" in href or ".pdf" in href.lower():
-                        full_url = urljoin("https://financials.psx.com.pk/", href)
-                        is_annual = bool(re.search(r"annual|20\d{2}", link_txt, re.I)) and not re.search(
-                            r"quarter|1q|2q|3q|half|9m|6m|3m", link_txt, re.I
-                        )
-                        symbol_reports.setdefault(sym, []).append({
-                            "url": full_url,
-                            "label": link_txt or f"Report {year}",
-                            "is_annual": is_annual,
-                            "year": year,
-                        })
-        except Exception as e:
-            print(f"[WARN] Financials portal fetch failed for {year}: {e}")
-
-    # Prioritize Annual reports, newest first
-    for sym, reports in symbol_reports.items():
-        dedup = {}
-        for r in reports:
-            dedup.setdefault(r["url"], r)
-        sorted_reps = sorted(
-            dedup.values(),
-            key=lambda x: (x["is_annual"], x["year"]),
-            reverse=True,
-        )
-        symbol_reports[sym] = sorted_reps
-
-    return symbol_reports
+def extract_year_from_text(text: str) -> int:
+    years = [int(y) for y in re.findall(r"\b(202[0-9])\b", text)]
+    return max(years) if years else 0
 
 
-def fallback_company_page_pdfs(symbol: str) -> list[dict]:
-    """Fallback: checks dps.psx.com.pk/company/<SYMBOL> for financial report PDFs."""
-    reports = []
-    try:
-        url = f"https://dps.psx.com.pk/company/{symbol}"
-        resp = SESSION.get(url, timeout=20, verify=False)
-        soup = BeautifulSoup(resp.text, "lxml")
-        for a in soup.find_all("a", href=True):
+def parse_report_links_from_html(html: str, base_url: str) -> list[dict]:
+    """Extracts Annual Report PDF links by inspecting the entire <tr> row text."""
+    soup = BeautifulSoup(html, "lxml")
+    found = []
+
+    for row in soup.select("table tr"):
+        row_text = re.sub(r"\s+", " ", row.get_text(" ", strip=True))
+        if not row_text:
+            continue
+
+        # Must be an Annual report (exclude Quarterly / Half-Yearly)
+        if not re.search(r"\bAnnual\b", row_text, re.I):
+            continue
+        if re.search(r"\b(?:Quarterly|Half[\s\-]?Yearly|1Q|2Q|3Q|9M|6M|3M)\b", row_text, re.I):
+            continue
+
+        for a in row.find_all("a", href=True):
             href = a["href"].strip()
-            txt = a.get_text(" ", strip=True)
-            if ("DownloadPDF.php" in href or ".pdf" in href.lower()) and re.search(
-                r"annual|financial|2026|2025", txt, re.I
-            ):
-                if not re.search(r"quarter|1q|2q|3q", txt, re.I):
-                    reports.append({
-                        "url": urljoin(url, href),
-                        "label": txt,
-                        "is_annual": True,
-                        "year": 2026,
-                    })
+            if "DownloadPDF.php" in href or ".pdf" in href.lower():
+                full_url = urljoin(base_url, href)
+                year = extract_year_from_text(row_text)
+                found.append({
+                    "url": full_url,
+                    "label": row_text[:120],
+                    "year": year,
+                })
+
+    dedup = {}
+    for item in found:
+        dedup.setdefault(item["url"], item)
+    return sorted(dedup.values(), key=lambda x: x["year"], reverse=True)
+
+
+def fetch_company_annual_pdfs(symbol: str, company_name: str) -> list[dict]:
+    """
+    Fetches Annual Report PDFs for a KSE-100 company from:
+    1) dps.psx.com.pk/company/<SYMBOL>
+    2) dps.psx.com.pk/company/reports/<SYMBOL>
+    3) financials.psx.com.pk search POST
+    """
+    urls_to_try = [
+        f"https://dps.psx.com.pk/company/{symbol}",
+        f"https://dps.psx.com.pk/company/reports/{symbol}",
+    ]
+
+    for url in urls_to_try:
+        try:
+            resp = SESSION.get(url, timeout=25, verify=False)
+            if resp.status_code == 200:
+                reports = parse_report_links_from_html(resp.text, url)
+                if reports:
+                    return reports
+        except Exception:
+            pass
+
+    # Fallback: query financials.psx.com.pk directly
+    try:
+        resp = SESSION.post(
+            "https://financials.psx.com.pk/",
+            data={"company_name": symbol, "report_type": "Annual"},
+            timeout=25,
+            verify=False,
+        )
+        if resp.status_code == 200:
+            soup = BeautifulSoup(resp.text, "lxml")
+            matched_rows_html = []
+            norm_target = normalize_name(company_name)
+            for row in soup.select("table tr"):
+                txt = row.get_text(" ", strip=True)
+                if f"({symbol})" in txt.upper() or (norm_target and norm_target in normalize_name(txt)):
+                    matched_rows_html.append(str(row))
+            if matched_rows_html:
+                reports = parse_report_links_from_html(
+                    "<table>" + "".join(matched_rows_html) + "</table>",
+                    "https://financials.psx.com.pk/",
+                )
+                if reports:
+                    return reports
     except Exception:
         pass
-    return reports[:2]
+
+    return []
 
 
 def clean_entity_name(raw: str) -> str:
     name = re.sub(r"\s+", " ", raw).strip(" :-–—•*·|0123456789.)(")
-    # Remove leading bullet/numbering artifacts like "i)", "a.", "(1)", "1."
     name = re.sub(r"^(?:[ivx]+|[a-z]|\d+)\s*[\)\.\-:]\s*", "", name, flags=re.I).strip()
     return name
 
@@ -250,14 +243,9 @@ def extract_holdings_from_page(
     parent_name: str,
     norm_to_symbol: dict,
 ) -> list[dict]:
-    """
-    Parses Note 1 (Legal Status) and Long-Term Investment tables for
-    Subsidiaries, Associates, and Holding %.
-    """
     results = []
     seen_entities = set()
 
-    # Focus on windows around subsidiary / associate / shareholding sections
     section_triggers = list(
         re.finditer(
             r"(?:subsidiar(?:y|ies)|associated\s+(?:compan(?:y|ies)|undertakings?)|"
@@ -269,11 +257,10 @@ def extract_holdings_from_page(
     if not section_triggers:
         return []
 
-    # Merge overlapping text windows around triggers
     windows = []
     for m in section_triggers:
         start = max(0, m.start() - 250)
-        end = min(len(page_text), m.end() + 2200)
+        end = min(len(page_text), m.end() + 2500)
         if windows and start <= windows[-1][1]:
             windows[-1] = (windows[-1][0], max(windows[-1][1], end))
         else:
@@ -281,15 +268,31 @@ def extract_holdings_from_page(
 
     for start, end in windows:
         block = page_text[start:end]
+        header_has_pct = bool(re.search(r"(?:%|percentage|effective\s+holding|holding\s*%)", block[:500], re.I))
 
-        # Pattern A: Tabular row -> "Entity Name ... 100.00%" or "Entity Name ... Pakistan ... 56.27%"
-        tabular_matches = re.finditer(
-            r"([A-Z][A-Za-z0-9\s\(\)\.\-&',]{5,90}?)"
-            r"(?:\s+(?:Pakistan|UAE|U\.A\.E\.|UK|U\.K\.|USA|U\.S\.A\.|Mauritius|Netherlands|Singapore|Bahrain|Oman|Saudi Arabia|Subsidiary|Associate|Unquoted|Quoted))?"
-            r"\s+(\d{1,3}(?:\.\d{1,2})?)\s*%",
-            block,
+        # Pattern A1: Explicit % sign -> "Entity Name ... 55.00%"
+        matches_with_pct = list(
+            re.finditer(
+                r"([A-Z][A-Za-z0-9\s\(\)\.\-&',]{5,90}?)"
+                r"(?:\s+(?:Pakistan|UAE|U\.A\.E\.|UK|U\.K\.|USA|U\.S\.A\.|Mauritius|Netherlands|Singapore|Bahrain|Oman|Saudi Arabia|Subsidiary|Associate|Unquoted|Quoted))?"
+                r"\s+(\d{1,3}(?:\.\d{1,2})?)\s*%",
+                block,
+            )
         )
-        for m in tabular_matches:
+
+        # Pattern A2: Column header has "%" -> "Entity Name ... 100.00" (2-decimal percentage without trailing %)
+        matches_no_pct = []
+        if header_has_pct:
+            matches_no_pct = list(
+                re.finditer(
+                    r"([A-Z][A-Za-z0-9\s\(\)\.\-&',]{5,90}?)"
+                    r"(?:\s+(?:Pakistan|UAE|U\.A\.E\.|UK|U\.K\.|USA|U\.S\.A\.|Mauritius|Netherlands|Singapore|Bahrain|Oman|Saudi Arabia|Subsidiary|Associate|Unquoted|Quoted))?"
+                    r"\s+(100\.00|[1-9]?\d\.\d{2})(?:\s|\n|$)",
+                    block,
+                )
+            )
+
+        for m in matches_with_pct + matches_no_pct:
             raw_entity = clean_entity_name(m.group(1))
             pct = float(m.group(2))
             if pct <= 0.0 or pct > 100.0:
@@ -348,7 +351,6 @@ def parse_company_annual_report(
     company_name: str,
     norm_to_symbol: dict,
 ) -> tuple[list[dict], str]:
-    """Streams an Annual Report PDF in RAM and extracts all subsidiaries & holding %."""
     merged: dict[str, dict] = {}
     report_period = ""
 
@@ -360,7 +362,6 @@ def parse_company_annual_report(
 
         doc = fitz.open(stream=resp.content, filetype="pdf")
 
-        # Extract report period from first 3 pages
         cover_text = " ".join(doc[i].get_text("text") for i in range(min(3, len(doc))))
         period_match = re.search(
             r"(?:year|period)\s+ended\s+([A-Za-z]+\s+\d{1,2},?\s+20\d{2}|\d{1,2}[\-/][A-Za-z0-9]+[\-/]20\d{2})",
@@ -370,13 +371,10 @@ def parse_company_annual_report(
         if period_match:
             report_period = re.sub(r"\s+", " ", period_match.group(1)).strip()
 
-        # Scan pages that mention subsidiaries or percentage holdings (skip irrelevant pages for speed)
         for page_idx in range(len(doc)):
             page_text = doc[page_idx].get_text("text")
             lower_txt = page_text.lower()
-            if "%" not in lower_txt and "wholly" not in lower_txt:
-                continue
-            if not any(kw in lower_txt for kw in ("subsidiar", "associated", "effective holding", "percentage of holding")):
+            if not any(kw in lower_txt for kw in ("subsidiar", "associated", "effective holding", "percentage of holding", "long-term investment", "long term investment")):
                 continue
 
             extracted = extract_holdings_from_page(page_text, symbol, company_name, norm_to_symbol)
@@ -384,10 +382,8 @@ def parse_company_annual_report(
                 key = normalize_name(item["name"])
                 if key not in merged:
                     merged[key] = item
-                else:
-                    # Prefer explicit non-100% precision or higher confidence match
-                    if merged[key]["listed_symbol"] is None and item["listed_symbol"]:
-                        merged[key]["listed_symbol"] = item["listed_symbol"]
+                elif merged[key]["listed_symbol"] is None and item["listed_symbol"]:
+                    merged[key]["listed_symbol"] = item["listed_symbol"]
 
         doc.close()
     except Exception as e:
@@ -403,10 +399,6 @@ def main():
     kse100 = fetch_kse100_constituents(symbol_to_name)
     print(f"   Found {len(kse100)} KSE-100 constituents.")
 
-    print("2. Indexing latest Annual Report PDFs from financials.psx.com.pk...")
-    report_index = fetch_annual_report_index()
-    print(f"   Indexed reports for {len(report_index)} PSX companies.")
-
     companies_output = {}
     companies_with_subsidiaries = 0
     total_entities_extracted = 0
@@ -416,7 +408,7 @@ def main():
         comp_name = comp["company_name"]
         print(f"[{idx}/{len(kse100)}] Processing {sym} - {comp_name}...")
 
-        candidates = report_index.get(sym) or fallback_company_page_pdfs(sym)
+        candidates = fetch_company_annual_pdfs(sym, comp_name)
         if not candidates:
             print(f"   No Annual Report PDF found for {sym}.")
             companies_output[sym] = {
@@ -429,11 +421,11 @@ def main():
             }
             continue
 
+        print(f"   Found {len(candidates)} annual report PDFs (latest: {candidates[0]['url']})")
         best_holdings = []
         used_pdf = candidates[0]["url"]
         used_period = ""
 
-        # Try up to 2 most recent annual reports if the newest one is a scanned image PDF
         for rep in candidates[:2]:
             holdings, period = parse_company_annual_report(rep["url"], sym, comp_name, norm_to_symbol)
             if holdings:
