@@ -1,0 +1,3319 @@
+{
+  "last_updated_utc": "2026-12-06T16:13:59.319330+00:00",
+  "total_equity_funds_parsed": 86,
+  "total_stocks_covered": 118,
+  "stocks": {
+    "Pakistan Petroleum Limited": {
+      "symbol": "UNKNOWN",
+      "company_name": "Pakistan Petroleum Limited",
+      "total_funds_holding": 13,
+      "total_est_value_pkr": 656208586.0,
+      "funds": [
+        {
+          "amc": "ABL Funds",
+          "fund_name": "Stock Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 3.71,
+          "fund_size_pkr": 9635270000.0,
+          "est_value_pkr": 357468517.0
+        },
+        {
+          "amc": "ABL Funds",
+          "fund_name": "Fund Type",
+          "is_shariah": false,
+          "portfolio_weight_pct": 6.37,
+          "fund_size_pkr": 3328770000.0,
+          "est_value_pkr": 212042649.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Islamic Pension Fund",
+          "is_shariah": true,
+          "portfolio_weight_pct": 8.22,
+          "fund_size_pkr": 575400000.0,
+          "est_value_pkr": 47297880.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Pension Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 6.42,
+          "fund_size_pkr": 613700000.0,
+          "est_value_pkr": 39399540.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Energy Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 20.99,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Islamic Asset Allocation Fund",
+          "is_shariah": true,
+          "portfolio_weight_pct": 10.14,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Islamic Stock Fund",
+          "is_shariah": true,
+          "portfolio_weight_pct": 9.97,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Islamic Equity Fund",
+          "is_shariah": true,
+          "portfolio_weight_pct": 6.25,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Equity Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 4.45,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Stock Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 4.09,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Growth Fund - Class B",
+          "is_shariah": false,
+          "portfolio_weight_pct": 3.87,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Investment Fund - Class B",
+          "is_shariah": false,
+          "portfolio_weight_pct": 3.18,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Multi Asset Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 2.72,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "Fauji Fertilizer Company Limited": {
+      "symbol": "UNKNOWN",
+      "company_name": "Fauji Fertilizer Company Limited",
+      "total_funds_holding": 11,
+      "total_est_value_pkr": 901418362.0,
+      "funds": [
+        {
+          "amc": "ABL Funds",
+          "fund_name": "Stock Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 6.32,
+          "fund_size_pkr": 9490850000.0,
+          "est_value_pkr": 599821720.0
+        },
+        {
+          "amc": "ABL Funds",
+          "fund_name": "Fund Type",
+          "is_shariah": false,
+          "portfolio_weight_pct": 7.18,
+          "fund_size_pkr": 3328770000.0,
+          "est_value_pkr": 239005686.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Islamic Pension Fund",
+          "is_shariah": true,
+          "portfolio_weight_pct": 6.3,
+          "fund_size_pkr": 556000000.0,
+          "est_value_pkr": 35028000.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Pension Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 3.29,
+          "fund_size_pkr": 613700000.0,
+          "est_value_pkr": 20190730.0
+        },
+        {
+          "amc": "ABL Funds",
+          "fund_name": "ABL Funds Equity Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 1.78,
+          "fund_size_pkr": 414170000.0,
+          "est_value_pkr": 7372226.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Islamic Equity Fund",
+          "is_shariah": true,
+          "portfolio_weight_pct": 11.52,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Islamic Stock Fund",
+          "is_shariah": true,
+          "portfolio_weight_pct": 8.01,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Islamic Asset Allocation Fund",
+          "is_shariah": true,
+          "portfolio_weight_pct": 5.5,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Stock Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 3.25,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Investment Fund - Class B",
+          "is_shariah": false,
+          "portfolio_weight_pct": 3.11,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Multi Asset Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 1.42,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "Lucky Cement Limited": {
+      "symbol": "UNKNOWN",
+      "company_name": "Lucky Cement Limited",
+      "total_funds_holding": 11,
+      "total_est_value_pkr": 722080802.0,
+      "funds": [
+        {
+          "amc": "ABL Funds",
+          "fund_name": "Stock Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 4.68,
+          "fund_size_pkr": 9490850000.0,
+          "est_value_pkr": 444171780.0
+        },
+        {
+          "amc": "ABL Funds",
+          "fund_name": "Fund Type",
+          "is_shariah": false,
+          "portfolio_weight_pct": 6.86,
+          "fund_size_pkr": 3328770000.0,
+          "est_value_pkr": 228353622.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Islamic Pension Fund",
+          "is_shariah": true,
+          "portfolio_weight_pct": 5.16,
+          "fund_size_pkr": 556000000.0,
+          "est_value_pkr": 28689600.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Pension Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 3.4,
+          "fund_size_pkr": 613700000.0,
+          "est_value_pkr": 20865800.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Islamic Equity Fund",
+          "is_shariah": true,
+          "portfolio_weight_pct": 7.61,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Islamic Stock Fund",
+          "is_shariah": true,
+          "portfolio_weight_pct": 4.66,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Islamic Asset Allocation Fund",
+          "is_shariah": true,
+          "portfolio_weight_pct": 3.51,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Investment Fund - Class B",
+          "is_shariah": false,
+          "portfolio_weight_pct": 3.28,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Stock Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 3.07,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Growth Fund - Class B",
+          "is_shariah": false,
+          "portfolio_weight_pct": 3.0,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Multi Asset Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 1.39,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "TPL Trakker Limited": {
+      "symbol": "UNKNOWN",
+      "company_name": "TPL Trakker Limited",
+      "total_funds_holding": 10,
+      "total_est_value_pkr": 93408600.0,
+      "funds": [
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Islamic Pension Fund",
+          "is_shariah": true,
+          "portfolio_weight_pct": 9.11,
+          "fund_size_pkr": 556000000.0,
+          "est_value_pkr": 50651600.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Pension Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 7.15,
+          "fund_size_pkr": 598000000.0,
+          "est_value_pkr": 42757000.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Equity Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 9.23,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Multi Asset Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 8.9,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Islamic Stock Fund",
+          "is_shariah": true,
+          "portfolio_weight_pct": 8.44,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Investment Fund - Class B",
+          "is_shariah": false,
+          "portfolio_weight_pct": 7.95,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Islamic Equity Fund",
+          "is_shariah": true,
+          "portfolio_weight_pct": 7.71,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Stock Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 7.64,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Growth Fund - Class B",
+          "is_shariah": false,
+          "portfolio_weight_pct": 7.62,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Islamic Asset Allocation Fund",
+          "is_shariah": true,
+          "portfolio_weight_pct": 7.61,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "Oil & Gas Development Company Limited": {
+      "symbol": "UNKNOWN",
+      "company_name": "Oil & Gas Development Company Limited",
+      "total_funds_holding": 10,
+      "total_est_value_pkr": 86009120.0,
+      "funds": [
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Islamic Pension Fund",
+          "is_shariah": true,
+          "portfolio_weight_pct": 8.67,
+          "fund_size_pkr": 556000000.0,
+          "est_value_pkr": 48205200.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Pension Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 6.16,
+          "fund_size_pkr": 613700000.0,
+          "est_value_pkr": 37803920.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Energy Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 19.53,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Islamic Stock Fund",
+          "is_shariah": true,
+          "portfolio_weight_pct": 10.4,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Islamic Asset Allocation Fund",
+          "is_shariah": true,
+          "portfolio_weight_pct": 9.76,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Islamic Equity Fund",
+          "is_shariah": true,
+          "portfolio_weight_pct": 6.55,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Growth Fund - Class B",
+          "is_shariah": false,
+          "portfolio_weight_pct": 4.08,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Investment Fund - Class B",
+          "is_shariah": false,
+          "portfolio_weight_pct": 3.47,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Multi Asset Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 3.24,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Stock Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 2.96,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "Pakistan State Oil Company Limited": {
+      "symbol": "UNKNOWN",
+      "company_name": "Pakistan State Oil Company Limited",
+      "total_funds_holding": 10,
+      "total_est_value_pkr": 54210370.0,
+      "funds": [
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Pension Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 3.06,
+          "fund_size_pkr": 613700000.0,
+          "est_value_pkr": 18779220.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Islamic Pension Fund",
+          "is_shariah": true,
+          "portfolio_weight_pct": 3.14,
+          "fund_size_pkr": 556000000.0,
+          "est_value_pkr": 17458400.0
+        },
+        {
+          "amc": "ABL Funds",
+          "fund_name": "ABL Funds Equity Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 3.55,
+          "fund_size_pkr": 438020000.0,
+          "est_value_pkr": 15549710.0
+        },
+        {
+          "amc": "ABL Funds",
+          "fund_name": "Fund Type",
+          "is_shariah": false,
+          "portfolio_weight_pct": 3.2,
+          "fund_size_pkr": 75720000.0,
+          "est_value_pkr": 2423040.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Energy Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 12.79,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Equity Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 5.2,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Islamic Stock Fund",
+          "is_shariah": true,
+          "portfolio_weight_pct": 4.55,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Islamic Equity Fund",
+          "is_shariah": true,
+          "portfolio_weight_pct": 3.01,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Growth Fund - Class B",
+          "is_shariah": false,
+          "portfolio_weight_pct": 2.8,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Islamic Asset Allocation Fund",
+          "is_shariah": true,
+          "portfolio_weight_pct": 2.73,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "un'25 Jul'25 Aug'25 Sep'25 Oct'25 Nov'25 Dec'25 Jan'26 Feb'26 CYTD": {
+      "symbol": "UNKNOWN",
+      "company_name": "un'25 Jul'25 Aug'25 Sep'25 Oct'25 Nov'25 Dec'25 Jan'26 Feb'26 CYTD",
+      "total_funds_holding": 9,
+      "total_est_value_pkr": 0.0,
+      "funds": [
+        {
+          "amc": "UBL Funds",
+          "fund_name": "Al-Ameen Islamic Energy Fund",
+          "is_shariah": true,
+          "portfolio_weight_pct": 11.46,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "UBL Funds",
+          "fund_name": "UBL Income Opportunity Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 8.15,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "UBL Funds",
+          "fund_name": "UBL Growth and Income Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 7.57,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "UBL Funds",
+          "fund_name": "Al-Ameen Shariah Stock Fund",
+          "is_shariah": true,
+          "portfolio_weight_pct": 5.68,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "UBL Funds",
+          "fund_name": "UBL Asset Allocation Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 3.56,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "UBL Funds",
+          "fund_name": "UBL Stock Advantage Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 3.46,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "UBL Funds",
+          "fund_name": "UBL Pakistan Enterprise Exchange Traded Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 3.13,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "UBL Funds",
+          "fund_name": "Al-Ameen Islamic Asset Allocation Fund",
+          "is_shariah": true,
+          "portfolio_weight_pct": 2.26,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "UBL Funds",
+          "fund_name": "UBL Financial Sector Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 1.64,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "TPL Properties Limited": {
+      "symbol": "UNKNOWN",
+      "company_name": "TPL Properties Limited",
+      "total_funds_holding": 8,
+      "total_est_value_pkr": 22684800.0,
+      "funds": [
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Islamic Pension Fund",
+          "is_shariah": true,
+          "portfolio_weight_pct": 4.08,
+          "fund_size_pkr": 556000000.0,
+          "est_value_pkr": 22684800.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Islamic Stock Fund",
+          "is_shariah": true,
+          "portfolio_weight_pct": 6.28,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Investment Fund - Class B",
+          "is_shariah": false,
+          "portfolio_weight_pct": 6.13,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Islamic Asset Allocation Fund",
+          "is_shariah": true,
+          "portfolio_weight_pct": 5.73,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Equity Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 5.6,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Islamic Equity Fund",
+          "is_shariah": true,
+          "portfolio_weight_pct": 4.56,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Growth Fund - Class B",
+          "is_shariah": false,
+          "portfolio_weight_pct": 4.06,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Stock Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 3.58,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "Meezan Bank Limited": {
+      "symbol": "UNKNOWN",
+      "company_name": "Meezan Bank Limited",
+      "total_funds_holding": 8,
+      "total_est_value_pkr": 344599204.0,
+      "funds": [
+        {
+          "amc": "ABL Funds",
+          "fund_name": "Fund Type",
+          "is_shariah": false,
+          "portfolio_weight_pct": 8.02,
+          "fund_size_pkr": 3328770000.0,
+          "est_value_pkr": 266967354.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Islamic Pension Fund",
+          "is_shariah": true,
+          "portfolio_weight_pct": 8.83,
+          "fund_size_pkr": 556000000.0,
+          "est_value_pkr": 49094800.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Pension Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 4.65,
+          "fund_size_pkr": 613700000.0,
+          "est_value_pkr": 28537050.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Islamic Equity Fund",
+          "is_shariah": true,
+          "portfolio_weight_pct": 11.71,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Islamic Stock Fund",
+          "is_shariah": true,
+          "portfolio_weight_pct": 11.06,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Islamic Asset Allocation Fund",
+          "is_shariah": true,
+          "portfolio_weight_pct": 7.36,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Investment Fund - Class B",
+          "is_shariah": false,
+          "portfolio_weight_pct": 3.03,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Multi Asset Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 1.83,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "Oil & Gas Development Company Ltd.": {
+      "symbol": "UNKNOWN",
+      "company_name": "Oil & Gas Development Company Ltd.",
+      "total_funds_holding": 8,
+      "total_est_value_pkr": 52384382.0,
+      "funds": [
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Islamic Pension Fund",
+          "is_shariah": true,
+          "portfolio_weight_pct": 8.36,
+          "fund_size_pkr": 575400000.0,
+          "est_value_pkr": 48103440.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Pension Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 7.09,
+          "fund_size_pkr": 60380000.0,
+          "est_value_pkr": 4280942.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Islamic Equity Fund",
+          "is_shariah": true,
+          "portfolio_weight_pct": 9.96,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Islamic Stock Fund",
+          "is_shariah": true,
+          "portfolio_weight_pct": 9.31,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Investment Fund - Class B",
+          "is_shariah": false,
+          "portfolio_weight_pct": 5.27,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Stock Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 4.85,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Growth Fund - Class B",
+          "is_shariah": false,
+          "portfolio_weight_pct": 4.81,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Multi Asset Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 3.06,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "Habib Bank Limited": {
+      "symbol": "UNKNOWN",
+      "company_name": "Habib Bank Limited",
+      "total_funds_holding": 7,
+      "total_est_value_pkr": 399238395.0,
+      "funds": [
+        {
+          "amc": "ABL Funds",
+          "fund_name": "Stock Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 3.73,
+          "fund_size_pkr": 9490850000.0,
+          "est_value_pkr": 354008705.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Pension Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 7.37,
+          "fund_size_pkr": 613700000.0,
+          "est_value_pkr": 45229690.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Equity Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 8.3,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Stock Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 7.44,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Multi Asset Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 7.02,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Growth Fund - Class B",
+          "is_shariah": false,
+          "portfolio_weight_pct": 6.78,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Investment Fund - Class B",
+          "is_shariah": false,
+          "portfolio_weight_pct": 6.16,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "Pakistan Refinery Limited": {
+      "symbol": "UNKNOWN",
+      "company_name": "Pakistan Refinery Limited",
+      "total_funds_holding": 7,
+      "total_est_value_pkr": 23442884.0,
+      "funds": [
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Islamic Pension Fund",
+          "is_shariah": true,
+          "portfolio_weight_pct": 3.73,
+          "fund_size_pkr": 575400000.0,
+          "est_value_pkr": 21462420.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Pension Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 3.28,
+          "fund_size_pkr": 60380000.0,
+          "est_value_pkr": 1980464.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Energy Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 5.62,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Islamic Asset Allocation Fund",
+          "is_shariah": true,
+          "portfolio_weight_pct": 4.51,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Islamic Stock Fund",
+          "is_shariah": true,
+          "portfolio_weight_pct": 3.76,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Multi Asset Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 3.61,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Islamic Equity Fund",
+          "is_shariah": true,
+          "portfolio_weight_pct": 3.47,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "TPL Corp Limited": {
+      "symbol": "UNKNOWN",
+      "company_name": "TPL Corp Limited",
+      "total_funds_holding": 6,
+      "total_est_value_pkr": 42222560.0,
+      "funds": [
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Pension Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 6.88,
+          "fund_size_pkr": 613700000.0,
+          "est_value_pkr": 42222560.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Stock Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 9.59,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Multi Asset Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 9.14,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Growth Fund - Class B",
+          "is_shariah": false,
+          "portfolio_weight_pct": 8.82,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Investment Fund - Class B",
+          "is_shariah": false,
+          "portfolio_weight_pct": 7.15,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Equity Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 6.99,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "TPL Life Insurance Limited": {
+      "symbol": "UNKNOWN",
+      "company_name": "TPL Life Insurance Limited",
+      "total_funds_holding": 6,
+      "total_est_value_pkr": 24637600.0,
+      "funds": [
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Pension Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 4.12,
+          "fund_size_pkr": 598000000.0,
+          "est_value_pkr": 24637600.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Equity Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 4.91,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Investment Fund - Class B",
+          "is_shariah": false,
+          "portfolio_weight_pct": 3.71,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Stock Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 3.58,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Multi Asset Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 3.41,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Growth Fund - Class B",
+          "is_shariah": false,
+          "portfolio_weight_pct": 3.1,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "TPL Insurance Limited": {
+      "symbol": "UNKNOWN",
+      "company_name": "TPL Insurance Limited",
+      "total_funds_holding": 6,
+      "total_est_value_pkr": 49709700.0,
+      "funds": [
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Pension Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 8.1,
+          "fund_size_pkr": 613700000.0,
+          "est_value_pkr": 49709700.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Stock Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 8.05,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Investment Fund - Class B",
+          "is_shariah": false,
+          "portfolio_weight_pct": 7.13,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Multi Asset Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 6.81,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Equity Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 6.48,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Growth Fund - Class B",
+          "is_shariah": false,
+          "portfolio_weight_pct": 6.18,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "Engro Holdings Limited": {
+      "symbol": "UNKNOWN",
+      "company_name": "Engro Holdings Limited",
+      "total_funds_holding": 6,
+      "total_est_value_pkr": 682585691.0,
+      "funds": [
+        {
+          "amc": "ABL Funds",
+          "fund_name": "Stock Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 4.56,
+          "fund_size_pkr": 9490850000.0,
+          "est_value_pkr": 432782760.0
+        },
+        {
+          "amc": "ABL Funds",
+          "fund_name": "Fund Type",
+          "is_shariah": false,
+          "portfolio_weight_pct": 7.03,
+          "fund_size_pkr": 3328770000.0,
+          "est_value_pkr": 234012531.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Islamic Pension Fund",
+          "is_shariah": true,
+          "portfolio_weight_pct": 2.84,
+          "fund_size_pkr": 556000000.0,
+          "est_value_pkr": 15790400.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Islamic Equity Fund",
+          "is_shariah": true,
+          "portfolio_weight_pct": 4.57,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Islamic Asset Allocation Fund",
+          "is_shariah": true,
+          "portfolio_weight_pct": 4.31,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Islamic Stock Fund",
+          "is_shariah": true,
+          "portfolio_weight_pct": 3.46,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "Actual Management Fees charged for the month is": {
+      "symbol": "UNKNOWN",
+      "company_name": "Actual Management Fees charged for the month is",
+      "total_funds_holding": 5,
+      "total_est_value_pkr": 0.0,
+      "funds": [
+        {
+          "amc": "UBL Funds",
+          "fund_name": "UBL Stock Advantage Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 2.85,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "UBL Funds",
+          "fund_name": "UBL Financial Sector Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 2.85,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "UBL Funds",
+          "fund_name": "Al-Ameen Islamic Energy Fund",
+          "is_shariah": true,
+          "portfolio_weight_pct": 2.85,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "UBL Funds",
+          "fund_name": "Al-Ameen Shariah Stock Fund",
+          "is_shariah": true,
+          "portfolio_weight_pct": 2.85,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "UBL Funds",
+          "fund_name": "Al-Ameen Islamic Asset Allocation Fund",
+          "is_shariah": true,
+          "portfolio_weight_pct": 1.84,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "Adamjee Insurance Company Limited": {
+      "symbol": "UNKNOWN",
+      "company_name": "Adamjee Insurance Company Limited",
+      "total_funds_holding": 5,
+      "total_est_value_pkr": 0.0,
+      "funds": [
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Growth Fund - Class B",
+          "is_shariah": false,
+          "portfolio_weight_pct": 5.55,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Equity Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 5.48,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Stock Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 5.1,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Investment Fund - Class B",
+          "is_shariah": false,
+          "portfolio_weight_pct": 4.69,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Multi Asset Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 4.32,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "Attock Refinery Limited": {
+      "symbol": "UNKNOWN",
+      "company_name": "Attock Refinery Limited",
+      "total_funds_holding": 5,
+      "total_est_value_pkr": 20081460.0,
+      "funds": [
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Islamic Pension Fund",
+          "is_shariah": true,
+          "portfolio_weight_pct": 3.49,
+          "fund_size_pkr": 575400000.0,
+          "est_value_pkr": 20081460.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Energy Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 10.43,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Islamic Stock Fund",
+          "is_shariah": true,
+          "portfolio_weight_pct": 3.82,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Islamic Equity Fund",
+          "is_shariah": true,
+          "portfolio_weight_pct": 3.22,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Islamic Asset Allocation Fund",
+          "is_shariah": true,
+          "portfolio_weight_pct": 2.94,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "Sui Northern Gas Pipelines Limited": {
+      "symbol": "UNKNOWN",
+      "company_name": "Sui Northern Gas Pipelines Limited",
+      "total_funds_holding": 5,
+      "total_est_value_pkr": 120206742.0,
+      "funds": [
+        {
+          "amc": "ABL Funds",
+          "fund_name": "Fund Type",
+          "is_shariah": false,
+          "portfolio_weight_pct": 3.32,
+          "fund_size_pkr": 3328770000.0,
+          "est_value_pkr": 110515164.0
+        },
+        {
+          "amc": "ABL Funds",
+          "fund_name": "ABL Funds Equity Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 2.34,
+          "fund_size_pkr": 414170000.0,
+          "est_value_pkr": 9691578.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Growth Fund - Class A",
+          "is_shariah": false,
+          "portfolio_weight_pct": 7.82,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Investment Fund - Class A",
+          "is_shariah": false,
+          "portfolio_weight_pct": 5.34,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Energy Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 5.31,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "United Bank Limited": {
+      "symbol": "UNKNOWN",
+      "company_name": "United Bank Limited",
+      "total_funds_holding": 5,
+      "total_est_value_pkr": 634028001.0,
+      "funds": [
+        {
+          "amc": "ABL Funds",
+          "fund_name": "Stock Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 6.45,
+          "fund_size_pkr": 9490850000.0,
+          "est_value_pkr": 612159825.0
+        },
+        {
+          "amc": "ABL Funds",
+          "fund_name": "ABL Funds Equity Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 5.28,
+          "fund_size_pkr": 414170000.0,
+          "est_value_pkr": 21868176.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Investment Fund - Class B",
+          "is_shariah": false,
+          "portfolio_weight_pct": 3.93,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Equity Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 3.53,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Stock Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 3.24,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "TPL REIT Fund I": {
+      "symbol": "UNKNOWN",
+      "company_name": "TPL REIT Fund I",
+      "total_funds_holding": 5,
+      "total_est_value_pkr": 19960400.0,
+      "funds": [
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Islamic Pension Fund",
+          "is_shariah": true,
+          "portfolio_weight_pct": 3.59,
+          "fund_size_pkr": 556000000.0,
+          "est_value_pkr": 19960400.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Islamic Equity Fund",
+          "is_shariah": true,
+          "portfolio_weight_pct": 5.18,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Islamic Stock Fund",
+          "is_shariah": true,
+          "portfolio_weight_pct": 4.53,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Islamic Asset Allocation Fund",
+          "is_shariah": true,
+          "portfolio_weight_pct": 4.15,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Multi Asset Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 2.14,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "TPL Life Insurance": {
+      "symbol": "UNKNOWN",
+      "company_name": "TPL Life Insurance",
+      "total_funds_holding": 5,
+      "total_est_value_pkr": 0.0,
+      "funds": [
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Equity Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 7.01,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Multi Asset Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 6.31,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Stock Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 5.46,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Growth Fund - Class B",
+          "is_shariah": false,
+          "portfolio_weight_pct": 4.84,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Investment Fund - Class B",
+          "is_shariah": false,
+          "portfolio_weight_pct": 4.19,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "ingstar Methodology 1 As per NBFC Regulations, 2008, this includes": {
+      "symbol": "UNKNOWN",
+      "company_name": "ingstar Methodology 1 As per NBFC Regulations, 2008, this includes",
+      "total_funds_holding": 4,
+      "total_est_value_pkr": 0.0,
+      "funds": [
+        {
+          "amc": "UBL Funds",
+          "fund_name": "Al-Ameen Islamic Energy Fund",
+          "is_shariah": true,
+          "portfolio_weight_pct": 0.41,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "UBL Funds",
+          "fund_name": "Al-Ameen Shariah Stock Fund",
+          "is_shariah": true,
+          "portfolio_weight_pct": 0.38,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "UBL Funds",
+          "fund_name": "Al-Ameen Islamic Asset Allocation Fund",
+          "is_shariah": true,
+          "portfolio_weight_pct": 0.27,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "UBL Funds",
+          "fund_name": "UBL Pakistan Enterprise Exchange Traded Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 0.12,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "ay'25 Jun'25 Jul'25 Aug'25 Sep'25 Oct'25 Nov'25 Dec'25 Jan'26 CYTD": {
+      "symbol": "UNKNOWN",
+      "company_name": "ay'25 Jun'25 Jul'25 Aug'25 Sep'25 Oct'25 Nov'25 Dec'25 Jan'26 CYTD",
+      "total_funds_holding": 4,
+      "total_est_value_pkr": 0.0,
+      "funds": [
+        {
+          "amc": "UBL Funds",
+          "fund_name": "UBL Income Opportunity Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 10.13,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "UBL Funds",
+          "fund_name": "UBL Growth and Income Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 9.61,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "UBL Funds",
+          "fund_name": "UBL Asset Allocation Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 1.75,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "UBL Funds",
+          "fund_name": "UBL Stock Advantage Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 1.46,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "including Front-End Load, Back-End Load and Contingent Load) up to": {
+      "symbol": "UNKNOWN",
+      "company_name": "including Front-End Load, Back-End Load and Contingent Load) up to",
+      "total_funds_holding": 4,
+      "total_est_value_pkr": 0.0,
+      "funds": [
+        {
+          "amc": "AKD Investment Management",
+          "fund_name": "Golden Arrow Stock Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 3.0,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "AKD Investment Management",
+          "fund_name": "AKD Islamic Stock Fund",
+          "is_shariah": true,
+          "portfolio_weight_pct": 3.0,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "AKD Investment Management",
+          "fund_name": "AKD Opportunity Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 3.0,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "AKD Investment Management",
+          "fund_name": "AKD Index Tracker Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 3.0,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "Limit Excess": {
+      "symbol": "UNKNOWN",
+      "company_name": "Limit Excess",
+      "total_funds_holding": 3,
+      "total_est_value_pkr": 0.0,
+      "funds": [
+        {
+          "amc": "UBL Funds",
+          "fund_name": "UBL Pakistan Enterprise Exchange Traded Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 10.79,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "UBL Funds",
+          "fund_name": "UBL Asset Allocation Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 2.24,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "UBL Funds",
+          "fund_name": "UBL Growth and Income Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 0.53,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "National Bank of Pakistan": {
+      "symbol": "UNKNOWN",
+      "company_name": "National Bank of Pakistan",
+      "total_funds_holding": 3,
+      "total_est_value_pkr": 0.0,
+      "funds": [
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Equity Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 5.3,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Growth Fund - Class B",
+          "is_shariah": false,
+          "portfolio_weight_pct": 2.85,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Multi Asset Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 1.85,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "versus the KSE-100 Index which decreased by": {
+      "symbol": "UNKNOWN",
+      "company_name": "versus the KSE-100 Index which decreased by",
+      "total_funds_holding": 3,
+      "total_est_value_pkr": 0.0,
+      "funds": [
+        {
+          "amc": "AKD Investment Management",
+          "fund_name": "Golden Arrow Stock Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 2.33,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "AKD Investment Management",
+          "fund_name": "AKD Opportunity Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 2.09,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "AKD Investment Management",
+          "fund_name": "AKD Index Tracker Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 2.09,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "p.a. for the equity portion, up to": {
+      "symbol": "UNKNOWN",
+      "company_name": "p.a. for the equity portion, up to",
+      "total_funds_holding": 2,
+      "total_est_value_pkr": 0.0,
+      "funds": [
+        {
+          "amc": "UBL Funds",
+          "fund_name": "Al-Ameen Islamic Asset Allocation Fund",
+          "is_shariah": true,
+          "portfolio_weight_pct": 1.5,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "UBL Funds",
+          "fund_name": "UBL Asset Allocation Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 1.5,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "p.a. for the fixed income portion, and up to": {
+      "symbol": "UNKNOWN",
+      "company_name": "p.a. for the fixed income portion, and up to",
+      "total_funds_holding": 2,
+      "total_est_value_pkr": 0.0,
+      "funds": [
+        {
+          "amc": "UBL Funds",
+          "fund_name": "Al-Ameen Islamic Asset Allocation Fund",
+          "is_shariah": true,
+          "portfolio_weight_pct": 1.25,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "UBL Funds",
+          "fund_name": "UBL Asset Allocation Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 1.25,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "As per MUFAP standardized template, for MTD & FYTD, this includes": {
+      "symbol": "UNKNOWN",
+      "company_name": "As per MUFAP standardized template, for MTD & FYTD, this includes",
+      "total_funds_holding": 2,
+      "total_est_value_pkr": 0.0,
+      "funds": [
+        {
+          "amc": "UBL Funds",
+          "fund_name": "Al-Ameen Islamic Energy Fund",
+          "is_shariah": true,
+          "portfolio_weight_pct": 0.63,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "UBL Funds",
+          "fund_name": "Al-Ameen Shariah Stock Fund",
+          "is_shariah": true,
+          "portfolio_weight_pct": 0.58,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "and for 5 years was": {
+      "symbol": "UNKNOWN",
+      "company_name": "and for 5 years was",
+      "total_funds_holding": 2,
+      "total_est_value_pkr": 0.0,
+      "funds": [
+        {
+          "amc": "UBL Funds",
+          "fund_name": "Al-Ameen Islamic Energy Fund",
+          "is_shariah": true,
+          "portfolio_weight_pct": 2.04,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "UBL Funds",
+          "fund_name": "Al-Ameen Shariah Stock Fund",
+          "is_shariah": true,
+          "portfolio_weight_pct": 2.04,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "Subsequent Load Upto": {
+      "symbol": "UNKNOWN",
+      "company_name": "Subsequent Load Upto",
+      "total_funds_holding": 2,
+      "total_est_value_pkr": 0.0,
+      "funds": [
+        {
+          "amc": "UBL Funds",
+          "fund_name": "UBL Income Opportunity Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 1.5,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "UBL Funds",
+          "fund_name": "UBL Growth and Income Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 1.5,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "Up to": {
+      "symbol": "UNKNOWN",
+      "company_name": "Up to",
+      "total_funds_holding": 2,
+      "total_est_value_pkr": 0.0,
+      "funds": [
+        {
+          "amc": "UBL Funds",
+          "fund_name": "UBL Income Opportunity Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 1.5,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "UBL Funds",
+          "fund_name": "UBL Growth and Income Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 1.5,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "Mari Energies Limited": {
+      "symbol": "UNKNOWN",
+      "company_name": "Mari Energies Limited",
+      "total_funds_holding": 2,
+      "total_est_value_pkr": 0.0,
+      "funds": [
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Energy Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 10.73,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Equity Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 5.48,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "The Hub Power Company Limited": {
+      "symbol": "UNKNOWN",
+      "company_name": "The Hub Power Company Limited",
+      "total_funds_holding": 2,
+      "total_est_value_pkr": 0.0,
+      "funds": [
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Energy Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 8.5,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Islamic Equity Fund",
+          "is_shariah": true,
+          "portfolio_weight_pct": 3.49,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "National Refinery Limited": {
+      "symbol": "UNKNOWN",
+      "company_name": "National Refinery Limited",
+      "total_funds_holding": 2,
+      "total_est_value_pkr": 0.0,
+      "funds": [
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Equity Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 6.26,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Energy Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 4.21,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "Hub Power Company Limited": {
+      "symbol": "UNKNOWN",
+      "company_name": "Hub Power Company Limited",
+      "total_funds_holding": 2,
+      "total_est_value_pkr": 35450602.0,
+      "funds": [
+        {
+          "amc": "ABL Funds",
+          "fund_name": "ABL Funds Equity Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 7.34,
+          "fund_size_pkr": 414170000.0,
+          "est_value_pkr": 30400078.0
+        },
+        {
+          "amc": "ABL Funds",
+          "fund_name": "Fund Type",
+          "is_shariah": false,
+          "portfolio_weight_pct": 6.67,
+          "fund_size_pkr": 75720000.0,
+          "est_value_pkr": 5050524.0
+        }
+      ]
+    },
+    "ETS) September 30, 2026 October 31, 2026 Hub Power Company Limited": {
+      "symbol": "UNKNOWN",
+      "company_name": "ETS) September 30, 2026 October 31, 2026 Hub Power Company Limited",
+      "total_funds_holding": 2,
+      "total_est_value_pkr": 1407561955.0,
+      "funds": [
+        {
+          "amc": "ABL Funds",
+          "fund_name": "Stock Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 9.71,
+          "fund_size_pkr": 9490850000.0,
+          "est_value_pkr": 921561535.0
+        },
+        {
+          "amc": "ABL Funds",
+          "fund_name": "Fund Type",
+          "is_shariah": false,
+          "portfolio_weight_pct": 14.6,
+          "fund_size_pkr": 3328770000.0,
+          "est_value_pkr": 486000420.0
+        }
+      ]
+    },
+    "Oil and Gas Development Co. Ltd.": {
+      "symbol": "UNKNOWN",
+      "company_name": "Oil and Gas Development Co. Ltd.",
+      "total_funds_holding": 2,
+      "total_est_value_pkr": 776412393.0,
+      "funds": [
+        {
+          "amc": "ABL Funds",
+          "fund_name": "Stock Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 5.01,
+          "fund_size_pkr": 9490850000.0,
+          "est_value_pkr": 475491585.0
+        },
+        {
+          "amc": "ABL Funds",
+          "fund_name": "Fund Type",
+          "is_shariah": false,
+          "portfolio_weight_pct": 9.04,
+          "fund_size_pkr": 3328770000.0,
+          "est_value_pkr": 300920808.0
+        }
+      ]
+    },
+    "Mari Petroleum Company Limited": {
+      "symbol": "UNKNOWN",
+      "company_name": "Mari Petroleum Company Limited",
+      "total_funds_holding": 2,
+      "total_est_value_pkr": 554826394.0,
+      "funds": [
+        {
+          "amc": "ABL Funds",
+          "fund_name": "Stock Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 3.98,
+          "fund_size_pkr": 9490850000.0,
+          "est_value_pkr": 377735830.0
+        },
+        {
+          "amc": "ABL Funds",
+          "fund_name": "Fund Type",
+          "is_shariah": false,
+          "portfolio_weight_pct": 5.32,
+          "fund_size_pkr": 3328770000.0,
+          "est_value_pkr": 177090564.0
+        }
+      ]
+    },
+    "SETS) August 31, 2026 September 30, 2026 Hub Power Company Limited": {
+      "symbol": "UNKNOWN",
+      "company_name": "SETS) August 31, 2026 September 30, 2026 Hub Power Company Limited",
+      "total_funds_holding": 2,
+      "total_est_value_pkr": 1391711823.0,
+      "funds": [
+        {
+          "amc": "ABL Funds",
+          "fund_name": "Stock Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 9.53,
+          "fund_size_pkr": 9635270000.0,
+          "est_value_pkr": 918241231.0
+        },
+        {
+          "amc": "ABL Funds",
+          "fund_name": "Fund Type",
+          "is_shariah": false,
+          "portfolio_weight_pct": 13.76,
+          "fund_size_pkr": 3440920000.0,
+          "est_value_pkr": 473470592.0
+        }
+      ]
+    },
+    "versus the KSE-100 Index which increased by": {
+      "symbol": "UNKNOWN",
+      "company_name": "versus the KSE-100 Index which increased by",
+      "total_funds_holding": 2,
+      "total_est_value_pkr": 0.0,
+      "funds": [
+        {
+          "amc": "AKD Investment Management",
+          "fund_name": "AKD Opportunity Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 0.5,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        },
+        {
+          "amc": "AKD Investment Management",
+          "fund_name": "AKD Index Tracker Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 0.5,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "Disclosure of Non-Compliant Investments as at February 28, 2026": {
+      "symbol": "UNKNOWN",
+      "company_name": "Disclosure of Non-Compliant Investments as at February 28, 2026",
+      "total_funds_holding": 1,
+      "total_est_value_pkr": 0.0,
+      "funds": [
+        {
+          "amc": "UBL Funds",
+          "fund_name": "UBL Growth and Income Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 0.31,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "f Excess Exposure (Per Issue) as at February 28, 2026 Limit Excess": {
+      "symbol": "UNKNOWN",
+      "company_name": "f Excess Exposure (Per Issue) as at February 28, 2026 Limit Excess",
+      "total_funds_holding": 1,
+      "total_est_value_pkr": 0.0,
+      "funds": [
+        {
+          "amc": "UBL Funds",
+          "fund_name": "UBL Growth and Income Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 10.0,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "of Issue Trust Investment Bank Ltd-TFC (04-07-08)": {
+      "symbol": "UNKNOWN",
+      "company_name": "of Issue Trust Investment Bank Ltd-TFC (04-07-08)",
+      "total_funds_holding": 1,
+      "total_est_value_pkr": 0.0,
+      "funds": [
+        {
+          "amc": "UBL Funds",
+          "fund_name": "UBL Growth and Income Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 20.0,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "gro Fertilizers Limited Systems Limited UBLP-ETF UBL Single Entity": {
+      "symbol": "UNKNOWN",
+      "company_name": "gro Fertilizers Limited Systems Limited UBLP-ETF UBL Single Entity",
+      "total_funds_holding": 1,
+      "total_est_value_pkr": 0.0,
+      "funds": [
+        {
+          "amc": "UBL Funds",
+          "fund_name": "UBL Pakistan Enterprise Exchange Traded Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 16.3,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "Dec'25 Jan'26 Feb'26": {
+      "symbol": "UNKNOWN",
+      "company_name": "Dec'25 Jan'26 Feb'26",
+      "total_funds_holding": 1,
+      "total_est_value_pkr": 0.0,
+      "funds": [
+        {
+          "amc": "UBL Funds",
+          "fund_name": "UBL Retirement Savings Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 8.42,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "Commerical": {
+      "symbol": "UNKNOWN",
+      "company_name": "Commerical",
+      "total_funds_holding": 1,
+      "total_est_value_pkr": 0.0,
+      "funds": [
+        {
+          "amc": "UBL Funds",
+          "fund_name": "UBL Retirement Savings Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 29.12,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "Fertilizer, 12": {
+      "symbol": "UNKNOWN",
+      "company_name": "Fertilizer, 12",
+      "total_funds_holding": 1,
+      "total_est_value_pkr": 0.0,
+      "funds": [
+        {
+          "amc": "UBL Funds",
+          "fund_name": "UBL Retirement Savings Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 12.26,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "Cement, 11.2": {
+      "symbol": "UNKNOWN",
+      "company_name": "Cement, 11.2",
+      "total_funds_holding": 1,
+      "total_est_value_pkr": 0.0,
+      "funds": [
+        {
+          "amc": "UBL Funds",
+          "fund_name": "UBL Retirement Savings Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 11.27,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "Oil & Gas Exp": {
+      "symbol": "UNKNOWN",
+      "company_name": "Oil & Gas Exp",
+      "total_funds_holding": 1,
+      "total_est_value_pkr": 0.0,
+      "funds": [
+        {
+          "amc": "UBL Funds",
+          "fund_name": "UBL Retirement Savings Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 9.31,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "Gold,": {
+      "symbol": "UNKNOWN",
+      "company_name": "Gold,",
+      "total_funds_holding": 1,
+      "total_est_value_pkr": 0.0,
+      "funds": [
+        {
+          "amc": "UBL Funds",
+          "fund_name": "UBL Retirement Savings Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 0.28,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "Khan Cement Company Limited 1 Year Management fee caps are up to": {
+      "symbol": "UNKNOWN",
+      "company_name": "Khan Cement Company Limited 1 Year Management fee caps are up to",
+      "total_funds_holding": 1,
+      "total_est_value_pkr": 0.0,
+      "funds": [
+        {
+          "amc": "UBL Funds",
+          "fund_name": "Al-Ameen Islamic Asset Allocation Fund",
+          "is_shariah": true,
+          "portfolio_weight_pct": 3.0,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "oad (including Front- End, Back-End, and Contingent Load) of up to": {
+      "symbol": "UNKNOWN",
+      "company_name": "oad (including Front- End, Back-End, and Contingent Load) of up to",
+      "total_funds_holding": 1,
+      "total_est_value_pkr": 0.0,
+      "funds": [
+        {
+          "amc": "UBL Funds",
+          "fund_name": "Al-Ameen Shariah Stock Fund",
+          "is_shariah": true,
+          "portfolio_weight_pct": 3.0,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "fter retirement. Debt Money Market Equity Voluntary Pension Scheme": {
+      "symbol": "UNKNOWN",
+      "company_name": "fter retirement. Debt Money Market Equity Voluntary Pension Scheme",
+      "total_funds_holding": 1,
+      "total_est_value_pkr": 0.0,
+      "funds": [
+        {
+          "amc": "UBL Funds",
+          "fund_name": "Al-Ameen Islamic Retirement Savings Fund",
+          "is_shariah": true,
+          "portfolio_weight_pct": 9.93,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "file Principal at Risk based on allocation Fund Type Open End Fund": {
+      "symbol": "UNKNOWN",
+      "company_name": "file Principal at Risk based on allocation Fund Type Open End Fund",
+      "total_funds_holding": 1,
+      "total_est_value_pkr": 0.0,
+      "funds": [
+        {
+          "amc": "UBL Funds",
+          "fund_name": "Al-Ameen Islamic Retirement Savings Fund",
+          "is_shariah": true,
+          "portfolio_weight_pct": 9.39,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "Disclosure of Non-Compliant Investments as at January 31, 2026": {
+      "symbol": "UNKNOWN",
+      "company_name": "Disclosure of Non-Compliant Investments as at January 31, 2026",
+      "total_funds_holding": 1,
+      "total_est_value_pkr": 0.0,
+      "funds": [
+        {
+          "amc": "UBL Funds",
+          "fund_name": "UBL Growth and Income Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 0.5,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "Disclosure of Excess Exposure (Per Issue) as at January 31, 2026": {
+      "symbol": "UNKNOWN",
+      "company_name": "Disclosure of Excess Exposure (Per Issue) as at January 31, 2026",
+      "total_funds_holding": 1,
+      "total_est_value_pkr": 0.0,
+      "funds": [
+        {
+          "amc": "UBL Funds",
+          "fund_name": "UBL Growth and Income Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 0.65,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "nism Forward Leverage Management Fee Management fee caps are up to": {
+      "symbol": "UNKNOWN",
+      "company_name": "nism Forward Leverage Management Fee Management fee caps are up to",
+      "total_funds_holding": 1,
+      "total_est_value_pkr": 0.0,
+      "funds": [
+        {
+          "amc": "UBL Funds",
+          "fund_name": "UBL Asset Allocation Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 3.0,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "Load Upto": {
+      "symbol": "UNKNOWN",
+      "company_name": "Load Upto",
+      "total_funds_holding": 1,
+      "total_est_value_pkr": 0.0,
+      "funds": [
+        {
+          "amc": "UBL Funds",
+          "fund_name": "UBL Stock Advantage Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 2.5,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "d (including Front End, Back-End Load and Contingent Load) up to": {
+      "symbol": "UNKNOWN",
+      "company_name": "d (including Front End, Back-End Load and Contingent Load) up to",
+      "total_funds_holding": 1,
+      "total_est_value_pkr": 0.0,
+      "funds": [
+        {
+          "amc": "UBL Funds",
+          "fund_name": "UBL Financial Sector Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 3.0,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "imes As per Market Hours Pricing Mechanism Backward Management Fee": {
+      "symbol": "UNKNOWN",
+      "company_name": "imes As per Market Hours Pricing Mechanism Backward Management Fee",
+      "total_funds_holding": 1,
+      "total_est_value_pkr": 0.0,
+      "funds": [
+        {
+          "amc": "UBL Funds",
+          "fund_name": "UBL Pakistan Enterprise Exchange Traded Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 0.75,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "Nov'25 Dec'25 Jan'26": {
+      "symbol": "UNKNOWN",
+      "company_name": "Nov'25 Dec'25 Jan'26",
+      "total_funds_holding": 1,
+      "total_est_value_pkr": 0.0,
+      "funds": [
+        {
+          "amc": "UBL Funds",
+          "fund_name": "UBL Retirement Savings Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 7.21,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "Fertilizer, 11": {
+      "symbol": "UNKNOWN",
+      "company_name": "Fertilizer, 11",
+      "total_funds_holding": 1,
+      "total_est_value_pkr": 0.0,
+      "funds": [
+        {
+          "amc": "UBL Funds",
+          "fund_name": "UBL Retirement Savings Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 11.22,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "Cement, 10.6": {
+      "symbol": "UNKNOWN",
+      "company_name": "Cement, 10.6",
+      "total_funds_holding": 1,
+      "total_est_value_pkr": 0.0,
+      "funds": [
+        {
+          "amc": "UBL Funds",
+          "fund_name": "UBL Retirement Savings Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 10.65,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "MUFAP's Recommended Format Page 21": {
+      "symbol": "UNKNOWN",
+      "company_name": "MUFAP's Recommended Format Page 21",
+      "total_funds_holding": 1,
+      "total_est_value_pkr": 0.0,
+      "funds": [
+        {
+          "amc": "UBL Funds",
+          "fund_name": "UBL Retirement Savings Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 10.56,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "Fund Categorization Allocation dependent": {
+      "symbol": "UNKNOWN",
+      "company_name": "Fund Categorization Allocation dependent",
+      "total_funds_holding": 1,
+      "total_est_value_pkr": 0.0,
+      "funds": [
+        {
+          "amc": "UBL Funds",
+          "fund_name": "UBL Retirement Savings Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 8.75,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "r after retirement. Money Market Risk Profile Allocation dependent": {
+      "symbol": "UNKNOWN",
+      "company_name": "r after retirement. Money Market Risk Profile Allocation dependent",
+      "total_funds_holding": 1,
+      "total_est_value_pkr": 0.0,
+      "funds": [
+        {
+          "amc": "UBL Funds",
+          "fund_name": "UBL Retirement Savings Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 9.76,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "Open End Fund Trustee Central Depository Company Pakistan Limited": {
+      "symbol": "UNKNOWN",
+      "company_name": "Open End Fund Trustee Central Depository Company Pakistan Limited",
+      "total_funds_holding": 1,
+      "total_est_value_pkr": 0.0,
+      "funds": [
+        {
+          "amc": "UBL Funds",
+          "fund_name": "UBL Retirement Savings Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 0.05,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "Pakistan Reinsurance Company Limited": {
+      "symbol": "UNKNOWN",
+      "company_name": "Pakistan Reinsurance Company Limited",
+      "total_funds_holding": 1,
+      "total_est_value_pkr": 0.0,
+      "funds": [
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Multi Asset Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 1.65,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "K-Electric Limited": {
+      "symbol": "UNKNOWN",
+      "company_name": "K-Electric Limited",
+      "total_funds_holding": 1,
+      "total_est_value_pkr": 0.0,
+      "funds": [
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Energy Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 0.9,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "MMSF BM DSF BM ESF BM Since Inception": {
+      "symbol": "UNKNOWN",
+      "company_name": "MMSF BM DSF BM ESF BM Since Inception",
+      "total_funds_holding": 1,
+      "total_est_value_pkr": 117462180.0,
+      "funds": [
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Pension Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 19.14,
+          "fund_size_pkr": 613700000.0,
+          "est_value_pkr": 117462180.0
+        }
+      ]
+    },
+    "Gov. Sec.": {
+      "symbol": "UNKNOWN",
+      "company_name": "Gov. Sec.",
+      "total_funds_holding": 1,
+      "total_est_value_pkr": 150453600.0,
+      "funds": [
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Islamic Pension Fund",
+          "is_shariah": true,
+          "portfolio_weight_pct": 27.06,
+          "fund_size_pkr": 556000000.0,
+          "est_value_pkr": 150453600.0
+        }
+      ]
+    },
+    "Ghani Chemical Industries Limited": {
+      "symbol": "UNKNOWN",
+      "company_name": "Ghani Chemical Industries Limited",
+      "total_funds_holding": 1,
+      "total_est_value_pkr": 0.0,
+      "funds": [
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Multi Asset Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 2.27,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "Cynergyico PK Limited": {
+      "symbol": "UNKNOWN",
+      "company_name": "Cynergyico PK Limited",
+      "total_funds_holding": 1,
+      "total_est_value_pkr": 0.0,
+      "funds": [
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Energy Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 5.52,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "D.G. Khan Cement Company Limited": {
+      "symbol": "UNKNOWN",
+      "company_name": "D.G. Khan Cement Company Limited",
+      "total_funds_holding": 1,
+      "total_est_value_pkr": 0.0,
+      "funds": [
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Equity Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 6.22,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "ETS) September 30, 2026 October 31, 2026 National Bank Of Pakistan": {
+      "symbol": "UNKNOWN",
+      "company_name": "ETS) September 30, 2026 October 31, 2026 National Bank Of Pakistan",
+      "total_funds_holding": 1,
+      "total_est_value_pkr": 33961940.0,
+      "funds": [
+        {
+          "amc": "ABL Funds",
+          "fund_name": "ABL Funds Equity Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 8.2,
+          "fund_size_pkr": 414170000.0,
+          "est_value_pkr": 33961940.0
+        }
+      ]
+    },
+    "Cherat Cement Company Limited": {
+      "symbol": "UNKNOWN",
+      "company_name": "Cherat Cement Company Limited",
+      "total_funds_holding": 1,
+      "total_est_value_pkr": 9608744.0,
+      "funds": [
+        {
+          "amc": "ABL Funds",
+          "fund_name": "ABL Funds Equity Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 2.32,
+          "fund_size_pkr": 414170000.0,
+          "est_value_pkr": 9608744.0
+        }
+      ]
+    },
+    "Bank Al-Falah Limited": {
+      "symbol": "UNKNOWN",
+      "company_name": "Bank Al-Falah Limited",
+      "total_funds_holding": 1,
+      "total_est_value_pkr": 18968986.0,
+      "funds": [
+        {
+          "amc": "ABL Funds",
+          "fund_name": "ABL Funds Equity Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 4.58,
+          "fund_size_pkr": 414170000.0,
+          "est_value_pkr": 18968986.0
+        }
+      ]
+    },
+    "Indus Motor Company Limited": {
+      "symbol": "UNKNOWN",
+      "company_name": "Indus Motor Company Limited",
+      "total_funds_holding": 1,
+      "total_est_value_pkr": 11058339.0,
+      "funds": [
+        {
+          "amc": "ABL Funds",
+          "fund_name": "ABL Funds Equity Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 2.67,
+          "fund_size_pkr": 414170000.0,
+          "est_value_pkr": 11058339.0
+        }
+      ]
+    },
+    "Ferozsons Laboratories Limited": {
+      "symbol": "UNKNOWN",
+      "company_name": "Ferozsons Laboratories Limited",
+      "total_funds_holding": 1,
+      "total_est_value_pkr": 11224007.0,
+      "funds": [
+        {
+          "amc": "ABL Funds",
+          "fund_name": "ABL Funds Equity Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 2.71,
+          "fund_size_pkr": 414170000.0,
+          "est_value_pkr": 11224007.0
+        }
+      ]
+    },
+    "Maple Leaf Cement Factory Limited": {
+      "symbol": "UNKNOWN",
+      "company_name": "Maple Leaf Cement Factory Limited",
+      "total_funds_holding": 1,
+      "total_est_value_pkr": 7040890.0,
+      "funds": [
+        {
+          "amc": "ABL Funds",
+          "fund_name": "ABL Funds Equity Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 1.7,
+          "fund_size_pkr": 414170000.0,
+          "est_value_pkr": 7040890.0
+        }
+      ]
+    },
+    "National Bank Of Pakistan": {
+      "symbol": "UNKNOWN",
+      "company_name": "National Bank Of Pakistan",
+      "total_funds_holding": 1,
+      "total_est_value_pkr": 818111270.0,
+      "funds": [
+        {
+          "amc": "ABL Funds",
+          "fund_name": "Stock Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 8.62,
+          "fund_size_pkr": 9490850000.0,
+          "est_value_pkr": 818111270.0
+        }
+      ]
+    },
+    "MCB Bank Limited": {
+      "symbol": "UNKNOWN",
+      "company_name": "MCB Bank Limited",
+      "total_funds_holding": 1,
+      "total_est_value_pkr": 296114520.0,
+      "funds": [
+        {
+          "amc": "ABL Funds",
+          "fund_name": "Stock Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 3.12,
+          "fund_size_pkr": 9490850000.0,
+          "est_value_pkr": 296114520.0
+        }
+      ]
+    },
+    "ABL-AFF vs BENCHMARK (12m ROLLING RETURNS) BM ABL-AFF": {
+      "symbol": "UNKNOWN",
+      "company_name": "ABL-AFF vs BENCHMARK (12m ROLLING RETURNS) BM ABL-AFF",
+      "total_funds_holding": 1,
+      "total_est_value_pkr": 29501090.0,
+      "funds": [
+        {
+          "amc": "ABL Funds",
+          "fund_name": "Fund Type",
+          "is_shariah": false,
+          "portfolio_weight_pct": 10.1,
+          "fund_size_pkr": 292090000.0,
+          "est_value_pkr": 29501090.0
+        }
+      ]
+    },
+    "Nishat Mills Limited": {
+      "symbol": "UNKNOWN",
+      "company_name": "Nishat Mills Limited",
+      "total_funds_holding": 1,
+      "total_est_value_pkr": 106853517.0,
+      "funds": [
+        {
+          "amc": "ABL Funds",
+          "fund_name": "Fund Type",
+          "is_shariah": false,
+          "portfolio_weight_pct": 3.21,
+          "fund_size_pkr": 3328770000.0,
+          "est_value_pkr": 106853517.0
+        }
+      ]
+    },
+    "Engro Fertilizers Limited": {
+      "symbol": "UNKNOWN",
+      "company_name": "Engro Fertilizers Limited",
+      "total_funds_holding": 1,
+      "total_est_value_pkr": 3823860.0,
+      "funds": [
+        {
+          "amc": "ABL Funds",
+          "fund_name": "Fund Type",
+          "is_shariah": false,
+          "portfolio_weight_pct": 5.05,
+          "fund_size_pkr": 75720000.0,
+          "est_value_pkr": 3823860.0
+        }
+      ]
+    },
+    "at 237,972, down": {
+      "symbol": "UNKNOWN",
+      "company_name": "at 237,972, down",
+      "total_funds_holding": 1,
+      "total_est_value_pkr": 1749132.0,
+      "funds": [
+        {
+          "amc": "ABL Funds",
+          "fund_name": "Fund Type",
+          "is_shariah": false,
+          "portfolio_weight_pct": 2.31,
+          "fund_size_pkr": 75720000.0,
+          "est_value_pkr": 1749132.0
+        }
+      ]
+    },
+    "SETS) August 31, 2026 September 30, 2026 National Bank Of Pakistan": {
+      "symbol": "UNKNOWN",
+      "company_name": "SETS) August 31, 2026 September 30, 2026 National Bank Of Pakistan",
+      "total_funds_holding": 1,
+      "total_est_value_pkr": 34603580.0,
+      "funds": [
+        {
+          "amc": "ABL Funds",
+          "fund_name": "ABL Funds Equity Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 7.9,
+          "fund_size_pkr": 438020000.0,
+          "est_value_pkr": 34603580.0
+        }
+      ]
+    },
+    "ugust 31, 2026 September 30, 2026 Fauji Fertilizer Company Limited": {
+      "symbol": "UNKNOWN",
+      "company_name": "ugust 31, 2026 September 30, 2026 Fauji Fertilizer Company Limited",
+      "total_funds_holding": 1,
+      "total_est_value_pkr": 11170236.0,
+      "funds": [
+        {
+          "amc": "ABL Funds",
+          "fund_name": "Fund Type",
+          "is_shariah": false,
+          "portfolio_weight_pct": 10.78,
+          "fund_size_pkr": 103620000.0,
+          "est_value_pkr": 11170236.0
+        }
+      ]
+    },
+    "BF Biosciences Limited": {
+      "symbol": "UNKNOWN",
+      "company_name": "BF Biosciences Limited",
+      "total_funds_holding": 1,
+      "total_est_value_pkr": 8947350.0,
+      "funds": [
+        {
+          "amc": "ABL Funds",
+          "fund_name": "ABL Funds Equity Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 1.77,
+          "fund_size_pkr": 505500000.0,
+          "est_value_pkr": 8947350.0
+        }
+      ]
+    },
+    "e as defined in the Offering Document of the fund. August 31, 2026": {
+      "symbol": "UNKNOWN",
+      "company_name": "e as defined in the Offering Document of the fund. August 31, 2026",
+      "total_funds_holding": 1,
+      "total_est_value_pkr": 13951800.0,
+      "funds": [
+        {
+          "amc": "ABL Funds",
+          "fund_name": "ABL Funds Equity Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 2.76,
+          "fund_size_pkr": 505500000.0,
+          "est_value_pkr": 13951800.0
+        }
+      ]
+    },
+    "including Front-End Load, Back-End Load and Contingent Load) Up to": {
+      "symbol": "UNKNOWN",
+      "company_name": "including Front-End Load, Back-End Load and Contingent Load) Up to",
+      "total_funds_holding": 1,
+      "total_est_value_pkr": 309147300.0,
+      "funds": [
+        {
+          "amc": "ABL Funds",
+          "fund_name": "Stock Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 3.0,
+          "fund_size_pkr": 10304910000.0,
+          "est_value_pkr": 309147300.0
+        }
+      ]
+    },
+    "in Aug'26 against": {
+      "symbol": "UNKNOWN",
+      "company_name": "in Aug'26 against",
+      "total_funds_holding": 1,
+      "total_est_value_pkr": 1660250.0,
+      "funds": [
+        {
+          "amc": "ABL Funds",
+          "fund_name": "Fund Type",
+          "is_shariah": false,
+          "portfolio_weight_pct": 0.5,
+          "fund_size_pkr": 332050000.0,
+          "est_value_pkr": 1660250.0
+        }
+      ]
+    },
+    "ruments offering capital gains and dividends. ABL-ISF increased by": {
+      "symbol": "UNKNOWN",
+      "company_name": "ruments offering capital gains and dividends. ABL-ISF increased by",
+      "total_funds_holding": 1,
+      "total_est_value_pkr": 21284945.0,
+      "funds": [
+        {
+          "amc": "ABL Funds",
+          "fund_name": "Fund Type",
+          "is_shariah": false,
+          "portfolio_weight_pct": 0.55,
+          "fund_size_pkr": 3869990000.0,
+          "est_value_pkr": 21284945.0
+        }
+      ]
+    },
+    "TS) July 31, 2026 August 31, 2026 Fauji Fertilizer Company Limited": {
+      "symbol": "UNKNOWN",
+      "company_name": "TS) July 31, 2026 August 31, 2026 Fauji Fertilizer Company Limited",
+      "total_funds_holding": 1,
+      "total_est_value_pkr": 10440568.0,
+      "funds": [
+        {
+          "amc": "ABL Funds",
+          "fund_name": "Fund Type",
+          "is_shariah": false,
+          "portfolio_weight_pct": 11.12,
+          "fund_size_pkr": 93890000.0,
+          "est_value_pkr": 10440568.0
+        }
+      ]
+    },
+    "Billion (October 31, 2026) Rs. 98.8851 per unit (October 31, 2026)": {
+      "symbol": "UNKNOWN",
+      "company_name": "Billion (October 31, 2026) Rs. 98.8851 per unit (October 31, 2026)",
+      "total_funds_holding": 1,
+      "total_est_value_pkr": 0.0,
+      "funds": [
+        {
+          "amc": "AL Habib Funds",
+          "fund_name": "AL Habib Funds Equity Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 2.88,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "as on (October 31, 2026) (Including": {
+      "symbol": "UNKNOWN",
+      "company_name": "as on (October 31, 2026) (Including",
+      "total_funds_holding": 1,
+      "total_est_value_pkr": 0.0,
+      "funds": [
+        {
+          "amc": "AL Habib Funds",
+          "fund_name": "AL Habib Funds Equity Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 0.45,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "rs External BDO Ebrahim & Co. Chartered Accountants Management Fee": {
+      "symbol": "UNKNOWN",
+      "company_name": "rs External BDO Ebrahim & Co. Chartered Accountants Management Fee",
+      "total_funds_holding": 1,
+      "total_est_value_pkr": 0.0,
+      "funds": [
+        {
+          "amc": "AL Habib Funds",
+          "fund_name": "AL Habib Funds Equity Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 2.0,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "on (September 30, 2026) Rs. 101.7876 per unit (September 30, 2026)": {
+      "symbol": "UNKNOWN",
+      "company_name": "on (September 30, 2026) Rs. 101.7876 per unit (September 30, 2026)",
+      "total_funds_holding": 1,
+      "total_est_value_pkr": 0.0,
+      "funds": [
+        {
+          "amc": "AL Habib Funds",
+          "fund_name": "AL Habib Funds Equity Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 2.86,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "as on (September 30, 2026) (Including": {
+      "symbol": "UNKNOWN",
+      "company_name": "as on (September 30, 2026) (Including",
+      "total_funds_holding": 1,
+      "total_est_value_pkr": 0.0,
+      "funds": [
+        {
+          "amc": "AL Habib Funds",
+          "fund_name": "AL Habib Funds Equity Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 0.45,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "Billion (August 31, 2026) Rs. 105.5254 per unit (August 31, 2026)": {
+      "symbol": "UNKNOWN",
+      "company_name": "Billion (August 31, 2026) Rs. 105.5254 per unit (August 31, 2026)",
+      "total_funds_holding": 1,
+      "total_est_value_pkr": 0.0,
+      "funds": [
+        {
+          "amc": "AL Habib Funds",
+          "fund_name": "AL Habib Funds Equity Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 2.74,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "as on (August 31, 2026) (Including": {
+      "symbol": "UNKNOWN",
+      "company_name": "as on (August 31, 2026) (Including",
+      "total_funds_holding": 1,
+      "total_est_value_pkr": 0.0,
+      "funds": [
+        {
+          "amc": "AL Habib Funds",
+          "fund_name": "AL Habib Funds Equity Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 0.44,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "sets) AKDOF 5 years peer group average return for October 2026 was": {
+      "symbol": "UNKNOWN",
+      "company_name": "sets) AKDOF 5 years peer group average return for October 2026 was",
+      "total_funds_holding": 1,
+      "total_est_value_pkr": 0.0,
+      "funds": [
+        {
+          "amc": "AKD Investment Management",
+          "fund_name": "AKD Opportunity Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 1.92,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "October 2026, the NAV of AKD Opportunity Fund (AKDOF) decreased by": {
+      "symbol": "UNKNOWN",
+      "company_name": "October 2026, the NAV of AKD Opportunity Fund (AKDOF) decreased by",
+      "total_funds_holding": 1,
+      "total_est_value_pkr": 0.0,
+      "funds": [
+        {
+          "amc": "AKD Investment Management",
+          "fund_name": "AKD Opportunity Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 1.22,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "ober 2026, the NAV of AKD Index Tracker Fund (AKDITF) decreased by": {
+      "symbol": "UNKNOWN",
+      "company_name": "ober 2026, the NAV of AKD Index Tracker Fund (AKDITF) decreased by",
+      "total_funds_holding": 1,
+      "total_est_value_pkr": 0.0,
+      "funds": [
+        {
+          "amc": "AKD Investment Management",
+          "fund_name": "AKD Index Tracker Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 2.12,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "as compared to": {
+      "symbol": "UNKNOWN",
+      "company_name": "as compared to",
+      "total_funds_holding": 1,
+      "total_est_value_pkr": 0.0,
+      "funds": [
+        {
+          "amc": "AKD Investment Management",
+          "fund_name": "AKD Index Tracker Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 7.71,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "ber 2026, the NAV of AKD Islamic Stock Fund (AKDISSF) decreased by": {
+      "symbol": "UNKNOWN",
+      "company_name": "ber 2026, the NAV of AKD Islamic Stock Fund (AKDISSF) decreased by",
+      "total_funds_holding": 1,
+      "total_est_value_pkr": 0.0,
+      "funds": [
+        {
+          "amc": "AKD Investment Management",
+          "fund_name": "AKD Islamic Stock Fund",
+          "is_shariah": true,
+          "portfolio_weight_pct": 5.98,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "versus the KMI-30 Index which decreased by": {
+      "symbol": "UNKNOWN",
+      "company_name": "versus the KMI-30 Index which decreased by",
+      "total_funds_holding": 1,
+      "total_est_value_pkr": 0.0,
+      "funds": [
+        {
+          "amc": "AKD Investment Management",
+          "fund_name": "AKD Islamic Stock Fund",
+          "is_shariah": true,
+          "portfolio_weight_pct": 2.31,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "ssets) AKDOF 5 years peer group average return for August 2026 was": {
+      "symbol": "UNKNOWN",
+      "company_name": "ssets) AKDOF 5 years peer group average return for August 2026 was",
+      "total_funds_holding": 1,
+      "total_est_value_pkr": 0.0,
+      "funds": [
+        {
+          "amc": "AKD Investment Management",
+          "fund_name": "AKD Opportunity Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 2.33,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "August 2026, the NAV of AKD Opportunity Fund (AKDOF) decreased by": {
+      "symbol": "UNKNOWN",
+      "company_name": "August 2026, the NAV of AKD Opportunity Fund (AKDOF) decreased by",
+      "total_funds_holding": 1,
+      "total_est_value_pkr": 0.0,
+      "funds": [
+        {
+          "amc": "AKD Investment Management",
+          "fund_name": "AKD Opportunity Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 1.63,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "Fiscal year to date return of the Fund stood at": {
+      "symbol": "UNKNOWN",
+      "company_name": "Fiscal year to date return of the Fund stood at",
+      "total_funds_holding": 1,
+      "total_est_value_pkr": 0.0,
+      "funds": [
+        {
+          "amc": "AKD Investment Management",
+          "fund_name": "AKD Opportunity Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 2.0,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "gust 2026, the NAV of AKD Index Tracker Fund (AKDITF) increased by": {
+      "symbol": "UNKNOWN",
+      "company_name": "gust 2026, the NAV of AKD Index Tracker Fund (AKDITF) increased by",
+      "total_funds_holding": 1,
+      "total_est_value_pkr": 0.0,
+      "funds": [
+        {
+          "amc": "AKD Investment Management",
+          "fund_name": "AKD Index Tracker Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 0.42,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "ust 2026, the NAV of AKD Islamic Stock Fund (AKDISSF) increased by": {
+      "symbol": "UNKNOWN",
+      "company_name": "ust 2026, the NAV of AKD Islamic Stock Fund (AKDISSF) increased by",
+      "total_funds_holding": 1,
+      "total_est_value_pkr": 0.0,
+      "funds": [
+        {
+          "amc": "AKD Investment Management",
+          "fund_name": "AKD Islamic Stock Fund",
+          "is_shariah": true,
+          "portfolio_weight_pct": 0.91,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "versus the KMI-30 Index which increased by": {
+      "symbol": "UNKNOWN",
+      "company_name": "versus the KMI-30 Index which increased by",
+      "total_funds_holding": 1,
+      "total_est_value_pkr": 0.0,
+      "funds": [
+        {
+          "amc": "AKD Investment Management",
+          "fund_name": "AKD Islamic Stock Fund",
+          "is_shariah": true,
+          "portfolio_weight_pct": 1.8,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    },
+    "July 2026, the NAV of Golden Arrow Stock Fund (GASF) decreased by": {
+      "symbol": "UNKNOWN",
+      "company_name": "July 2026, the NAV of Golden Arrow Stock Fund (GASF) decreased by",
+      "total_funds_holding": 1,
+      "total_est_value_pkr": 0.0,
+      "funds": [
+        {
+          "amc": "AKD Investment Management",
+          "fund_name": "Golden Arrow Stock Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 0.96,
+          "fund_size_pkr": 0.0,
+          "est_value_pkr": 0.0
+        }
+      ]
+    }
+  }
+}
