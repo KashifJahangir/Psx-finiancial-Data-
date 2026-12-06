@@ -1,117 +1,13 @@
 {
-  "last_updated_utc": "2026-12-06T16:33:12.504377+00:00",
-  "total_equity_funds_parsed": 19,
+  "last_updated_utc": "2026-12-06T16:40:01.715927+00:00",
+  "total_equity_funds_parsed": 22,
   "total_stocks_covered": 30,
   "stocks": {
-    "FFC": {
-      "symbol": "FFC",
-      "company_name": "Fauji Fertilizer Company Limited",
-      "total_funds_holding": 12,
-      "total_est_value_pkr": 6921694576.0,
-      "funds": [
-        {
-          "amc": "NBP Funds",
-          "fund_name": "NBP STOCK FUND (NSF)",
-          "is_shariah": false,
-          "portfolio_weight_pct": 7.8,
-          "fund_size_pkr": 59528000000.0,
-          "est_value_pkr": 4643184000.0
-        },
-        {
-          "amc": "NBP Funds",
-          "fund_name": "NBP Fund Management Limited",
-          "is_shariah": false,
-          "portfolio_weight_pct": 9.1,
-          "fund_size_pkr": 13530000000.0,
-          "est_value_pkr": 1231230000.0
-        },
-        {
-          "amc": "ABL Funds",
-          "fund_name": "ABL Stock Fund",
-          "is_shariah": false,
-          "portfolio_weight_pct": 6.32,
-          "fund_size_pkr": 9490850000.0,
-          "est_value_pkr": 599821720.0
-        },
-        {
-          "amc": "HBL Asset Management",
-          "fund_name": "HBL Islamic Equity Fund",
-          "is_shariah": true,
-          "portfolio_weight_pct": 11.52,
-          "fund_size_pkr": 1204000000.0,
-          "est_value_pkr": 138700800.0
-        },
-        {
-          "amc": "HBL Asset Management",
-          "fund_name": "HBL Stock Fund",
-          "is_shariah": false,
-          "portfolio_weight_pct": 3.25,
-          "fund_size_pkr": 3004000000.0,
-          "est_value_pkr": 97630000.0
-        },
-        {
-          "amc": "HBL Asset Management",
-          "fund_name": "HBL Islamic Stock Fund",
-          "is_shariah": true,
-          "portfolio_weight_pct": 8.01,
-          "fund_size_pkr": 1071000000.0,
-          "est_value_pkr": 85787100.0
-        },
-        {
-          "amc": "HBL Asset Management",
-          "fund_name": "HBL Islamic Pension Fund",
-          "is_shariah": true,
-          "portfolio_weight_pct": 6.3,
-          "fund_size_pkr": 556000000.0,
-          "est_value_pkr": 35028000.0
-        },
-        {
-          "amc": "HBL Asset Management",
-          "fund_name": "HBL Islamic Asset Allocation Fund",
-          "is_shariah": true,
-          "portfolio_weight_pct": 5.5,
-          "fund_size_pkr": 583000000.0,
-          "est_value_pkr": 32065000.0
-        },
-        {
-          "amc": "NBP Funds",
-          "fund_name": "NBP PAKISTAN GROWTH EXCHANGE TRADED FUND (NBPGETF)",
-          "is_shariah": false,
-          "portfolio_weight_pct": 9.4,
-          "fund_size_pkr": 300000000.0,
-          "est_value_pkr": 28200000.0
-        },
-        {
-          "amc": "HBL Asset Management",
-          "fund_name": "HBL Pension Fund",
-          "is_shariah": false,
-          "portfolio_weight_pct": 3.29,
-          "fund_size_pkr": 613700000.0,
-          "est_value_pkr": 20190730.0
-        },
-        {
-          "amc": "ABL Funds",
-          "fund_name": "ABL Funds Equity Fund",
-          "is_shariah": false,
-          "portfolio_weight_pct": 1.78,
-          "fund_size_pkr": 414170000.0,
-          "est_value_pkr": 7372226.0
-        },
-        {
-          "amc": "HBL Asset Management",
-          "fund_name": "HBL Multi Asset Fund",
-          "is_shariah": false,
-          "portfolio_weight_pct": 1.42,
-          "fund_size_pkr": 175000000.0,
-          "est_value_pkr": 2485000.0
-        }
-      ]
-    },
     "PPL": {
       "symbol": "PPL",
       "company_name": "Pakistan Petroleum Limited",
-      "total_funds_holding": 12,
-      "total_est_value_pkr": 6018143240.0,
+      "total_funds_holding": 15,
+      "total_est_value_pkr": 6822431240.0,
       "funds": [
         {
           "amc": "NBP Funds",
@@ -123,11 +19,19 @@
         },
         {
           "amc": "NBP Funds",
-          "fund_name": "NBP Fund Management Limited",
-          "is_shariah": false,
+          "fund_name": "NBP ISLAMIC STOCK FUND (NISF)",
+          "is_shariah": true,
           "portfolio_weight_pct": 8.8,
           "fund_size_pkr": 13530000000.0,
           "est_value_pkr": 1190640000.0
+        },
+        {
+          "amc": "NBP Funds",
+          "fund_name": "NBP ISLAMIC ENERGY FUND (NIEF)",
+          "is_shariah": true,
+          "portfolio_weight_pct": 15.9,
+          "fund_size_pkr": 4688000000.0,
+          "est_value_pkr": 745392000.0
         },
         {
           "amc": "HBL Asset Management",
@@ -194,6 +98,14 @@
           "est_value_pkr": 49035600.0
         },
         {
+          "amc": "NBP Funds",
+          "fund_name": "NBP ISLAMIC PRINCIPAL PROTECTION FUND - I -NBP ISLAMIC",
+          "is_shariah": true,
+          "portfolio_weight_pct": 2.4,
+          "fund_size_pkr": 1654000000.0,
+          "est_value_pkr": 39696000.0
+        },
+        {
           "amc": "HBL Asset Management",
           "fund_name": "HBL Pension Fund",
           "is_shariah": false,
@@ -208,14 +120,142 @@
           "portfolio_weight_pct": 9.3,
           "fund_size_pkr": 300000000.0,
           "est_value_pkr": 27900000.0
+        },
+        {
+          "amc": "NBP Funds",
+          "fund_name": "NBP ISLAMIC PRINCIPAL PROTECTION FUND - I - NBP ISLAMIC",
+          "is_shariah": true,
+          "portfolio_weight_pct": 2.4,
+          "fund_size_pkr": 800000000.0,
+          "est_value_pkr": 19200000.0
+        }
+      ]
+    },
+    "FFC": {
+      "symbol": "FFC",
+      "company_name": "Fauji Fertilizer Company Limited",
+      "total_funds_holding": 14,
+      "total_est_value_pkr": 6995314576.0,
+      "funds": [
+        {
+          "amc": "NBP Funds",
+          "fund_name": "NBP STOCK FUND (NSF)",
+          "is_shariah": false,
+          "portfolio_weight_pct": 7.8,
+          "fund_size_pkr": 59528000000.0,
+          "est_value_pkr": 4643184000.0
+        },
+        {
+          "amc": "NBP Funds",
+          "fund_name": "NBP ISLAMIC STOCK FUND (NISF)",
+          "is_shariah": true,
+          "portfolio_weight_pct": 9.1,
+          "fund_size_pkr": 13530000000.0,
+          "est_value_pkr": 1231230000.0
+        },
+        {
+          "amc": "ABL Funds",
+          "fund_name": "ABL Stock Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 6.32,
+          "fund_size_pkr": 9490850000.0,
+          "est_value_pkr": 599821720.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Islamic Equity Fund",
+          "is_shariah": true,
+          "portfolio_weight_pct": 11.52,
+          "fund_size_pkr": 1204000000.0,
+          "est_value_pkr": 138700800.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Stock Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 3.25,
+          "fund_size_pkr": 3004000000.0,
+          "est_value_pkr": 97630000.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Islamic Stock Fund",
+          "is_shariah": true,
+          "portfolio_weight_pct": 8.01,
+          "fund_size_pkr": 1071000000.0,
+          "est_value_pkr": 85787100.0
+        },
+        {
+          "amc": "NBP Funds",
+          "fund_name": "NBP ISLAMIC PRINCIPAL PROTECTION FUND - I -NBP ISLAMIC",
+          "is_shariah": true,
+          "portfolio_weight_pct": 3.0,
+          "fund_size_pkr": 1654000000.0,
+          "est_value_pkr": 49620000.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Islamic Pension Fund",
+          "is_shariah": true,
+          "portfolio_weight_pct": 6.3,
+          "fund_size_pkr": 556000000.0,
+          "est_value_pkr": 35028000.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Islamic Asset Allocation Fund",
+          "is_shariah": true,
+          "portfolio_weight_pct": 5.5,
+          "fund_size_pkr": 583000000.0,
+          "est_value_pkr": 32065000.0
+        },
+        {
+          "amc": "NBP Funds",
+          "fund_name": "NBP PAKISTAN GROWTH EXCHANGE TRADED FUND (NBPGETF)",
+          "is_shariah": false,
+          "portfolio_weight_pct": 9.4,
+          "fund_size_pkr": 300000000.0,
+          "est_value_pkr": 28200000.0
+        },
+        {
+          "amc": "NBP Funds",
+          "fund_name": "NBP ISLAMIC PRINCIPAL PROTECTION FUND - I - NBP ISLAMIC",
+          "is_shariah": true,
+          "portfolio_weight_pct": 3.0,
+          "fund_size_pkr": 800000000.0,
+          "est_value_pkr": 24000000.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Pension Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 3.29,
+          "fund_size_pkr": 613700000.0,
+          "est_value_pkr": 20190730.0
+        },
+        {
+          "amc": "ABL Funds",
+          "fund_name": "ABL Funds Equity Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 1.78,
+          "fund_size_pkr": 414170000.0,
+          "est_value_pkr": 7372226.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Multi Asset Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 1.42,
+          "fund_size_pkr": 175000000.0,
+          "est_value_pkr": 2485000.0
         }
       ]
     },
     "LUCK": {
       "symbol": "LUCK",
       "company_name": "Lucky Cement Limited",
-      "total_funds_holding": 11,
-      "total_est_value_pkr": 4373186780.0,
+      "total_funds_holding": 13,
+      "total_est_value_pkr": 4413250780.0,
       "funds": [
         {
           "amc": "NBP Funds",
@@ -227,8 +267,8 @@
         },
         {
           "amc": "NBP Funds",
-          "fund_name": "NBP Fund Management Limited",
-          "is_shariah": false,
+          "fund_name": "NBP ISLAMIC STOCK FUND (NISF)",
+          "is_shariah": true,
           "portfolio_weight_pct": 6.4,
           "fund_size_pkr": 13530000000.0,
           "est_value_pkr": 865920000.0
@@ -274,6 +314,14 @@
           "est_value_pkr": 28689600.0
         },
         {
+          "amc": "NBP Funds",
+          "fund_name": "NBP ISLAMIC PRINCIPAL PROTECTION FUND - I -NBP ISLAMIC",
+          "is_shariah": true,
+          "portfolio_weight_pct": 1.6,
+          "fund_size_pkr": 1654000000.0,
+          "est_value_pkr": 26464000.0
+        },
+        {
           "amc": "HBL Asset Management",
           "fund_name": "HBL Pension Fund",
           "is_shariah": false,
@@ -298,6 +346,14 @@
           "est_value_pkr": 18600000.0
         },
         {
+          "amc": "NBP Funds",
+          "fund_name": "NBP ISLAMIC PRINCIPAL PROTECTION FUND - I - NBP ISLAMIC",
+          "is_shariah": true,
+          "portfolio_weight_pct": 1.7,
+          "fund_size_pkr": 800000000.0,
+          "est_value_pkr": 13600000.0
+        },
+        {
           "amc": "HBL Asset Management",
           "fund_name": "HBL Multi Asset Fund",
           "is_shariah": false,
@@ -310,8 +366,8 @@
     "MEBL": {
       "symbol": "MEBL",
       "company_name": "Meezan Bank Limited",
-      "total_funds_holding": 10,
-      "total_est_value_pkr": 6988300250.0,
+      "total_funds_holding": 12,
+      "total_est_value_pkr": 7079098250.0,
       "funds": [
         {
           "amc": "NBP Funds",
@@ -323,8 +379,8 @@
         },
         {
           "amc": "NBP Funds",
-          "fund_name": "NBP Fund Management Limited",
-          "is_shariah": false,
+          "fund_name": "NBP ISLAMIC STOCK FUND (NISF)",
+          "is_shariah": true,
           "portfolio_weight_pct": 11.8,
           "fund_size_pkr": 13530000000.0,
           "est_value_pkr": 1596540000.0
@@ -354,6 +410,14 @@
           "est_value_pkr": 118452600.0
         },
         {
+          "amc": "NBP Funds",
+          "fund_name": "NBP ISLAMIC PRINCIPAL PROTECTION FUND - I -NBP ISLAMIC",
+          "is_shariah": true,
+          "portfolio_weight_pct": 3.7,
+          "fund_size_pkr": 1654000000.0,
+          "est_value_pkr": 61198000.0
+        },
+        {
           "amc": "HBL Asset Management",
           "fund_name": "HBL Islamic Pension Fund",
           "is_shariah": true,
@@ -376,6 +440,14 @@
           "portfolio_weight_pct": 7.36,
           "fund_size_pkr": 583000000.0,
           "est_value_pkr": 42908800.0
+        },
+        {
+          "amc": "NBP Funds",
+          "fund_name": "NBP ISLAMIC PRINCIPAL PROTECTION FUND - I - NBP ISLAMIC",
+          "is_shariah": true,
+          "portfolio_weight_pct": 3.7,
+          "fund_size_pkr": 800000000.0,
+          "est_value_pkr": 29600000.0
         },
         {
           "amc": "HBL Asset Management",
@@ -563,6 +635,78 @@
         }
       ]
     },
+    "MARI": {
+      "symbol": "MARI",
+      "company_name": "Mari Energies Limited",
+      "total_funds_holding": 8,
+      "total_est_value_pkr": 4492972630.0,
+      "funds": [
+        {
+          "amc": "NBP Funds",
+          "fund_name": "NBP STOCK FUND (NSF)",
+          "is_shariah": false,
+          "portfolio_weight_pct": 3.7,
+          "fund_size_pkr": 59528000000.0,
+          "est_value_pkr": 2202536000.0
+        },
+        {
+          "amc": "NBP Funds",
+          "fund_name": "NBP ISLAMIC STOCK FUND (NISF)",
+          "is_shariah": true,
+          "portfolio_weight_pct": 7.2,
+          "fund_size_pkr": 13530000000.0,
+          "est_value_pkr": 974160000.0
+        },
+        {
+          "amc": "NBP Funds",
+          "fund_name": "NBP ISLAMIC ENERGY FUND (NIEF)",
+          "is_shariah": true,
+          "portfolio_weight_pct": 13.4,
+          "fund_size_pkr": 4688000000.0,
+          "est_value_pkr": 628192000.0
+        },
+        {
+          "amc": "ABL Funds",
+          "fund_name": "ABL Stock Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 3.98,
+          "fund_size_pkr": 9490850000.0,
+          "est_value_pkr": 377735830.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Energy Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 10.73,
+          "fund_size_pkr": 2256000000.0,
+          "est_value_pkr": 242068800.0
+        },
+        {
+          "amc": "NBP Funds",
+          "fund_name": "NBP ISLAMIC PRINCIPAL PROTECTION FUND - I -NBP ISLAMIC",
+          "is_shariah": true,
+          "portfolio_weight_pct": 2.0,
+          "fund_size_pkr": 1654000000.0,
+          "est_value_pkr": 33080000.0
+        },
+        {
+          "amc": "NBP Funds",
+          "fund_name": "NBP PAKISTAN GROWTH EXCHANGE TRADED FUND (NBPGETF)",
+          "is_shariah": false,
+          "portfolio_weight_pct": 6.4,
+          "fund_size_pkr": 300000000.0,
+          "est_value_pkr": 19200000.0
+        },
+        {
+          "amc": "NBP Funds",
+          "fund_name": "NBP ISLAMIC PRINCIPAL PROTECTION FUND - I - NBP ISLAMIC",
+          "is_shariah": true,
+          "portfolio_weight_pct": 2.0,
+          "fund_size_pkr": 800000000.0,
+          "est_value_pkr": 16000000.0
+        }
+      ]
+    },
     "HBL": {
       "symbol": "HBL",
       "company_name": "Habib Bank Limited",
@@ -632,6 +776,78 @@
           "portfolio_weight_pct": 7.02,
           "fund_size_pkr": 175000000.0,
           "est_value_pkr": 12285000.0
+        }
+      ]
+    },
+    "HUBC": {
+      "symbol": "HUBC",
+      "company_name": "The Hub Power Company Limited",
+      "total_funds_holding": 8,
+      "total_est_value_pkr": 1509899213.0,
+      "funds": [
+        {
+          "amc": "ABL Funds",
+          "fund_name": "ABL Stock Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 9.71,
+          "fund_size_pkr": 9490850000.0,
+          "est_value_pkr": 921561535.0
+        },
+        {
+          "amc": "NBP Funds",
+          "fund_name": "NBP ISLAMIC ENERGY FUND (NIEF)",
+          "is_shariah": true,
+          "portfolio_weight_pct": 5.5,
+          "fund_size_pkr": 4688000000.0,
+          "est_value_pkr": 257840000.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Energy Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 8.5,
+          "fund_size_pkr": 2256000000.0,
+          "est_value_pkr": 191760000.0
+        },
+        {
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Islamic Equity Fund",
+          "is_shariah": true,
+          "portfolio_weight_pct": 3.49,
+          "fund_size_pkr": 1204000000.0,
+          "est_value_pkr": 42019600.0
+        },
+        {
+          "amc": "ABL Funds",
+          "fund_name": "ABL Funds Equity Fund",
+          "is_shariah": false,
+          "portfolio_weight_pct": 7.34,
+          "fund_size_pkr": 414170000.0,
+          "est_value_pkr": 30400078.0
+        },
+        {
+          "amc": "NBP Funds",
+          "fund_name": "NBP ISLAMIC PRINCIPAL PROTECTION FUND - I -NBP ISLAMIC",
+          "is_shariah": true,
+          "portfolio_weight_pct": 1.7,
+          "fund_size_pkr": 1654000000.0,
+          "est_value_pkr": 28118000.0
+        },
+        {
+          "amc": "NBP Funds",
+          "fund_name": "NBP PAKISTAN GROWTH EXCHANGE TRADED FUND (NBPGETF)",
+          "is_shariah": false,
+          "portfolio_weight_pct": 8.2,
+          "fund_size_pkr": 300000000.0,
+          "est_value_pkr": 24600000.0
+        },
+        {
+          "amc": "NBP Funds",
+          "fund_name": "NBP ISLAMIC PRINCIPAL PROTECTION FUND - I - NBP ISLAMIC",
+          "is_shariah": true,
+          "portfolio_weight_pct": 1.7,
+          "fund_size_pkr": 800000000.0,
+          "est_value_pkr": 13600000.0
         }
       ]
     },
@@ -939,99 +1155,51 @@
         }
       ]
     },
-    "MARI": {
-      "symbol": "MARI",
-      "company_name": "Mari Energies Limited",
+    "SNGP": {
+      "symbol": "SNGP",
+      "company_name": "Sui Northern Gas Pipelines Limited",
       "total_funds_holding": 5,
-      "total_est_value_pkr": 3815700630.0,
+      "total_est_value_pkr": 1341976778.0,
       "funds": [
         {
-          "amc": "NBP Funds",
-          "fund_name": "NBP STOCK FUND (NSF)",
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Growth Fund - Class A",
           "is_shariah": false,
-          "portfolio_weight_pct": 3.7,
-          "fund_size_pkr": 59528000000.0,
-          "est_value_pkr": 2202536000.0
+          "portfolio_weight_pct": 7.82,
+          "fund_size_pkr": 11370000000.0,
+          "est_value_pkr": 889134000.0
         },
         {
-          "amc": "NBP Funds",
-          "fund_name": "NBP Fund Management Limited",
+          "amc": "HBL Asset Management",
+          "fund_name": "HBL Investment Fund - Class A",
           "is_shariah": false,
-          "portfolio_weight_pct": 7.2,
-          "fund_size_pkr": 13530000000.0,
-          "est_value_pkr": 974160000.0
-        },
-        {
-          "amc": "ABL Funds",
-          "fund_name": "ABL Stock Fund",
-          "is_shariah": false,
-          "portfolio_weight_pct": 3.98,
-          "fund_size_pkr": 9490850000.0,
-          "est_value_pkr": 377735830.0
+          "portfolio_weight_pct": 5.34,
+          "fund_size_pkr": 4124000000.0,
+          "est_value_pkr": 220221600.0
         },
         {
           "amc": "HBL Asset Management",
           "fund_name": "HBL Energy Fund",
           "is_shariah": false,
-          "portfolio_weight_pct": 10.73,
+          "portfolio_weight_pct": 5.31,
           "fund_size_pkr": 2256000000.0,
-          "est_value_pkr": 242068800.0
+          "est_value_pkr": 119793600.0
         },
         {
           "amc": "NBP Funds",
-          "fund_name": "NBP PAKISTAN GROWTH EXCHANGE TRADED FUND (NBPGETF)",
-          "is_shariah": false,
-          "portfolio_weight_pct": 6.4,
-          "fund_size_pkr": 300000000.0,
-          "est_value_pkr": 19200000.0
-        }
-      ]
-    },
-    "HUBC": {
-      "symbol": "HUBC",
-      "company_name": "The Hub Power Company Limited",
-      "total_funds_holding": 5,
-      "total_est_value_pkr": 1210341213.0,
-      "funds": [
-        {
-          "amc": "ABL Funds",
-          "fund_name": "ABL Stock Fund",
-          "is_shariah": false,
-          "portfolio_weight_pct": 9.71,
-          "fund_size_pkr": 9490850000.0,
-          "est_value_pkr": 921561535.0
-        },
-        {
-          "amc": "HBL Asset Management",
-          "fund_name": "HBL Energy Fund",
-          "is_shariah": false,
-          "portfolio_weight_pct": 8.5,
-          "fund_size_pkr": 2256000000.0,
-          "est_value_pkr": 191760000.0
-        },
-        {
-          "amc": "HBL Asset Management",
-          "fund_name": "HBL Islamic Equity Fund",
+          "fund_name": "NBP ISLAMIC ENERGY FUND (NIEF)",
           "is_shariah": true,
-          "portfolio_weight_pct": 3.49,
-          "fund_size_pkr": 1204000000.0,
-          "est_value_pkr": 42019600.0
+          "portfolio_weight_pct": 2.2,
+          "fund_size_pkr": 4688000000.0,
+          "est_value_pkr": 103136000.0
         },
         {
           "amc": "ABL Funds",
           "fund_name": "ABL Funds Equity Fund",
           "is_shariah": false,
-          "portfolio_weight_pct": 7.34,
+          "portfolio_weight_pct": 2.34,
           "fund_size_pkr": 414170000.0,
-          "est_value_pkr": 30400078.0
-        },
-        {
-          "amc": "NBP Funds",
-          "fund_name": "NBP PAKISTAN GROWTH EXCHANGE TRADED FUND (NBPGETF)",
-          "is_shariah": false,
-          "portfolio_weight_pct": 8.2,
-          "fund_size_pkr": 300000000.0,
-          "est_value_pkr": 24600000.0
+          "est_value_pkr": 9691578.0
         }
       ]
     },
@@ -1083,46 +1251,6 @@
         }
       ]
     },
-    "SNGP": {
-      "symbol": "SNGP",
-      "company_name": "Sui Northern Gas Pipelines Limited",
-      "total_funds_holding": 4,
-      "total_est_value_pkr": 1238840778.0,
-      "funds": [
-        {
-          "amc": "HBL Asset Management",
-          "fund_name": "HBL Growth Fund - Class A",
-          "is_shariah": false,
-          "portfolio_weight_pct": 7.82,
-          "fund_size_pkr": 11370000000.0,
-          "est_value_pkr": 889134000.0
-        },
-        {
-          "amc": "HBL Asset Management",
-          "fund_name": "HBL Investment Fund - Class A",
-          "is_shariah": false,
-          "portfolio_weight_pct": 5.34,
-          "fund_size_pkr": 4124000000.0,
-          "est_value_pkr": 220221600.0
-        },
-        {
-          "amc": "HBL Asset Management",
-          "fund_name": "HBL Energy Fund",
-          "is_shariah": false,
-          "portfolio_weight_pct": 5.31,
-          "fund_size_pkr": 2256000000.0,
-          "est_value_pkr": 119793600.0
-        },
-        {
-          "amc": "ABL Funds",
-          "fund_name": "ABL Funds Equity Fund",
-          "is_shariah": false,
-          "portfolio_weight_pct": 2.34,
-          "fund_size_pkr": 414170000.0,
-          "est_value_pkr": 9691578.0
-        }
-      ]
-    },
     "TPLRF1": {
       "symbol": "TPLRF1",
       "company_name": "TPL REIT Fund I",
@@ -1163,6 +1291,38 @@
         }
       ]
     },
+    "ILP": {
+      "symbol": "ILP",
+      "company_name": "Interloop Limited",
+      "total_funds_holding": 3,
+      "total_est_value_pkr": 573048000.0,
+      "funds": [
+        {
+          "amc": "NBP Funds",
+          "fund_name": "NBP ISLAMIC STOCK FUND (NISF)",
+          "is_shariah": true,
+          "portfolio_weight_pct": 4.0,
+          "fund_size_pkr": 13530000000.0,
+          "est_value_pkr": 541200000.0
+        },
+        {
+          "amc": "NBP Funds",
+          "fund_name": "NBP ISLAMIC PRINCIPAL PROTECTION FUND - I -NBP ISLAMIC",
+          "is_shariah": true,
+          "portfolio_weight_pct": 1.2,
+          "fund_size_pkr": 1654000000.0,
+          "est_value_pkr": 19848000.0
+        },
+        {
+          "amc": "NBP Funds",
+          "fund_name": "NBP ISLAMIC PRINCIPAL PROTECTION FUND - I - NBP ISLAMIC",
+          "is_shariah": true,
+          "portfolio_weight_pct": 1.5,
+          "fund_size_pkr": 800000000.0,
+          "est_value_pkr": 12000000.0
+        }
+      ]
+    },
     "KOHC": {
       "symbol": "KOHC",
       "company_name": "Kohat Cement Company Limited",
@@ -1179,8 +1339,8 @@
         },
         {
           "amc": "NBP Funds",
-          "fund_name": "NBP Fund Management Limited",
-          "is_shariah": false,
+          "fund_name": "NBP ISLAMIC STOCK FUND (NISF)",
+          "is_shariah": true,
           "portfolio_weight_pct": 6.6,
           "fund_size_pkr": 13530000000.0,
           "est_value_pkr": 892980000.0
@@ -1248,22 +1408,6 @@
           "portfolio_weight_pct": 7.9,
           "fund_size_pkr": 3286000000.0,
           "est_value_pkr": 259594000.0
-        }
-      ]
-    },
-    "ILP": {
-      "symbol": "ILP",
-      "company_name": "Interloop Limited",
-      "total_funds_holding": 1,
-      "total_est_value_pkr": 541200000.0,
-      "funds": [
-        {
-          "amc": "NBP Funds",
-          "fund_name": "NBP Fund Management Limited",
-          "is_shariah": false,
-          "portfolio_weight_pct": 4.0,
-          "fund_size_pkr": 13530000000.0,
-          "est_value_pkr": 541200000.0
         }
       ]
     },
