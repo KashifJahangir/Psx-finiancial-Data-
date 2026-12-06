@@ -193,6 +193,7 @@ BUILTIN_PSX_NAMES = dict(BUILTIN_KSE100) | {
     "EFUL": "EFU Life Assurance Limited",
     "EPQL": "Engro Powergen Qadirpur Limited",
     "EXIDE": "Exide Pakistan Limited",
+    "FCEPL": "FrieslandCampina Engro Pakistan Limited",
     "FEROZ": "Ferozsons Laboratories Limited",
     "HSM": "Habib Sugar Mills Limited",
     "IBLHL": "IBL HealthCare Limited",
@@ -251,6 +252,7 @@ SECTOR_OR_CORP_SUFFIX = (
     r"Coal|Mining|Transmission|Services|Solutions)"
 )
 
+STRICT_END_RE = re.compile(rf"\b{STRICT_CORP_SUFFIX}(?=\s|$|[,\.\)])", re.I)
 LEGAL_ENDING_RE = re.compile(rf"\b{SECTOR_OR_CORP_SUFFIX}(?=\s|$|[,\.\)])", re.I)
 
 FULL_ENTITY_EXTRACT_RE = re.compile(
@@ -396,8 +398,8 @@ def parse_report_links_from_html(html: str, base_url: str, mode: str = "annual")
     soup = BeautifulSoup(html, "lxml")
     found = []
 
-    interim_pattern = re.compile(
-        r"\b(?:Quarterly|Quarter|Half[\s\-]?Yearly|Half[\s\-]?Year|Interim|"
+    strict_interim_pattern = re.compile(
+        r"\b(?:Half[\s\-]?Yearly|Half[\s\-]?Year|Condensed\s+Interim|"
         r"1Q|2Q|3Q|Q1|Q2|Q3|HY|9M|6M|3M|First\s+Quarter|Second\s+Quarter|Third\s+Quarter|"
         r"Three\s+Months|Six\s+Months|Nine\s+Months)\b",
         re.I,
@@ -405,7 +407,11 @@ def parse_report_links_from_html(html: str, base_url: str, mode: str = "annual")
 
     for row in soup.select("table tr"):
         row_text = re.sub(r"\s+", " ", row.get_text(" ", strip=True))
-        if not row_text or interim_pattern.search(row_text):
+        if not row_text or strict_interim_pattern.search(row_text):
+            continue
+
+        # Reject standalone Quarterly notices unless the row also explicitly mentions Annual
+        if re.search(r"\bQuarterly\b", row_text, re.I) and not re.search(r"\bAnnual\b", row_text, re.I):
             continue
 
         if mode == "annual" and not re.search(r"\bAnnual\b", row_text, re.I):
@@ -457,12 +463,17 @@ def fetch_company_annual_pdfs(symbol: str) -> list[dict]:
             for item in parse_report_links_from_html(resp.text, url, mode=mode):
                 combined.setdefault(item["url"], item)
 
-    # Query both Financials ("F") and Company Announcements ("C") endpoints
-    for ann_type in ("F", "C"):
+    # Targeted queries ensure March/April Dec-31 Annual Reports aren't pushed past top-80 by recent notices
+    for ann_type, q_str in (
+        ("F", ""),
+        ("C", "Annual Report"),
+        ("C", "Annual Accounts"),
+        ("C", ""),
+    ):
         resp = safe_request(
             "POST",
             "https://dps.psx.com.pk/announcements",
-            data={"type": ann_type, "symbol": symbol, "query": "", "count": "80", "offset": "0"},
+            data={"type": ann_type, "symbol": symbol, "query": q_str, "count": "80", "offset": "0"},
             headers={"X-Requested-With": "XMLHttpRequest"},
             timeout=25,
         )
@@ -478,7 +489,8 @@ def fetch_company_annual_pdfs(symbol: str) -> list[dict]:
 
 def clean_entity_name(raw: str) -> str:
     name = re.sub(r"\s+", " ", raw).strip(" :-–—•*·|0123456789.)(")
-    name = re.sub(r"^(?:[ivx]+|[a-z]|\d+)\s*[\)\.\-:]\s*", "", name, flags=re.I).strip()
+    # Only strip list item bullets like "a)" or "1." — never strip initials like "D.G." or "S.S."
+    name = re.sub(r"^(?:[ivx]+|\d+|[a-z])\)\s*|^(?:[ivx]+|\d+)\.\s*", "", name, flags=re.I).strip()
     name = re.sub(
         r"^(?:Subsidiaries|Subsidiary|Associates|Associated\s+Companies|Joint\s+Ventures|"
         r"Unlisted\s+Companies|Listed\s+Companies|Direct|Indirect|Note\s+\d+(?:\s+\d+)*|"
@@ -499,14 +511,19 @@ def clean_entity_name(raw: str) -> str:
 
 
 def is_valid_entity_name(name: str, parent_name: str) -> bool:
-    if len(name) < 7 or len(name) > 90:
+    if len(name) < 7 or len(name) > 95:
         return False
     if not name[0].isupper():
         return False
-    # Reject unbalanced parentheses like "Electricity (solar power"
     if name.count("(") != name.count(")"):
         return False
-    if normalize_name(name) == normalize_name(parent_name):
+
+    norm_ent = normalize_name(name)
+    norm_par = normalize_name(parent_name)
+    if not norm_ent or norm_ent == norm_par:
+        return False
+    # Reject wrapped tail fragments of the parent company itself (e.g. "Oilfields Limited" for "Pakistan Oilfields Limited")
+    if len(norm_ent) >= 10 and (norm_par.endswith(" " + norm_ent) or norm_par.startswith(norm_ent + " ")):
         return False
 
     if re.fullmatch(
@@ -534,7 +551,6 @@ def is_valid_entity_name(name: str, parent_name: str) -> bool:
     ):
         return False
 
-    # Reject foreign parent / shareholder descriptors (e.g. "Honda Motor Co Ltd. Japan")
     if re.search(
         r"\b(?:Japan|Korea|Germany|Switzerland|Netherlands|United\s+Kingdom|United\s+States|"
         r"Provident|Gratuity|Pension|Superannuation|Retirement|Employees'|Staff\s+Fund|"
@@ -548,10 +564,9 @@ def is_valid_entity_name(name: str, parent_name: str) -> bool:
         return False
 
     tokens = re.findall(r"[A-Za-z]+", name)
-    if len(tokens) < 2 or len(tokens) > 11:
+    if len(tokens) < 2 or len(tokens) > 12:
         return False
 
-    # Require at least 2 Title-Case/uppercase words and disallow random lowercase prose words
     cap_words = [t for t in tokens if t[0].isupper()]
     bad_lower = [t for t in tokens[1:] if t[0].islower() and t.lower() not in ALLOWED_LOWER_CONNECTORS]
     if len(cap_words) < 2 or len(bad_lower) > 0:
@@ -602,7 +617,7 @@ def classify_relationship(holding_pct: float, local_row_text: str) -> str:
 
 def parse_pct_token(tok: str, allow_bare: bool) -> float | None:
     raw = tok.strip()
-    if "," in raw:  # Reject formatted monetary amounts like 1,000 or 25,000
+    if "," in raw:
         return None
     has_pct = raw.endswith("%")
     txt = raw.rstrip("%").strip() if has_pct else raw
@@ -612,7 +627,6 @@ def parse_pct_token(tok: str, allow_bare: bool) -> float | None:
     m = re.fullmatch(r"(100(?:\.0{1,4})?|[1-9]?\d(?:\.\d{1,4})?)", txt)
     if m:
         val = float(m.group(1))
-        # When bare (no '%'), exclude 10.0 exact unless decimal is explicit (10.00) to avoid Rs. 10 par value
         if not has_pct and txt == "10":
             return None
         return val if 0.01 <= val <= 100.0 else None
@@ -636,7 +650,8 @@ def reconstruct_visual_lines(page) -> list[str]:
         line_parts = []
         prev_x = None
         for x, w_str in row_words:
-            if prev_x is not None and (x - prev_x) > 18.0:
+            # 10.5pt gap splits dense columns in bank & conglomerate holding tables
+            if prev_x is not None and (x - prev_x) > 10.5:
                 line_parts.append(" | ")
             elif line_parts:
                 line_parts.append(" ")
@@ -652,6 +667,7 @@ def extract_from_tables(
     parent_symbol: str,
     parent_name: str,
     norm_to_symbol: dict,
+    symbol_to_name: dict,
 ) -> list[dict]:
     results = []
     try:
@@ -665,7 +681,7 @@ def extract_from_tables(
             continue
 
         header_text = " ".join(str(c or "") for r in rows[:3] for c in r).lower()
-        if any(bad_hdr in header_text for bad_hdr in ("bank balance", "deposit", "markup", "mark-up", "rating")):
+        if any(bad_hdr in header_text for bad_hdr in ("bank balance", "deposit", "markup", "mark-up")):
             continue
 
         pct_col_indices = set()
@@ -712,6 +728,8 @@ def extract_from_tables(
                 listed_sym = resolve_listed_ticker(entity_candidate, norm_to_symbol)
                 if listed_sym == parent_symbol:
                     continue
+                if listed_sym and listed_sym in symbol_to_name:
+                    entity_candidate = symbol_to_name[listed_sym]
 
                 results.append({
                     "name": entity_candidate,
@@ -729,6 +747,7 @@ def extract_from_visual_lines(
     parent_symbol: str,
     parent_name: str,
     norm_to_symbol: dict,
+    symbol_to_name: dict,
 ) -> list[dict]:
     results = []
     lines = reconstruct_visual_lines(page)
@@ -736,7 +755,6 @@ def extract_from_visual_lines(
     table_window_countdown = 0
 
     for idx, line in enumerate(lines):
-        # 3-line header window catches wrapped headers like "Effective\n%age of\nholding"
         header_window = " ".join(lines[max(0, idx - 2): idx + 1]).lower()
 
         if any(
@@ -758,7 +776,8 @@ def extract_from_visual_lines(
         cols = [c.strip() for c in line.split("|") if c.strip()]
         if len(cols) >= 2:
             raw_first = cols[0]
-            # Check if previous visual line was the top half of a wrapped 2-line company name
+
+            # Stitch wrapped top line (e.g. "Maple Leaf Cement" + "Factory Limited")
             if idx > 0 and "|" not in lines[idx - 1]:
                 prev_txt = lines[idx - 1].strip()
                 if (
@@ -767,9 +786,21 @@ def extract_from_visual_lines(
                     and not re.search(r"\d", prev_txt)
                     and len(prev_txt.split()) <= 5
                 ):
-                    combined_first = clean_entity_name(f"{prev_txt} {raw_first}")
-                    if is_valid_entity_name(combined_first, parent_name):
-                        raw_first = combined_first
+                    combined_top = clean_entity_name(f"{prev_txt} {raw_first}")
+                    if is_valid_entity_name(combined_top, parent_name):
+                        raw_first = combined_top
+
+            # Stitch wrapped bottom corporate suffix (e.g. "Sindh Engro Coal Mining" + "Company Limited")
+            if idx + 1 < len(lines) and "|" not in lines[idx + 1] and not STRICT_END_RE.search(raw_first):
+                next_txt = lines[idx + 1].strip()
+                if re.match(
+                    r"^(?:Company\s+Limited|\(Private\)\s+Limited|\(Pvt\.?\)\s+Limited|Limited|Ltd\.?|Corporation)\b",
+                    next_txt,
+                    re.I,
+                ):
+                    combined_bot = clean_entity_name(f"{raw_first} {next_txt}")
+                    if is_valid_entity_name(combined_bot, parent_name):
+                        raw_first = combined_bot
 
             first_col_clean = clean_entity_name(raw_first)
             if is_valid_entity_name(first_col_clean, parent_name):
@@ -788,6 +819,8 @@ def extract_from_visual_lines(
                     if not is_upstream_parent_context(ctx, first_col_clean, parent_name):
                         listed_sym = resolve_listed_ticker(first_col_clean, norm_to_symbol)
                         if listed_sym != parent_symbol:
+                            if listed_sym and listed_sym in symbol_to_name:
+                                first_col_clean = symbol_to_name[listed_sym]
                             results.append({
                                 "name": first_col_clean,
                                 "listed_symbol": listed_sym,
@@ -796,10 +829,13 @@ def extract_from_visual_lines(
                             })
                             continue
 
-        m_inline = re.search(
-            r"([A-Z][A-Za-z0-9\s\(\)\.\-&',]{6,90}?)\s+(\d{1,3}(?:\.\d{1,4})?)\s*%",
-            line,
+        # Inline match (with '%' always allowed, or bare decimal when inside a holding-table window)
+        inline_pat = (
+            r"([A-Z][A-Za-z0-9\s\(\)\.\-&',]{6,90}?)\s+(100(?:\.0{1,4})?|[1-9]?\d\.\d{1,4})\b"
+            if in_holding_table
+            else r"([A-Z][A-Za-z0-9\s\(\)\.\-&',]{6,90}?)\s+(\d{1,3}(?:\.\d{1,4})?)\s*%"
         )
+        m_inline = re.search(inline_pat, line)
         if m_inline:
             raw_ent = clean_entity_name(m_inline.group(1))
             pct = float(m_inline.group(2))
@@ -808,6 +844,8 @@ def extract_from_visual_lines(
                 if not is_upstream_parent_context(ctx, raw_ent, parent_name):
                     listed_sym = resolve_listed_ticker(raw_ent, norm_to_symbol)
                     if listed_sym != parent_symbol:
+                        if listed_sym and listed_sym in symbol_to_name:
+                            raw_ent = symbol_to_name[listed_sym]
                         results.append({
                             "name": raw_ent,
                             "listed_symbol": listed_sym,
@@ -823,6 +861,7 @@ def parse_company_annual_report(
     symbol: str,
     company_name: str,
     norm_to_symbol: dict,
+    symbol_to_name: dict,
 ) -> tuple[list[dict], str, bool]:
     merged: dict[str, dict] = {}
     report_period = ""
@@ -878,8 +917,12 @@ def parse_company_annual_report(
             ):
                 continue
 
-            table_items = extract_from_tables(page, page_text, symbol, company_name, norm_to_symbol)
-            visual_items = extract_from_visual_lines(page, page_text, symbol, company_name, norm_to_symbol)
+            table_items = extract_from_tables(
+                page, page_text, symbol, company_name, norm_to_symbol, symbol_to_name
+            )
+            visual_items = extract_from_visual_lines(
+                page, page_text, symbol, company_name, norm_to_symbol, symbol_to_name
+            )
 
             for item in table_items + visual_items:
                 dedup_key = f"SYM:{item['listed_symbol']}" if item["listed_symbol"] else f"NAME:{normalize_name(item['name'])}"
@@ -936,7 +979,9 @@ def main():
         used_period = ""
 
         for rep in candidates[:5]:
-            holdings, period, is_annual = parse_company_annual_report(rep["url"], sym, comp_name, norm_to_symbol)
+            holdings, period, is_annual = parse_company_annual_report(
+                rep["url"], sym, comp_name, norm_to_symbol, symbol_to_name
+            )
             if not is_annual:
                 continue
             used_pdf = rep["url"]
