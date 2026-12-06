@@ -1,9 +1,9 @@
 {
-  "last_updated_utc": "2026-12-06T20:06:37.685766+00:00",
+  "last_updated_utc": "2026-12-06T20:59:16.373330+00:00",
   "index": "KSE-100",
   "total_kse100_companies": 97,
-  "companies_with_subsidiaries": 25,
-  "total_subsidiaries_and_associates": 114,
+  "companies_with_subsidiaries": 23,
+  "total_subsidiaries_and_associates": 117,
   "companies": {
     "ABL": {
       "symbol": "ABL",
@@ -294,8 +294,14 @@
       "company_name": "Dolmen City REIT",
       "report_period": "June 30, 2026",
       "source_pdf": "https://dps.psx.com.pk/download/document/287435.pdf",
-      "total_holdings_count": 2,
+      "total_holdings_count": 8,
       "subsidiaries_and_associates": [
+        {
+          "name": "Dubai Islamic Bank Pakistan Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 81.96
+        },
         {
           "name": "Dolmen (Private) Limited",
           "listed_symbol": null,
@@ -307,6 +313,36 @@
           "listed_symbol": null,
           "relationship": "Associate",
           "holding_pct": 37.5
+        },
+        {
+          "name": "Askari Bank Limited",
+          "listed_symbol": "AKBL",
+          "relationship": "Associate",
+          "holding_pct": 10.33
+        },
+        {
+          "name": "National Bank of Pakistan",
+          "listed_symbol": "NBP",
+          "relationship": "Associate",
+          "holding_pct": 2.35
+        },
+        {
+          "name": "Habib Bank Limited",
+          "listed_symbol": "HBL",
+          "relationship": "Associate",
+          "holding_pct": 1.22
+        },
+        {
+          "name": "Meezan Bank Limited",
+          "listed_symbol": "MEBL",
+          "relationship": "Associate",
+          "holding_pct": 0.83
+        },
+        {
+          "name": "Faysal Bank Limited",
+          "listed_symbol": "FABL",
+          "relationship": "Associate",
+          "holding_pct": 0.01
         }
       ]
     },
@@ -457,7 +493,7 @@
       "symbol": "HGFA",
       "company_name": "HBL Growth Fund",
       "report_period": "",
-      "source_pdf": "",
+      "source_pdf": "https://dps.psx.com.pk/download/attachment/255837-1.pdf",
       "total_holdings_count": 0,
       "subsidiaries_and_associates": []
     },
@@ -656,13 +692,19 @@
       "company_name": "Kohinoor Textile Mills Limited",
       "report_period": "",
       "source_pdf": "https://dps.psx.com.pk/download/document/281775.pdf",
-      "total_holdings_count": 6,
+      "total_holdings_count": 7,
       "subsidiaries_and_associates": [
         {
           "name": "Maple Leaf Capital Limited",
           "listed_symbol": null,
           "relationship": "Subsidiary",
           "holding_pct": 82.92
+        },
+        {
+          "name": "Maple Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 58.85
         },
         {
           "name": "Maple Leaf Cement Factory Limited",
@@ -767,7 +809,7 @@
           "holding_pct": 2.57
         },
         {
-          "name": "B Pakistan Limited",
+          "name": "Y.B Pakistan Limited",
           "listed_symbol": null,
           "relationship": "Associate",
           "holding_pct": 2.57
@@ -806,7 +848,7 @@
           "holding_pct": 25.0
         },
         {
-          "name": "Oil and Gas Development Company Limited",
+          "name": "Oil & Gas Development Company Limited",
           "listed_symbol": "OGDC",
           "relationship": "Associate",
           "holding_pct": 20.0
@@ -920,15 +962,8 @@
       "company_name": "National Foods Limited",
       "report_period": "",
       "source_pdf": "https://dps.psx.com.pk/download/document/284419.pdf",
-      "total_holdings_count": 1,
-      "subsidiaries_and_associates": [
-        {
-          "name": "ATC Holdings",
-          "listed_symbol": null,
-          "relationship": "Associate",
-          "holding_pct": 35.95
-        }
-      ]
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
     },
     "NBP": {
       "symbol": "NBP",
@@ -959,7 +994,7 @@
       "company_name": "Nishat Mills Limited",
       "report_period": "",
       "source_pdf": "https://dps.psx.com.pk/download/document/285069.pdf",
-      "total_holdings_count": 7,
+      "total_holdings_count": 5,
       "subsidiaries_and_associates": [
         {
           "name": "Nishat USA Inc",
@@ -986,22 +1021,10 @@
           "holding_pct": 100.0
         },
         {
-          "name": "G. Khan Cement",
-          "listed_symbol": null,
-          "relationship": "Associate",
-          "holding_pct": 31.4
-        },
-        {
-          "name": "Nishat Power",
+          "name": "Nishat Power Limited",
           "listed_symbol": "NPL",
           "relationship": "Associate",
           "holding_pct": 24.13
-        },
-        {
-          "name": "MCB Bank Limited",
-          "listed_symbol": "MCB",
-          "relationship": "Associate",
-          "holding_pct": 8.03
         }
       ]
     },
@@ -1095,15 +1118,8 @@
       "company_name": "Pakistan Oilfields Limited",
       "report_period": "June 30, 2026",
       "source_pdf": "https://dps.psx.com.pk/download/document/283669.pdf",
-      "total_holdings_count": 1,
-      "subsidiaries_and_associates": [
-        {
-          "name": "Oilfields Limited",
-          "listed_symbol": null,
-          "relationship": "Associate",
-          "holding_pct": 49.0
-        }
-      ]
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
     },
     "POWER": {
       "symbol": "POWER",
@@ -1113,13 +1129,13 @@
       "total_holdings_count": 2,
       "subsidiaries_and_associates": [
         {
-          "name": "Arif Habib Corporation Limited",
+          "name": "Arif Habib Limited",
           "listed_symbol": "AHL",
           "relationship": "Associate",
           "holding_pct": 26.7
         },
         {
-          "name": "Habib Sugar Mills Ltd",
+          "name": "Habib Sugar Mills Limited",
           "listed_symbol": "HSM",
           "relationship": "Associate",
           "holding_pct": 0.01
@@ -1257,7 +1273,7 @@
           "holding_pct": 87.2
         },
         {
-          "name": "IBL Healthcare Limited",
+          "name": "IBL HealthCare Limited",
           "listed_symbol": "IBLHL",
           "relationship": "Subsidiary",
           "holding_pct": 74.19
