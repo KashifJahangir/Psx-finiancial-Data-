@@ -1,0 +1,785 @@
+{
+  "last_updated_utc": "2026-12-06T17:42:39.722456+00:00",
+  "index": "KSE-100",
+  "total_kse100_companies": 97,
+  "companies_with_subsidiaries": 0,
+  "total_subsidiaries_and_associates": 0,
+  "companies": {
+    "ABL": {
+      "symbol": "ABL",
+      "company_name": "Allied Bank Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "ABOT": {
+      "symbol": "ABOT",
+      "company_name": "Abbott Laboratories (Pakistan) Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "AGP": {
+      "symbol": "AGP",
+      "company_name": "AGP Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "AHCL": {
+      "symbol": "AHCL",
+      "company_name": "Arif Habib Corporation Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "AICL": {
+      "symbol": "AICL",
+      "company_name": "Adamjee Insurance Company Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "AIRLINK": {
+      "symbol": "AIRLINK",
+      "company_name": "Air Link Communication Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "AKBL": {
+      "symbol": "AKBL",
+      "company_name": "Askari Bank Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "APL": {
+      "symbol": "APL",
+      "company_name": "Attock Petroleum Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "ATLH": {
+      "symbol": "ATLH",
+      "company_name": "Atlas Honda Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "ATRL": {
+      "symbol": "ATRL",
+      "company_name": "Attock Refinery Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "BAFL": {
+      "symbol": "BAFL",
+      "company_name": "Bank Alfalah Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "BAHL": {
+      "symbol": "BAHL",
+      "company_name": "Bank AL Habib Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "BML": {
+      "symbol": "BML",
+      "company_name": "Bank Makramah Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "BNWM": {
+      "symbol": "BNWM",
+      "company_name": "Bannu Woollen Mills Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "BOP": {
+      "symbol": "BOP",
+      "company_name": "The Bank of Punjab",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "BWCL": {
+      "symbol": "BWCL",
+      "company_name": "Bestway Cement Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "CHCC": {
+      "symbol": "CHCC",
+      "company_name": "Cherat Cement Company Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "CNERGY": {
+      "symbol": "CNERGY",
+      "company_name": "Cnergyico PK  Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "COLG": {
+      "symbol": "COLG",
+      "company_name": "Colgate-Palmolive (Pakistan) Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "CPHL": {
+      "symbol": "CPHL",
+      "company_name": "Citi Pharma Ltd.",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "DCR": {
+      "symbol": "DCR",
+      "company_name": "Dolmen City REIT",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "DGKC": {
+      "symbol": "DGKC",
+      "company_name": "D.G. Khan Cement Company Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "EFERT": {
+      "symbol": "EFERT",
+      "company_name": "Engro Fertilizers Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "ENGROH": {
+      "symbol": "ENGROH",
+      "company_name": "Engro Holdings Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "FABL": {
+      "symbol": "FABL",
+      "company_name": "Faysal Bank Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "FATIMA": {
+      "symbol": "FATIMA",
+      "company_name": "Fatima Fertilizer Company Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "FCCL": {
+      "symbol": "FCCL",
+      "company_name": "Fauji Cement Company Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "FFC": {
+      "symbol": "FFC",
+      "company_name": "Fauji Fertilizer Company Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "FFL": {
+      "symbol": "FFL",
+      "company_name": "Fauji Foods Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "FHAM": {
+      "symbol": "FHAM",
+      "company_name": "First Habib Modaraba",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "GADT": {
+      "symbol": "GADT",
+      "company_name": "Gadoon Textile Mills Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "GAL": {
+      "symbol": "GAL",
+      "company_name": "Ghandhara Automobiles Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "GHGL": {
+      "symbol": "GHGL",
+      "company_name": "Ghani Glass Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "GHNI": {
+      "symbol": "GHNI",
+      "company_name": "Ghandhara Industries Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "GLAXO": {
+      "symbol": "GLAXO",
+      "company_name": "GlaxoSmithKline Pakistan Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "HALEON": {
+      "symbol": "HALEON",
+      "company_name": "Haleon Pakistan Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "HBL": {
+      "symbol": "HBL",
+      "company_name": "Habib Bank Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "HCAR": {
+      "symbol": "HCAR",
+      "company_name": "Honda Atlas Cars (Pakistan) Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "HGFA": {
+      "symbol": "HGFA",
+      "company_name": "HBL Growth Fund",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "HINOON": {
+      "symbol": "HINOON",
+      "company_name": "Highnoon Laboratories Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "HMB": {
+      "symbol": "HMB",
+      "company_name": "Habib Metropolitan Bank Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "HUBC": {
+      "symbol": "HUBC",
+      "company_name": "The Hub Power Company Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "IBFL": {
+      "symbol": "IBFL",
+      "company_name": "Ibrahim Fibres Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "ILP": {
+      "symbol": "ILP",
+      "company_name": "Interloop Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "INDU": {
+      "symbol": "INDU",
+      "company_name": "Indus Motor Company Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "INIL": {
+      "symbol": "INIL",
+      "company_name": "International Industries Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "ISL": {
+      "symbol": "ISL",
+      "company_name": "International Steels Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "JDWS": {
+      "symbol": "JDWS",
+      "company_name": "JDW Sugar Mills Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "JVDC": {
+      "symbol": "JVDC",
+      "company_name": "Javedan Corporation Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "KAPCO": {
+      "symbol": "KAPCO",
+      "company_name": "Kot Addu Power Company Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "KEL": {
+      "symbol": "KEL",
+      "company_name": "K-Electric Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "KOHC": {
+      "symbol": "KOHC",
+      "company_name": "Kohat Cement Company Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "KTML": {
+      "symbol": "KTML",
+      "company_name": "Kohinoor Textile Mills Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "LCI": {
+      "symbol": "LCI",
+      "company_name": "Lucky Core Industries Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "LUCK": {
+      "symbol": "LUCK",
+      "company_name": "Lucky Cement Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "MARI": {
+      "symbol": "MARI",
+      "company_name": "Mari Energies Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "MCB": {
+      "symbol": "MCB",
+      "company_name": "MCB Bank Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "MEBL": {
+      "symbol": "MEBL",
+      "company_name": "Meezan Bank Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "MLCF": {
+      "symbol": "MLCF",
+      "company_name": "Maple Leaf Cement Factory Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "MTL": {
+      "symbol": "MTL",
+      "company_name": "Millat Tractors Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "MUREB": {
+      "symbol": "MUREB",
+      "company_name": "Murree Brewery Company Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "NATF": {
+      "symbol": "NATF",
+      "company_name": "National Foods Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "NBP": {
+      "symbol": "NBP",
+      "company_name": "National Bank of Pakistan",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "NCPL": {
+      "symbol": "NCPL",
+      "company_name": "Nishat Chunian Power Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "NESTLE": {
+      "symbol": "NESTLE",
+      "company_name": "Nestle Pakistan Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "NML": {
+      "symbol": "NML",
+      "company_name": "Nishat Mills Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "NOVENTRA": {
+      "symbol": "NOVENTRA",
+      "company_name": "Noventra Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "NPL": {
+      "symbol": "NPL",
+      "company_name": "Nishat Power Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "OGDC": {
+      "symbol": "OGDC",
+      "company_name": "Oil & Gas Development Company Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "PAEL": {
+      "symbol": "PAEL",
+      "company_name": "Pak Elektron Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "PAKT": {
+      "symbol": "PAKT",
+      "company_name": "Pakistan Tobacco Company Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "PGLC": {
+      "symbol": "PGLC",
+      "company_name": "Pak-Gulf Leasing Company Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "PIBTL": {
+      "symbol": "PIBTL",
+      "company_name": "Pakistan International Bulk Terminal",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "PIOC": {
+      "symbol": "PIOC",
+      "company_name": "Pioneer Cement Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "PKGS": {
+      "symbol": "PKGS",
+      "company_name": "Packages Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "POL": {
+      "symbol": "POL",
+      "company_name": "Pakistan Oilfields Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "POWER": {
+      "symbol": "POWER",
+      "company_name": "Power Cement Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "PPL": {
+      "symbol": "PPL",
+      "company_name": "Pakistan Petroleum Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "PSEL": {
+      "symbol": "PSEL",
+      "company_name": "Pakistan Services Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "PSO": {
+      "symbol": "PSO",
+      "company_name": "Pakistan State Oil Company Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "PSX": {
+      "symbol": "PSX",
+      "company_name": "Pakistan Stock Exchange Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "PTC": {
+      "symbol": "PTC",
+      "company_name": "Pakistan Telecommunication Company Ltd",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "SAZEW": {
+      "symbol": "SAZEW",
+      "company_name": "Sazgar Engineering Works Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "SCBPL": {
+      "symbol": "SCBPL",
+      "company_name": "Standard Chartered Bank (Pak) Ltd",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "SEARL": {
+      "symbol": "SEARL",
+      "company_name": "The Searle Company Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "SHFA": {
+      "symbol": "SHFA",
+      "company_name": "Shifa International Hospitals Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "SRVI": {
+      "symbol": "SRVI",
+      "company_name": "Service Industries Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "SSGC": {
+      "symbol": "SSGC",
+      "company_name": "Sui Southern Gas Company Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "SSOM": {
+      "symbol": "SSOM",
+      "company_name": "S.S.Oil Mills Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "SYS": {
+      "symbol": "SYS",
+      "company_name": "Systems Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "TGL": {
+      "symbol": "TGL",
+      "company_name": "Tariq Glass Industries Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "THALL": {
+      "symbol": "THALL",
+      "company_name": "Thal Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "TPLRF1": {
+      "symbol": "TPLRF1",
+      "company_name": "TPL REIT Fund I",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "TRG": {
+      "symbol": "TRG",
+      "company_name": "TRG Pakistan Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "UBL": {
+      "symbol": "UBL",
+      "company_name": "United Bank Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "UPFL": {
+      "symbol": "UPFL",
+      "company_name": "Unilever Pakistan Foods Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "YOUW": {
+      "symbol": "YOUW",
+      "company_name": "Yousaf Weaving Mills Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    }
+  }
+}
