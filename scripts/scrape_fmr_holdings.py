@@ -31,7 +31,6 @@ AMC_SOURCES = [
     {"amc": "Faysal Funds", "url": "https://www.faysalfunds.com/"},
 ]
 
-# Official PSX legal names so company_name is always standardized
 OFFICIAL_NAMES = {
     "OGDC": "Oil & Gas Development Company Limited",
     "PPL": "Pakistan Petroleum Limited",
@@ -103,7 +102,6 @@ OFFICIAL_NAMES = {
     "TPLRF1": "TPL REIT Fund I",
 }
 
-# Full + abbreviated FMR name variants -> Official PSX Ticker
 COMPANY_ALIASES = {
     "mari petroleum": "MARI",
     "mari energies": "MARI",
@@ -227,12 +225,10 @@ def fetch_psx_symbol_map() -> tuple[dict, dict]:
 def match_ticker(raw_text: str, norm_to_symbol: dict, symbol_to_name: dict) -> tuple[str | None, str]:
     cleaned_raw = re.sub(r"\s+", " ", raw_text).strip()
 
-    # 1. Direct PSX ticker match (e.g., "OGDC", "MEBL", "FFC")
     upper_token = cleaned_raw.upper()
     if upper_token in symbol_to_name:
         return upper_token, symbol_to_name[upper_token]
 
-    # 2. Exact normalized company name match
     norm = normalize_company_name(cleaned_raw)
     if not norm or len(norm) < 3:
         return None, ""
@@ -241,7 +237,6 @@ def match_ticker(raw_text: str, norm_to_symbol: dict, symbol_to_name: dict) -> t
         sym = norm_to_symbol[norm]
         return sym, symbol_to_name.get(sym, cleaned_raw)
 
-    # 3. Suffix/substring match against known PSX companies
     for known_norm, sym in sorted(norm_to_symbol.items(), key=lambda x: len(x[0]), reverse=True):
         if len(known_norm) >= 6 and (norm == known_norm or norm.endswith(" " + known_norm)):
             return sym, symbol_to_name.get(sym, cleaned_raw)
@@ -250,7 +245,6 @@ def match_ticker(raw_text: str, norm_to_symbol: dict, symbol_to_name: dict) -> t
 
 
 def discover_latest_fmr_pdfs(amc_name: str, page_url: str, max_pdfs: int = 2) -> list[str]:
-    """Finds the newest FMR PDF links without downloading them."""
     pdf_urls = []
     report_keywords = [
         "fmr", "fund-manager", "fund_manager", "performance", "report",
@@ -307,17 +301,23 @@ def parse_fund_size_pkr(text: str) -> float:
 
 
 def extract_fund_name(page_text: str, amc_name: str) -> str:
-    """Extracts the mutual fund title while filtering out AMC corporate headers and table labels."""
     bad_phrases = [
         "fund manager", "fund management", "asset management", "investment management",
         "monthly report", "objective", "benchmark", "fund type",
         "open end", "closed end", "scheme", "category", "risk profile"
     ]
     lines = [re.sub(r"\s+", " ", ln).strip() for ln in page_text.splitlines() if ln.strip()]
+    header_blob = " ".join(lines[:18])
+
     for line in lines[:15]:
         if re.search(r"\b(Fund|ETF|Plan)\b", line, re.I) and 6 <= len(line) <= 85:
             if not any(bad in line.lower() for bad in bad_phrases):
+                if re.search(r"\s*-\s*NBP ISLAMIC$", line, flags=re.I):
+                    plan_match = re.search(r"\bPlan\s*[-–]?\s*(I{1,3}|IV|V|[1-5])\b", header_blob, re.I)
+                    suffix = f" ({plan_match.group(0).strip()})" if plan_match else ""
+                    line = re.sub(r"\s*-\s*NBP ISLAMIC$", suffix, line, flags=re.I)
                 return f"ABL {line}" if amc_name == "ABL Funds" and line == "Stock Fund" else line
+
     return f"{amc_name} Equity Fund"
 
 
@@ -330,6 +330,8 @@ def parse_pdf_in_memory(pdf_url: str, amc_name: str, norm_to_symbol: dict, symbo
             return []
 
         doc = fitz.open(stream=resp.content, filetype="pdf")
+        seen_names_in_pdf = {}
+
         for page_num in range(len(doc)):
             page_text = doc[page_num].get_text("text")
 
@@ -342,12 +344,15 @@ def parse_pdf_in_memory(pdf_url: str, amc_name: str, norm_to_symbol: dict, symbo
                 continue
 
             fund_name = extract_fund_name(page_text, amc_name)
+            seen_names_in_pdf[fund_name] = seen_names_in_pdf.get(fund_name, 0) + 1
+            if seen_names_in_pdf[fund_name] > 1:
+                fund_name = f"{fund_name} (Plan {seen_names_in_pdf[fund_name]})"
+
             fund_size_pkr = parse_fund_size_pkr(page_text)
             is_shariah = bool(re.search(r"\b(Islamic|Shariah|Meezan|Alhamra|Al-Ameen)\b", fund_name + " " + amc_name, re.I))
 
             section_text = page_text[header_match.end(): header_match.end() + 1200]
 
-            # Matches both "Company Name 12.45%" and "Company Name 12.45" (when % is in column header)
             pattern_name_first = re.findall(
                 r"([A-Za-z][A-Za-z0-9\s\(\)\.\-&',]{1,65}?)\s+(\d{1,2}\.\d{1,2})\s*%?(?:\s|\n|$)",
                 section_text
