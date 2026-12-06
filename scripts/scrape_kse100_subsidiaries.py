@@ -1,5 +1,6 @@
 import json
 import os
+import random
 import re
 import time
 from datetime import datetime, timezone
@@ -13,157 +14,204 @@ except ImportError:
 import requests
 import urllib3
 from bs4 import BeautifulSoup
+from requests.adapters import HTTPAdapter
+from urllib3.util.retry import Retry
 
 urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
 
-HEADERS = {
+BASE_HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
                   "(KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36",
     "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+    "Accept-Language": "en-US,en;q=0.9",
+    "Referer": "https://dps.psx.com.pk/",
 }
 
-SESSION = requests.Session()
-SESSION.headers.update(HEADERS)
 
-# Comprehensive PSX listed directory so listed_symbol resolves accurately for subsidiaries & associates
-BUILTIN_PSX_NAMES = {
-    "ABL": "Allied Bank Limited",
-    "ABOT": "Abbott Laboratories (Pakistan) Limited",
+def create_session() -> requests.Session:
+    session = requests.Session()
+    retry = Retry(
+        total=4,
+        connect=4,
+        read=4,
+        backoff_factor=1.5,
+        status_forcelist=[429, 500, 502, 503, 504],
+        allowed_methods=["GET", "POST"],
+        raise_on_status=False,
+    )
+    adapter = HTTPAdapter(max_retries=retry, pool_connections=10, pool_maxsize=10)
+    session.mount("https://", adapter)
+    session.mount("http://", adapter)
+    session.headers.update(BASE_HEADERS)
+    return session
+
+
+SESSION = create_session()
+
+
+def safe_request(method: str, url: str, **kwargs) -> requests.Response | None:
+    kwargs.setdefault("timeout", 30)
+    kwargs.setdefault("verify", False)
+    for attempt in range(1, 5):
+        try:
+            resp = SESSION.request(method, url, **kwargs)
+            if resp.status_code == 200:
+                return resp
+            if resp.status_code in (429, 500, 502, 503, 504):
+                time.sleep(1.5 * attempt + random.uniform(0.2, 0.8))
+                continue
+            return resp
+        except Exception as e:
+            if attempt == 4:
+                print(f"   [WARN] Request failed after 4 attempts ({url}): {e}")
+                return None
+            time.sleep(1.5 * attempt + random.uniform(0.3, 1.0))
+    return None
+
+
+# Fallback KSE-100 constituents so transient /indices disconnects never abort the pipeline
+BUILTIN_KSE100 = [
+    ("ABL", "Allied Bank Limited"),
+    ("ABOT", "Abbott Laboratories (Pakistan) Limited"),
+    ("AGP", "AGP Limited"),
+    ("AHCL", "Arif Habib Corporation Limited"),
+    ("AICL", "Adamjee Insurance Company Limited"),
+    ("AIRLINK", "Air Link Communication Limited"),
+    ("AKBL", "Askari Bank Limited"),
+    ("APL", "Attock Petroleum Limited"),
+    ("ATLH", "Atlas Honda Limited"),
+    ("ATRL", "Attock Refinery Limited"),
+    ("AVN", "Avanceon Limited"),
+    ("BAFL", "Bank Alfalah Limited"),
+    ("BAHL", "Bank AL Habib Limited"),
+    ("BML", "Bank Makramah Limited"),
+    ("BNWM", "Bannu Woollen Mills Limited"),
+    ("BOP", "The Bank of Punjab"),
+    ("BWCL", "Bestway Cement Limited"),
+    ("CHCC", "Cherat Cement Company Limited"),
+    ("CNERGY", "Cnergyico PK Limited"),
+    ("COLG", "Colgate-Palmolive (Pakistan) Limited"),
+    ("CPHL", "Citi Pharma Limited"),
+    ("DCR", "Dolmen City REIT"),
+    ("DGKC", "D.G. Khan Cement Company Limited"),
+    ("EFERT", "Engro Fertilizers Limited"),
+    ("EFUG", "EFU General Insurance Limited"),
+    ("ENGROH", "Engro Holdings Limited"),
+    ("EPCL", "Engro Polymer & Chemicals Limited"),
+    ("FABL", "Faysal Bank Limited"),
+    ("FATIMA", "Fatima Fertilizer Company Limited"),
+    ("FCCL", "Fauji Cement Company Limited"),
+    ("FFC", "Fauji Fertilizer Company Limited"),
+    ("FFL", "Fauji Foods Limited"),
+    ("FHAM", "First Habib Modaraba"),
+    ("GADT", "Gadoon Textile Mills Limited"),
+    ("GAL", "Ghandhara Automobiles Limited"),
+    ("GATM", "Gul Ahmed Textile Mills Limited"),
+    ("GHGL", "Ghani Glass Limited"),
+    ("GHNI", "Ghandhara Industries Limited"),
+    ("GLAXO", "GlaxoSmithKline Pakistan Limited"),
+    ("HALEON", "Haleon Pakistan Limited"),
+    ("HBL", "Habib Bank Limited"),
+    ("HCAR", "Honda Atlas Cars (Pakistan) Limited"),
+    ("HGFA", "HBL Growth Fund"),
+    ("HINOON", "Highnoon Laboratories Limited"),
+    ("HMB", "Habib Metropolitan Bank Limited"),
+    ("HUBC", "The Hub Power Company Limited"),
+    ("IBFL", "Ibrahim Fibres Limited"),
+    ("ILP", "Interloop Limited"),
+    ("INDU", "Indus Motor Company Limited"),
+    ("INIL", "International Industries Limited"),
+    ("ISL", "International Steels Limited"),
+    ("JDWS", "JDW Sugar Mills Limited"),
+    ("JVDC", "Javedan Corporation Limited"),
+    ("KAPCO", "Kot Addu Power Company Limited"),
+    ("KEL", "K-Electric Limited"),
+    ("KOHC", "Kohat Cement Company Limited"),
+    ("KTML", "Kohinoor Textile Mills Limited"),
+    ("LCI", "Lucky Core Industries Limited"),
+    ("LUCK", "Lucky Cement Limited"),
+    ("MARI", "Mari Energies Limited"),
+    ("MCB", "MCB Bank Limited"),
+    ("MEBL", "Meezan Bank Limited"),
+    ("MLCF", "Maple Leaf Cement Factory Limited"),
+    ("MTL", "Millat Tractors Limited"),
+    ("MUGHAL", "Mughal Iron & Steel Industries Limited"),
+    ("MUREB", "Murree Brewery Company Limited"),
+    ("NATF", "National Foods Limited"),
+    ("NBP", "National Bank of Pakistan"),
+    ("NCPL", "Nishat Chunian Power Limited"),
+    ("NESTLE", "Nestle Pakistan Limited"),
+    ("NML", "Nishat Mills Limited"),
+    ("NPL", "Nishat Power Limited"),
+    ("OGDC", "Oil & Gas Development Company Limited"),
+    ("PAEL", "Pak Elektron Limited"),
+    ("PAKT", "Pakistan Tobacco Company Limited"),
+    ("PGLC", "Pak-Gulf Leasing Company Limited"),
+    ("PIBTL", "Pakistan International Bulk Terminal Limited"),
+    ("PIOC", "Pioneer Cement Limited"),
+    ("PKGS", "Packages Limited"),
+    ("POL", "Pakistan Oilfields Limited"),
+    ("POWER", "Power Cement Limited"),
+    ("PPL", "Pakistan Petroleum Limited"),
+    ("PSEL", "Pakistan Services Limited"),
+    ("PSO", "Pakistan State Oil Company Limited"),
+    ("PSX", "Pakistan Stock Exchange Limited"),
+    ("PTC", "Pakistan Telecommunication Company Limited"),
+    ("SAZEW", "Sazgar Engineering Works Limited"),
+    ("SCBPL", "Standard Chartered Bank (Pakistan) Limited"),
+    ("SEARL", "The Searle Company Limited"),
+    ("SHFA", "Shifa International Hospitals Limited"),
+    ("SNGP", "Sui Northern Gas Pipelines Limited"),
+    ("SRVI", "Service Industries Limited"),
+    ("SSGC", "Sui Southern Gas Company Limited"),
+    ("SSOM", "S.S. Oil Mills Limited"),
+    ("SYS", "Systems Limited"),
+    ("TGL", "Tariq Glass Industries Limited"),
+    ("THALL", "Thal Limited"),
+    ("TPLRF1", "TPL REIT Fund I"),
+    ("TRG", "TRG Pakistan Limited"),
+    ("UBL", "United Bank Limited"),
+    ("UPFL", "Unilever Pakistan Foods Limited"),
+    ("YOUW", "Yousaf Weaving Mills Limited"),
+]
+
+# Full PSX listed directory so listed_symbol resolves accurately for subsidiaries & associates
+BUILTIN_PSX_NAMES = dict(BUILTIN_KSE100) | {
     "ACPL": "Attock Cement Pakistan Limited",
     "AGHA": "Agha Steel Industries Limited",
-    "AGP": "AGP Limited",
     "AGTL": "Al-Ghazi Tractors Limited",
-    "AHCL": "Arif Habib Corporation Limited",
     "AHL": "Arif Habib Limited",
-    "AICL": "Adamjee Insurance Company Limited",
-    "AIRLINK": "Air Link Communication Limited",
-    "AKBL": "Askari Bank Limited",
-    "APL": "Attock Petroleum Limited",
     "ASML": "Aisha Steel Mills Limited",
     "ASTL": "Amreli Steels Limited",
-    "ATLH": "Atlas Honda Limited",
-    "ATRL": "Attock Refinery Limited",
-    "AVN": "Avanceon Limited",
-    "BAFL": "Bank Alfalah Limited",
-    "BAHL": "Bank AL Habib Limited",
     "BCL": "Bolan Castings Limited",
     "BFBIO": "BF Biosciences Limited",
     "BGL": "Balochistan Glass Limited",
-    "BML": "Bank Makramah Limited",
-    "BNWM": "Bannu Woollen Mills Limited",
-    "BOP": "The Bank of Punjab",
-    "BWCL": "Bestway Cement Limited",
-    "CHCC": "Cherat Cement Company Limited",
-    "CNERGY": "Cnergyico PK Limited",
-    "COLG": "Colgate-Palmolive (Pakistan) Limited",
-    "CPHL": "Citi Pharma Limited",
     "CSAP": "Crescent Steel & Allied Products Limited",
-    "DCR": "Dolmen City REIT",
-    "DGKC": "D.G. Khan Cement Company Limited",
-    "EFERT": "Engro Fertilizers Limited",
-    "EFUG": "EFU General Insurance Limited",
     "EFUL": "EFU Life Assurance Limited",
-    "ENGROH": "Engro Holdings Limited",
-    "EPCL": "Engro Polymer & Chemicals Limited",
     "EPQL": "Engro Powergen Qadirpur Limited",
-    "FABL": "Faysal Bank Limited",
-    "FATIMA": "Fatima Fertilizer Company Limited",
-    "FCCL": "Fauji Cement Company Limited",
     "FEROZ": "Ferozsons Laboratories Limited",
-    "FFC": "Fauji Fertilizer Company Limited",
-    "FFL": "Fauji Foods Limited",
-    "FHAM": "First Habib Modaraba",
-    "GADT": "Gadoon Textile Mills Limited",
-    "GAL": "Ghandhara Automobiles Limited",
-    "GATM": "Gul Ahmed Textile Mills Limited",
-    "GHGL": "Ghani Glass Limited",
-    "GHNI": "Ghandhara Industries Limited",
-    "GLAXO": "GlaxoSmithKline Pakistan Limited",
-    "HALEON": "Haleon Pakistan Limited",
-    "HBL": "Habib Bank Limited",
-    "HCAR": "Honda Atlas Cars (Pakistan) Limited",
-    "HGFA": "HBL Growth Fund",
-    "HINOON": "Highnoon Laboratories Limited",
-    "HMB": "Habib Metropolitan Bank Limited",
-    "HUBC": "The Hub Power Company Limited",
-    "IBFL": "Ibrahim Fibres Limited",
     "IBLHL": "IBL HealthCare Limited",
     "IGIHL": "IGI Holdings Limited",
     "IGIL": "IGI Life Insurance Limited",
-    "ILP": "Interloop Limited",
-    "INDU": "Indus Motor Company Limited",
-    "INIL": "International Industries Limited",
-    "ISL": "International Steels Limited",
-    "JDWS": "JDW Sugar Mills Limited",
     "JLICL": "Jubilee Life Insurance Company Limited",
-    "JVDC": "Javedan Corporation Limited",
-    "KAPCO": "Kot Addu Power Company Limited",
-    "KEL": "K-Electric Limited",
-    "KOHC": "Kohat Cement Company Limited",
-    "KTML": "Kohinoor Textile Mills Limited",
-    "LCI": "Lucky Core Industries Limited",
-    "LUCK": "Lucky Cement Limited",
     "MACFL": "Macpac Films Limited",
-    "MARI": "Mari Energies Limited",
-    "MCB": "MCB Bank Limited",
-    "MEBL": "Meezan Bank Limited",
-    "MLCF": "Maple Leaf Cement Factory Limited",
-    "MTL": "Millat Tractors Limited",
-    "MUGHAL": "Mughal Iron & Steel Industries Limited",
-    "MUREB": "Murree Brewery Company Limited",
-    "NATF": "National Foods Limited",
-    "NBP": "National Bank of Pakistan",
     "NCL": "Nishat (Chunian) Limited",
-    "NCPL": "Nishat Chunian Power Limited",
-    "NESTLE": "Nestle Pakistan Limited",
     "NETSOL": "NetSol Technologies Limited",
-    "NML": "Nishat Mills Limited",
-    "NPL": "Nishat Power Limited",
     "NRL": "National Refinery Limited",
-    "OGDC": "Oil & Gas Development Company Limited",
-    "PAEL": "Pak Elektron Limited",
     "PAKRI": "Pakistan Reinsurance Company Limited",
-    "PAKT": "Pakistan Tobacco Company Limited",
     "PCAL": "Pakistan Cables Limited",
-    "PGLC": "Pak-Gulf Leasing Company Limited",
-    "PIBTL": "Pakistan International Bulk Terminal Limited",
     "PICT": "Pakistan International Container Terminal Limited",
-    "PIOC": "Pioneer Cement Limited",
-    "PKGS": "Packages Limited",
     "PNSC": "Pakistan National Shipping Corporation",
-    "POL": "Pakistan Oilfields Limited",
-    "POWER": "Power Cement Limited",
-    "PPL": "Pakistan Petroleum Limited",
     "PRL": "Pakistan Refinery Limited",
-    "PSEL": "Pakistan Services Limited",
-    "PSO": "Pakistan State Oil Company Limited",
-    "PSX": "Pakistan Stock Exchange Limited",
-    "PTC": "Pakistan Telecommunication Company Limited",
-    "SAZEW": "Sazgar Engineering Works Limited",
-    "SCBPL": "Standard Chartered Bank (Pakistan) Limited",
-    "SEARL": "The Searle Company Limited",
-    "SHFA": "Shifa International Hospitals Limited",
     "SMCL": "Safe Mix Concrete Limited",
-    "SNGP": "Sui Northern Gas Pipelines Limited",
     "SPEL": "Synthetic Products Enterprises Limited",
-    "SRVI": "Service Industries Limited",
-    "SSGC": "Sui Southern Gas Company Limited",
-    "SSOM": "S.S. Oil Mills Limited",
     "STCL": "Shabbir Tiles & Ceramics Limited",
-    "SYS": "Systems Limited",
-    "TGL": "Tariq Glass Industries Limited",
-    "THALL": "Thal Limited",
     "TPL": "TPL Corp Limited",
     "TPLI": "TPL Insurance Limited",
     "TPLP": "TPL Properties Limited",
-    "TPLRF1": "TPL REIT Fund I",
     "TPLT": "TPL Trakker Limited",
-    "TRG": "TRG Pakistan Limited",
     "TRIBL": "Tri-Pack Films Limited",
-    "UBL": "United Bank Limited",
     "UNITY": "Unity Foods Limited",
-    "UPFL": "Unilever Pakistan Foods Limited",
-    "YOUW": "Yousaf Weaving Mills Limited",
 }
 
 ENTITY_SUFFIX_PATTERN = (
@@ -180,7 +228,6 @@ ENTITY_SUFFIX_PATTERN = (
 
 ENTITY_SUFFIX_RE = re.compile(rf"\b{ENTITY_SUFFIX_PATTERN}\b", re.I)
 
-# Trims trailing descriptions after the legal corporate suffix
 TRIM_AFTER_SUFFIX_RE = re.compile(
     rf"^(.+?\b{ENTITY_SUFFIX_PATTERN})(?:\s*\([A-Z0-9&\-]{{2,12}}\))?(?:[\s,\-\–\—\.\:\(\/].*)?$",
     re.I,
@@ -239,14 +286,14 @@ def fetch_all_psx_symbols() -> tuple[dict, dict]:
     symbol_to_name = dict(BUILTIN_PSX_NAMES)
     norm_to_symbol = {normalize_name(v): k for k, v in symbol_to_name.items() if len(normalize_name(v)) >= 4}
 
-    try:
-        resp = SESSION.get(
-            "https://dps.psx.com.pk/symbols",
-            headers={"Accept": "application/json", "X-Requested-With": "XMLHttpRequest"},
-            timeout=20,
-            verify=False,
-        )
-        if resp.status_code == 200 and resp.text.strip().startswith("["):
+    resp = safe_request(
+        "GET",
+        "https://dps.psx.com.pk/symbols",
+        headers={"Accept": "application/json", "X-Requested-With": "XMLHttpRequest"},
+        timeout=20,
+    )
+    if resp and resp.status_code == 200 and resp.text.strip().startswith("["):
+        try:
             for item in resp.json():
                 if item.get("isDebt"):
                     continue
@@ -257,8 +304,8 @@ def fetch_all_psx_symbols() -> tuple[dict, dict]:
                     norm = normalize_name(comp_name)
                     if len(norm) >= 4:
                         norm_to_symbol[norm] = sym
-    except Exception:
-        pass
+        except Exception:
+            pass
 
     return norm_to_symbol, symbol_to_name
 
@@ -268,31 +315,37 @@ def fetch_kse100_constituents(norm_to_symbol: dict, symbol_to_name: dict) -> lis
     seen = set()
 
     for url in ["https://dps.psx.com.pk/indices/KSE100", "https://dps.psx.com.pk/indices"]:
-        try:
-            resp = SESSION.get(url, timeout=25, verify=False)
-            soup = BeautifulSoup(resp.text, "lxml")
+        resp = safe_request("GET", url, timeout=25)
+        if not resp or resp.status_code != 200:
+            continue
 
-            for row in soup.select("table tr"):
-                cols = [c.get_text(" ", strip=True) for c in row.find_all(["td", "th"])]
-                if len(cols) >= 2:
-                    sym = cols[0].strip().upper()
-                    name = cols[1].strip()
-                    if re.fullmatch(r"[A-Z0-9]{2,12}", sym) and sym not in {"SYMBOL", "INDEX", "KSE100"}:
-                        if sym not in seen and len(name) >= 4:
-                            seen.add(sym)
-                            clean_comp = symbol_to_name.get(sym, name)
-                            symbol_to_name.setdefault(sym, clean_comp)
-                            norm = normalize_name(clean_comp)
-                            if len(norm) >= 4:
-                                norm_to_symbol.setdefault(norm, sym)
-                            constituents.append({
-                                "symbol": sym,
-                                "company_name": clean_comp,
-                            })
-            if len(constituents) >= 90:
-                break
-        except Exception as e:
-            print(f"[WARN] Failed fetching KSE-100 from {url}: {e}")
+        soup = BeautifulSoup(resp.text, "lxml")
+        for row in soup.select("table tr"):
+            cols = [c.get_text(" ", strip=True) for c in row.find_all(["td", "th"])]
+            if len(cols) >= 2:
+                sym = cols[0].strip().upper()
+                name = cols[1].strip()
+                if re.fullmatch(r"[A-Z0-9]{2,12}", sym) and sym not in {"SYMBOL", "INDEX", "KSE100"}:
+                    if sym not in seen and len(name) >= 4:
+                        seen.add(sym)
+                        clean_comp = symbol_to_name.get(sym, name)
+                        symbol_to_name.setdefault(sym, clean_comp)
+                        norm = normalize_name(clean_comp)
+                        if len(norm) >= 4:
+                            norm_to_symbol.setdefault(norm, sym)
+                        constituents.append({
+                            "symbol": sym,
+                            "company_name": clean_comp,
+                        })
+        if len(constituents) >= 90:
+            break
+
+    if len(constituents) < 80:
+        print("   [INFO] Using built-in KSE-100 constituent list fallback.")
+        constituents = [
+            {"symbol": sym, "company_name": symbol_to_name.get(sym, name)}
+            for sym, name in BUILTIN_KSE100
+        ]
 
     return constituents[:100]
 
@@ -302,13 +355,19 @@ def extract_year_from_text(text: str) -> int:
     return max(years) if years else 0
 
 
-def parse_report_links_from_html(html: str, base_url: str, strict_annual_word: bool = True) -> list[dict]:
+def parse_report_links_from_html(html: str, base_url: str, mode: str = "annual") -> list[dict]:
+    """
+    mode='annual': requires 'Annual' in row text
+    mode='year_ended': accepts 'Annual' OR 'Year Ended' (for Dec-31 companies)
+    mode='non_interim': accepts any non-quarterly/non-half-year row
+    """
     soup = BeautifulSoup(html, "lxml")
     found = []
 
     interim_pattern = re.compile(
         r"\b(?:Quarterly|Quarter|Half[\s\-]?Yearly|Half[\s\-]?Year|Interim|"
-        r"1Q|2Q|3Q|Q1|Q2|Q3|HY|9M|6M|3M|First\s+Quarter|Second\s+Quarter|Third\s+Quarter)\b",
+        r"1Q|2Q|3Q|Q1|Q2|Q3|HY|9M|6M|3M|First\s+Quarter|Second\s+Quarter|Third\s+Quarter|"
+        r"Three\s+Months|Six\s+Months|Nine\s+Months)\b",
         re.I,
     )
 
@@ -317,7 +376,9 @@ def parse_report_links_from_html(html: str, base_url: str, strict_annual_word: b
         if not row_text or interim_pattern.search(row_text):
             continue
 
-        if strict_annual_word and not re.search(r"\bAnnual\b", row_text, re.I):
+        if mode == "annual" and not re.search(r"\bAnnual\b", row_text, re.I):
+            continue
+        if mode == "year_ended" and not re.search(r"\b(?:Annual|Year\s+Ended)\b", row_text, re.I):
             continue
 
         for a in row.find_all("a", href=True):
@@ -337,115 +398,44 @@ def parse_report_links_from_html(html: str, base_url: str, strict_annual_word: b
     return sorted(dedup.values(), key=lambda x: x["year"], reverse=True)
 
 
-def build_financials_portal_index() -> dict[str, list[dict]]:
-    """
-    Pre-indexes Annual Report PDFs from financials.psx.com.pk across 2026 & 2025
-    so December-31 year-end companies (ENGROH, EFERT, FFC, HBL, UBL, etc.) are covered.
-    """
-    index: dict[str, list[dict]] = {}
-    for year in [2026, 2025]:
-        for payload in [{"year": str(year), "report_type": "Annual"}, None]:
-            try:
-                if payload:
-                    resp = SESSION.post("https://financials.psx.com.pk/", data=payload, timeout=30, verify=False)
-                else:
-                    resp = SESSION.get("https://financials.psx.com.pk/", timeout=30, verify=False)
-                if resp.status_code != 200:
-                    continue
-
-                soup = BeautifulSoup(resp.text, "lxml")
-                for row in soup.select("table tr"):
-                    row_txt = re.sub(r"\s+", " ", row.get_text(" ", strip=True))
-                    if not row_txt or re.search(r"\b(?:Quarterly|Half|1Q|2Q|3Q|9M|6M|3M)\b", row_txt, re.I):
-                        continue
-
-                    # Look for "(SYMBOL)" or standalone ticker in first two cells
-                    sym_match = re.search(r"\(([A-Z0-9]{2,12})\)", row_txt)
-                    sym = sym_match.group(1) if sym_match else ""
-                    if not sym:
-                        cells = [c.get_text(" ", strip=True).upper() for c in row.find_all("td")[:2]]
-                        for c in cells:
-                            if re.fullmatch(r"[A-Z0-9]{2,12}", c) and not c.isdigit():
-                                sym = c
-                                break
-                    if not sym:
-                        continue
-
-                    for a in row.find_all("a", href=True):
-                        href = a["href"].strip()
-                        if "DownloadPDF.php" in href or ".pdf" in href.lower():
-                            full_url = urljoin("https://financials.psx.com.pk/", href)
-                            index.setdefault(sym, []).append({
-                                "url": full_url,
-                                "label": row_txt[:120],
-                                "year": extract_year_from_text(row_txt) or year,
-                            })
-            except Exception:
-                pass
-
-    for sym, items in index.items():
-        dedup = {}
-        for it in items:
-            dedup.setdefault(it["url"], it)
-        index[sym] = sorted(dedup.values(), key=lambda x: x["year"], reverse=True)
-    return index
-
-
-def fetch_company_annual_pdfs(symbol: str, portal_index: dict[str, list[dict]]) -> list[dict]:
+def fetch_company_annual_pdfs(symbol: str) -> list[dict]:
     company_urls = [
         f"https://dps.psx.com.pk/company/{symbol}",
         f"https://dps.psx.com.pk/company/reports/{symbol}",
     ]
 
     for url in company_urls:
-        try:
-            resp = SESSION.get(url, timeout=25, verify=False)
-            if resp.status_code != 200:
-                continue
+        resp = safe_request("GET", url, timeout=25)
+        if not resp or resp.status_code != 200:
+            continue
 
-            reports = parse_report_links_from_html(resp.text, url, strict_annual_word=True)
+        for mode in ("annual", "year_ended", "non_interim"):
+            reports = parse_report_links_from_html(resp.text, url, mode=mode)
             if reports:
                 return reports
 
-            reports = parse_report_links_from_html(resp.text, url, strict_annual_word=False)
-            if reports:
-                return reports
-        except Exception:
-            pass
-
-    if portal_index.get(symbol):
-        return portal_index[symbol]
-
-    # Fallback: PSX Announcements endpoint (without restrictive query so "Transmission of Annual Report" matches)
-    try:
-        resp = SESSION.post(
-            "https://dps.psx.com.pk/announcements",
-            data={"type": "C", "symbol": symbol, "query": "", "count": "40", "offset": "0"},
-            headers={"X-Requested-With": "XMLHttpRequest"},
-            timeout=25,
-            verify=False,
-        )
-        if resp.status_code == 200 and resp.text.strip():
+    # Fallback: PSX Announcements endpoint (catches Dec-31 companies like ENGROH, FFC, HBL, UBL, SYS)
+    resp = safe_request(
+        "POST",
+        "https://dps.psx.com.pk/announcements",
+        data={"type": "C", "symbol": symbol, "query": "", "count": "50", "offset": "0"},
+        headers={"X-Requested-With": "XMLHttpRequest"},
+        timeout=25,
+    )
+    if resp and resp.status_code == 200 and resp.text.strip():
+        for mode in ("annual", "year_ended"):
             reports = parse_report_links_from_html(
-                resp.text, "https://dps.psx.com.pk/announcements", strict_annual_word=True
+                resp.text, "https://dps.psx.com.pk/announcements", mode=mode
             )
             if reports:
                 return reports
-    except Exception:
-        pass
 
     return []
 
 
 def clean_entity_name(raw: str) -> str:
     name = re.sub(r"\s+", " ", raw).strip(" :-–—•*·|0123456789.)(")
-    # Remove leading bullet/numbering/table category prefixes
-    name = re.sub(
-        r"^(?:[ivx]+|[a-z]|\d+)\s*[\)\.\-:]\s*",
-        "",
-        name,
-        flags=re.I,
-    ).strip()
+    name = re.sub(r"^(?:[ivx]+|[a-z]|\d+)\s*[\)\.\-:]\s*", "", name, flags=re.I).strip()
     name = re.sub(
         r"^(?:Subsidiaries|Subsidiary|Associates|Associated\s+Companies|Joint\s+Ventures|"
         r"Unlisted\s+Companies|Listed\s+Companies|Direct|Indirect|Note\s+\d+(?:\s+\d+)*|"
@@ -455,7 +445,6 @@ def clean_entity_name(raw: str) -> str:
         flags=re.I,
     ).strip()
 
-    # Trim any trailing descriptions after the legal corporate suffix
     trim_match = TRIM_AFTER_SUFFIX_RE.match(name)
     if trim_match:
         name = trim_match.group(1).strip()
@@ -469,13 +458,12 @@ def is_valid_entity_name(name: str, parent_name: str) -> bool:
     if normalize_name(name) == normalize_name(parent_name):
         return False
 
-    # Reject prose sentences, dates, financial line items, and mutual fund trustees
     if re.match(
         r"^(?:The\s+|This\s+|During\s+|As\s+at\s+|On\s+|In\s+|For\s+|Note\s+|Total|Subtotal|"
         r"Average|Cash|Bank|Revenue|Turnover|Cement|Energy|Purchase|Dividend|Borrowing|"
         r"CDC|MCBFSL|DCCL|Trustee|Central\s+Depository|National\s+Investment\s+Trust|"
         r"Share\s*holders?|Unit\s*holders?|Certificate\s*holders?|Insurance\s+Companies|"
-        r"Modarabas|Financial\s+Institutions|Foreign\s+Corporate|General\s+Public)\b",
+        r"Modarabas|Financial\s+Institutions|Foreign\s+Corporate|General\s+Public|Chubb\s+INA)\b",
         name,
         re.I,
     ):
@@ -484,7 +472,6 @@ def is_valid_entity_name(name: str, parent_name: str) -> bool:
     if re.search(r"\b(?:Rs\.?|PKR|USD|KIBOR|million|billion|percentage|shareholding|note\s+\d)\b", name, re.I):
         return False
 
-    # Reject if > 2 digits inside the company name (e.g. share counts or dates)
     if len(re.findall(r"\d", name)) > 2:
         return False
 
@@ -498,7 +485,6 @@ def is_valid_entity_name(name: str, parent_name: str) -> bool:
 
 
 def is_upstream_parent_context(context: str, entity_name: str, parent_name: str) -> bool:
-    """Returns True if the text describes <entity_name> as the PARENT/HOLDING owner of <parent_name>."""
     esc_ent = re.escape(entity_name.split()[0])
     esc_par = re.escape(parent_name.split()[0])
     patterns = [
@@ -507,6 +493,7 @@ def is_upstream_parent_context(context: str, entity_name: str, parent_name: str)
         rf"\b(?:holding|parent)\s+(?:company|bank)\b.{{0,40}}{esc_ent}",
         rf"{esc_ent}.{{0,50}}\bowns\s+and\s+controls\b",
         r"\bgovernment\s+of\s+pakistan\b",
+        r"\bgroup\s+company\b",
     ]
     return any(re.search(p, context, re.I) for p in patterns)
 
@@ -552,7 +539,6 @@ def extract_from_tables(
     parent_name: str,
     norm_to_symbol: dict,
 ) -> list[dict]:
-    """Uses PyMuPDF structured table detection to extract multi-column subsidiary/associate tables."""
     results = []
     try:
         tables = page.find_tables()
@@ -564,10 +550,7 @@ def extract_from_tables(
         if not rows or len(rows) < 2:
             continue
 
-        # Check top 3 rows for percentage column headers
-        header_text = " ".join(
-            str(c or "") for r in rows[:3] for c in r
-        ).lower()
+        header_text = " ".join(str(c or "") for r in rows[:3] for c in r).lower()
         pct_col_indices = set()
         for r in rows[:3]:
             for col_i, cell in enumerate(r):
@@ -626,7 +609,6 @@ def extract_from_text_blocks(
     parent_name: str,
     norm_to_symbol: dict,
 ) -> list[dict]:
-    """Fallback text-window parser for narrative disclosures & borderless PDF tables."""
     results = []
 
     section_triggers = list(
@@ -653,7 +635,6 @@ def extract_from_text_blocks(
     for start, end in windows:
         block = page_text[start:end]
 
-        # Line-by-line / inline entity + percentage
         matches_with_pct = re.finditer(
             r"([A-Z][A-Za-z0-9\s\(\)\.\-&',]{5,85}?)"
             r"(?:\s+(?:Pakistan|UAE|U\.A\.E\.|UK|U\.K\.|USA|U\.S\.A\.|Zurich|Switzerland|Mauritius|Netherlands|Singapore|Bahrain|Oman|Saudi Arabia|Subsidiary|Associate|Unquoted|Quoted))?"
@@ -681,7 +662,6 @@ def extract_from_text_blocks(
                 "holding_pct": round(pct, 2),
             })
 
-        # Wholly-owned narrative disclosure
         narrative_wholly = re.finditer(
             r"(?:wholly[\s\-]owned\s+subsidiary|100%\s+(?:owned\s+)?subsidiary)[^A-Z]{0,25}"
             r"([A-Z][A-Za-z0-9\s\(\)\.\-&',]{5,85}?(?:Limited|Ltd\.?|Corporation|Holdings?|Bank|Company|Securities|Management))",
@@ -717,15 +697,13 @@ def parse_company_annual_report(
     merged: dict[str, dict] = {}
     report_period = ""
 
-    try:
-        resp = SESSION.get(pdf_url, timeout=50, verify=False)
-        resp.raise_for_status()
-        if b"%PDF" not in resp.content[:1024]:
-            return [], ""
+    resp = safe_request("GET", pdf_url, timeout=50)
+    if not resp or resp.status_code != 200 or b"%PDF" not in resp.content[:1024]:
+        return [], ""
 
+    try:
         doc = fitz.open(stream=resp.content, filetype="pdf")
 
-        # Scan first 12 pages for report period
         front_text = " ".join(doc[i].get_text("text") for i in range(min(12, len(doc))))
         period_match = re.search(
             r"(?:year|period)\s+ended\s+([A-Za-z]+\s+\d{1,2},?\s+20\d{2}|\d{1,2}[\-/][A-Za-z0-9]+[\-/]20\d{2})",
@@ -763,7 +741,6 @@ def parse_company_annual_report(
                 if key not in merged:
                     merged[key] = item
                 else:
-                    # Keep listed_symbol if found and prefer shorter canonical name
                     if merged[key]["listed_symbol"] is None and item["listed_symbol"]:
                         merged[key]["listed_symbol"] = item["listed_symbol"]
                     if len(item["name"]) < len(merged[key]["name"]):
@@ -781,11 +758,7 @@ def main():
     print("1. Fetching PSX symbol directory & KSE-100 index constituents...")
     norm_to_symbol, symbol_to_name = fetch_all_psx_symbols()
     kse100 = fetch_kse100_constituents(norm_to_symbol, symbol_to_name)
-    print(f"   Found {len(kse100)} KSE-100 constituents ({len(symbol_to_name)} PSX symbols indexed).")
-
-    print("2. Indexing financials.psx.com.pk Annual Reports...")
-    portal_index = build_financials_portal_index()
-    print(f"   Pre-indexed {len(portal_index)} companies from PSX Financials portal.")
+    print(f"   Loaded {len(kse100)} KSE-100 constituents ({len(symbol_to_name)} PSX symbols indexed).")
 
     companies_output = {}
     companies_with_subsidiaries = 0
@@ -796,7 +769,7 @@ def main():
         comp_name = comp["company_name"]
         print(f"[{idx}/{len(kse100)}] Processing {sym} - {comp_name}...")
 
-        candidates = fetch_company_annual_pdfs(sym, portal_index)
+        candidates = fetch_company_annual_pdfs(sym)
         if not candidates:
             print(f"   No Annual Report PDF found for {sym}.")
             companies_output[sym] = {
@@ -838,7 +811,7 @@ def main():
             "total_holdings_count": len(best_holdings),
             "subsidiaries_and_associates": best_holdings,
         }
-        time.sleep(0.45)
+        time.sleep(0.5)
 
     os.makedirs("data", exist_ok=True)
     payload = {
