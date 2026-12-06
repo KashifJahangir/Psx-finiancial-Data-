@@ -31,7 +31,7 @@ AMC_SOURCES = [
     {"amc": "Faysal Funds", "url": "https://www.faysalfunds.com/"},
 ]
 
-# Official fallback names so company_name is always clean even if PSX JSON endpoint blocks CI IP
+# Official PSX legal names so company_name is always standardized
 OFFICIAL_NAMES = {
     "OGDC": "Oil & Gas Development Company Limited",
     "PPL": "Pakistan Petroleum Limited",
@@ -103,7 +103,7 @@ OFFICIAL_NAMES = {
     "TPLRF1": "TPL REIT Fund I",
 }
 
-# Full + abbreviated FMR name variants -> Ticker
+# Full + abbreviated FMR name variants -> Official PSX Ticker
 COMPANY_ALIASES = {
     "mari petroleum": "MARI",
     "mari energies": "MARI",
@@ -191,7 +191,6 @@ def normalize_company_name(name: str) -> str:
     name = name.lower()
     name = re.sub(r"^.*?\b20\d{2}\b\s*", "", name)
     name = re.sub(r"\(.*?\)", " ", name)
-    # Note: Keep "pakistan" so "pakistan petroleum" & "pakistan state oil" match cleanly
     replacements = [
         "limited", "ltd.", "ltd", "corporation", "corp.", "corp",
         "company", "co.", "industries", "mills", "factory",
@@ -228,7 +227,7 @@ def fetch_psx_symbol_map() -> tuple[dict, dict]:
 def match_ticker(raw_text: str, norm_to_symbol: dict, symbol_to_name: dict) -> tuple[str | None, str]:
     cleaned_raw = re.sub(r"\s+", " ", raw_text).strip()
 
-    # 1. Direct PSX ticker match (e.g. "OGDC", "MEBL", "FFC") used by UBL/NBP/Meezan tables
+    # 1. Direct PSX ticker match (e.g., "OGDC", "MEBL", "FFC")
     upper_token = cleaned_raw.upper()
     if upper_token in symbol_to_name:
         return upper_token, symbol_to_name[upper_token]
@@ -251,7 +250,7 @@ def match_ticker(raw_text: str, norm_to_symbol: dict, symbol_to_name: dict) -> t
 
 
 def discover_latest_fmr_pdfs(amc_name: str, page_url: str, max_pdfs: int = 2) -> list[str]:
-    """Finds the newest FMR PDF links (supports both 'FMR' and month-named PDFs)."""
+    """Finds the newest FMR PDF links without downloading them."""
     pdf_urls = []
     report_keywords = [
         "fmr", "fund-manager", "fund_manager", "performance", "report",
@@ -308,9 +307,11 @@ def parse_fund_size_pkr(text: str) -> float:
 
 
 def extract_fund_name(page_text: str, amc_name: str) -> str:
+    """Extracts the mutual fund title while filtering out AMC corporate headers and table labels."""
     bad_phrases = [
-        "fund manager", "monthly report", "objective", "benchmark",
-        "fund type", "open end", "closed end", "scheme", "category", "risk profile"
+        "fund manager", "fund management", "asset management", "investment management",
+        "monthly report", "objective", "benchmark", "fund type",
+        "open end", "closed end", "scheme", "category", "risk profile"
     ]
     lines = [re.sub(r"\s+", " ", ln).strip() for ln in page_text.splitlines() if ln.strip()]
     for line in lines[:15]:
@@ -333,7 +334,7 @@ def parse_pdf_in_memory(pdf_url: str, amc_name: str, norm_to_symbol: dict, symbo
             page_text = doc[page_num].get_text("text")
 
             header_match = re.search(
-                r"Top\s+(?:Ten|10)\s+(?:Equity\s+|Stock\s+|Script\s+)?Holdings",
+                r"Top\s+(?:Ten|10)\s+(?:Equity\s+|Stock\s+|Scrip\s+|Script\s+)?Holdings",
                 page_text,
                 re.I
             )
@@ -346,8 +347,9 @@ def parse_pdf_in_memory(pdf_url: str, amc_name: str, norm_to_symbol: dict, symbo
 
             section_text = page_text[header_match.end(): header_match.end() + 1200]
 
+            # Matches both "Company Name 12.45%" and "Company Name 12.45" (when % is in column header)
             pattern_name_first = re.findall(
-                r"([A-Za-z][A-Za-z0-9\s\(\)\.\-&',]{1,65}?)\s+(\d{1,2}\.\d{1,2})\s*%",
+                r"([A-Za-z][A-Za-z0-9\s\(\)\.\-&',]{1,65}?)\s+(\d{1,2}\.\d{1,2})\s*%?(?:\s|\n|$)",
                 section_text
             )
             pattern_pct_first = re.findall(
@@ -355,7 +357,7 @@ def parse_pdf_in_memory(pdf_url: str, amc_name: str, norm_to_symbol: dict, symbo
                 section_text
             )
 
-            raw_pairs = [(n, p) for n, p in pattern_name_first] if len(pattern_name_first) >= len(pattern_pct_first) else [(n, p) for p, n in pattern_pct_first]
+            raw_pairs = [(n, p) for n, p in pattern_name_first] if pattern_name_first else [(n, p) for p, n in pattern_pct_first]
 
             holdings = []
             seen_symbols = set()
