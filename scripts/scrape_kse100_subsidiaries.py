@@ -243,21 +243,25 @@ STRICT_CORP_SUFFIX = (
     r"Modaraba|REIT|PLC|LLC|Inc\.?|GmbH|DMCC|FZCO|FZE|B\.V\.)"
 )
 
-SECTOR_OR_CORP_SUFFIX = (
-    rf"(?:{STRICT_CORP_SUFFIX}|Holdings|Industries|Bank|Enterprises|Ventures|"
-    r"Energy|Power|Generation|Cement|Textiles|Mills|Chemicals|Pharmaceuticals|"
-    r"Insurance|Technologies|Systems|Telecommunications|Logistics|Properties|"
-    r"Developers|Foods|Motors|Automobiles|Steel|Refinery|Petroleum|"
-    r"Fertilizers|Securities|Asset\s+Management|Microfinance|Leasing|Exchange|"
-    r"Coal|Mining|Transmission|Services|Solutions)"
-)
-
-STRICT_END_RE = re.compile(rf"\b{STRICT_CORP_SUFFIX}(?=\s|$|[,\.\)])", re.I)
-LEGAL_ENDING_RE = re.compile(rf"\b{SECTOR_OR_CORP_SUFFIX}(?=\s|$|[,\.\)])", re.I)
+STRICT_END_RE = re.compile(rf"\b{STRICT_CORP_SUFFIX}(?=\s|$|[,\.\)\-])", re.I)
 
 FULL_ENTITY_EXTRACT_RE = re.compile(
-    rf"^([A-Z][A-Za-z0-9&\.\-\(\)',\s]{{3,95}}\b{STRICT_CORP_SUFFIX})(?=\s|$|[,\.\)])"
+    rf"^([A-Z][A-Za-z0-9&\.\-\(\)',\s]{{3,95}}\b{STRICT_CORP_SUFFIX})(?=\s|$|[,\.\)\-])"
 )
+
+GENERIC_SINGLE_NOUNS = {
+    "steels", "steel", "europe", "asia", "pakistan", "technologies", "technology",
+    "industries", "industry", "hospitals", "hospital", "tractors", "tractor",
+    "construction", "engineering", "holdings", "holding", "power", "energy",
+    "cement", "cements", "motors", "motor", "pharma", "pharmaceuticals",
+    "chemicals", "chemical", "textiles", "textile", "mills", "foods", "food",
+    "services", "service", "systems", "system", "solutions", "ventures",
+    "enterprises", "properties", "minerals", "investments", "investment",
+    "securities", "leasing", "modaraba", "bank", "insurance", "limited",
+    "private", "company", "corporation", "maintenance", "development",
+    "trading", "logistics", "packaging", "fibres", "glass", "oil", "gas",
+    "oilfields", "refinery", "fertilizers", "automobiles", "telecom",
+}
 
 ALLOWED_LOWER_CONNECTORS = {"of", "and", "for", "in", "the", "al", "ul", "bin", "de", "la"}
 
@@ -273,17 +277,18 @@ NOISE_WORDS = {
     "subsidiary", "subsidiaries", "associate", "associates", "associated",
     "undertaking", "undertakings", "joint", "venture", "investment", "investments",
     "shares", "ordinary", "voting", "interest", "ownership", "control", "board",
-    "directors", "auditors", "chartered", "accountants", "pakistan", "karachi",
-    "lahore", "islamabad", "peshawar", "rawalpindi", "faisalabad", "multan",
-    "impairment", "provision", "dividend", "profit", "loss", "capital", "paid",
-    "cdc", "trustee", "mutual", "nit", "shareholders", "category", "categories",
-    "kibor", "markup", "mark-up", "revenue", "turnover", "capacity", "utilisation",
-    "utilization", "borrowing", "loan", "facility", "deposit", "receivable", "payable",
-    "provident", "gratuity", "pension", "superannuation", "retirement", "benefit",
-    "employees", "staff", "foundation", "trust", "scheme", "merged", "stands",
-    "common", "management", "directorship", "received", "fees", "tons", "various",
-    "gain", "losses", "charges", "contingencies", "commitments", "self", "credit",
-    "unquoted", "quoted", "listed", "unlisted", "memorandum", "document",
+    "directors", "director", "auditors", "chartered", "accountants", "pakistan",
+    "karachi", "lahore", "islamabad", "peshawar", "rawalpindi", "faisalabad",
+    "multan", "impairment", "provision", "dividend", "profit", "loss", "capital",
+    "paid", "cdc", "trustee", "mutual", "nit", "shareholders", "category",
+    "categories", "kibor", "markup", "mark-up", "revenue", "turnover", "capacity",
+    "utilisation", "utilization", "borrowing", "loan", "facility", "deposit",
+    "receivable", "payable", "provident", "gratuity", "pension", "superannuation",
+    "retirement", "benefit", "employees", "staff", "foundation", "trust", "scheme",
+    "merged", "stands", "common", "management", "directorship", "received", "fees",
+    "tons", "various", "gain", "losses", "charges", "contingencies", "commitments",
+    "self", "credit", "unquoted", "quoted", "listed", "unlisted", "memorandum",
+    "document", "disposal", "opportunity", "type", "authority", "centre",
 }
 
 BANNED_PAGE_PHRASES = (
@@ -447,7 +452,9 @@ def parse_report_links_from_html(html: str, base_url: str, mode: str = "annual")
 
         if mode == "annual" and not re.search(r"\bAnnual\b", row_text, re.I):
             continue
-        if mode == "year_ended" and not re.search(r"\b(?:Annual|Year\s+Ended|Financial\s+Statements)\b", row_text, re.I):
+        if mode == "year_ended" and not re.search(
+            r"\b(?:Annual|Year\s+Ended|Financial\s+Statements|Accounts)\b", row_text, re.I
+        ):
             continue
 
         full_url = urljoin(base_url, href)
@@ -486,9 +493,19 @@ def fetch_company_annual_pdfs(symbol: str) -> list[dict]:
             for item in parse_report_links_from_html(resp.text, url, mode=mode):
                 combined.setdefault(item["url"], item)
 
-    # Paginate offsets so March/April Dec-31 Annual Reports are never missed
-    queries = [("C", "Annual", "0"), ("C", "", "0"), ("C", "", "50"), ("C", "", "100"), ("F", "", "0")]
+    queries = [
+        ("C", "Annual", "0"),
+        ("C", "Accounts", "0"),
+        ("F", "", "0"),
+        ("C", "", "0"),
+        ("C", "", "100"),
+        ("C", "", "200"),
+        ("C", "", "300"),
+        ("C", "", "400"),
+    ]
     for ann_type, q_str, offset_str in queries:
+        if any(item["year"] >= 2025 and item["priority"] >= 1 for item in combined.values()):
+            break
         resp = safe_request(
             "POST",
             "https://dps.psx.com.pk/announcements",
@@ -502,8 +519,6 @@ def fetch_company_annual_pdfs(symbol: str) -> list[dict]:
                     resp.text, "https://dps.psx.com.pk/announcements", mode=mode
                 ):
                     combined.setdefault(item["url"], item)
-        if len(combined) >= 6:
-            break
 
     return sorted(combined.values(), key=lambda x: (x["year"], x["priority"]), reverse=True)
 
@@ -512,7 +527,6 @@ def clean_entity_name(raw: str) -> str:
     name = re.sub(r"\s+", " ", raw).strip(" :-–—•*·|0123456789.)(")
     name = re.sub(r"^(?:[ivx]+|\d+|[a-z])\)\s*|^(?:[ivx]+|\d+)\.\s*", "", name, flags=re.I).strip()
 
-    # Strip leading classification/status labels even when separated only by a space
     for _ in range(2):
         name = re.sub(
             r"^(?:Subsidiaries|Subsidiary|Associates|Associate|Associated\s+Companies|"
@@ -534,28 +548,26 @@ def clean_entity_name(raw: str) -> str:
     return name.strip(" ,;:-–—•*·|")
 
 
-def is_valid_entity_name(name: str, parent_name: str) -> bool:
+def is_valid_entity_name(name: str, parent_name: str, norm_to_symbol: dict) -> bool:
     if len(name) < 7 or len(name) > 95:
         return False
     if not name[0].isupper():
         return False
     if name.count("(") != name.count(")"):
         return False
+    if ":" in name or "/" in name or ". " in name:
+        return False
 
     norm_ent = normalize_name(name)
     norm_par = normalize_name(parent_name)
     if not norm_ent or norm_ent == norm_par:
         return False
-    if len(norm_ent) >= 10 and (norm_par.endswith(" " + norm_ent) or norm_par.startswith(norm_ent + " ")):
+    if len(norm_ent) >= 8 and (norm_par.endswith(" " + norm_ent) or norm_par.startswith(norm_ent + " ")):
         return False
 
-    if re.fullmatch(
-        r"(?:Private\)?\s+Limited|Pvt\.?\)?\s+Limited|Limited|Ltd\.?|Corporation|Company|"
-        r"Holdings?\s+Limited|Motor\s+Company|Refinery\s+Limited|Exchange\s+Limited|"
-        r"Cement\s+Limited|Textile\s+Mills|Power\s+Limited|Energy\s+Limited)",
-        name,
-        re.I,
-    ):
+    # Reject single generic noun + corporate suffix (e.g. wrapped "Steels Limited", "Tractors Limited")
+    core_words = norm_ent.split()
+    if len(core_words) == 1 and core_words[0] in GENERIC_SINGLE_NOUNS:
         return False
 
     if re.match(
@@ -564,8 +576,9 @@ def is_valid_entity_name(name: str, parent_name: str) -> bool:
         r"Nil\b|Private\)|Limited\b|Ltd\b|Company\b|Holdings\b|Liabilities\b|Tons\b|Sales\b|"
         r"Gain\b|Loss\b|Profit\b|Financial\b|Other\b|Net\b|Wholly\b|Shareholdings\b|"
         r"Contingencies\b|Self\b|Service\s+fees|Tax\s+received|Investment\s+made|Proportion\b|"
-        r"Related\s+Parties|Information\s+Memorandum|Document\b|Address\b|Rupees\b|Production\b|"
-        r"Generation\b|CDC|MCBFSL|DCCL|Trustee|Central\s+Depository|"
+        r"Related\s+Parties|Information\s+Memorandum|Document\b|Disposal\b|Address\b|Rupees\b|"
+        r"Production\b|Generation\b|Currently\b|Director\b|Centre\b|Opportunity\b|"
+        r"CDC|MCBFSL|DCCL|Trustee|Central\s+Depository|"
         r"National\s+Investment\s+Trust|Share\s*holders?|Unit\s*holders?|"
         r"Certificate\s*holders?|Insurance\s+Companies|Modarabas|Financial\s+Institutions|"
         r"Foreign\s+Corporate|General\s+Public|Chubb\s+INA)\b",
@@ -577,8 +590,8 @@ def is_valid_entity_name(name: str, parent_name: str) -> bool:
     if re.search(
         r"\b(?:Japan|Korea|Germany|Switzerland|Netherlands|United\s+Kingdom|United\s+States|"
         r"Provident|Gratuity|Pension|Superannuation|Retirement|Employees'|Staff\s+Fund|"
-        r"Foundation|Trust\s+Company|Information\s+Memorandum|Rs\.?|PKR|USD|KIBOR|"
-        r"million|billion|percentage|shareholding|note\s+\d)\b",
+        r"Foundation|Trust\s+Company|Information\s+Memorandum|Director\s+of|Subsidiary\s+Company|"
+        r"Rs\.?|PKR|USD|KIBOR|million|billion|percentage|shareholding|note\s+\d)\b",
         name,
         re.I,
     ):
@@ -600,12 +613,15 @@ def is_valid_entity_name(name: str, parent_name: str) -> bool:
     if sum(1 for w in words_lower if w in NOISE_WORDS) > len(words_lower) * 0.35:
         return False
 
-    return bool(LEGAL_ENDING_RE.search(name))
+    is_known_psx = norm_ent in norm_to_symbol
+    return bool(STRICT_END_RE.search(name)) or is_known_psx
 
 
 def is_upstream_or_non_equity_context(context: str, entity_name: str, parent_name: str) -> bool:
     low_ctx = context.lower()
     if any(p in low_ctx for p in BANK_CASH_CONTEXT_PHRASES):
+        return True
+    if re.search(r"\bdispos(?:al|ed)\b", low_ctx):
         return True
 
     esc_ent = re.escape(entity_name.split()[0])
@@ -652,7 +668,6 @@ def parse_pct_token(tok: str, allow_bare: bool) -> float | None:
     if not has_pct and not allow_bare:
         return None
 
-    # Allow 100 (or 100.00) and decimals (e.g. 51.00, 34.13) when '%' is only in the table header
     if not has_pct:
         m = re.fullmatch(r"(100(?:\.0{1,4})?|[1-9]?\d\.\d{1,4})", txt)
     else:
@@ -662,33 +677,6 @@ def parse_pct_token(tok: str, allow_bare: bool) -> float | None:
         val = float(m.group(1))
         return val if 0.01 <= val <= 100.0 else None
     return None
-
-
-def reconstruct_visual_lines(page) -> list[str]:
-    words = page.get_text("words")
-    if not words:
-        return []
-
-    buckets: dict[int, list[tuple[float, float, str]]] = defaultdict(list)
-    for w in words:
-        x0, y0, x1, y1, word_str = w[0], w[1], w[2], w[3], w[4]
-        y_bucket = round(y0 / 3.5)
-        buckets[y_bucket].append((x0, x1, word_str))
-
-    lines = []
-    for y_b in sorted(buckets.keys()):
-        row_words = sorted(buckets[y_b], key=lambda item: item[0])
-        line_parts = []
-        prev_x1 = None
-        for x0, x1, w_str in row_words:
-            if prev_x1 is not None and (x0 - prev_x1) > 13.5:
-                line_parts.append(" | ")
-            elif line_parts:
-                line_parts.append(" ")
-            line_parts.append(w_str)
-            prev_x1 = x1
-        lines.append("".join(line_parts).strip())
-    return lines
 
 
 def extract_from_tables(
@@ -710,28 +698,54 @@ def extract_from_tables(
         if not rows or len(rows) < 2:
             continue
 
-        header_text = " ".join(str(c or "") for r in rows[:4] for c in r).lower()
-        if any(bad_hdr in header_text for bad_hdr in BANK_CASH_CONTEXT_PHRASES):
-            continue
+        pct_col_indices: set[int] = set()
+        note_col_indices: set[int] = set()
+        allow_bare_in_table = False
+        in_non_equity_section = False
 
-        pct_col_indices = set()
-        for r in rows[:4]:
-            for col_i, cell in enumerate(r):
-                c_low = str(cell or "").lower()
-                if any(
-                    k in c_low
-                    for k in ("%", "%age", "holding", "shareholding", "ownership", "interest", "equity")
-                ):
-                    pct_col_indices.add(col_i)
-
-        allow_bare_in_table = bool(pct_col_indices) or ("%" in header_text)
-
-        for row in rows[1:]:
+        for row in rows:
             cells = [re.sub(r"\s+", " ", str(c or "")).strip() for c in row]
             if not any(cells):
                 continue
 
             row_joined = " | ".join(cells)
+            row_low = row_joined.lower()
+
+            if any(bad_hdr in row_low for bad_hdr in BANK_CASH_CONTEXT_PHRASES):
+                in_non_equity_section = True
+                continue
+
+            if any(
+                sec_hdr in row_low
+                for sec_hdr in ("subsidiar", "associate", "joint venture", "particulars of investment")
+            ):
+                in_non_equity_section = False
+                allow_bare_in_table = True
+
+            detected_pct_cols = set()
+            detected_note_cols = set()
+            for col_i, cell in enumerate(cells):
+                c_low = cell.lower()
+                if len(c_low) <= 45:
+                    if c_low in ("note", "notes", "note no.", "note #"):
+                        detected_note_cols.add(col_i)
+                    elif any(
+                        k in c_low
+                        for k in ("%", "%age", "holding", "shareholding", "ownership", "interest", "equity")
+                    ):
+                        detected_pct_cols.add(col_i)
+
+            if detected_pct_cols or detected_note_cols:
+                if detected_pct_cols:
+                    pct_col_indices = detected_pct_cols
+                    allow_bare_in_table = True
+                if detected_note_cols:
+                    note_col_indices = detected_note_cols
+                continue
+
+            if in_non_equity_section:
+                continue
+
             if is_upstream_or_non_equity_context(row_joined, row_joined, parent_name):
                 continue
 
@@ -743,14 +757,19 @@ def extract_from_tables(
                     continue
                 if not entity_candidate:
                     cleaned = clean_entity_name(cell)
-                    if is_valid_entity_name(cleaned, parent_name):
+                    if is_valid_entity_name(cleaned, parent_name, norm_to_symbol):
                         entity_candidate = cleaned
                         continue
 
+                if col_i in note_col_indices:
+                    continue
+
                 allow_bare = allow_bare_in_table and (not pct_col_indices or col_i in pct_col_indices)
                 val = parse_pct_token(cell, allow_bare=allow_bare)
-                if val is not None and pct_candidate is None:
-                    pct_candidate = val
+                if val is not None:
+                    # Prefer explicit pct column; otherwise take the rightmost valid % before rupee amounts
+                    if col_i in pct_col_indices or pct_candidate is None:
+                        pct_candidate = val
 
             if entity_candidate and pct_candidate is not None:
                 if is_upstream_or_non_equity_context(row_joined + " " + page_text[:600], entity_candidate, parent_name):
@@ -771,6 +790,59 @@ def extract_from_tables(
     return results
 
 
+def build_x_aware_lines(page) -> list[dict]:
+    words = page.get_text("words")
+    if not words:
+        return []
+
+    buckets: dict[int, list[tuple[float, float, str]]] = defaultdict(list)
+    for w in words:
+        x0, y0, x1, y1, word_str = w[0], w[1], w[2], w[3], w[4]
+        y_bucket = round(y0 / 3.5)
+        buckets[y_bucket].append((x0, x1, word_str))
+
+    structured_lines = []
+    for y_b in sorted(buckets.keys()):
+        row_words = sorted(buckets[y_b], key=lambda item: item[0])
+        line_parts = []
+        col_spans = []
+        cur_col_words = []
+        cur_x0 = None
+        prev_x1 = None
+
+        for x0, x1, w_str in row_words:
+            if prev_x1 is not None and (x0 - prev_x1) > 13.5:
+                col_spans.append((cur_x0, prev_x1, " ".join(cur_col_words)))
+                line_parts.append(" | ")
+                cur_col_words = [w_str]
+                cur_x0 = x0
+            else:
+                if cur_x0 is None:
+                    cur_x0 = x0
+                if line_parts:
+                    line_parts.append(" ")
+                cur_col_words.append(w_str)
+            line_parts.append(w_str)
+            prev_x1 = x1
+
+        if cur_col_words and cur_x0 is not None and prev_x1 is not None:
+            col_spans.append((cur_x0, prev_x1, " ".join(cur_col_words)))
+
+        structured_lines.append({
+            "text": "".join(line_parts).strip(),
+            "cols": col_spans,
+            "words": row_words,
+        })
+    return structured_lines
+
+
+def overlaps_any_range(x0: float, x1: float, ranges: list[tuple[float, float]]) -> bool:
+    for r0, r1 in ranges:
+        if x1 >= r0 and x0 <= r1:
+            return True
+    return False
+
+
 def extract_from_visual_lines(
     page,
     page_text: str,
@@ -780,18 +852,24 @@ def extract_from_visual_lines(
     symbol_to_name: dict,
 ) -> list[dict]:
     results = []
-    lines = reconstruct_visual_lines(page)
+    s_lines = build_x_aware_lines(page)
+    lines = [item["text"] for item in s_lines]
+
     in_holding_table = False
     table_window_countdown = 0
+    note_x_ranges: list[tuple[float, float]] = []
+    pct_x_ranges: list[tuple[float, float]] = []
 
-    for idx, line in enumerate(lines):
-        # Look back 5 lines and normalize '|' so multi-line split table headers match
-        raw_hdr_slice = " ".join(lines[max(0, idx - 5): idx + 1]).lower()
+    for idx, item in enumerate(s_lines):
+        line = item["text"]
+        raw_hdr_slice = " ".join(lines[max(0, idx - 8): idx + 1]).lower()
         norm_hdr_window = re.sub(r"\s+", " ", raw_hdr_slice.replace("|", " "))
 
         if any(bad_hdr in norm_hdr_window for bad_hdr in BANK_CASH_CONTEXT_PHRASES):
             in_holding_table = False
             table_window_countdown = 0
+            note_x_ranges = []
+            pct_x_ranges = []
             continue
 
         if any(
@@ -803,19 +881,37 @@ def extract_from_visual_lines(
                 "direct holding", "equity held", "investment in subsidiaries",
                 "investments in subsidiaries", "investment in associates",
                 "investments in associates", "particulars of investments",
+                "name of investee", "investee company",
             )
         ):
             in_holding_table = True
-            table_window_countdown = 50
+            table_window_countdown = 55
+
+            # Scan header words in the last 5 lines to map exact X-columns of Note vs Holding %
+            new_note_ranges = []
+            new_pct_ranges = []
+            for h_item in s_lines[max(0, idx - 5): idx + 1]:
+                for wx0, wx1, wstr in h_item["words"]:
+                    wlow = wstr.lower().strip(":.")
+                    if wlow in ("note", "notes"):
+                        new_note_ranges.append((wx0 - 15.0, wx1 + 15.0))
+                    elif wlow in ("%", "%age", "holding", "shareholding", "ownership", "effective", "interest"):
+                        new_pct_ranges.append((wx0 - 25.0, wx1 + 25.0))
+            if new_note_ranges:
+                note_x_ranges = new_note_ranges
+            if new_pct_ranges:
+                pct_x_ranges = new_pct_ranges
 
         if table_window_countdown > 0:
             table_window_countdown -= 1
             if table_window_countdown == 0:
                 in_holding_table = False
+                note_x_ranges = []
+                pct_x_ranges = []
 
-        cols = [c.strip() for c in line.split("|") if c.strip()]
-        if len(cols) >= 2:
-            raw_first = cols[0]
+        col_spans = item["cols"]
+        if len(col_spans) >= 2:
+            raw_first = col_spans[0][2]
 
             if idx > 0 and "|" not in lines[idx - 1]:
                 prev_txt = lines[idx - 1].strip()
@@ -826,7 +922,7 @@ def extract_from_visual_lines(
                     and len(prev_txt.split()) <= 5
                 ):
                     combined_top = clean_entity_name(f"{prev_txt} {raw_first}")
-                    if is_valid_entity_name(combined_top, parent_name):
+                    if is_valid_entity_name(combined_top, parent_name, norm_to_symbol):
                         raw_first = combined_top
 
             if idx + 1 < len(lines) and "|" not in lines[idx + 1] and not STRICT_END_RE.search(raw_first):
@@ -837,24 +933,43 @@ def extract_from_visual_lines(
                     re.I,
                 ):
                     combined_bot = clean_entity_name(f"{raw_first} {next_txt}")
-                    if is_valid_entity_name(combined_bot, parent_name):
+                    if is_valid_entity_name(combined_bot, parent_name, norm_to_symbol):
                         raw_first = combined_bot
 
             first_col_clean = clean_entity_name(raw_first)
-            if is_valid_entity_name(first_col_clean, parent_name):
+            if is_valid_entity_name(first_col_clean, parent_name, norm_to_symbol):
                 pct_val = None
-                # Prefer explicit '%' token first, then bare decimal/100 when inside holding table
-                for pass_bare in (False, True) if in_holding_table else (False,):
-                    for c in cols[1:]:
-                        for tok in c.split():
-                            val = parse_pct_token(tok, allow_bare=pass_bare)
-                            if val is not None:
-                                pct_val = val
-                                break
-                        if pct_val is not None:
-                            break
-                    if pct_val is not None:
-                        break
+                explicit_pct_candidates = []
+                in_pct_col_candidates = []
+                fallback_bare_candidates = []
+
+                for cx0, cx1, ctext in col_spans[1:]:
+                    # Strictly skip columns aligned with the "Note" header (prevents 19.1, 19.2... sub-note numbers)
+                    if note_x_ranges and overlaps_any_range(cx0, cx1, note_x_ranges):
+                        continue
+
+                    for tok in ctext.split():
+                        val_explicit = parse_pct_token(tok, allow_bare=False)
+                        if val_explicit is not None:
+                            explicit_pct_candidates.append(val_explicit)
+                            continue
+
+                        if in_holding_table:
+                            val_bare = parse_pct_token(tok, allow_bare=True)
+                            if val_bare is not None:
+                                if pct_x_ranges and overlaps_any_range(cx0, cx1, pct_x_ranges):
+                                    in_pct_col_candidates.append(val_bare)
+                                else:
+                                    fallback_bare_candidates.append(val_bare)
+
+                if explicit_pct_candidates:
+                    pct_val = explicit_pct_candidates[0]
+                elif in_pct_col_candidates:
+                    pct_val = in_pct_col_candidates[0]
+                elif fallback_bare_candidates:
+                    # If no X-header was matched, if multiple bare numbers exist (e.g. sub-note 19.2 + holding 51.0),
+                    # take the rightmost holding value rather than the sub-note number
+                    pct_val = fallback_bare_candidates[-1]
 
                 if pct_val is not None:
                     ctx = " ".join(lines[max(0, idx - 3): min(len(lines), idx + 4)])
@@ -871,16 +986,15 @@ def extract_from_visual_lines(
                             })
                             continue
 
-        inline_pat = (
-            r"([A-Z][A-Za-z0-9\s\(\)\.\-&',]{6,90}?)\s+(100(?:\.0{1,4})?|[1-9]?\d\.\d{1,4})\b"
-            if in_holding_table
-            else r"([A-Z][A-Za-z0-9\s\(\)\.\-&',]{6,90}?)\s+(\d{1,3}(?:\.\d{1,4})?)\s*%"
+        # Inline percentage match (strictly requires '%' so sub-note numbers are never captured inline)
+        m_inline = re.search(
+            r"([A-Z][A-Za-z0-9\s\(\)\.\-&',]{6,90}?)\s+(\d{1,3}(?:\.\d{1,4})?)\s*%",
+            line,
         )
-        m_inline = re.search(inline_pat, line)
         if m_inline:
             raw_ent = clean_entity_name(m_inline.group(1))
             pct = float(m_inline.group(2))
-            if 0.01 <= pct <= 100.0 and is_valid_entity_name(raw_ent, parent_name):
+            if 0.01 <= pct <= 100.0 and is_valid_entity_name(raw_ent, parent_name, norm_to_symbol):
                 ctx = " ".join(lines[max(0, idx - 3): min(len(lines), idx + 4)])
                 if not is_upstream_or_non_equity_context(ctx, raw_ent, parent_name):
                     listed_sym = resolve_listed_ticker(raw_ent, norm_to_symbol)
@@ -939,24 +1053,34 @@ def parse_company_annual_report(
         if period_match:
             report_period = re.sub(r"\s+", " ", period_match.group(1)).strip()
 
+        continuation_pages_left = 0
+
         for page_idx in range(len(doc)):
             page = doc[page_idx]
             page_text = page.get_text("text")
             lower_txt = page_text.lower()
 
             if any(ban in lower_txt for ban in BANNED_PAGE_PHRASES):
+                continuation_pages_left = 0
                 continue
 
-            if not any(
+            has_kw = any(
                 kw in lower_txt
                 for kw in (
-                    "subsidiar", "associated", "effective holding",
+                    "subsidiar", "associate", "investee", "effective holding",
                     "percentage of holding", "%age", "long-term investment",
                     "long term investment", "ownership interest",
                     "voting interest", "group structure",
                 )
-            ):
+            )
+
+            if not has_kw and continuation_pages_left <= 0:
                 continue
+
+            if has_kw:
+                continuation_pages_left = 1
+            else:
+                continuation_pages_left -= 1
 
             table_items = extract_from_tables(
                 page, page_text, symbol, company_name, norm_to_symbol, symbol_to_name
