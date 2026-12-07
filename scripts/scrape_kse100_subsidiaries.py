@@ -283,6 +283,7 @@ NOISE_WORDS = {
     "employees", "staff", "foundation", "trust", "scheme", "merged", "stands",
     "common", "management", "directorship", "received", "fees", "tons", "various",
     "gain", "losses", "charges", "contingencies", "commitments", "self", "credit",
+    "unquoted", "quoted", "listed", "unlisted", "memorandum", "document",
 }
 
 BANNED_PAGE_PHRASES = (
@@ -307,6 +308,26 @@ BANNED_PAGE_PHRASES = (
     "concentration of credit risk",
     "balances with banks",
     "cash and bank balances",
+    "cash at bank",
+)
+
+BANK_CASH_CONTEXT_PHRASES = (
+    "bank balance",
+    "cash at bank",
+    "cash and bank",
+    "saving account",
+    "savings account",
+    "current account",
+    "term deposit",
+    "deposit account",
+    "concentration of credit",
+    "credit quality",
+    "profit rate",
+    "markup",
+    "mark-up",
+    "kibor",
+    "remuneration of management",
+    "information memorandum",
 )
 
 
@@ -406,8 +427,18 @@ def parse_report_links_from_html(html: str, base_url: str, mode: str = "annual")
         re.I,
     )
 
-    for row in soup.select("table tr"):
-        row_text = re.sub(r"\s+", " ", row.get_text(" ", strip=True))
+    for a in soup.find_all("a", href=True):
+        href = a["href"].strip()
+        if not (
+            "DownloadPDF.php" in href
+            or "/download/document/" in href
+            or "/download/attachment/" in href
+            or ".pdf" in href.lower()
+        ):
+            continue
+
+        container = a.find_parent("tr") or a.find_parent("li") or a.find_parent("div") or a
+        row_text = re.sub(r"\s+", " ", container.get_text(" ", strip=True))
         if not row_text or strict_interim_pattern.search(row_text):
             continue
 
@@ -416,28 +447,20 @@ def parse_report_links_from_html(html: str, base_url: str, mode: str = "annual")
 
         if mode == "annual" and not re.search(r"\bAnnual\b", row_text, re.I):
             continue
-        if mode == "year_ended" and not re.search(r"\b(?:Annual|Year\s+Ended)\b", row_text, re.I):
+        if mode == "year_ended" and not re.search(r"\b(?:Annual|Year\s+Ended|Financial\s+Statements)\b", row_text, re.I):
             continue
 
-        for a in row.find_all("a", href=True):
-            href = a["href"].strip()
-            if (
-                "DownloadPDF.php" in href
-                or "/download/document/" in href
-                or "/download/attachment/" in href
-                or ".pdf" in href.lower()
-            ):
-                full_url = urljoin(base_url, href)
-                year = extract_year_from_text(row_text)
-                priority = 2 if re.search(r"\bAnnual\s+Report\b", row_text, re.I) else (
-                    1 if re.search(r"\bAnnual\b", row_text, re.I) else 0
-                )
-                found.append({
-                    "url": full_url,
-                    "label": row_text[:120],
-                    "year": year,
-                    "priority": priority,
-                })
+        full_url = urljoin(base_url, href)
+        year = extract_year_from_text(row_text)
+        priority = 2 if re.search(r"\bAnnual\s+Report\b", row_text, re.I) else (
+            1 if re.search(r"\bAnnual\b", row_text, re.I) else 0
+        )
+        found.append({
+            "url": full_url,
+            "label": row_text[:120],
+            "year": year,
+            "priority": priority,
+        })
 
     dedup = {}
     for item in found:
@@ -463,16 +486,13 @@ def fetch_company_annual_pdfs(symbol: str) -> list[dict]:
             for item in parse_report_links_from_html(resp.text, url, mode=mode):
                 combined.setdefault(item["url"], item)
 
-    for ann_type, q_str in (
-        ("F", ""),
-        ("C", "Annual"),
-        ("C", "December 31, 2025"),
-        ("C", ""),
-    ):
+    # Paginate offsets so March/April Dec-31 Annual Reports are never missed
+    queries = [("C", "Annual", "0"), ("C", "", "0"), ("C", "", "50"), ("C", "", "100"), ("F", "", "0")]
+    for ann_type, q_str, offset_str in queries:
         resp = safe_request(
             "POST",
             "https://dps.psx.com.pk/announcements",
-            data={"type": ann_type, "symbol": symbol, "query": q_str, "count": "200", "offset": "0"},
+            data={"type": ann_type, "symbol": symbol, "query": q_str, "count": "100", "offset": offset_str},
             headers={"X-Requested-With": "XMLHttpRequest"},
             timeout=25,
         )
@@ -482,6 +502,8 @@ def fetch_company_annual_pdfs(symbol: str) -> list[dict]:
                     resp.text, "https://dps.psx.com.pk/announcements", mode=mode
                 ):
                     combined.setdefault(item["url"], item)
+        if len(combined) >= 6:
+            break
 
     return sorted(combined.values(), key=lambda x: (x["year"], x["priority"]), reverse=True)
 
@@ -489,16 +511,20 @@ def fetch_company_annual_pdfs(symbol: str) -> list[dict]:
 def clean_entity_name(raw: str) -> str:
     name = re.sub(r"\s+", " ", raw).strip(" :-–—•*·|0123456789.)(")
     name = re.sub(r"^(?:[ivx]+|\d+|[a-z])\)\s*|^(?:[ivx]+|\d+)\.\s*", "", name, flags=re.I).strip()
-    name = re.sub(
-        r"^(?:Subsidiaries|Subsidiary|Associates|Associated\s+Companies|Joint\s+Ventures|"
-        r"Unlisted\s+Companies|Listed\s+Companies|Direct|Indirect|Note\s+\d+(?:\s+\d+)*|"
-        r"Holding\s+Company|Parent\s+Company|Group\s+Structure|Company|Shareholdings|"
-        r"Wholly[\s\-]owned\s+subsidiary|Common\s+Management|Common\s+Directorship|"
-        r"Related\s+Parties)\s*[\-\:\–\.]?\s*",
-        "",
-        name,
-        flags=re.I,
-    ).strip()
+
+    # Strip leading classification/status labels even when separated only by a space
+    for _ in range(2):
+        name = re.sub(
+            r"^(?:Subsidiaries|Subsidiary|Associates|Associate|Associated\s+Companies|"
+            r"Joint\s+Ventures|Joint\s+Venture|Unlisted\s+Companies|Listed\s+Companies|"
+            r"Unquoted|Quoted|Unlisted|Listed|Direct|Indirect|Note\s+\d+(?:\s+\d+)*|"
+            r"Holding\s+Company|Parent\s+Company|Group\s+Structure|Company|Shareholdings|"
+            r"Wholly[\s\-]owned\s+subsidiary|Common\s+Management|Common\s+Directorship|Common|"
+            r"Related\s+Parties)\b[\s\-\:\–\.]*",
+            "",
+            name,
+            flags=re.I,
+        ).strip()
 
     full_match = FULL_ENTITY_EXTRACT_RE.match(name)
     if full_match:
@@ -538,7 +564,7 @@ def is_valid_entity_name(name: str, parent_name: str) -> bool:
         r"Nil\b|Private\)|Limited\b|Ltd\b|Company\b|Holdings\b|Liabilities\b|Tons\b|Sales\b|"
         r"Gain\b|Loss\b|Profit\b|Financial\b|Other\b|Net\b|Wholly\b|Shareholdings\b|"
         r"Contingencies\b|Self\b|Service\s+fees|Tax\s+received|Investment\s+made|Proportion\b|"
-        r"Related\s+Parties|Information\s+Memorandum|Address\b|Rupees\b|Production\b|"
+        r"Related\s+Parties|Information\s+Memorandum|Document\b|Address\b|Rupees\b|Production\b|"
         r"Generation\b|CDC|MCBFSL|DCCL|Trustee|Central\s+Depository|"
         r"National\s+Investment\s+Trust|Share\s*holders?|Unit\s*holders?|"
         r"Certificate\s*holders?|Insurance\s+Companies|Modarabas|Financial\s+Institutions|"
@@ -551,7 +577,8 @@ def is_valid_entity_name(name: str, parent_name: str) -> bool:
     if re.search(
         r"\b(?:Japan|Korea|Germany|Switzerland|Netherlands|United\s+Kingdom|United\s+States|"
         r"Provident|Gratuity|Pension|Superannuation|Retirement|Employees'|Staff\s+Fund|"
-        r"Foundation|Trust\s+Company|Rs\.?|PKR|USD|KIBOR|million|billion|percentage|shareholding|note\s+\d)\b",
+        r"Foundation|Trust\s+Company|Information\s+Memorandum|Rs\.?|PKR|USD|KIBOR|"
+        r"million|billion|percentage|shareholding|note\s+\d)\b",
         name,
         re.I,
     ):
@@ -576,7 +603,11 @@ def is_valid_entity_name(name: str, parent_name: str) -> bool:
     return bool(LEGAL_ENDING_RE.search(name))
 
 
-def is_upstream_parent_context(context: str, entity_name: str, parent_name: str) -> bool:
+def is_upstream_or_non_equity_context(context: str, entity_name: str, parent_name: str) -> bool:
+    low_ctx = context.lower()
+    if any(p in low_ctx for p in BANK_CASH_CONTEXT_PHRASES):
+        return True
+
     esc_ent = re.escape(entity_name.split()[0])
     esc_par = re.escape(parent_name.split()[0])
     patterns = [
@@ -621,8 +652,7 @@ def parse_pct_token(tok: str, allow_bare: bool) -> float | None:
     if not has_pct and not allow_bare:
         return None
 
-    # When '%' is omitted in a table column, require decimal format (e.g. 56.27, 100.00) or exact 100
-    # so integer share counts or face values (10, 50) are never mistaken for percentages
+    # Allow 100 (or 100.00) and decimals (e.g. 51.00, 34.13) when '%' is only in the table header
     if not has_pct:
         m = re.fullmatch(r"(100(?:\.0{1,4})?|[1-9]?\d\.\d{1,4})", txt)
     else:
@@ -635,10 +665,6 @@ def parse_pct_token(tok: str, allow_bare: bool) -> float | None:
 
 
 def reconstruct_visual_lines(page) -> list[str]:
-    """
-    Reconstructs borderless table rows by grouping words on Y-coordinate and
-    splitting columns where horizontal whitespace (x0 - prev_x1) exceeds 13.5pt.
-    """
     words = page.get_text("words")
     if not words:
         return []
@@ -684,15 +710,12 @@ def extract_from_tables(
         if not rows or len(rows) < 2:
             continue
 
-        header_text = " ".join(str(c or "") for r in rows[:3] for c in r).lower()
-        if any(
-            bad_hdr in header_text
-            for bad_hdr in ("bank balance", "cash and bank", "saving account", "current account", "term deposit", "markup", "mark-up")
-        ):
+        header_text = " ".join(str(c or "") for r in rows[:4] for c in r).lower()
+        if any(bad_hdr in header_text for bad_hdr in BANK_CASH_CONTEXT_PHRASES):
             continue
 
         pct_col_indices = set()
-        for r in rows[:3]:
+        for r in rows[:4]:
             for col_i, cell in enumerate(r):
                 c_low = str(cell or "").lower()
                 if any(
@@ -709,7 +732,7 @@ def extract_from_tables(
                 continue
 
             row_joined = " | ".join(cells)
-            if is_upstream_parent_context(row_joined, row_joined, parent_name):
+            if is_upstream_or_non_equity_context(row_joined, row_joined, parent_name):
                 continue
 
             entity_candidate = ""
@@ -730,7 +753,7 @@ def extract_from_tables(
                     pct_candidate = val
 
             if entity_candidate and pct_candidate is not None:
-                if is_upstream_parent_context(row_joined + " " + page_text[:600], entity_candidate, parent_name):
+                if is_upstream_or_non_equity_context(row_joined + " " + page_text[:600], entity_candidate, parent_name):
                     continue
                 listed_sym = resolve_listed_ticker(entity_candidate, norm_to_symbol)
                 if listed_sym == parent_symbol:
@@ -762,26 +785,28 @@ def extract_from_visual_lines(
     table_window_countdown = 0
 
     for idx, line in enumerate(lines):
-        header_window = " ".join(lines[max(0, idx - 2): idx + 1]).lower()
+        # Look back 5 lines and normalize '|' so multi-line split table headers match
+        raw_hdr_slice = " ".join(lines[max(0, idx - 5): idx + 1]).lower()
+        norm_hdr_window = re.sub(r"\s+", " ", raw_hdr_slice.replace("|", " "))
 
-        if any(
-            bad_hdr in header_window
-            for bad_hdr in ("bank balance", "cash and bank", "saving account", "current account", "term deposit")
-        ):
+        if any(bad_hdr in norm_hdr_window for bad_hdr in BANK_CASH_CONTEXT_PHRASES):
             in_holding_table = False
             table_window_countdown = 0
             continue
 
         if any(
-            k in header_window
+            k in norm_hdr_window
             for k in (
                 "percentage of holding", "effective holding", "holding %",
-                "% holding", "%age", "% age", "shareholding", "ownership interest",
-                "voting interest", "% of shares", "direct holding", "equity held",
+                "% holding", "% of holding", "%age", "% age", "shareholding",
+                "ownership interest", "voting interest", "% of shares",
+                "direct holding", "equity held", "investment in subsidiaries",
+                "investments in subsidiaries", "investment in associates",
+                "investments in associates", "particulars of investments",
             )
         ):
             in_holding_table = True
-            table_window_countdown = 45
+            table_window_countdown = 50
 
         if table_window_countdown > 0:
             table_window_countdown -= 1
@@ -818,18 +843,22 @@ def extract_from_visual_lines(
             first_col_clean = clean_entity_name(raw_first)
             if is_valid_entity_name(first_col_clean, parent_name):
                 pct_val = None
-                for c in cols[1:]:
-                    for tok in c.split():
-                        val = parse_pct_token(tok, allow_bare=in_holding_table)
-                        if val is not None:
-                            pct_val = val
+                # Prefer explicit '%' token first, then bare decimal/100 when inside holding table
+                for pass_bare in (False, True) if in_holding_table else (False,):
+                    for c in cols[1:]:
+                        for tok in c.split():
+                            val = parse_pct_token(tok, allow_bare=pass_bare)
+                            if val is not None:
+                                pct_val = val
+                                break
+                        if pct_val is not None:
                             break
                     if pct_val is not None:
                         break
 
                 if pct_val is not None:
-                    ctx = " ".join(lines[max(0, idx - 2): min(len(lines), idx + 3)])
-                    if not is_upstream_parent_context(ctx, first_col_clean, parent_name):
+                    ctx = " ".join(lines[max(0, idx - 3): min(len(lines), idx + 4)])
+                    if not is_upstream_or_non_equity_context(ctx, first_col_clean, parent_name):
                         listed_sym = resolve_listed_ticker(first_col_clean, norm_to_symbol)
                         if listed_sym != parent_symbol:
                             if listed_sym and listed_sym in symbol_to_name:
@@ -852,8 +881,8 @@ def extract_from_visual_lines(
             raw_ent = clean_entity_name(m_inline.group(1))
             pct = float(m_inline.group(2))
             if 0.01 <= pct <= 100.0 and is_valid_entity_name(raw_ent, parent_name):
-                ctx = " ".join(lines[max(0, idx - 2): min(len(lines), idx + 3)])
-                if not is_upstream_parent_context(ctx, raw_ent, parent_name):
+                ctx = " ".join(lines[max(0, idx - 3): min(len(lines), idx + 4)])
+                if not is_upstream_or_non_equity_context(ctx, raw_ent, parent_name):
                     listed_sym = resolve_listed_ticker(raw_ent, norm_to_symbol)
                     if listed_sym != parent_symbol:
                         if listed_sym and listed_sym in symbol_to_name:
