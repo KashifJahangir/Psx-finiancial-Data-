@@ -306,6 +306,7 @@ BANNED_PAGE_PHRASES = (
     "quarter ended",
     "concentration of credit risk",
     "balances with banks",
+    "cash and bank balances",
 )
 
 
@@ -410,7 +411,6 @@ def parse_report_links_from_html(html: str, base_url: str, mode: str = "annual")
         if not row_text or strict_interim_pattern.search(row_text):
             continue
 
-        # Reject standalone Quarterly notices unless the row also explicitly mentions Annual
         if re.search(r"\bQuarterly\b", row_text, re.I) and not re.search(r"\bAnnual\b", row_text, re.I):
             continue
 
@@ -463,17 +463,16 @@ def fetch_company_annual_pdfs(symbol: str) -> list[dict]:
             for item in parse_report_links_from_html(resp.text, url, mode=mode):
                 combined.setdefault(item["url"], item)
 
-    # Targeted queries ensure March/April Dec-31 Annual Reports aren't pushed past top-80 by recent notices
     for ann_type, q_str in (
         ("F", ""),
-        ("C", "Annual Report"),
-        ("C", "Annual Accounts"),
+        ("C", "Annual"),
+        ("C", "December 31, 2025"),
         ("C", ""),
     ):
         resp = safe_request(
             "POST",
             "https://dps.psx.com.pk/announcements",
-            data={"type": ann_type, "symbol": symbol, "query": q_str, "count": "80", "offset": "0"},
+            data={"type": ann_type, "symbol": symbol, "query": q_str, "count": "200", "offset": "0"},
             headers={"X-Requested-With": "XMLHttpRequest"},
             timeout=25,
         )
@@ -489,7 +488,6 @@ def fetch_company_annual_pdfs(symbol: str) -> list[dict]:
 
 def clean_entity_name(raw: str) -> str:
     name = re.sub(r"\s+", " ", raw).strip(" :-–—•*·|0123456789.)(")
-    # Only strip list item bullets like "a)" or "1." — never strip initials like "D.G." or "S.S."
     name = re.sub(r"^(?:[ivx]+|\d+|[a-z])\)\s*|^(?:[ivx]+|\d+)\.\s*", "", name, flags=re.I).strip()
     name = re.sub(
         r"^(?:Subsidiaries|Subsidiary|Associates|Associated\s+Companies|Joint\s+Ventures|"
@@ -522,7 +520,6 @@ def is_valid_entity_name(name: str, parent_name: str) -> bool:
     norm_par = normalize_name(parent_name)
     if not norm_ent or norm_ent == norm_par:
         return False
-    # Reject wrapped tail fragments of the parent company itself (e.g. "Oilfields Limited" for "Pakistan Oilfields Limited")
     if len(norm_ent) >= 10 and (norm_par.endswith(" " + norm_ent) or norm_par.startswith(norm_ent + " ")):
         return False
 
@@ -624,39 +621,46 @@ def parse_pct_token(tok: str, allow_bare: bool) -> float | None:
     if not has_pct and not allow_bare:
         return None
 
-    m = re.fullmatch(r"(100(?:\.0{1,4})?|[1-9]?\d(?:\.\d{1,4})?)", txt)
+    # When '%' is omitted in a table column, require decimal format (e.g. 56.27, 100.00) or exact 100
+    # so integer share counts or face values (10, 50) are never mistaken for percentages
+    if not has_pct:
+        m = re.fullmatch(r"(100(?:\.0{1,4})?|[1-9]?\d\.\d{1,4})", txt)
+    else:
+        m = re.fullmatch(r"(100(?:\.0{1,4})?|[1-9]?\d(?:\.\d{1,4})?)", txt)
+
     if m:
         val = float(m.group(1))
-        if not has_pct and txt == "10":
-            return None
         return val if 0.01 <= val <= 100.0 else None
     return None
 
 
 def reconstruct_visual_lines(page) -> list[str]:
+    """
+    Reconstructs borderless table rows by grouping words on Y-coordinate and
+    splitting columns where horizontal whitespace (x0 - prev_x1) exceeds 13.5pt.
+    """
     words = page.get_text("words")
     if not words:
         return []
 
-    buckets: dict[int, list[tuple[float, str]]] = defaultdict(list)
+    buckets: dict[int, list[tuple[float, float, str]]] = defaultdict(list)
     for w in words:
         x0, y0, x1, y1, word_str = w[0], w[1], w[2], w[3], w[4]
         y_bucket = round(y0 / 3.5)
-        buckets[y_bucket].append((x0, word_str))
+        buckets[y_bucket].append((x0, x1, word_str))
 
     lines = []
     for y_b in sorted(buckets.keys()):
         row_words = sorted(buckets[y_b], key=lambda item: item[0])
         line_parts = []
-        prev_x = None
-        for x, w_str in row_words:
-            # 10.5pt gap splits dense columns in bank & conglomerate holding tables
-            if prev_x is not None and (x - prev_x) > 10.5:
+        prev_x1 = None
+        for x0, x1, w_str in row_words:
+            if prev_x1 is not None and (x0 - prev_x1) > 13.5:
                 line_parts.append(" | ")
             elif line_parts:
                 line_parts.append(" ")
             line_parts.append(w_str)
-            prev_x = x
+            prev_x1 = x1
         lines.append("".join(line_parts).strip())
     return lines
 
@@ -681,7 +685,10 @@ def extract_from_tables(
             continue
 
         header_text = " ".join(str(c or "") for r in rows[:3] for c in r).lower()
-        if any(bad_hdr in header_text for bad_hdr in ("bank balance", "deposit", "markup", "mark-up")):
+        if any(
+            bad_hdr in header_text
+            for bad_hdr in ("bank balance", "cash and bank", "saving account", "current account", "term deposit", "markup", "mark-up")
+        ):
             continue
 
         pct_col_indices = set()
@@ -758,6 +765,14 @@ def extract_from_visual_lines(
         header_window = " ".join(lines[max(0, idx - 2): idx + 1]).lower()
 
         if any(
+            bad_hdr in header_window
+            for bad_hdr in ("bank balance", "cash and bank", "saving account", "current account", "term deposit")
+        ):
+            in_holding_table = False
+            table_window_countdown = 0
+            continue
+
+        if any(
             k in header_window
             for k in (
                 "percentage of holding", "effective holding", "holding %",
@@ -777,7 +792,6 @@ def extract_from_visual_lines(
         if len(cols) >= 2:
             raw_first = cols[0]
 
-            # Stitch wrapped top line (e.g. "Maple Leaf Cement" + "Factory Limited")
             if idx > 0 and "|" not in lines[idx - 1]:
                 prev_txt = lines[idx - 1].strip()
                 if (
@@ -790,7 +804,6 @@ def extract_from_visual_lines(
                     if is_valid_entity_name(combined_top, parent_name):
                         raw_first = combined_top
 
-            # Stitch wrapped bottom corporate suffix (e.g. "Sindh Engro Coal Mining" + "Company Limited")
             if idx + 1 < len(lines) and "|" not in lines[idx + 1] and not STRICT_END_RE.search(raw_first):
                 next_txt = lines[idx + 1].strip()
                 if re.match(
@@ -829,7 +842,6 @@ def extract_from_visual_lines(
                             })
                             continue
 
-        # Inline match (with '%' always allowed, or bare decimal when inside a holding-table window)
         inline_pat = (
             r"([A-Z][A-Za-z0-9\s\(\)\.\-&',]{6,90}?)\s+(100(?:\.0{1,4})?|[1-9]?\d\.\d{1,4})\b"
             if in_holding_table
