@@ -1,10 +1,31 @@
 {
-  "updated_at_utc": "2026-12-05T16:20:57.102566+00:00",
-  "tbill_source": "SBP InvestPak Excel",
+  "updated_at_utc": "2026-12-08T02:56:15.014595+00:00",
+  "tbill_source": "SBP EasyData API",
   "tbills": {
-    "12M": 12.4954,
-    "6M": 12.2951,
-    "3M": 11.91
+    "TBILL_3M_CUTOFF": {
+      "date": "2026-11-25",
+      "value": 12.12
+    },
+    "TBILL_3M_WA": {
+      "date": "2026-11-25",
+      "value": 11.91
+    },
+    "TBILL_6M_CUTOFF": {
+      "date": "2026-11-25",
+      "value": 12.3
+    },
+    "TBILL_6M_WA": {
+      "date": "2026-11-25",
+      "value": 12.3
+    },
+    "TBILL_12M_CUTOFF": {
+      "date": "2026-11-25",
+      "value": 12.52
+    },
+    "TBILL_12M_WA": {
+      "date": "2026-11-25",
+      "value": 12.5
+    }
   },
   "pib_source": "SBP InvestPak Excel",
   "pibs": {
@@ -52,8 +73,8 @@
         "value": 11.4
       },
       "CORE_CPI_RURAL_YOY": {
-        "date": "2026-10-31",
-        "value": 5.8
+        "date": "2026-11-30",
+        "value": 6.8
       }
     },
     "national_yoy_history_12m": [
