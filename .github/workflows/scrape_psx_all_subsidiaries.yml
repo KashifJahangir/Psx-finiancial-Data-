@@ -1,0 +1,64 @@
+name: One-Time Scrape ALL PSX Subsidiaries
+
+on:
+  workflow_dispatch:
+    inputs:
+      resume:
+        description: 'Resume from existing data/psx_all_subsidiaries.json'
+        required: false
+        default: 'true'
+        type: choice
+        options:
+          - 'true'
+          - 'false'
+      limit:
+        description: 'Limit number of companies (0 = ALL PSX stocks)'
+        required: false
+        default: '0'
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  scrape-all-psx-subsidiaries:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install pymupdf requests beautifulsoup4 lxml urllib3
+
+      - name: Run ALL-PSX subsidiaries scraper
+        env:
+          ORT_LOG_SEVERITY_LEVEL: "3"
+        run: |
+          ARGS="--output data/psx_all_subsidiaries.json --limit ${{ github.event.inputs.limit }}"
+          if [ "${{ github.event.inputs.resume }}" = "true" ]; then
+            ARGS="$ARGS --resume"
+          fi
+          python scripts/scrape_psx_all_subsidiaries.py $ARGS
+
+      - name: Commit and push updated JSON
+        if: always()
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add data/psx_all_subsidiaries.json
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: update all-PSX subsidiaries & holdings snapshot"
+            git pull --rebase origin "${{ github.ref_name }}" || true
+            git push
+          else
+            echo "No changes to data/psx_all_subsidiaries.json"
+          fi
