@@ -119,6 +119,7 @@ BUILTIN_KSE100 = [
     ("HUBC", "The Hub Power Company Limited"),
     ("IBFL", "Ibrahim Fibres Limited"),
     ("ILP", "Interloop Limited"),
+    ("IMAGE", "Image Pakistan Limited"),
     ("INDU", "Indus Motor Company Limited"),
     ("INIL", "International Industries Limited"),
     ("ISL", "International Steels Limited"),
@@ -240,7 +241,7 @@ BUILTIN_PSX_NAMES = dict(BUILTIN_KSE100) | {
 STRICT_CORP_SUFFIX = (
     r"(?:\(Private\)\s+Limited|\(Pvt\.?\)\s+Limited|\(Pvt\.?\)\s+Ltd\.?|"
     r"\(SMC-Private\)\s+Limited|Limited|Ltd\.?|Corporation|Corp\.?|Company|Co\.|"
-    r"Modaraba|REIT|PLC|LLC|Inc\.?|GmbH|DMCC|FZCO|FZE|B\.V\.)"
+    r"Modaraba|REIT|PLC|LLC|Inc\.?|GmbH|DMCC|FZCO|FZE|B\.V\.|P\.J\.S\.C\.|S\.A\.)"
 )
 
 STRICT_END_RE = re.compile(rf"\b{STRICT_CORP_SUFFIX}(?=\s|$|[,\.\)\-])", re.I)
@@ -296,7 +297,6 @@ SHAREHOLDING_SECTION_TRIGGERS = (
     "pattern of shareholding",
     "categories of shareholders",
     "categories of certificate holders",
-    "associated companies, undertakings and related parties",
     "cdc - trustee",
     "dccl - trustee",
     "mcbfsl - trustee",
@@ -304,11 +304,9 @@ SHAREHOLDING_SECTION_TRIGGERS = (
     "shareholders holding 5%",
     "shareholders holding 10%",
     "certificate holders holding",
-    "no. of shareholders",
-    "number of shareholders",
 )
 
-BANNED_SINGLE_PAGE_PHRASES = (
+BANNED_NON_BANK_PAGE_PHRASES = (
     "key operating and financial data",
     "financial highlights",
     "horizontal analysis",
@@ -320,7 +318,7 @@ BANNED_SINGLE_PAGE_PHRASES = (
     "cash at bank",
 )
 
-BANK_CASH_CONTEXT_PHRASES = (
+NON_BANK_CASH_CONTEXT_PHRASES = (
     "bank balance",
     "cash at bank",
     "cash and bank",
@@ -339,6 +337,13 @@ BANK_CASH_CONTEXT_PHRASES = (
     "information memorandum",
 )
 
+BANK_ONLY_SKIP_PHRASES = (
+    "cash and balances with treasury banks",
+    "balances with other banks",
+    "lendings to financial institutions",
+    "concentration of credit risk",
+)
+
 
 def normalize_name(name: str) -> str:
     name = name.lower().replace("baluchistan", "balochistan")
@@ -353,7 +358,6 @@ def normalize_name(name: str) -> str:
 
 
 def compact_key(name: str) -> str:
-    """Space/hyphen-insensitive key so 'Oil Fields' == 'Oilfields' and 'E-Clear' == 'Eclear'."""
     return re.sub(r"[^a-z0-9]", "", normalize_name(name))
 
 
@@ -470,24 +474,41 @@ def parse_report_links_from_html(html: str, base_url: str, mode: str = "annual")
 
         container = a.find_parent("tr") or a.find_parent("li") or a.find_parent("div") or a
         row_text = re.sub(r"\s+", " ", container.get_text(" ", strip=True))
-        if not row_text or strict_interim_pattern.search(row_text):
+        if not row_text:
             continue
 
-        if re.search(r"\bQuarterly\b", row_text, re.I) and not re.search(r"\bAnnual\b", row_text, re.I):
-            continue
+        is_interim = bool(strict_interim_pattern.search(row_text))
+        is_quarterly = bool(re.search(r"\bQuarterly\b", row_text, re.I)) and not bool(
+            re.search(r"\bAnnual\b", row_text, re.I)
+        )
 
+        if mode in ("annual", "year_ended") and (is_interim or is_quarterly):
+            continue
         if mode == "annual" and not re.search(r"\bAnnual\b", row_text, re.I):
             continue
         if mode == "year_ended" and not re.search(
             r"\b(?:Annual|Year\s+Ended|Financial\s+Statements|Accounts)\b", row_text, re.I
         ):
             continue
+        if mode == "non_interim" and (is_interim or is_quarterly):
+            continue
+        # mode == "any_financial" allows consolidated Q3/HY PDFs as last-resort fallback (e.g., PKGS)
+        if mode == "any_financial" and not re.search(
+            r"\b(?:Annual|Quarterly|Half|Financial|Accounts|Report|2025|2026)\b", row_text, re.I
+        ):
+            continue
 
         full_url = urljoin(base_url, href)
         year = extract_year_from_text(row_text)
-        priority = 2 if re.search(r"\bAnnual\s+Report\b", row_text, re.I) else (
-            1 if re.search(r"\bAnnual\b", row_text, re.I) else 0
-        )
+        if re.search(r"\bAnnual\s+Report\b", row_text, re.I):
+            priority = 4
+        elif re.search(r"\bAnnual\b", row_text, re.I):
+            priority = 3
+        elif not is_interim and not is_quarterly:
+            priority = 2
+        else:
+            priority = 1
+
         found.append({
             "url": full_url,
             "label": row_text[:120],
@@ -502,55 +523,57 @@ def parse_report_links_from_html(html: str, base_url: str, mode: str = "annual")
         else:
             dedup[item["url"]]["priority"] = max(dedup[item["url"]]["priority"], item["priority"])
 
-    return sorted(dedup.values(), key=lambda x: (x["year"], x["priority"]), reverse=True)
+    return sorted(dedup.values(), key=lambda x: (x["priority"], x["year"]), reverse=True)
 
 
 def fetch_company_annual_pdfs(symbol: str) -> list[dict]:
     combined: dict[str, dict] = {}
 
-    for url in (
-        f"https://dps.psx.com.pk/company/{symbol}",
-        f"https://dps.psx.com.pk/company/reports/{symbol}",
-    ):
-        resp = safe_request("GET", url, timeout=25)
-        if not resp or resp.status_code != 200:
-            continue
-        for mode in ("annual", "year_ended"):
-            for item in parse_report_links_from_html(resp.text, url, mode=mode):
+    # 1. Company main page (contains the official PSX Financial Reports table)
+    company_url = f"https://dps.psx.com.pk/company/{symbol}"
+    resp = safe_request("GET", company_url, timeout=25)
+    if resp and resp.status_code == 200:
+        soup = BeautifulSoup(resp.text, "lxml")
+        reports_div = soup.find(id=re.compile(r"report|financial", re.I))
+        target_html = str(reports_div) if reports_div else resp.text
+
+        for mode in ("annual", "year_ended", "non_interim", "any_financial"):
+            for item in parse_report_links_from_html(target_html, company_url, mode=mode):
                 combined.setdefault(item["url"], item)
+            if any(it["priority"] >= 3 for it in combined.values()):
+                break
 
-    # Use proper PSX 'page' pagination + date windows to hit March-May Dec-31 Annual Reports
-    announcement_payloads = [
-        {"type": "C", "symbol": symbol, "query": "", "count": "50", "page": "1", "date_from": "2026-01-01", "date_to": "2026-05-31"},
-        {"type": "C", "symbol": symbol, "query": "", "count": "50", "page": "2", "date_from": "2026-01-01", "date_to": "2026-05-31"},
-        {"type": "C", "symbol": symbol, "query": "", "count": "50", "page": "1", "date_from": "2026-07-01", "date_to": "2026-12-31"},
-        {"type": "C", "symbol": symbol, "query": "", "count": "50", "page": "2", "date_from": "2026-07-01", "date_to": "2026-12-31"},
-        {"type": "C", "symbol": symbol, "query": "", "count": "50", "page": "1", "date_from": "2025-01-01", "date_to": "2025-12-31"},
-    ]
+    # 2. PSX Announcements AJAX endpoint (clean payload without date_from/date_to which PSX rejects)
+    if not any(it["priority"] >= 3 and it["year"] >= 2025 for it in combined.values()):
+        for ann_type, q_str, count_str in (
+            ("C", "Annual Report", "40"),
+            ("C", "Annual", "40"),
+            ("C", "", "80"),
+        ):
+            resp = safe_request(
+                "POST",
+                "https://dps.psx.com.pk/announcements",
+                data={"type": ann_type, "symbol": symbol, "query": q_str, "count": count_str, "offset": "0"},
+                headers={"X-Requested-With": "XMLHttpRequest"},
+                timeout=25,
+            )
+            if resp and resp.status_code == 200 and resp.text.strip():
+                for mode in ("annual", "year_ended", "non_interim", "any_financial"):
+                    for item in parse_report_links_from_html(
+                        resp.text, "https://dps.psx.com.pk/announcements", mode=mode
+                    ):
+                        combined.setdefault(item["url"], item)
+            if any(it["priority"] >= 3 and it["year"] >= 2025 for it in combined.values()):
+                break
 
-    for payload in announcement_payloads:
-        if any(item["year"] >= 2025 and item["priority"] >= 1 for item in combined.values()):
-            break
-        resp = safe_request(
-            "POST",
-            "https://dps.psx.com.pk/announcements",
-            data=payload,
-            headers={"X-Requested-With": "XMLHttpRequest"},
-            timeout=25,
-        )
-        if resp and resp.status_code == 200 and resp.text.strip():
-            for mode in ("annual", "year_ended"):
-                for item in parse_report_links_from_html(
-                    resp.text, "https://dps.psx.com.pk/announcements", mode=mode
-                ):
-                    combined.setdefault(item["url"], item)
-
-    return sorted(combined.values(), key=lambda x: (x["year"], x["priority"]), reverse=True)
+    return sorted(combined.values(), key=lambda x: (x["priority"], x["year"]), reverse=True)
 
 
 def clean_entity_name(raw: str) -> str:
     name = re.sub(r"\s+", " ", raw).strip(" :-–—•*·|0123456789.)(")
     name = re.sub(r"^(?:[ivx]+|\d+|[a-z])\)\s*|^(?:[ivx]+|\d+)\.\s*", "", name, flags=re.I).strip()
+    # Strip leading acronym + "and" fragments (e.g. "HL and China Power International...")
+    name = re.sub(r"^[A-Z]{2,5}\s+and\s+", "", name).strip()
 
     for _ in range(2):
         name = re.sub(
@@ -646,10 +669,17 @@ def is_valid_entity_name(name: str, parent_name: str, compact_to_symbol: dict) -
     return bool(STRICT_END_RE.search(name)) or is_known_psx
 
 
-def is_upstream_or_non_equity_context(context: str, entity_name: str, parent_name: str) -> bool:
+def is_upstream_or_non_equity_context(
+    context: str, entity_name: str, parent_name: str, is_bank_parent: bool
+) -> bool:
     low_ctx = context.lower()
-    if any(p in low_ctx for p in BANK_CASH_CONTEXT_PHRASES):
-        return True
+    if is_bank_parent:
+        if any(p in low_ctx for p in BANK_ONLY_SKIP_PHRASES):
+            return True
+    else:
+        if any(p in low_ctx for p in NON_BANK_CASH_CONTEXT_PHRASES):
+            return True
+
     if re.search(r"\bdispos(?:al|ed)\b", low_ctx):
         return True
 
@@ -657,11 +687,12 @@ def is_upstream_or_non_equity_context(context: str, entity_name: str, parent_nam
     esc_par = re.escape(parent_name.split()[0])
     patterns = [
         rf"{esc_par}.{{0,80}}\bsubsidiary\s+of\b.{{0,60}}{esc_ent}",
-        rf"{esc_ent}.{{0,60}}\b(?:is\s+the\s+|ultimate\s+)?(?:holding|parent)\s+(?:company|bank)\b",
-        rf"\b(?:holding|parent)\s+(?:company|bank)\b.{{0,40}}{esc_ent}",
-        rf"{esc_ent}.{{0,50}}\bowns\s+and\s+controls\b",
+        rf"{esc_ent}.{{0,70}}\b(?:is\s+the\s+|ultimate\s+)?(?:holding|parent)\s+(?:company|bank)\b",
+        rf"\b(?:holding|parent)\s+(?:company|bank)\b.{{0,45}}{esc_ent}",
+        rf"{esc_ent}.{{0,55}}\b(?:owns\s+and\s+controls|holds\s+\d{{1,3}}(?:\.\d+)?%\s+(?:shares\s+)?(?:of|in)\s+the\s+Company)\b",
         r"\bgovernment\s+of\s+pakistan\b",
         r"\bgroup\s+company\b",
+        r"\bmajority\s+shareholder\b",
     ]
     return any(re.search(p, context, re.I) for p in patterns)
 
@@ -691,6 +722,26 @@ def classify_relationship(holding_pct: float, local_row_text: str) -> str:
     return "Associate"
 
 
+def detect_page_note_numbers(page_text: str) -> set[int]:
+    """Detects active financial note numbers on the page (e.g. '8. LONG TERM INVESTMENTS' -> {8})."""
+    nums = set()
+    for m in re.finditer(r"(?:^|\n)\s*(\d{1,2})\.\s+[A-Z][A-Za-z\s\-]{4,}", page_text):
+        n = int(m.group(1))
+        if 2 <= n <= 55:
+            nums.add(n)
+    return nums
+
+
+def is_likely_subnote_value(val: float, is_explicit_pct: bool, page_note_nums: set[int]) -> bool:
+    """Blocks bare single-decimal numbers matching the page's active Note number (e.g. 8.1, 15.2, 19.4)."""
+    if is_explicit_pct or val == 100.0:
+        return False
+    if round(val, 1) == val and val != int(val):
+        if int(val) in page_note_nums:
+            return True
+    return False
+
+
 def parse_pct_token(
     tok: str, allow_bare: bool, allow_bare_integer: bool = False
 ) -> tuple[float | None, bool]:
@@ -705,12 +756,10 @@ def parse_pct_token(
     if has_pct:
         m = re.fullmatch(r"(100(?:\.0{1,4})?|[1-9]?\d(?:\.\d{1,4})?)", txt)
     elif allow_bare_integer:
-        # Allowed ONLY inside a column aligned directly under a % / Holding header
         m = re.fullmatch(r"(100(?:\.0{1,4})?|[1-9]?\d(?:\.\d{1,4})?)", txt)
-        if m and txt == "10":  # Avoid Rs. 10 par value unless written 10.00 or 10%
+        if m and txt == "10":
             return None, False
     else:
-        # Unaligned fallback: allow 100 (or 100.00) and decimals >= 1.00
         m = re.fullmatch(r"(100(?:\.0{1,4})?|[1-9]?\d\.\d{1,4})", txt)
 
     if m:
@@ -721,7 +770,6 @@ def parse_pct_token(
 
 
 def filter_sequential_subnotes(items: list[dict]) -> list[dict]:
-    """Removes rows where an unlabelled Note column (e.g. 19.1, 19.2, 19.3...) was captured as %."""
     suspect_vals: set[float] = set()
     if len(items) >= 3:
         int_groups: dict[int, list[float]] = defaultdict(list)
@@ -738,12 +786,21 @@ def filter_sequential_subnotes(items: list[dict]) -> list[dict]:
                 if sum(1 for d in diffs if 0.09 <= d <= 0.21) >= 2:
                     suspect_vals.update(uniq)
 
-    cleaned = []
-    for it in items:
-        if not it.get("_explicit_pct") and it["holding_pct"] in suspect_vals:
-            continue
-        cleaned.append(it)
-    return cleaned
+    return [
+        it for it in items
+        if it.get("_explicit_pct") or it["holding_pct"] not in suspect_vals
+    ]
+
+
+def is_header_cell_text(c_low: str) -> bool:
+    """Header cells are short descriptive labels and NEVER numeric values like '56.27%' or '100%'."""
+    if not c_low or len(c_low) > 45:
+        return False
+    if re.search(r"\d+(?:\.\d+)?\s*%", c_low):
+        return False
+    if re.fullmatch(r"[\d,\.\-\(\)\s]+", c_low):
+        return False
+    return True
 
 
 def extract_from_tables(
@@ -751,6 +808,8 @@ def extract_from_tables(
     page_text: str,
     parent_symbol: str,
     parent_name: str,
+    is_bank_parent: bool,
+    page_note_nums: set[int],
     norm_to_symbol: dict,
     compact_to_symbol: dict,
     symbol_to_name: dict,
@@ -771,621 +830,4 @@ def extract_from_tables(
         allow_bare_in_table = False
         in_non_equity_section = False
 
-        for row in rows:
-            cells = [re.sub(r"\s+", " ", str(c or "")).strip() for c in row]
-            if not any(cells):
-                continue
-
-            row_joined = " | ".join(cells)
-            row_low = row_joined.lower()
-
-            if any(bad_hdr in row_low for bad_hdr in BANK_CASH_CONTEXT_PHRASES):
-                in_non_equity_section = True
-                continue
-
-            if any(
-                sec_hdr in row_low
-                for sec_hdr in ("subsidiar", "associate", "joint venture", "particulars of investment")
-            ):
-                in_non_equity_section = False
-                allow_bare_in_table = True
-
-            is_header_row = False
-            new_pct_cols = set()
-            new_skip_cols = set()
-            for col_i, cell in enumerate(cells):
-                c_low = cell.lower()
-                if len(c_low) <= 45:
-                    if any(
-                        sk in c_low
-                        for sk in (
-                            "note", "face value", "par value", "nominal", "cost",
-                            "carrying", "assets", "liabilities", "revenue", "profit",
-                            "loss", "break-up", "breakup", "market value", "no. of shares",
-                            "number of shares",
-                        )
-                    ):
-                        new_skip_cols.add(col_i)
-                        is_header_row = True
-                    elif any(
-                        k in c_low
-                        for k in ("%", "%age", "holding", "shareholding", "ownership", "interest", "equity")
-                    ):
-                        new_pct_cols.add(col_i)
-                        allow_bare_in_table = True
-                        is_header_row = True
-
-            if new_pct_cols:
-                pct_col_indices = new_pct_cols
-            if new_skip_cols:
-                skip_col_indices.update(new_skip_cols)
-
-            if is_header_row or in_non_equity_section:
-                continue
-
-            if is_upstream_or_non_equity_context(row_joined, row_joined, parent_name):
-                continue
-
-            entity_candidate = ""
-            explicit_vals: list[float] = []
-            aligned_vals: list[float] = []
-            fallback_vals: list[float] = []
-
-            for col_i, cell in enumerate(cells):
-                if not cell:
-                    continue
-                if not entity_candidate:
-                    cleaned = clean_entity_name(cell)
-                    if is_valid_entity_name(cleaned, parent_name, compact_to_symbol):
-                        entity_candidate = cleaned
-                        continue
-
-                if col_i in skip_col_indices:
-                    continue
-
-                val_exp, _ = parse_pct_token(cell, allow_bare=False)
-                if val_exp is not None:
-                    explicit_vals.append(val_exp)
-                    continue
-
-                if allow_bare_in_table:
-                    in_pct_col = col_i in pct_col_indices
-                    val_bare, _ = parse_pct_token(cell, allow_bare=True, allow_bare_integer=in_pct_col)
-                    if val_bare is not None:
-                        if in_pct_col:
-                            aligned_vals.append(val_bare)
-                        else:
-                            fallback_vals.append(val_bare)
-
-            pct_candidate = None
-            is_exp = False
-            confidence = 1
-            if explicit_vals:
-                pct_candidate = explicit_vals[0]
-                is_exp = True
-                confidence = 3
-            elif aligned_vals:
-                pct_candidate = aligned_vals[0]
-                confidence = 2
-            elif fallback_vals:
-                pct_candidate = fallback_vals[0]
-                confidence = 1
-
-            if entity_candidate and pct_candidate is not None:
-                if is_upstream_or_non_equity_context(row_joined + " " + page_text[:600], entity_candidate, parent_name):
-                    continue
-                listed_sym = resolve_listed_ticker(entity_candidate, norm_to_symbol, compact_to_symbol)
-                if listed_sym == parent_symbol:
-                    continue
-                if listed_sym and listed_sym in symbol_to_name:
-                    entity_candidate = symbol_to_name[listed_sym]
-
-                results.append({
-                    "name": entity_candidate,
-                    "listed_symbol": listed_sym,
-                    "relationship": classify_relationship(pct_candidate, row_joined),
-                    "holding_pct": round(pct_candidate, 2),
-                    "_explicit_pct": is_exp,
-                    "_confidence": confidence,
-                })
-
-    return filter_sequential_subnotes(results)
-
-
-def build_x_aware_lines(page) -> list[dict]:
-    words = page.get_text("words")
-    if not words:
-        return []
-
-    buckets: dict[int, list[tuple[float, float, str]]] = defaultdict(list)
-    for w in words:
-        x0, y0, x1, y1, word_str = w[0], w[1], w[2], w[3], w[4]
-        y_bucket = round(y0 / 3.5)
-        buckets[y_bucket].append((x0, x1, word_str))
-
-    structured_lines = []
-    for y_b in sorted(buckets.keys()):
-        row_words = sorted(buckets[y_b], key=lambda item: item[0])
-        line_parts = []
-        col_spans = []
-        cur_col_words = []
-        cur_x0 = None
-        prev_x1 = None
-
-        for x0, x1, w_str in row_words:
-            if prev_x1 is not None and (x0 - prev_x1) > 13.5:
-                col_spans.append((cur_x0, prev_x1, " ".join(cur_col_words)))
-                line_parts.append(" | ")
-                cur_col_words = [w_str]
-                cur_x0 = x0
-            else:
-                if cur_x0 is None:
-                    cur_x0 = x0
-                if line_parts:
-                    line_parts.append(" ")
-                cur_col_words.append(w_str)
-            line_parts.append(w_str)
-            prev_x1 = x1
-
-        if cur_col_words and cur_x0 is not None and prev_x1 is not None:
-            col_spans.append((cur_x0, prev_x1, " ".join(cur_col_words)))
-
-        structured_lines.append({
-            "text": "".join(line_parts).strip(),
-            "cols": col_spans,
-            "words": row_words,
-        })
-    return structured_lines
-
-
-def overlaps_any_range(x0: float, x1: float, ranges: list[tuple[float, float]]) -> bool:
-    for r0, r1 in ranges:
-        if x1 >= r0 and x0 <= r1:
-            return True
-    return False
-
-
-def extract_from_visual_lines(
-    page,
-    page_text: str,
-    parent_symbol: str,
-    parent_name: str,
-    norm_to_symbol: dict,
-    compact_to_symbol: dict,
-    symbol_to_name: dict,
-) -> list[dict]:
-    results = []
-    s_lines = build_x_aware_lines(page)
-    lines = [item["text"] for item in s_lines]
-
-    in_holding_table = False
-    table_window_countdown = 0
-    skip_x_ranges: list[tuple[float, float]] = []
-    pct_x_ranges: list[tuple[float, float]] = []
-
-    for idx, item in enumerate(s_lines):
-        line = item["text"]
-        raw_hdr_slice = " ".join(lines[max(0, idx - 8): idx + 1]).lower()
-        norm_hdr_window = re.sub(r"\s+", " ", raw_hdr_slice.replace("|", " "))
-
-        if any(bad_hdr in norm_hdr_window for bad_hdr in BANK_CASH_CONTEXT_PHRASES):
-            in_holding_table = False
-            table_window_countdown = 0
-            skip_x_ranges = []
-            pct_x_ranges = []
-            continue
-
-        if any(
-            k in norm_hdr_window
-            for k in (
-                "percentage of holding", "effective holding", "holding %",
-                "% holding", "% of holding", "%age", "% age", "shareholding",
-                "ownership interest", "voting interest", "% of shares",
-                "direct holding", "equity held", "investment in subsidiaries",
-                "investments in subsidiaries", "investment in associates",
-                "investments in associates", "particulars of investments",
-                "name of investee", "investee company",
-            )
-        ):
-            in_holding_table = True
-            table_window_countdown = 55
-
-            new_skip_ranges = []
-            new_pct_ranges = []
-            for h_item in s_lines[max(0, idx - 5): idx + 1]:
-                for wx0, wx1, wstr in h_item["words"]:
-                    wlow = wstr.lower().strip(":.")
-                    if wlow in ("note", "notes", "cost", "carrying", "assets", "liabilities", "revenue", "profit", "face", "par"):
-                        new_skip_ranges.append((wx0 - 18.0, wx1 + 18.0))
-                    elif wlow in ("%", "%age", "holding", "shareholding", "ownership", "effective", "interest"):
-                        new_pct_ranges.append((wx0 - 45.0, wx1 + 45.0))
-            if new_skip_ranges:
-                skip_x_ranges = new_skip_ranges
-            if new_pct_ranges:
-                pct_x_ranges = new_pct_ranges
-
-        if table_window_countdown > 0:
-            table_window_countdown -= 1
-            if table_window_countdown == 0:
-                in_holding_table = False
-                skip_x_ranges = []
-                pct_x_ranges = []
-
-        col_spans = item["cols"]
-        if len(col_spans) >= 2:
-            raw_first = col_spans[0][2]
-
-            if idx > 0 and "|" not in lines[idx - 1]:
-                prev_txt = lines[idx - 1].strip()
-                if (
-                    prev_txt
-                    and prev_txt[0].isupper()
-                    and not re.search(r"\d", prev_txt)
-                    and len(prev_txt.split()) <= 5
-                ):
-                    combined_top = clean_entity_name(f"{prev_txt} {raw_first}")
-                    if is_valid_entity_name(combined_top, parent_name, compact_to_symbol):
-                        raw_first = combined_top
-
-            if idx + 1 < len(lines) and "|" not in lines[idx + 1] and not STRICT_END_RE.search(raw_first):
-                next_txt = lines[idx + 1].strip()
-                if re.match(
-                    r"^(?:Company\s+Limited|\(Private\)\s+Limited|\(Pvt\.?\)\s+Limited|Limited|Ltd\.?|Corporation)\b",
-                    next_txt,
-                    re.I,
-                ):
-                    combined_bot = clean_entity_name(f"{raw_first} {next_txt}")
-                    if is_valid_entity_name(combined_bot, parent_name, compact_to_symbol):
-                        raw_first = combined_bot
-
-            first_col_clean = clean_entity_name(raw_first)
-            if is_valid_entity_name(first_col_clean, parent_name, compact_to_symbol):
-                explicit_pct_candidates = []
-                in_pct_col_candidates = []
-                fallback_bare_candidates = []
-
-                for cx0, cx1, ctext in col_spans[1:]:
-                    in_pct_col = bool(pct_x_ranges) and overlaps_any_range(cx0, cx1, pct_x_ranges)
-                    if not in_pct_col and skip_x_ranges and overlaps_any_range(cx0, cx1, skip_x_ranges):
-                        continue
-
-                    for tok in ctext.split():
-                        val_explicit, _ = parse_pct_token(tok, allow_bare=False)
-                        if val_explicit is not None:
-                            explicit_pct_candidates.append(val_explicit)
-                            continue
-
-                        if in_holding_table:
-                            val_bare, _ = parse_pct_token(
-                                tok, allow_bare=True, allow_bare_integer=in_pct_col
-                            )
-                            if val_bare is not None:
-                                if in_pct_col:
-                                    in_pct_col_candidates.append(val_bare)
-                                else:
-                                    fallback_bare_candidates.append(val_bare)
-
-                pct_val = None
-                is_exp = False
-                confidence = 1
-                if explicit_pct_candidates:
-                    pct_val = explicit_pct_candidates[0]
-                    is_exp = True
-                    confidence = 3
-                elif in_pct_col_candidates:
-                    pct_val = in_pct_col_candidates[0]
-                    confidence = 2
-                elif fallback_bare_candidates:
-                    pct_val = fallback_bare_candidates[0]
-                    confidence = 1
-
-                if pct_val is not None:
-                    ctx = " ".join(lines[max(0, idx - 3): min(len(lines), idx + 4)])
-                    if not is_upstream_or_non_equity_context(ctx, first_col_clean, parent_name):
-                        listed_sym = resolve_listed_ticker(first_col_clean, norm_to_symbol, compact_to_symbol)
-                        if listed_sym != parent_symbol:
-                            if listed_sym and listed_sym in symbol_to_name:
-                                first_col_clean = symbol_to_name[listed_sym]
-                            results.append({
-                                "name": first_col_clean,
-                                "listed_symbol": listed_sym,
-                                "relationship": classify_relationship(pct_val, line),
-                                "holding_pct": round(pct_val, 2),
-                                "_explicit_pct": is_exp,
-                                "_confidence": confidence,
-                            })
-                            continue
-
-        # Explicit '%' inline matcher (handles AHCL / ATRL / LUCK prose-table rows without capturing sub-notes)
-        m_inline = re.search(
-            r"([A-Z][A-Za-z0-9\s\(\)\.\-&',]{6,95}?)\s+(\d{1,3}(?:\.\d{1,4})?)\s*%",
-            line,
-        )
-        if m_inline:
-            raw_ent = clean_entity_name(m_inline.group(1))
-            pct = float(m_inline.group(2))
-            if 1.0 <= pct <= 100.0 and is_valid_entity_name(raw_ent, parent_name, compact_to_symbol):
-                ctx = " ".join(lines[max(0, idx - 3): min(len(lines), idx + 4)])
-                if not is_upstream_or_non_equity_context(ctx, raw_ent, parent_name):
-                    listed_sym = resolve_listed_ticker(raw_ent, norm_to_symbol, compact_to_symbol)
-                    if listed_sym != parent_symbol:
-                        if listed_sym and listed_sym in symbol_to_name:
-                            raw_ent = symbol_to_name[listed_sym]
-                        results.append({
-                            "name": raw_ent,
-                            "listed_symbol": listed_sym,
-                            "relationship": classify_relationship(pct, line),
-                            "holding_pct": round(pct, 2),
-                            "_explicit_pct": True,
-                            "_confidence": 3,
-                        })
-                        continue
-
-        # Narrative disclosures (bank sub-notes & wholly-owned subsidiaries)
-        narrative_patterns = [
-            rf"\b(?:holds|holding|owns|acquired|equity\s+interest\s+of)\s+(\d{{1,3}}(?:\.\d{{1,4}})?)\s*%\s+(?:of\s+the\s+)?(?:shares|shareholding|equity|stake|voting\s+rights|interest)?\s*(?:in|of)\s+([A-Z][A-Za-z0-9&\.\-\(\)',\s]{{5,85}}?\b{STRICT_CORP_SUFFIX})",
-            rf"([A-Z][A-Za-z0-9&\.\-\(\)',\s]{{5,85}}?\b{STRICT_CORP_SUFFIX})\s*\((\d{{1,3}}(?:\.\d{{1,4}})?)\s*%\s*(?:owned|holding|shareholding|subsidiary|associate|stake)?\)",
-        ]
-        matched_nar = False
-        for pat_i, n_pat in enumerate(narrative_patterns):
-            m_nar = re.search(n_pat, line)
-            if m_nar:
-                raw_pct = float(m_nar.group(1 if pat_i == 0 else 2))
-                raw_ent = clean_entity_name(m_nar.group(2 if pat_i == 0 else 1))
-                if 1.0 <= raw_pct <= 100.0 and is_valid_entity_name(raw_ent, parent_name, compact_to_symbol):
-                    ctx = " ".join(lines[max(0, idx - 3): min(len(lines), idx + 4)])
-                    if not is_upstream_or_non_equity_context(ctx, raw_ent, parent_name):
-                        listed_sym = resolve_listed_ticker(raw_ent, norm_to_symbol, compact_to_symbol)
-                        if listed_sym != parent_symbol:
-                            if listed_sym and listed_sym in symbol_to_name:
-                                raw_ent = symbol_to_name[listed_sym]
-                            results.append({
-                                "name": raw_ent,
-                                "listed_symbol": listed_sym,
-                                "relationship": classify_relationship(raw_pct, ctx),
-                                "holding_pct": round(raw_pct, 2),
-                                "_explicit_pct": True,
-                                "_confidence": 3,
-                            })
-                            matched_nar = True
-                            break
-
-        if not matched_nar:
-            m_wholly = re.search(
-                rf"(?:wholly[\s\-]owned\s+subsidiary)[^A-Z]{{0,25}}([A-Z][A-Za-z0-9&\.\-\(\)',\s]{{5,85}}?\b{STRICT_CORP_SUFFIX})",
-                line,
-                re.I,
-            )
-            if m_wholly:
-                raw_ent = clean_entity_name(m_wholly.group(1))
-                if is_valid_entity_name(raw_ent, parent_name, compact_to_symbol):
-                    ctx = " ".join(lines[max(0, idx - 3): min(len(lines), idx + 4)])
-                    if not is_upstream_or_non_equity_context(ctx, raw_ent, parent_name):
-                        listed_sym = resolve_listed_ticker(raw_ent, norm_to_symbol, compact_to_symbol)
-                        if listed_sym != parent_symbol:
-                            if listed_sym and listed_sym in symbol_to_name:
-                                raw_ent = symbol_to_name[listed_sym]
-                            results.append({
-                                "name": raw_ent,
-                                "listed_symbol": listed_sym,
-                                "relationship": "Subsidiary",
-                                "holding_pct": 100.0,
-                                "_explicit_pct": True,
-                                "_confidence": 3,
-                            })
-
-    return filter_sequential_subnotes(results)
-
-
-def parse_company_annual_report(
-    pdf_url: str,
-    symbol: str,
-    company_name: str,
-    norm_to_symbol: dict,
-    compact_to_symbol: dict,
-    symbol_to_name: dict,
-) -> tuple[list[dict], str, bool]:
-    merged: dict[str, dict] = {}
-    report_period = ""
-
-    resp = safe_request("GET", pdf_url, timeout=50)
-    if not resp or resp.status_code != 200 or b"%PDF" not in resp.content[:1024]:
-        return [], "", False
-
-    try:
-        doc = fitz.open(stream=resp.content, filetype="pdf")
-
-        if len(doc) < 25:
-            doc.close()
-            return [], "", False
-
-        # Only check first 3 cover pages for interim reports, and NEVER reject 65+ page Annual Reports
-        cover_text = " ".join(doc[i].get_text("text") for i in range(min(3, len(doc)))).lower()
-        if len(doc) < 65 and "annual report" not in cover_text:
-            if any(
-                interim_kw in cover_text
-                for interim_kw in (
-                    "half yearly", "condensed interim", "six months period ended",
-                    "nine months period ended", "quarter ended",
-                )
-            ):
-                doc.close()
-                return [], "", False
-
-        front_text = " ".join(doc[i].get_text("text") for i in range(min(12, len(doc))))
-        period_match = re.search(
-            r"(?:year|period)\s+ended\s+([A-Za-z]+\s+\d{1,2},?\s+20\d{2}|\d{1,2}[\-/][A-Za-z0-9]+[\-/]20\d{2})",
-            front_text,
-            re.I,
-        )
-        if period_match:
-            report_period = re.sub(r"\s+", " ", period_match.group(1)).strip()
-
-        continuation_pages_left = 0
-        skip_shareholding_pages = 0
-
-        for page_idx in range(len(doc)):
-            page = doc[page_idx]
-            page_text = page.get_text("text")
-            lower_txt = page_text.lower()
-
-            # Once Pattern of Shareholding starts, skip it and the next 5 continuation pages
-            if any(trig in lower_txt for trig in SHAREHOLDING_SECTION_TRIGGERS):
-                skip_shareholding_pages = 5
-                continuation_pages_left = 0
-                continue
-
-            if skip_shareholding_pages > 0:
-                skip_shareholding_pages -= 1
-                continue
-
-            if any(ban in lower_txt for ban in BANNED_SINGLE_PAGE_PHRASES):
-                continuation_pages_left = 0
-                continue
-
-            has_kw = any(
-                kw in lower_txt
-                for kw in (
-                    "subsidiar", "associate", "investee", "effective holding",
-                    "percentage of holding", "%age", "long-term investment",
-                    "long term investment", "ownership interest",
-                    "voting interest", "group structure", "particulars of investment",
-                )
-            )
-
-            if not has_kw and continuation_pages_left <= 0:
-                continue
-
-            if has_kw:
-                continuation_pages_left = 1
-            else:
-                continuation_pages_left -= 1
-
-            table_items = extract_from_tables(
-                page, page_text, symbol, company_name, norm_to_symbol, compact_to_symbol, symbol_to_name
-            )
-            visual_items = extract_from_visual_lines(
-                page, page_text, symbol, company_name, norm_to_symbol, compact_to_symbol, symbol_to_name
-            )
-
-            for item in table_items + visual_items:
-                dedup_key = f"SYM:{item['listed_symbol']}" if item["listed_symbol"] else f"NAME:{compact_key(item['name'])}"
-                if not dedup_key or compact_key(item["name"]) == compact_key(company_name):
-                    continue
-                if dedup_key not in merged:
-                    merged[dedup_key] = item
-                else:
-                    existing = merged[dedup_key]
-                    # Prefer higher-confidence match (explicit % > aligned column > fallback)
-                    if item.get("_confidence", 1) > existing.get("_confidence", 1):
-                        merged[dedup_key] = item
-                    else:
-                        if existing["listed_symbol"] is None and item["listed_symbol"]:
-                            existing["listed_symbol"] = item["listed_symbol"]
-                        if item["name"].endswith("Limited") and not existing["name"].endswith("Limited"):
-                            existing["name"] = item["name"]
-
-        doc.close()
-    except Exception as e:
-        print(f"   [WARN] Failed parsing PDF for {symbol} ({pdf_url}): {e}")
-        return [], "", False
-
-    # Unconditionally strip internal tracking fields before returning
-    clean_list = []
-    for item in merged.values():
-        clean_list.append({
-            "name": item["name"],
-            "listed_symbol": item["listed_symbol"],
-            "relationship": item["relationship"],
-            "holding_pct": item["holding_pct"],
-        })
-
-    clean_list.sort(key=lambda x: x["holding_pct"], reverse=True)
-    return clean_list, report_period, True
-
-
-def main():
-    print("1. Fetching PSX symbol directory & KSE-100 index constituents...")
-    norm_to_symbol, compact_to_symbol, symbol_to_name = fetch_all_psx_symbols()
-    kse100 = fetch_kse100_constituents(norm_to_symbol, compact_to_symbol, symbol_to_name)
-    print(f"   Loaded {len(kse100)} KSE-100 constituents ({len(symbol_to_name)} PSX symbols indexed).")
-
-    companies_output = {}
-    companies_with_subsidiaries = 0
-    total_entities_extracted = 0
-
-    for idx, comp in enumerate(kse100, start=1):
-        sym = comp["symbol"]
-        comp_name = comp["company_name"]
-        print(f"[{idx}/{len(kse100)}] Processing {sym} - {comp_name}...")
-
-        candidates = fetch_company_annual_pdfs(sym)
-        if not candidates:
-            print(f"   No Annual Report PDF found for {sym}.")
-            companies_output[sym] = {
-                "symbol": sym,
-                "company_name": comp_name,
-                "report_period": "",
-                "source_pdf": "",
-                "total_holdings_count": 0,
-                "subsidiaries_and_associates": [],
-            }
-            continue
-
-        print(f"   Found {len(candidates)} annual report candidates (latest: {candidates[0]['url']})")
-        best_holdings = []
-        used_pdf = candidates[0]["url"]
-        used_period = ""
-
-        for rep in candidates[:5]:
-            holdings, period, is_annual = parse_company_annual_report(
-                rep["url"], sym, comp_name, norm_to_symbol, compact_to_symbol, symbol_to_name
-            )
-            if not is_annual:
-                continue
-            used_pdf = rep["url"]
-            if period and not used_period:
-                used_period = period
-            if holdings:
-                best_holdings = holdings
-                if period:
-                    used_period = period
-                break
-
-        if best_holdings:
-            companies_with_subsidiaries += 1
-            total_entities_extracted += len(best_holdings)
-            print(f"   Extracted {len(best_holdings)} clean subsidiaries/associates for {sym}.")
-
-        companies_output[sym] = {
-            "symbol": sym,
-            "company_name": comp_name,
-            "report_period": used_period,
-            "source_pdf": used_pdf,
-            "total_holdings_count": len(best_holdings),
-            "subsidiaries_and_associates": best_holdings,
-        }
-        time.sleep(0.45)
-
-    os.makedirs("data", exist_ok=True)
-    payload = {
-        "last_updated_utc": datetime.now(timezone.utc).isoformat(),
-        "index": "KSE-100",
-        "total_kse100_companies": len(kse100),
-        "companies_with_subsidiaries": companies_with_subsidiaries,
-        "total_subsidiaries_and_associates": total_entities_extracted,
-        "companies": companies_output,
-    }
-
-    out_path = "data/kse100_subsidiaries.json"
-    with open(out_path, "w", encoding="utf-8") as f:
-        json.dump(payload, f, indent=2, ensure_ascii=False)
-
-    print(
-        f"\nDone! Saved {out_path}: {companies_with_subsidiaries}/{len(kse100)} KSE-100 companies "
-        f"with {total_entities_extracted} subsidiaries/associates."
-    )
-
-
-if __name__ == "__main__":
-    main()
+        for row
