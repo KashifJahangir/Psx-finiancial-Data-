@@ -972,4 +972,71 @@ def main():
     processed = 0
     try:
         for idx, comp in enumerate(target_list, start=1):
-            sym, comp_name = comp
+            sym, comp_name = comp["symbol"], comp["company_name"]
+            if args.resume and sym in companies_output:
+                continue
+
+            print(f"[{idx}/{len(target_list)}] Processing {sym} - {comp_name}...")
+            candidates, comp_name = fetch_company_annual_pdfs(sym, comp_name)
+
+            if not candidates:
+                print(f"   No report PDF found for {sym}.")
+                companies_output[sym] = {
+                    "symbol": sym, "company_name": comp_name, "report_period": "",
+                    "source_pdf": "", "total_holdings_count": 0, "subsidiaries_and_associates": [],
+                }
+            else:
+                print(f"   Found {len(candidates)} report candidates (top: {candidates[0]['url']})")
+                best_holdings, used_pdf, used_period, last_diag = [], candidates[0]["url"], "", ""
+                for rep in candidates[:3]:
+                    holdings, period, ok, diag = parse_company_annual_report(
+                        rep["url"], sym, comp_name, norm_to_symbol, compact_to_symbol, symbol_to_name, allow_interim=False
+                    )
+                    last_diag = diag
+                    if not ok:
+                        continue
+                    used_pdf = rep["url"]
+                    if period and not used_period:
+                        used_period = period
+                    if holdings:
+                        best_holdings = holdings
+                        if period:
+                            used_period = period
+                        break
+
+                if not best_holdings:
+                    for rep in candidates[:1]:
+                        holdings, period, ok, diag = parse_company_annual_report(
+                            rep["url"], sym, comp_name, norm_to_symbol, compact_to_symbol, symbol_to_name, allow_interim=True
+                        )
+                        if ok and holdings:
+                            best_holdings, used_pdf, last_diag = holdings, rep["url"], diag
+                            if period:
+                                used_period = period
+                            break
+
+                print(f"   Extracted {len(best_holdings)} holdings ({last_diag}).")
+                companies_output[sym] = {
+                    "symbol": sym, "company_name": comp_name, "report_period": used_period,
+                    "source_pdf": used_pdf, "total_holdings_count": len(best_holdings),
+                    "subsidiaries_and_associates": best_holdings,
+                }
+
+            processed += 1
+            if processed % 10 == 0:
+                save_output(args.output, companies_output, total_universe)
+                gc.collect()
+                print(f"   [CHECKPOINT] Saved {len(companies_output)} companies to {args.output}.")
+            time.sleep(0.35)
+    except KeyboardInterrupt:
+        print("\n[INFO] Interrupted — saving checkpoint...")
+
+    remove_mutual_parent_inversions(companies_output)
+    save_output(args.output, companies_output, total_universe)
+    subs_cos = sum(1 for c in companies_output.values() if c["total_holdings_count"] > 0)
+    total_ents = sum(c["total_holdings_count"] for c in companies_output.values())
+    print(f"\nDone! Saved {args.output}: {subs_cos}/{len(companies_output)} PSX companies with {total_ents} holdings.")
+
+
+if __name__ == "__main__":
+    main()
