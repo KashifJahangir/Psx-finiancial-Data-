@@ -1,0 +1,47 @@
+name: Update PSX Daily EOD Prices & 52-Week Ranges
+
+on:
+  schedule:
+    # Monday–Thursday at 4:00 PM PKT (11:00 UTC) — after 3:50 PM PKT post-close
+    - cron: '0 11 * * 1-4'
+    # Friday at 5:00 PM PKT (12:00 UTC) — after 4:50 PM PKT post-close
+    - cron: '0 12 * * 5'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  scrape-daily-prices:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install requests beautifulsoup4 lxml urllib3
+
+      - name: Run PSX daily prices & 52-week range scraper
+        run: python scripts/scrape_psx_daily_prices.py
+
+      - name: Commit and push updated JSON
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add data/psx_daily_prices.json
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: update PSX daily EOD prices & 52W ranges"
+            git pull --rebase origin "${{ github.ref_name }}" || true
+            git push
+          else
+            echo "No changes to data/psx_daily_prices.json"
+          fi
