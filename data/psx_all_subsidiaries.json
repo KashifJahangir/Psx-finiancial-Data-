@@ -1,0 +1,1167 @@
+{
+  "last_updated_utc": "2026-12-08T17:18:19.840665+00:00",
+  "universe": "PSX-ALL",
+  "total_psx_companies": 761,
+  "companies_processed": 100,
+  "companies_with_pdfs": 87,
+  "companies_with_subsidiaries": 20,
+  "total_subsidiaries_and_associates": 56,
+  "companies": {
+    "786": {
+      "symbol": "786",
+      "company_name": "786 Investments Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/283921.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "786R": {
+      "symbol": "786R",
+      "company_name": "786 Investment (Right)",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "AABS": {
+      "symbol": "AABS",
+      "company_name": "Al-Abbas Sugar Mills Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/269315.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "AAL": {
+      "symbol": "AAL",
+      "company_name": "Agro Allianz Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/119126.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "AASM": {
+      "symbol": "AASM",
+      "company_name": "Al-Abid Silk Mills Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/285001.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "AATM": {
+      "symbol": "AATM",
+      "company_name": "Ali Asghar Textile Mills Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/285369.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "ABHI": {
+      "symbol": "ABHI",
+      "company_name": "ABHI Microfinance Bank Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "ABL": {
+      "symbol": "ABL",
+      "company_name": "Allied Bank Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/273212.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "ABOT": {
+      "symbol": "ABOT",
+      "company_name": "Abbott Laboratories (Pakistan) Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/276263.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "ABSON": {
+      "symbol": "ABSON",
+      "company_name": "Abson Industries Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "ACPL": {
+      "symbol": "ACPL",
+      "company_name": "Attock Cement Pakistan Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/282102.pdf",
+      "total_holdings_count": 2,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Fauji Cement Company Limited",
+          "listed_symbol": "FCCL",
+          "relationship": "Associate",
+          "holding_pct": 46.02
+        },
+        {
+          "name": "Kot Addu Power Company Limited",
+          "listed_symbol": "KAPCO",
+          "relationship": "Associate",
+          "holding_pct": 46.02
+        }
+      ]
+    },
+    "ADAMS": {
+      "symbol": "ADAMS",
+      "company_name": "Adam Sugar Mills Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/269526.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "ADMM": {
+      "symbol": "ADMM",
+      "company_name": "Artistic Denim Mills Limited",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/285005.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "ADOS": {
+      "symbol": "ADOS",
+      "company_name": "Ados Pakistan Limited",
+      "report_period": "June 30, 2022",
+      "source_pdf": "https://dps.psx.com.pk/download/document/154466.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "ADTM": {
+      "symbol": "ADTM",
+      "company_name": "Adil Textile Mills Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/attachment/117862-1.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "AEL": {
+      "symbol": "AEL",
+      "company_name": "AEL Textile Limited",
+      "report_period": "June 30, 2022",
+      "source_pdf": "https://dps.psx.com.pk/download/document/173775.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "AGHA": {
+      "symbol": "AGHA",
+      "company_name": "Agha Steel Ind.Ltd",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/285418.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "AGIC": {
+      "symbol": "AGIC",
+      "company_name": "Askari General Insurance Company Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/273662.pdf",
+      "total_holdings_count": 1,
+      "subsidiaries_and_associates": [
+        {
+          "name": "AskTech (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 99.96
+        }
+      ]
+    },
+    "AGICR2": {
+      "symbol": "AGICR2",
+      "company_name": "Askari General Insurance Co.Ltd.(Right)",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "AGIL": {
+      "symbol": "AGIL",
+      "company_name": "Agriauto Industries Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/283343.pdf",
+      "total_holdings_count": 2,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Agriauto Stamping Company",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "Habib Insurance Company Limited",
+          "listed_symbol": "HICL",
+          "relationship": "Associate",
+          "holding_pct": 1.3
+        }
+      ]
+    },
+    "AGL": {
+      "symbol": "AGL",
+      "company_name": "Agritech Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/271817.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "AGP": {
+      "symbol": "AGP",
+      "company_name": "AGP Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/249742.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "AGSML": {
+      "symbol": "AGSML",
+      "company_name": "Abdullah Shah Ghazi Sugar Mills Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/268346.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "AGTL": {
+      "symbol": "AGTL",
+      "company_name": "Al-Ghazi Tractors Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/275167.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "AHCL": {
+      "symbol": "AHCL",
+      "company_name": "Arif Habib Corporation Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/285237.pdf",
+      "total_holdings_count": 9,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Black Gold Power Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "Sachal Energy Development (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 85.83
+        },
+        {
+          "name": "Javedan Corporation Limited",
+          "listed_symbol": "JVDC",
+          "relationship": "Associate",
+          "holding_pct": 34.13
+        },
+        {
+          "name": "Safe Mix Concrete Limited",
+          "listed_symbol": "SMCPL",
+          "relationship": "Associate",
+          "holding_pct": 27.63
+        },
+        {
+          "name": "Power Cement (R)",
+          "listed_symbol": "POWERR1",
+          "relationship": "Associate",
+          "holding_pct": 26.7
+        },
+        {
+          "name": "Aisha Steel Mills Limited",
+          "listed_symbol": "ASL",
+          "relationship": "Associate",
+          "holding_pct": 22.04
+        },
+        {
+          "name": "Rahat Residency REIT",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 17.91
+        },
+        {
+          "name": "Fatima Fertilizer Company Limited",
+          "listed_symbol": "FATIMA",
+          "relationship": "Associate",
+          "holding_pct": 15.19
+        },
+        {
+          "name": "Apartment REIT",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 1.0
+        }
+      ]
+    },
+    "AHL": {
+      "symbol": "AHL",
+      "company_name": "Arif Habib Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/282289.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "AHTM": {
+      "symbol": "AHTM",
+      "company_name": "Ahmad Hassan Textile Mills Limited",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/285351.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "AICL": {
+      "symbol": "AICL",
+      "company_name": "Adamjee Insurance Company Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/273742.pdf",
+      "total_holdings_count": 6,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Adamjee Life Assurance Company Limited",
+          "listed_symbol": "ALIFE",
+          "relationship": "Subsidiary",
+          "holding_pct": 83.5
+        },
+        {
+          "name": "Security General Insurance Company Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 14.22
+        },
+        {
+          "name": "Hyundai Nishat Motor (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 10.0
+        },
+        {
+          "name": "Lalpir Power Limited",
+          "listed_symbol": "LPL",
+          "relationship": "Associate",
+          "holding_pct": 7.2
+        },
+        {
+          "name": "Pakgen Power Limited",
+          "listed_symbol": "PKGP",
+          "relationship": "Associate",
+          "holding_pct": 6.89
+        },
+        {
+          "name": "MCB Bank Limited",
+          "listed_symbol": "MCB",
+          "relationship": "Associate",
+          "holding_pct": 5.0
+        }
+      ]
+    },
+    "AIRLINK": {
+      "symbol": "AIRLINK",
+      "company_name": "Air Link Communication Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/284668.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "AKBL": {
+      "symbol": "AKBL",
+      "company_name": "Askari Bank Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/270925.pdf",
+      "total_holdings_count": 1,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Askari Currency Exchange (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        }
+      ]
+    },
+    "AKDCL": {
+      "symbol": "AKDCL",
+      "company_name": "AKD Capital Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/120169.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "AKDHL": {
+      "symbol": "AKDHL",
+      "company_name": "AKD Hospitality Limited",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/284839.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "AKDSL": {
+      "symbol": "AKDSL",
+      "company_name": "AKD Securities Limited",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/285153.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "AKGL": {
+      "symbol": "AKGL",
+      "company_name": "Al-Khair Gadoon Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/283880.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "AKZO": {
+      "symbol": "AKZO",
+      "company_name": "Akzo Nobel Pakistan Limited",
+      "report_period": "December 31, 2019",
+      "source_pdf": "https://dps.psx.com.pk/download/document/128087.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "ALAC": {
+      "symbol": "ALAC",
+      "company_name": "Askari Life Assurance Company Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/228445.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "ALIFE": {
+      "symbol": "ALIFE",
+      "company_name": "Adamjee Life Assurance Company Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/275251.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "ALNRS": {
+      "symbol": "ALNRS",
+      "company_name": "Al-Noor Sugar Mills Limited",
+      "report_period": "September 30, 2024",
+      "source_pdf": "https://dps.psx.com.pk/download/document/245639.pdf",
+      "total_holdings_count": 1,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Al-Noor Modaraba Management (Pvt) Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 14.29
+        }
+      ]
+    },
+    "ALQT": {
+      "symbol": "ALQT",
+      "company_name": "Al-Qadir Textile Mills Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/104380.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "ALTN": {
+      "symbol": "ALTN",
+      "company_name": "Altern Energy Limited",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/284551.pdf",
+      "total_holdings_count": 2,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Power Management Company",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "Rousch (Pakistan) Power Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 67.31
+        }
+      ]
+    },
+    "AMBL": {
+      "symbol": "AMBL",
+      "company_name": "Apna Microfinance Bank Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/272128.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "AMSL": {
+      "symbol": "AMSL",
+      "company_name": "Al-Mal Securities & Services Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/attachment/006085-1.png",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "AMTEX": {
+      "symbol": "AMTEX",
+      "company_name": "Amtex Limited",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/285181.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "ANL": {
+      "symbol": "ANL",
+      "company_name": "Azgard Nine Limited",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/284432.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "ANLNV": {
+      "symbol": "ANLNV",
+      "company_name": "Azgard Nine Non-Voting Ordinary Shares",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/attachment/143598-1.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "ANLPS": {
+      "symbol": "ANLPS",
+      "company_name": "Azgard Nine 8.95%(Pref)",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "ANNT": {
+      "symbol": "ANNT",
+      "company_name": "Annoor Textile Mills Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "ANSM": {
+      "symbol": "ANSM",
+      "company_name": "Ansari Sugar Mills Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/269653.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "ANTM": {
+      "symbol": "ANTM",
+      "company_name": "AN Textile Mills Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/284564.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "APL": {
+      "symbol": "APL",
+      "company_name": "Attock Petroleum Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/283611.pdf",
+      "total_holdings_count": 3,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Attock Refinery Limited",
+          "listed_symbol": "ATRL",
+          "relationship": "Associate",
+          "holding_pct": 21.88
+        },
+        {
+          "name": "Pakistan Oilfields Limited",
+          "listed_symbol": "POL",
+          "relationship": "Associate",
+          "holding_pct": 7.02
+        },
+        {
+          "name": "National Refinery Limited",
+          "listed_symbol": "NRL",
+          "relationship": "Associate",
+          "holding_pct": 1.0
+        }
+      ]
+    },
+    "APOT": {
+      "symbol": "APOT",
+      "company_name": "Apollo Textile Mills Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/086102.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "AQTM": {
+      "symbol": "AQTM",
+      "company_name": "Al-Qaim Textile Mills Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "ARCTM": {
+      "symbol": "ARCTM",
+      "company_name": "Arctic Textile Mills Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/284503.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "ARM": {
+      "symbol": "ARM",
+      "company_name": "Allied Rental Modaraba",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/173753.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "ARMG": {
+      "symbol": "ARMG",
+      "company_name": "ARM Green Industries Limited",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/284685.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "ARPAK": {
+      "symbol": "ARPAK",
+      "company_name": "Arpak International Investments Ltd.",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/284676.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "ARPL": {
+      "symbol": "ARPL",
+      "company_name": "Archroma Pakistan Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/290510.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "ARUJ": {
+      "symbol": "ARUJ",
+      "company_name": "Aruj Industries Limited",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/285249.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "ASCR1": {
+      "symbol": "ASCR1",
+      "company_name": "AL-Shaheer (R)",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "ASHT": {
+      "symbol": "ASHT",
+      "company_name": "Ashfaq Textile Mills Limited",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/284597.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "ASIC": {
+      "symbol": "ASIC",
+      "company_name": "Asia Insurance Company Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/273451.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "ASICR2": {
+      "symbol": "ASICR2",
+      "company_name": "Asia Insurance Company Limited Right",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "ASL": {
+      "symbol": "ASL",
+      "company_name": "Aisha Steel Mills Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/284341.pdf",
+      "total_holdings_count": 1,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Arif Habib Limited",
+          "listed_symbol": "AHL",
+          "relationship": "Associate",
+          "holding_pct": 22.0
+        }
+      ]
+    },
+    "ASLPS": {
+      "symbol": "ASLPS",
+      "company_name": "Aisha Steel Convertible (Pref)",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "ASRL": {
+      "symbol": "ASRL",
+      "company_name": "Associated Services Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/087131.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "ASTL": {
+      "symbol": "ASTL",
+      "company_name": "Amreli Steels Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/284575.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "ASTM": {
+      "symbol": "ASTM",
+      "company_name": "Asim Textile Mills Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/285197.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "ATBA": {
+      "symbol": "ATBA",
+      "company_name": "Atlas Battery Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/282400.pdf",
+      "total_holdings_count": 1,
+      "subsidiaries_and_associates": [
+        {
+          "name": "GS Yuasa International Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 15.0
+        }
+      ]
+    },
+    "ATIL": {
+      "symbol": "ATIL",
+      "company_name": "Atlas Insurance Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/273152.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "ATLH": {
+      "symbol": "ATLH",
+      "company_name": "Atlas Honda Limited",
+      "report_period": "March 31, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/278319.pdf",
+      "total_holdings_count": 3,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Honda Motor Company Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 35.0
+        },
+        {
+          "name": "Atlas Hitec (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 29.23
+        },
+        {
+          "name": "Honda Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 13.9
+        }
+      ]
+    },
+    "ATRL": {
+      "symbol": "ATRL",
+      "company_name": "Attock Refinery Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/283523.pdf",
+      "total_holdings_count": 6,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Attock Hospital (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "Attock Oil Company Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 61.06
+        },
+        {
+          "name": "Attock Gen Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 30.0
+        },
+        {
+          "name": "National Refinery Limited",
+          "listed_symbol": "NRL",
+          "relationship": "Associate",
+          "holding_pct": 25.0
+        },
+        {
+          "name": "Attock Petroleum Limited",
+          "listed_symbol": "APL",
+          "relationship": "Associate",
+          "holding_pct": 21.88
+        },
+        {
+          "name": "Attock Information Technology Services (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 10.0
+        }
+      ]
+    },
+    "AVN": {
+      "symbol": "AVN",
+      "company_name": "Avanceon Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/277771.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "AWTX": {
+      "symbol": "AWTX",
+      "company_name": "Allawasaya Tex. & Finishing Mills Ltd",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/285231.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "AWWAL": {
+      "symbol": "AWWAL",
+      "company_name": "Awwal Modaraba",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/195779.pdf",
+      "total_holdings_count": 1,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Pak Brunei Investment Company Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 89.78
+        }
+      ]
+    },
+    "AYTM": {
+      "symbol": "AYTM",
+      "company_name": "Ayesha Textile Mills Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/136310.pdf",
+      "total_holdings_count": 2,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Amin Textile Mills (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 24.49
+        },
+        {
+          "name": "Surriya Textile Mills (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 4.4
+        }
+      ]
+    },
+    "AYZT": {
+      "symbol": "AYZT",
+      "company_name": "Ayaz Textile Mills Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/attachment/76184-1.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "AZMT": {
+      "symbol": "AZMT",
+      "company_name": "Azmat Textile Mills Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/attachment/169042-1.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "AZTM": {
+      "symbol": "AZTM",
+      "company_name": "Al-Azhar Textile Mills Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/attachment/005971-1.png",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "BAFL": {
+      "symbol": "BAFL",
+      "company_name": "Bank Alfalah Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/273082.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "BAFS": {
+      "symbol": "BAFS",
+      "company_name": "Baba Farid Sugar Mills Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/268229.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "BAHL": {
+      "symbol": "BAHL",
+      "company_name": "Bank AL Habib Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/273176.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "BAPL": {
+      "symbol": "BAPL",
+      "company_name": "Bawany Air Products Limited",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/285520.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "BAPLR1": {
+      "symbol": "BAPLR1",
+      "company_name": "Bawany Air Products LimitedRight",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "BATA": {
+      "symbol": "BATA",
+      "company_name": "Bata Pakistan Limited",
+      "report_period": "December 31, 2025",
+      "source_pdf": "https://dps.psx.com.pk/download/document/228426.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "BBFL": {
+      "symbol": "BBFL",
+      "company_name": "Big Bird Foods Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/284438.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "BCL": {
+      "symbol": "BCL",
+      "company_name": "Bolan Castings Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/284646.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "BCML": {
+      "symbol": "BCML",
+      "company_name": "Babri Cotton Mills Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/154501.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "BECO": {
+      "symbol": "BECO",
+      "company_name": "Beco Steel Limited",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/285255.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "BEEM": {
+      "symbol": "BEEM",
+      "company_name": "Beema-Pakistan Company Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "BELA": {
+      "symbol": "BELA",
+      "company_name": "Bela Automotives Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/285664.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "BERG": {
+      "symbol": "BERG",
+      "company_name": "Berger Paints Pakistan Limited",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/284350.pdf",
+      "total_holdings_count": 4,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Slotrapid Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 52.05
+        },
+        {
+          "name": "Berger DPI (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 51.0
+        },
+        {
+          "name": "S Pharmaceuticals (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 49.0
+        },
+        {
+          "name": "Buxly Paints Limited",
+          "listed_symbol": "BUXL",
+          "relationship": "Associate",
+          "holding_pct": 19.0
+        }
+      ]
+    },
+    "BFAGRO": {
+      "symbol": "BFAGRO",
+      "company_name": "Barkat Frisian Agro Limited",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/285144.pdf",
+      "total_holdings_count": 2,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Agrolayer Protein Farms (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 26.0
+        },
+        {
+          "name": "B&Z Enterprises (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 26.0
+        }
+      ]
+    },
+    "BFBIO": {
+      "symbol": "BFBIO",
+      "company_name": "BF Biosciences Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/285131.pdf",
+      "total_holdings_count": 1,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Laboratories Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 14.34
+        }
+      ]
+    },
+    "BFMOD": {
+      "symbol": "BFMOD",
+      "company_name": "B.F. Modaraba",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/285158.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "BGL": {
+      "symbol": "BGL",
+      "company_name": "Baluchistan Glass Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/283975.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "BHAT": {
+      "symbol": "BHAT",
+      "company_name": "Bhanero Textile Mills Limited",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/284712.pdf",
+      "total_holdings_count": 1,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Admiral (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 16.46
+        }
+      ]
+    },
+    "BIFO": {
+      "symbol": "BIFO",
+      "company_name": "Biafo Industries Limited",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/283935.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "BIIC": {
+      "symbol": "BIIC",
+      "company_name": "Business & Industrial Insurance Company",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "BILF": {
+      "symbol": "BILF",
+      "company_name": "Bilal Fibres Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/231788.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "BIPL": {
+      "symbol": "BIPL",
+      "company_name": "BankIslami Pakistan Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/272177.pdf",
+      "total_holdings_count": 7,
+      "subsidiaries_and_associates": [
+        {
+          "name": "My Solutions Corporation Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "BIPL Exchange Company (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "My Solutions Corporations Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "KASB Funds Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 43.89
+        },
+        {
+          "name": "Conventional KASB Funds Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 43.89
+        },
+        {
+          "name": "Shakarganj Limited",
+          "listed_symbol": "SML",
+          "relationship": "Associate",
+          "holding_pct": 36.38
+        },
+        {
+          "name": "Islamic Shakarganj Food Products Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 36.38
+        }
+      ]
+    }
+  }
+}
