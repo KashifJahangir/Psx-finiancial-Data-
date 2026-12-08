@@ -1,11 +1,11 @@
 {
-  "last_updated_utc": "2026-12-08T19:37:11.070279+00:00",
+  "last_updated_utc": "2026-12-08T19:58:27.554605+00:00",
   "universe": "PSX-ALL",
   "total_psx_companies": 761,
-  "companies_processed": 600,
-  "companies_with_pdfs": 528,
-  "companies_with_subsidiaries": 148,
-  "total_subsidiaries_and_associates": 613,
+  "companies_processed": 700,
+  "companies_with_pdfs": 611,
+  "companies_with_subsidiaries": 171,
+  "total_subsidiaries_and_associates": 703,
   "companies": {
     "786": {
       "symbol": "786",
@@ -8630,6 +8630,1369 @@
       "company_name": "Sindh Abadgars Sugar Mills Limited",
       "report_period": "",
       "source_pdf": "https://dps.psx.com.pk/download/document/268153.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "SAZEW": {
+      "symbol": "SAZEW",
+      "company_name": "Sazgar Engineering Works Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/282274.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "SBL": {
+      "symbol": "SBL",
+      "company_name": "Samba Bank Limited",
+      "report_period": "December 31, 2025",
+      "source_pdf": "https://dps.psx.com.pk/download/document/227173.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "SCBPL": {
+      "symbol": "SCBPL",
+      "company_name": "Standard Chartered Bank (Pak) Ltd",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/273120.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "SCHT": {
+      "symbol": "SCHT",
+      "company_name": "Schon Textiles Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/attachment/143318-1.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "SCL": {
+      "symbol": "SCL",
+      "company_name": "Shield Corporation Limited",
+      "report_period": "June 30, 2024",
+      "source_pdf": "https://dps.psx.com.pk/download/document/216000.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "SDIL": {
+      "symbol": "SDIL",
+      "company_name": "Saleem Denim Industries Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/attachment/71128-1.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "SDOT": {
+      "symbol": "SDOT",
+      "company_name": "Sadoon Textile Industries Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "SEARL": {
+      "symbol": "SEARL",
+      "company_name": "The Searle Company Limited",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/284561.pdf",
+      "total_holdings_count": 12,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Searle Pharmaceuticals (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "Searle Biosciences (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "Searle IV Solutions (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "Stellar Ventures (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "Prime Health (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "Searle Laboratories (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "IBL Future Technologies (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "IBL Frontier Markets (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "Searle Biopharma (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 87.2
+        },
+        {
+          "name": "IBL HealthCare Limited",
+          "listed_symbol": "IBLHL",
+          "relationship": "Subsidiary",
+          "holding_pct": 74.19
+        },
+        {
+          "name": "International Brands (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 50.03
+        },
+        {
+          "name": "Mycart (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 50.0
+        }
+      ]
+    },
+    "SEARLR1": {
+      "symbol": "SEARLR1",
+      "company_name": "Searl Company(R)",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "SEL": {
+      "symbol": "SEL",
+      "company_name": "Sitara Energy Limited",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/285640.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "SELECT": {
+      "symbol": "SELECT",
+      "company_name": "Select Technologies Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/284421.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "SEPCO": {
+      "symbol": "SEPCO",
+      "company_name": "Southern Electric Power Company Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/089909.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "SEPL": {
+      "symbol": "SEPL",
+      "company_name": "Security Papers Limited",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/282210.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "SERF": {
+      "symbol": "SERF",
+      "company_name": "Service Fabrics Limited",
+      "report_period": "June 30, 2021",
+      "source_pdf": "https://dps.psx.com.pk/download/document/173868.pdf",
+      "total_holdings_count": 1,
+      "subsidiaries_and_associates": [
+        {
+          "name": "HK Securites (Pvt) Ltd",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 95.5
+        }
+      ]
+    },
+    "SERT": {
+      "symbol": "SERT",
+      "company_name": "Service Industries Textiles Limited",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/285116.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "SFAT": {
+      "symbol": "SFAT",
+      "company_name": "Safa Textiles Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/114497.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "SFL": {
+      "symbol": "SFL",
+      "company_name": "Sapphire Fibres Limited",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/284816.pdf",
+      "total_holdings_count": 13,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Premier Cement Ltd",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "Sapphire Energy (Pvt.) Ltd",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "Sapphire Power Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "Sapphire Properties Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "Sapphire Cement Company Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "Sapphire Electronics (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "Sapphire USA, LLC",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "RCSM Company (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "Ignite Power (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 99.93
+        },
+        {
+          "name": "Sapphire Electric Company Ltd",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 68.11
+        },
+        {
+          "name": "UCH Power (Private) Ltd",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 50.0
+        },
+        {
+          "name": "UCH - II Power (Private) Ltd",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 50.0
+        },
+        {
+          "name": "Sapphire Power Generation Ltd",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 17.63
+        }
+      ]
+    },
+    "SFLL": {
+      "symbol": "SFLL",
+      "company_name": "SFL Limited",
+      "report_period": "June 30, 2018",
+      "source_pdf": "https://dps.psx.com.pk/download/document/119148.pdf",
+      "total_holdings_count": 7,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Amer Tex (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 42.08
+        },
+        {
+          "name": "Diamond Fabrics Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 30.69
+        },
+        {
+          "name": "Sapphire Finishing Mills Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 28.05
+        },
+        {
+          "name": "Amer Cotton Mills (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 8.4
+        },
+        {
+          "name": "Branch Name and Address SFL LIMITED",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 7.0
+        },
+        {
+          "name": "Sapphire Dairies (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 6.36
+        },
+        {
+          "name": "Reliance Cotton Spinning Mills Limited",
+          "listed_symbol": "RCML",
+          "relationship": "Associate",
+          "holding_pct": 5.42
+        }
+      ]
+    },
+    "SGABL": {
+      "symbol": "SGABL",
+      "company_name": "SG.Allied Businesses Limited",
+      "report_period": "JUNE 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/285267.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "SGF": {
+      "symbol": "SGF",
+      "company_name": "Service GlobalFootwear Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/275760.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "SGFL": {
+      "symbol": "SGFL",
+      "company_name": "S.G.Fiber Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/attachment/103209-1.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "SGPL": {
+      "symbol": "SGPL",
+      "company_name": "S.G. Power Limited",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/285309.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "SGPLR": {
+      "symbol": "SGPLR",
+      "company_name": "S.G.Power Limited(RIGHT)",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "SHCI": {
+      "symbol": "SHCI",
+      "company_name": "Shaffi Chemical Industries Limited",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/284701.pdf",
+      "total_holdings_count": 4,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Diamond Industries Limited",
+          "listed_symbol": "DIIL",
+          "relationship": "Associate",
+          "holding_pct": 31.29
+        },
+        {
+          "name": "Diamond Home Textile (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 2.12
+        },
+        {
+          "name": "Diamond Corporation (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 1.47
+        },
+        {
+          "name": "Diamond Product (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 1.08
+        }
+      ]
+    },
+    "SHCM": {
+      "symbol": "SHCM",
+      "company_name": "Shadman Cotton Mills Limited",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/285137.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "SHDT": {
+      "symbol": "SHDT",
+      "company_name": "Shadab Textile Mills Limited",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/284833.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "SHDTR1": {
+      "symbol": "SHDTR1",
+      "company_name": "Shadab Textile Mills Limited(Right)",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "SHEL": {
+      "symbol": "SHEL",
+      "company_name": "Shell Pakistan Limited",
+      "report_period": "December 31, 2023",
+      "source_pdf": "https://dps.psx.com.pk/download/document/228130.pdf",
+      "total_holdings_count": 2,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Pak-Arab Pipeline Company Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 26.0
+        },
+        {
+          "name": "Arabian Sea Country Club Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 5.0
+        }
+      ]
+    },
+    "SHEZ": {
+      "symbol": "SHEZ",
+      "company_name": "Shezan International Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/287080.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "SHFA": {
+      "symbol": "SHFA",
+      "company_name": "Shifa International Hospitals Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/284297.pdf",
+      "total_holdings_count": 5,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Shifa National Hospital Faisalabad (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 60.0
+        },
+        {
+          "name": "Shifa Development Services (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 55.0
+        },
+        {
+          "name": "Shifa CARE (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 50.0
+        },
+        {
+          "name": "SIHT (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 50.0
+        },
+        {
+          "name": "International Finance Corporation",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 12.0
+        }
+      ]
+    },
+    "SHJS": {
+      "symbol": "SHJS",
+      "company_name": "Shahtaj Sugar Mills Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/245571.pdf",
+      "total_holdings_count": 4,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Shahnawaz (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 40.0
+        },
+        {
+          "name": "Shahtaj Textile Limited",
+          "listed_symbol": "STJT",
+          "relationship": "Associate",
+          "holding_pct": 11.9
+        },
+        {
+          "name": "State Life Insurance Corporation",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 6.3
+        },
+        {
+          "name": "Shezan Services (Pvt) Ltd.",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 3.54
+        }
+      ]
+    },
+    "SHNI": {
+      "symbol": "SHNI",
+      "company_name": "Shaheen Insurance Company Limited",
+      "report_period": "DECEMBER 31, 2025",
+      "source_pdf": "https://dps.psx.com.pk/download/document/250678.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "SHSML": {
+      "symbol": "SHSML",
+      "company_name": "Shahmurad Sugar Mills Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/269363.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "SIBL": {
+      "symbol": "SIBL",
+      "company_name": "Security Investment Bank Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/273614.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "SICL": {
+      "symbol": "SICL",
+      "company_name": "Standard Insurance Company Limited",
+      "report_period": "December 31, 2022",
+      "source_pdf": "https://dps.psx.com.pk/download/attachment/189593-1.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "SIEM": {
+      "symbol": "SIEM",
+      "company_name": "Siemens (Pakistan) Engineering",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/199407.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "SILK": {
+      "symbol": "SILK",
+      "company_name": "Silkbank Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/249216.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "SINDM": {
+      "symbol": "SINDM",
+      "company_name": "Sindh Modaraba",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/283763.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "SING": {
+      "symbol": "SING",
+      "company_name": "Singer Pakistan",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/115361.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "SITC": {
+      "symbol": "SITC",
+      "company_name": "Sitara Chemical Industries Limited",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/284484.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "SJTM": {
+      "symbol": "SJTM",
+      "company_name": "Sajjad Textile Mills Limited",
+      "report_period": "June 30, 2018",
+      "source_pdf": "https://dps.psx.com.pk/download/document/119527.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "SKRS": {
+      "symbol": "SKRS",
+      "company_name": "Sakrand Sugar Mills Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/269356.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "SLCL": {
+      "symbol": "SLCL",
+      "company_name": "Security Leasing Corporation Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/283271.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "SLCPA": {
+      "symbol": "SLCPA",
+      "company_name": "Security Leasing Corp.9.10%(Pref)",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "SLGL": {
+      "symbol": "SLGL",
+      "company_name": "Secure Logistics-Trax Group Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/274565.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "SLL": {
+      "symbol": "SLL",
+      "company_name": "SME Leasing Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/272850.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "SLM": {
+      "symbol": "SLM",
+      "company_name": "Service Long March Tyres Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/281924.pdf",
+      "total_holdings_count": 5,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Chaoyang Long March Tyre Co.",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 40.44
+        },
+        {
+          "name": "Service Industries Limited",
+          "listed_symbol": "SRVI",
+          "relationship": "Associate",
+          "holding_pct": 20.3
+        },
+        {
+          "name": "Service GlobalFootwear Limited",
+          "listed_symbol": "SGF",
+          "relationship": "Associate",
+          "holding_pct": 17.38
+        },
+        {
+          "name": "Service Global Footwear Limited Service Tyres (Private) Limited S2 Hydro Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 17.0
+        },
+        {
+          "name": "Service Tyres (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 9.19
+        }
+      ]
+    },
+    "SLSO": {
+      "symbol": "SLSO",
+      "company_name": "Saleem Sugar Mills Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "SLSOPP": {
+      "symbol": "SLSOPP",
+      "company_name": "DELISTED",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "SLSOPVI": {
+      "symbol": "SLSOPVI",
+      "company_name": "DELISTED",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "SLYT": {
+      "symbol": "SLYT",
+      "company_name": "Sally Textile Mills Limited",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/284067.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "SMBL": {
+      "symbol": "SMBL",
+      "company_name": "Summit Bank Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/204013.pdf",
+      "total_holdings_count": 2,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Summit Capital Private Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "Suroor Investments Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 66.77
+        }
+      ]
+    },
+    "SMBLCPSA": {
+      "symbol": "SMBLCPSA",
+      "company_name": "Summit Bank",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "SMBLCPSB": {
+      "symbol": "SMBLCPSB",
+      "company_name": "Summit Bank B",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "SMCPL": {
+      "symbol": "SMCPL",
+      "company_name": "Safe Mix Concrete Limited",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/284894.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "SML": {
+      "symbol": "SML",
+      "company_name": "Shakarganj Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/271946.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "SMLR1": {
+      "symbol": "SMLR1",
+      "company_name": "SMLR1",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "SMTM": {
+      "symbol": "SMTM",
+      "company_name": "Samin Textiles Limited",
+      "report_period": "June 30, 2021",
+      "source_pdf": "https://dps.psx.com.pk/download/attachment/153913-1.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "SNAI": {
+      "symbol": "SNAI",
+      "company_name": "Sana Industries Limited",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/284923.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "SNBL": {
+      "symbol": "SNBL",
+      "company_name": "Soneri Bank Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/272448.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "SNGP": {
+      "symbol": "SNGP",
+      "company_name": "Sui Northern Gas Pipelines Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/288826.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "SOYASUP": {
+      "symbol": "SOYASUP",
+      "company_name": "Agro Processors & Atmospheric Gases Ltd",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/285025.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "SPAC1": {
+      "symbol": "SPAC1",
+      "company_name": "LSE SPAC-I Limited",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/285305.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "SPAC2": {
+      "symbol": "SPAC2",
+      "company_name": "LSE SPAC-II Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/282050.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "SPCL": {
+      "symbol": "SPCL",
+      "company_name": "Saudi Pak Consultancy Company Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/283982.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "SPEL": {
+      "symbol": "SPEL",
+      "company_name": "SPEL Limited",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/282949.pdf",
+      "total_holdings_count": 1,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Pakistan Stock Exchange Limited",
+          "listed_symbol": "PSX",
+          "relationship": "Associate",
+          "holding_pct": 5.0
+        }
+      ]
+    },
+    "SPL": {
+      "symbol": "SPL",
+      "company_name": "Sitara Peroxide Limited",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/285984.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "SPLC": {
+      "symbol": "SPLC",
+      "company_name": "Saudi Pak Leasing Company Limited",
+      "report_period": "June 30, 2024",
+      "source_pdf": "https://dps.psx.com.pk/download/document/215703.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "SPSL": {
+      "symbol": "SPSL",
+      "company_name": "Sitara Petroleum Service Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/285287.pdf",
+      "total_holdings_count": 1,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Capital Smart Motors (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 29.99
+        }
+      ]
+    },
+    "SPWL": {
+      "symbol": "SPWL",
+      "company_name": "Saif Power Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/273514.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "SRR": {
+      "symbol": "SRR",
+      "company_name": "Signature Residency REIT",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/287491.pdf",
+      "total_holdings_count": 1,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Javedan Corporation Limited",
+          "listed_symbol": "JVDC",
+          "relationship": "Associate",
+          "holding_pct": 27.21
+        }
+      ]
+    },
+    "SRSM": {
+      "symbol": "SRSM",
+      "company_name": "Sargodha Spinning Mills Limited",
+      "report_period": "June 30, 2018",
+      "source_pdf": "https://dps.psx.com.pk/download/document/119884.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "SRVI": {
+      "symbol": "SRVI",
+      "company_name": "Service Industries Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/273753.pdf",
+      "total_holdings_count": 11,
+      "subsidiaries_and_associates": [
+        {
+          "name": "SIL Gulf FZE",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "Service Tyres (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "Service Retail (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "Dongguan Service Global Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 75.01
+        },
+        {
+          "name": "SLM International Tyres Trading FZE",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 49.35
+        },
+        {
+          "name": "Service GlobalFootwear Limited",
+          "listed_symbol": "SGF",
+          "relationship": "Associate",
+          "holding_pct": 49.0
+        },
+        {
+          "name": "S2 Power Limited",
+          "listed_symbol": null,
+          "relationship": "Joint Venture",
+          "holding_pct": 48.0
+        },
+        {
+          "name": "S2 Hydro Limited",
+          "listed_symbol": null,
+          "relationship": "Joint Venture",
+          "holding_pct": 48.0
+        },
+        {
+          "name": "Service Long March Tyres Limited",
+          "listed_symbol": "SLM",
+          "relationship": "Associate",
+          "holding_pct": 21.37
+        },
+        {
+          "name": "Premier Insurance Limited (RIGHT)",
+          "listed_symbol": "PINLR",
+          "relationship": "Associate",
+          "holding_pct": 21.37
+        },
+        {
+          "name": "Jomo Technologies (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 16.49
+        }
+      ]
+    },
+    "SSGC": {
+      "symbol": "SSGC",
+      "company_name": "Sui Southern Gas Company Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/attachment/288842-1.pdf",
+      "total_holdings_count": 2,
+      "subsidiaries_and_associates": [
+        {
+          "name": "SSGC LPG Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "SSGC Alternate Energy (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        }
+      ]
+    },
+    "SSIC": {
+      "symbol": "SSIC",
+      "company_name": "Silver Star Insurance Company Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/052625.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "SSML": {
+      "symbol": "SSML",
+      "company_name": "Saritow Spinning Mills Limited",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/273626.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "SSOM": {
+      "symbol": "SSOM",
+      "company_name": "S.S.Oil Mills Limited",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/285264.pdf",
+      "total_holdings_count": 1,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Sikandar Commodities (Pvt.) Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 14.61
+        }
+      ]
+    },
+    "STCL": {
+      "symbol": "STCL",
+      "company_name": "Shabbir Tiles & Ceramics Limited",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/284175.pdf",
+      "total_holdings_count": 1,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Thal Limited",
+          "listed_symbol": "THALL",
+          "relationship": "Associate",
+          "holding_pct": 1.3
+        }
+      ]
+    },
+    "STJT": {
+      "symbol": "STJT",
+      "company_name": "Shahtaj Textile Limited",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/285010.pdf",
+      "total_holdings_count": 1,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Shahtaj Sugar Mills Limited",
+          "listed_symbol": "SHJS",
+          "relationship": "Associate",
+          "holding_pct": 11.9
+        }
+      ]
+    },
+    "STL": {
+      "symbol": "STL",
+      "company_name": "Supernet Technologies Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/285788.pdf",
+      "total_holdings_count": 1,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Phoenix Global FZE",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        }
+      ]
+    },
+    "STLR": {
+      "symbol": "STLR",
+      "company_name": "Supernet Technologies Limited.(Right)",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "STML": {
+      "symbol": "STML",
+      "company_name": "Shams Textile Mills Limited",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/284271.pdf",
+      "total_holdings_count": 2,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Suraj Cotton Mills Limited",
+          "listed_symbol": "SURC",
+          "relationship": "Associate",
+          "holding_pct": 1.46
+        },
+        {
+          "name": "Premier Insurance Limited (RIGHT)",
+          "listed_symbol": "PINLR",
+          "relationship": "Associate",
+          "holding_pct": 1.46
+        }
+      ]
+    },
+    "STPL": {
+      "symbol": "STPL",
+      "company_name": "Siddiqsons Tin Plate Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/286033.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "STYLERS": {
+      "symbol": "STYLERS",
+      "company_name": "Stylers International Limited",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/284937.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "SUCM": {
+      "symbol": "SUCM",
+      "company_name": "Sunshine Cotton Mills Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "SUHJ": {
+      "symbol": "SUHJ",
+      "company_name": "Suhail Jute Mills Limited",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/284641.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "SURAJ": {
+      "symbol": "SURAJ",
+      "company_name": "Suraj Ghee Industries Limited",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "SURC": {
+      "symbol": "SURC",
+      "company_name": "Suraj Cotton Mills Limited",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/284184.pdf",
+      "total_holdings_count": 7,
+      "subsidiaries_and_associates": [
+        {
+          "name": "S2 Solar Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 50.0
+        },
+        {
+          "name": "S2 Hydro Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 48.0
+        },
+        {
+          "name": "S2 Power Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 48.0
+        },
+        {
+          "name": "Premier Financial Services (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 9.77
+        },
+        {
+          "name": "First Equity Modaraba",
+          "listed_symbol": "FEM",
+          "relationship": "Associate",
+          "holding_pct": 6.16
+        },
+        {
+          "name": "Premier Insurance Limited (RIGHT)",
+          "listed_symbol": "PINLR",
+          "relationship": "Associate",
+          "holding_pct": 3.33
+        },
+        {
+          "name": "Crescent Steel & Allied Products Limited",
+          "listed_symbol": "CSAP",
+          "relationship": "Associate",
+          "holding_pct": 1.07
+        }
+      ]
+    },
+    "SUTM": {
+      "symbol": "SUTM",
+      "company_name": "Sunrays Textile Mills Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/285141.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "SWL": {
+      "symbol": "SWL",
+      "company_name": "Standard Worldwide Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/272874.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "SYM": {
+      "symbol": "SYM",
+      "company_name": "Symmetry Group Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/285449.pdf",
+      "total_holdings_count": 3,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Symmetry Digital (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 99.98
+        },
+        {
+          "name": "Iris Digital (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 99.8
+        },
+        {
+          "name": "Affair Studio (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 70.0
+        }
+      ]
+    },
+    "SYS": {
+      "symbol": "SYS",
+      "company_name": "Systems Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/274532.pdf",
+      "total_holdings_count": 3,
+      "subsidiaries_and_associates": [
+        {
+          "name": "TechVista Systems East Africa (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "US JV (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 95.0
+        },
+        {
+          "name": "Salesflo (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 19.69
+        }
+      ]
+    },
+    "SZTM": {
+      "symbol": "SZTM",
+      "company_name": "Shahzad Textile Mills Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/285339.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "TAJT": {
+      "symbol": "TAJT",
+      "company_name": "Taj Textile Mills Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/attachment/130865-1.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "TATM": {
+      "symbol": "TATM",
+      "company_name": "Tata Textile Mills Limited",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/284339.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "TBL": {
+      "symbol": "TBL",
+      "company_name": "Treet Battery Limited.",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/284807.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "TCLTC": {
+      "symbol": "TCLTC",
+      "company_name": "Treet Corporation (Ptc)",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "TCORP": {
+      "symbol": "TCORP",
+      "company_name": "Tariq Corporation Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/269334.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "TCORPR1": {
+      "symbol": "TCORPR1",
+      "company_name": "Tariq Corporation (Pvt) Ltd (R)",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "TCORPR2": {
+      "symbol": "TCORPR2",
+      "company_name": "Tariq Corporation Limited(Right)",
+      "report_period": "",
+      "source_pdf": "",
       "total_holdings_count": 0,
       "subsidiaries_and_associates": []
     }
