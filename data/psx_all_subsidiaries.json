@@ -1,11 +1,11 @@
 {
-  "last_updated_utc": "2026-12-08T17:54:50.687015+00:00",
+  "last_updated_utc": "2026-12-08T18:20:59.150602+00:00",
   "universe": "PSX-ALL",
   "total_psx_companies": 761,
-  "companies_processed": 200,
-  "companies_with_pdfs": 181,
-  "companies_with_subsidiaries": 48,
-  "total_subsidiaries_and_associates": 189,
+  "companies_processed": 300,
+  "companies_with_pdfs": 268,
+  "companies_with_subsidiaries": 72,
+  "total_subsidiaries_and_associates": 291,
   "companies": {
     "786": {
       "symbol": "786",
@@ -2786,6 +2786,1442 @@
       "company_name": "Escorts Investment Bank Limited",
       "report_period": "",
       "source_pdf": "https://dps.psx.com.pk/download/document/285121.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "EWIC": {
+      "symbol": "EWIC",
+      "company_name": "East West Insurance Company Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/276531.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "EWICR1": {
+      "symbol": "EWICR1",
+      "company_name": "East West (R)",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "EWLA": {
+      "symbol": "EWLA",
+      "company_name": "East West Life Assurance Company Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/112510.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "EXIDE": {
+      "symbol": "EXIDE",
+      "company_name": "Exide Pakistan Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/281245.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "EXTR": {
+      "symbol": "EXTR",
+      "company_name": "Extraction (Pakistan) Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/attachment/72057-1.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "FABL": {
+      "symbol": "FABL",
+      "company_name": "Faysal Bank Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/272044.pdf",
+      "total_holdings_count": 2,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Faysal Islami Currency Exchange Company (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "Faysal Asset Management Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 99.99
+        }
+      ]
+    },
+    "FAEL": {
+      "symbol": "FAEL",
+      "company_name": "Fatima Enterprises Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/106462.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "FANM": {
+      "symbol": "FANM",
+      "company_name": "First Al-Noor Modaraba",
+      "report_period": "JUNE 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/283441.pdf",
+      "total_holdings_count": 3,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Al-Noor Modaraba Management (Private) Limited Zain Trading Corporation (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 20.0
+        },
+        {
+          "name": "Al-Noor Modaraba Management (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 20.0
+        },
+        {
+          "name": "Zain Trading Corporation (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 13.12
+        }
+      ]
+    },
+    "FASM": {
+      "symbol": "FASM",
+      "company_name": "Faisal Spinning Mills Limited",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/284720.pdf",
+      "total_holdings_count": 1,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Blessed Textiles Limited",
+          "listed_symbol": "BTL",
+          "relationship": "Associate",
+          "holding_pct": 18.49
+        }
+      ]
+    },
+    "FATIMA": {
+      "symbol": "FATIMA",
+      "company_name": "Fatima Fertilizer Company Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/273129.pdf",
+      "total_holdings_count": 15,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Fatima Capital Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "Fatimafert Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "Agri Sales & Services (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 49.0
+        },
+        {
+          "name": "Fatima Electric Company Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 40.0
+        },
+        {
+          "name": "Electric Company Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 40.0
+        },
+        {
+          "name": "Meanwhile, National Resources (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 39.0
+        },
+        {
+          "name": "Globacore Minerals Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 32.0
+        },
+        {
+          "name": "Real Estate Company (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 28.37
+        },
+        {
+          "name": "Arif Habib Limited",
+          "listed_symbol": "AHL",
+          "relationship": "Associate",
+          "holding_pct": 15.19
+        },
+        {
+          "name": "Meezan Bank Limited",
+          "listed_symbol": "MEBL",
+          "relationship": "Associate",
+          "holding_pct": 11.94
+        },
+        {
+          "name": "Askari Bank Limited",
+          "listed_symbol": "AKBL",
+          "relationship": "Associate",
+          "holding_pct": 11.65
+        },
+        {
+          "name": "Fatima Trading Company (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 8.41
+        },
+        {
+          "name": "Farrukh Trading Company Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 8.32
+        },
+        {
+          "name": "Fatima Management Company Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 8.32
+        },
+        {
+          "name": "Fazal Cloth Mills Limited",
+          "listed_symbol": "FZCM",
+          "relationship": "Associate",
+          "holding_pct": 3.29
+        }
+      ]
+    },
+    "FCCL": {
+      "symbol": "FCCL",
+      "company_name": "Fauji Cement Company Limited",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/282315.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "FCEL": {
+      "symbol": "FCEL",
+      "company_name": "First Capital Equities Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/284665.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "FCEPL": {
+      "symbol": "FCEPL",
+      "company_name": "Frieslandcampina Engro Pakistan Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/275190.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "FCIBL": {
+      "symbol": "FCIBL",
+      "company_name": "First Credit and Investment Bank Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/284337.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "FCL": {
+      "symbol": "FCL",
+      "company_name": "Fast Cables Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/286479.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "FCONM": {
+      "symbol": "FCONM",
+      "company_name": "First Constellation Modaraba",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "FDIBL": {
+      "symbol": "FDIBL",
+      "company_name": "First Dawood Investment Bank Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/172513.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "FDMF": {
+      "symbol": "FDMF",
+      "company_name": "First Dawood Mutual Fund",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/attachment/84420-1.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "FDPL": {
+      "symbol": "FDPL",
+      "company_name": "First Dawood Properties Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/284552.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "FECM": {
+      "symbol": "FECM",
+      "company_name": "First Elite Capital Modaraba",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/284709.pdf",
+      "total_holdings_count": 1,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Crescent Modaraba Management Company Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 10.0
+        }
+      ]
+    },
+    "FECTC": {
+      "symbol": "FECTC",
+      "company_name": "Fecto Cement Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/284417.pdf",
+      "total_holdings_count": 1,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Your Company",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 19.31
+        }
+      ]
+    },
+    "FEM": {
+      "symbol": "FEM",
+      "company_name": "First Equity Modaraba",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/290372.pdf",
+      "total_holdings_count": 3,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Modaraba Management Company",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 10.55
+        },
+        {
+          "name": "Premier Insurance Limited (RIGHT)",
+          "listed_symbol": "PINLR",
+          "relationship": "Associate",
+          "holding_pct": 8.92
+        },
+        {
+          "name": "Suraj Cotton Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 6.25
+        }
+      ]
+    },
+    "FEROZ": {
+      "symbol": "FEROZ",
+      "company_name": "Ferozsons Laboratories Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/285194.pdf",
+      "total_holdings_count": 1,
+      "subsidiaries_and_associates": [
+        {
+          "name": "BF Biosciences Limited",
+          "listed_symbol": "BFBIO",
+          "relationship": "Subsidiary",
+          "holding_pct": 57.36
+        }
+      ]
+    },
+    "FFBL": {
+      "symbol": "FFBL",
+      "company_name": "Fauji Fertilizer Bin Qasim Limited",
+      "report_period": "December 31, 2023",
+      "source_pdf": "https://dps.psx.com.pk/download/document/226686.pdf",
+      "total_holdings_count": 4,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Fauji Meat Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 95.07
+        },
+        {
+          "name": "FFBL Power Company Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 75.0
+        },
+        {
+          "name": "Fauji Foods Ltd(R)",
+          "listed_symbol": "FFLR1",
+          "relationship": "Associate",
+          "holding_pct": 47.84
+        },
+        {
+          "name": "Askari Bank Limited",
+          "listed_symbol": "AKBL",
+          "relationship": "Associate",
+          "holding_pct": 21.57
+        }
+      ]
+    },
+    "FFC": {
+      "symbol": "FFC",
+      "company_name": "Fauji Fertilizer Company Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/270829.pdf",
+      "total_holdings_count": 13,
+      "subsidiaries_and_associates": [
+        {
+          "name": "FFC Energy Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "Fauji Fresh n Freeze Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "Olive Technical Services (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "Wind Energy-I Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 80.0
+        },
+        {
+          "name": "FFBL Power Company Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 75.0
+        },
+        {
+          "name": "Askari Bank Limited",
+          "listed_symbol": "AKBL",
+          "relationship": "Subsidiary",
+          "holding_pct": 64.72
+        },
+        {
+          "name": "Fauji Fertilizer Bin Qasim Limited",
+          "listed_symbol": "FFBL",
+          "relationship": "Associate",
+          "holding_pct": 49.88
+        },
+        {
+          "name": "Integrated Fauji Foods Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 47.84
+        },
+        {
+          "name": "Pakistan Maroc Phosphore S.A.",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 37.5
+        },
+        {
+          "name": "Agritech Limited",
+          "listed_symbol": "AGL",
+          "relationship": "Associate",
+          "holding_pct": 37.36
+        },
+        {
+          "name": "Thar Energy Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 30.0
+        },
+        {
+          "name": "Fauji Foods Ltd(R)",
+          "listed_symbol": "FFLR1",
+          "relationship": "Associate",
+          "holding_pct": 18.45
+        },
+        {
+          "name": "Fauji Cement Company Limited",
+          "listed_symbol": "FCCL",
+          "relationship": "Associate",
+          "holding_pct": 4.29
+        }
+      ]
+    },
+    "FFL": {
+      "symbol": "FFL",
+      "company_name": "Fauji Foods Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/270678.pdf",
+      "total_holdings_count": 4,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Fauji Infraavest Foods Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "Fauji Fertilizer Company Limited",
+          "listed_symbol": "FFC",
+          "relationship": "Associate",
+          "holding_pct": 47.84
+        },
+        {
+          "name": "FFC Energy Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 18.45
+        },
+        {
+          "name": "FFBL Power Company Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 15.87
+        }
+      ]
+    },
+    "FFLM": {
+      "symbol": "FFLM",
+      "company_name": "First Fidelity Leasing Modaraba",
+      "report_period": "June 30, 2023",
+      "source_pdf": "https://dps.psx.com.pk/download/document/242685.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "FFLNV": {
+      "symbol": "FFLNV",
+      "company_name": "DELISTED",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/attachment/103534-1.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "FFLR1": {
+      "symbol": "FFLR1",
+      "company_name": "Fauji Foods Ltd(R)",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "FHAM": {
+      "symbol": "FHAM",
+      "company_name": "First Habib Modaraba",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/282703.pdf",
+      "total_holdings_count": 3,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Habib Metropolitan Bank Limited",
+          "listed_symbol": "HMB",
+          "relationship": "Associate",
+          "holding_pct": 11.0
+        },
+        {
+          "name": "Habib Metropolitan Modaraba Management Company (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 10.0
+        },
+        {
+          "name": "Meezan Bank Limited",
+          "listed_symbol": "MEBL",
+          "relationship": "Associate",
+          "holding_pct": 1.75
+        }
+      ]
+    },
+    "FIBLM": {
+      "symbol": "FIBLM",
+      "company_name": "First IBL Modaraba",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/289105.pdf",
+      "total_holdings_count": 1,
+      "subsidiaries_and_associates": [
+        {
+          "name": "IBL Modaraba Management (Private) Limited and ZTP (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 10.01
+        }
+      ]
+    },
+    "FIL": {
+      "symbol": "FIL",
+      "company_name": "Fateh Industries Limited",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/288408.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "FIM": {
+      "symbol": "FIM",
+      "company_name": "First Investec Modaraba",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "FIMM": {
+      "symbol": "FIMM",
+      "company_name": "First Imrooz Modaraba",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/284796.pdf",
+      "total_holdings_count": 1,
+      "subsidiaries_and_associates": [
+        {
+          "name": "A R Management Services (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 20.0
+        }
+      ]
+    },
+    "FLYNG": {
+      "symbol": "FLYNG",
+      "company_name": "Flying Cement Company Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/285245.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "FLYNGR1": {
+      "symbol": "FLYNGR1",
+      "company_name": "Flying Cement(R)",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "FML": {
+      "symbol": "FML",
+      "company_name": "Feroze1888 Mills Limited",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/284865.pdf",
+      "total_holdings_count": 3,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Grangeford USA Inc",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 9.81
+        },
+        {
+          "name": "Liberty Mills Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 9.21
+        },
+        {
+          "name": "Mills LLC",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 1.09
+        }
+      ]
+    },
+    "FNBM": {
+      "symbol": "FNBM",
+      "company_name": "First National Bank Modaraba",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/283641.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "FNEL": {
+      "symbol": "FNEL",
+      "company_name": "First National Equities Limited",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/284897.pdf",
+      "total_holdings_count": 3,
+      "subsidiaries_and_associates": [
+        {
+          "name": "First Florance Developers (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 23.96
+        },
+        {
+          "name": "First Pakistan Securities Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 2.79
+        },
+        {
+          "name": "Switch Securities (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 1.05
+        }
+      ]
+    },
+    "FPJM": {
+      "symbol": "FPJM",
+      "company_name": "First Punjab Modaraba",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/278345.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "FPRM": {
+      "symbol": "FPRM",
+      "company_name": "First Paramount Modaraba",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/288821.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "FPRMR2": {
+      "symbol": "FPRMR2",
+      "company_name": "First Paramount Modaraba(Right)",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "FRCL": {
+      "symbol": "FRCL",
+      "company_name": "Frontier Ceramics Limited",
+      "report_period": "JUNE 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/285354.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "FRSM": {
+      "symbol": "FRSM",
+      "company_name": "Faran Sugar Mills Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/269350.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "FSWL": {
+      "symbol": "FSWL",
+      "company_name": "Fateh Sports Wear Limited",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/288399.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "FTHM": {
+      "symbol": "FTHM",
+      "company_name": "Fateh Textile Mills Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/attachment/133527-1.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "FTMM": {
+      "symbol": "FTMM",
+      "company_name": "First Treet Manufacturing Modaraba",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/284851.pdf",
+      "total_holdings_count": 1,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Treet Holdings Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 2.22
+        }
+      ]
+    },
+    "FTSM": {
+      "symbol": "FTSM",
+      "company_name": "First Tri-Star Modaraba",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/284751.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "FUDLM": {
+      "symbol": "FUDLM",
+      "company_name": "First UDL Modaraba",
+      "report_period": "June 30, 2023",
+      "source_pdf": "https://dps.psx.com.pk/download/document/173666.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "FZCM": {
+      "symbol": "FZCM",
+      "company_name": "Fazal Cloth Mills Limited",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/284906.pdf",
+      "total_holdings_count": 5,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Fazal Holdings (Private) Ltd",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 24.51
+        },
+        {
+          "name": "Fatima Electric Company Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 20.0
+        },
+        {
+          "name": "Fatima Fertilizer Company Limited",
+          "listed_symbol": "FATIMA",
+          "relationship": "Associate",
+          "holding_pct": 3.0
+        },
+        {
+          "name": "Fatima Trading Company (Private) Ltd",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 1.31
+        },
+        {
+          "name": "Farrukh Trading Company Ltd",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 1.31
+        }
+      ]
+    },
+    "GADT": {
+      "symbol": "GADT",
+      "company_name": "Gadoon Textile Mills Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/283558.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "GAIL": {
+      "symbol": "GAIL",
+      "company_name": "Ghani Automobile Industries Limited",
+      "report_period": "June 30, 2020",
+      "source_pdf": "https://dps.psx.com.pk/download/document/119640.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "GAILR1": {
+      "symbol": "GAILR1",
+      "company_name": "GAILR1",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "GAL": {
+      "symbol": "GAL",
+      "company_name": "Ghandhara Automobiles Limited",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/283214.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "GAMON": {
+      "symbol": "GAMON",
+      "company_name": "Gammon Pakistan Limited",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/285540.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "GASF": {
+      "symbol": "GASF",
+      "company_name": "Golden Arrow Selected Stocks",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/119873.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "GATI": {
+      "symbol": "GATI",
+      "company_name": "Gatron (Industries) Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/284555.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "GATM": {
+      "symbol": "GATM",
+      "company_name": "Gul Ahmed Textile Mills Limited",
+      "report_period": "June 30, 2025",
+      "source_pdf": "https://dps.psx.com.pk/download/document/286245.pdf",
+      "total_holdings_count": 24,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Ideas (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "Gul Ahmed Ecotex (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "Gul Ahmed Ecofab (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "Gul Ahmed Circular FabrIcs (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "Gul Ahmed International Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "GTM (Europe) Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "GTM USA Corporation",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "Sky Home Corporation",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "Vantona Home Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "Omnify (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "Elegant Fashion (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "Fragrance Fusion (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "DLI Global (FZC) LLC",
+          "listed_symbol": null,
+          "relationship": "Joint Venture",
+          "holding_pct": 50.0
+        },
+        {
+          "name": "MCB Bank Limited",
+          "listed_symbol": "MCB",
+          "relationship": "Associate",
+          "holding_pct": 4.0
+        },
+        {
+          "name": "Soneri Bank Limited",
+          "listed_symbol": "SNBL",
+          "relationship": "Associate",
+          "holding_pct": 3.5
+        },
+        {
+          "name": "Meezan Bank Limited",
+          "listed_symbol": "MEBL",
+          "relationship": "Associate",
+          "holding_pct": 3.5
+        },
+        {
+          "name": "Samba Bank Limited",
+          "listed_symbol": "SBL",
+          "relationship": "Associate",
+          "holding_pct": 3.0
+        },
+        {
+          "name": "Pair Investment Company",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 3.0
+        },
+        {
+          "name": "Swisstex Chemicals (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 2.99
+        },
+        {
+          "name": "Habib Bank Limited",
+          "listed_symbol": "HBL",
+          "relationship": "Associate",
+          "holding_pct": 2.8
+        },
+        {
+          "name": "Askari Bank Limited",
+          "listed_symbol": "AKBL",
+          "relationship": "Associate",
+          "holding_pct": 2.75
+        },
+        {
+          "name": "National Bank of Pakistan",
+          "listed_symbol": "NBP",
+          "relationship": "Associate",
+          "holding_pct": 2.75
+        },
+        {
+          "name": "United Bank Limited",
+          "listed_symbol": "UBL",
+          "relationship": "Associate",
+          "holding_pct": 2.75
+        },
+        {
+          "name": "MCB Islamic Bank Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 2.5
+        }
+      ]
+    },
+    "GCIL": {
+      "symbol": "GCIL",
+      "company_name": "Ghani Chemical Industries Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/284885.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "GCILB": {
+      "symbol": "GCILB",
+      "company_name": "Ghani Chemical Industries Limited (B)",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/204202.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "GCWL": {
+      "symbol": "GCWL",
+      "company_name": "Ghani Chemworld Limited",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/284854.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "GCWLPRS": {
+      "symbol": "GCWLPRS",
+      "company_name": "Ghani Chemworld Limited(PRS)",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "GCWLR": {
+      "symbol": "GCWLR",
+      "company_name": "Ghani Chemworld Limited Right",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "GDL": {
+      "symbol": "GDL",
+      "company_name": "Ghani Dairies Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/284525.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "GEMBCEM": {
+      "symbol": "GEMBCEM",
+      "company_name": "Burj Clean Energy Modaraba(GEM)",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/284631.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "GEMBLUEX": {
+      "symbol": "GEMBLUEX",
+      "company_name": "Blue-Ex Limited (GEM)",
+      "report_period": "June 30, 2025",
+      "source_pdf": "https://dps.psx.com.pk/download/document/261851.pdf",
+      "total_holdings_count": 1,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Shyp Guru (Pvt.) Ltd",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        }
+      ]
+    },
+    "GEMMEL": {
+      "symbol": "GEMMEL",
+      "company_name": "Mughal Energy Limited(GEM)",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/283706.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "GEMNETS": {
+      "symbol": "GEMNETS",
+      "company_name": "Nets International Communication Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/285203.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "GEMPACRA": {
+      "symbol": "GEMPACRA",
+      "company_name": "The Pakistan Credit Rating Agency Ltd",
+      "report_period": "JUNE 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/285190.pdf",
+      "total_holdings_count": 4,
+      "subsidiaries_and_associates": [
+        {
+          "name": "PACRA Analytics (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Subsidiary",
+          "holding_pct": 100.0
+        },
+        {
+          "name": "Lanka Rating Agency Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 13.7
+        },
+        {
+          "name": "Investee Lanka Rating Agency Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 13.7
+        },
+        {
+          "name": "Tasdeeq Information Services Limited",
+          "listed_symbol": "TISL",
+          "relationship": "Associate",
+          "holding_pct": 12.84
+        }
+      ]
+    },
+    "GEMPAPL": {
+      "symbol": "GEMPAPL",
+      "company_name": "Pak Agro Packaging Limited(GEM)",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/284776.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "GEMSPNL": {
+      "symbol": "GEMSPNL",
+      "company_name": "Supernet Limited",
+      "report_period": "June 30, 2025",
+      "source_pdf": "https://dps.psx.com.pk/download/document/263277.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "GEMUNSL": {
+      "symbol": "GEMUNSL",
+      "company_name": "Universal Network Systems Limited(GEM)",
+      "report_period": "June 30, 2023",
+      "source_pdf": "https://dps.psx.com.pk/download/attachment/194437-1.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "GENP": {
+      "symbol": "GENP",
+      "company_name": "Genertech Pakistan Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/attachment/120919-1.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "GFIL": {
+      "symbol": "GFIL",
+      "company_name": "Ghazi Fabrics International Limited",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/284436.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "GGGL": {
+      "symbol": "GGGL",
+      "company_name": "Ghani Global Glass Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/attachment/284910-1.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "GGGLR1": {
+      "symbol": "GGGLR1",
+      "company_name": "Ghani Global(R)",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "GGL": {
+      "symbol": "GGL",
+      "company_name": "Ghani Global Holdings Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/285201.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "GGLR1": {
+      "symbol": "GGLR1",
+      "company_name": "Ghani Global(R)",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "GHGL": {
+      "symbol": "GHGL",
+      "company_name": "Ghani Glass Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/285037.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "GHGLR1": {
+      "symbol": "GHGLR1",
+      "company_name": "GHGLR1",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "GHNI": {
+      "symbol": "GHNI",
+      "company_name": "Ghandhara Industries Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/283092.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "GHNL": {
+      "symbol": "GHNL",
+      "company_name": "Ghandhara Nissan Limited",
+      "report_period": "June 30, 2022",
+      "source_pdf": "https://dps.psx.com.pk/download/document/154160.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "GIL": {
+      "symbol": "GIL",
+      "company_name": "Good Luck Industries Ltd.",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/284670.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "GLAT": {
+      "symbol": "GLAT",
+      "company_name": "Glamour Textile Mills Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/103617.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "GLAXO": {
+      "symbol": "GLAXO",
+      "company_name": "GlaxoSmithKline Pakistan Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/276236.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "GLOT": {
+      "symbol": "GLOT",
+      "company_name": "Globe Textile Mills Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/290422.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "GLPL": {
+      "symbol": "GLPL",
+      "company_name": "Gillette Pakistan Limited",
+      "report_period": "June 30, 2025",
+      "source_pdf": "https://dps.psx.com.pk/download/document/216647.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "GOC": {
+      "symbol": "GOC",
+      "company_name": "GOC (Pak) Limited.",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/283198.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "GOEM": {
+      "symbol": "GOEM",
+      "company_name": "Globe Textile Mills (OE) Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/092486.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "GRR": {
+      "symbol": "GRR",
+      "company_name": "Globe Residency REIT",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/287399.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "GRYL": {
+      "symbol": "GRYL",
+      "company_name": "Grays Leasing Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/284229.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "GSKCH": {
+      "symbol": "GSKCH",
+      "company_name": "GlaxoSmithKline Consumer Healthcare",
+      "report_period": "December 31, 2021",
+      "source_pdf": "https://dps.psx.com.pk/download/document/182518.pdf",
+      "total_holdings_count": 2,
+      "subsidiaries_and_associates": [
+        {
+          "name": "GlaxoSmithKline Pakistan Limited",
+          "listed_symbol": "GLAXO",
+          "relationship": "Associate",
+          "holding_pct": 35.0
+        },
+        {
+          "name": "GlaxoSmithKline Pte Ltd",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 23.0
+        }
+      ]
+    },
+    "GSPM": {
+      "symbol": "GSPM",
+      "company_name": "Gulshan Spinning Mills Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/285226.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "GTECH": {
+      "symbol": "GTECH",
+      "company_name": "G3 Technologies Limited",
+      "report_period": "June 30, 2022",
+      "source_pdf": "https://dps.psx.com.pk/download/document/194521.pdf",
+      "total_holdings_count": 4,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Ghani Chemical Industries Limited (B)",
+          "listed_symbol": "GCILB",
+          "relationship": "Associate",
+          "holding_pct": 7.92
+        },
+        {
+          "name": "Noor Fintech (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 6.4
+        },
+        {
+          "name": "Ghani Global Holdings Limited",
+          "listed_symbol": "GGL",
+          "relationship": "Associate",
+          "holding_pct": 4.0
+        },
+        {
+          "name": "Number of Shares Ghani Global Holdings Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 4.0
+        }
+      ]
+    },
+    "GTECHBR": {
+      "symbol": "GTECHBR",
+      "company_name": "G3 Technologies Ltd.CLASS B",
+      "report_period": "",
+      "source_pdf": "",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "GTYR": {
+      "symbol": "GTYR",
+      "company_name": "Ghandhara Tyre & Rubber Company Limited",
+      "report_period": "June 30, 2025",
+      "source_pdf": "https://dps.psx.com.pk/download/document/284571.pdf",
+      "total_holdings_count": 2,
+      "subsidiaries_and_associates": [
+        {
+          "name": "Pakistan Kuwait Investment Company (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 30.0
+        },
+        {
+          "name": "Bibojee Services (Private) Limited",
+          "listed_symbol": null,
+          "relationship": "Associate",
+          "holding_pct": 27.79
+        }
+      ]
+    },
+    "GUSM": {
+      "symbol": "GUSM",
+      "company_name": "Gulistan Spinning Mills Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/285235.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "GUTM": {
+      "symbol": "GUTM",
+      "company_name": "Gulistan Textile Mills Limited",
+      "report_period": "",
+      "source_pdf": "https://dps.psx.com.pk/download/document/285241.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "GVGL": {
+      "symbol": "GVGL",
+      "company_name": "Ghani Value Glass Limited",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/285045.pdf",
+      "total_holdings_count": 0,
+      "subsidiaries_and_associates": []
+    },
+    "GWLC": {
+      "symbol": "GWLC",
+      "company_name": "Gharibwal Cement Limited",
+      "report_period": "June 30, 2026",
+      "source_pdf": "https://dps.psx.com.pk/download/document/282907.pdf",
       "total_holdings_count": 0,
       "subsidiaries_and_associates": []
     }
