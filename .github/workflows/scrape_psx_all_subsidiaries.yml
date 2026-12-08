@@ -11,8 +11,13 @@ on:
         options:
           - 'true'
           - 'false'
-      limit:
-        description: 'Limit number of companies (0 = ALL PSX stocks)'
+      batch_size:
+        description: 'Companies to scrape before each commit & push'
+        required: false
+        default: '50'
+        type: string
+      max_batches:
+        description: 'Max batches this run (0 = run until all PSX stocks are done)'
         required: false
         default: '0'
         type: string
@@ -23,7 +28,7 @@ permissions:
 jobs:
   scrape-all-psx-subsidiaries:
     runs-on: ubuntu-latest
-    timeout-minutes: 180
+    timeout-minutes: 350
 
     steps:
       - name: Checkout repository
@@ -42,25 +47,60 @@ jobs:
       - name: Verify script syntax
         run: python -m py_compile scripts/scrape_psx_all_subsidiaries.py
 
-      - name: Run ALL-PSX subsidiaries scraper
+      - name: Scrape in batches of 50 and push after each batch
         env:
           ORT_LOG_SEVERITY_LEVEL: "3"
+          BRANCH: ${{ github.ref_name }}
+          RESUME: ${{ github.event.inputs.resume }}
+          BATCH_SIZE: ${{ github.event.inputs.batch_size }}
+          MAX_BATCHES: ${{ github.event.inputs.max_batches }}
         run: |
-          ARGS="--output data/psx_all_subsidiaries.json --limit ${{ github.event.inputs.limit }}"
-          if [ "${{ github.event.inputs.resume }}" = "true" ]; then
-            ARGS="$ARGS --resume"
-          fi
-          python scripts/scrape_psx_all_subsidiaries.py $ARGS
-
-      - name: Commit and push updated JSON
-        if: always()
-        run: |
-          if [ ! -f data/psx_all_subsidiaries.json ]; then
-            echo "data/psx_all_subsidiaries.json was not created; skipping commit."
-            exit 0
-          fi
+          set -e
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
-          git add data/psx_all_subsidiaries.json
-          if ! git diff --staged --quiet; then
-            git commit -m "chore: update all-PS
+
+          if [ "$RESUME" = "false" ] && [ -f data/psx_all_subsidiaries.json ]; then
+            echo "Fresh run requested — removing existing checkpoint."
+            rm -f data/psx_all_subsidiaries.json
+          fi
+
+          BATCH=0
+          while true; do
+            BATCH=$((BATCH + 1))
+            echo "========================================"
+            echo "Starting batch $BATCH (size=$BATCH_SIZE, elapsed=${SECONDS}s)"
+            echo "========================================"
+
+            python scripts/scrape_psx_all_subsidiaries.py \
+              --output data/psx_all_subsidiaries.json \
+              --resume \
+              --limit "$BATCH_SIZE"
+
+            if [ ! -f data/psx_all_subsidiaries.json ]; then
+              echo "Output file missing; stopping."
+              exit 1
+            fi
+
+            git add data/psx_all_subsidiaries.json
+            if git diff --staged --quiet; then
+              echo "No new companies processed — ALL PSX stocks are complete!"
+              break
+            fi
+
+            COUNT=$(python -c "import json; d=json.load(open('data/psx_all_subsidiaries.json')); print(f\"{d['companies_processed']}/{d['total_psx_companies']}\")")
+            git commit -m "chore: PSX subsidiaries checkpoint ($COUNT)"
+            git pull --rebase origin "$BRANCH" || true
+            git push
+            echo "Pushed checkpoint: $COUNT companies."
+
+            if [ "$MAX_BATCHES" != "0" ] && [ "$BATCH" -ge "$MAX_BATCHES" ]; then
+              echo "Reached max_batches=$MAX_BATCHES. Stopping cleanly."
+              break
+            fi
+
+            # Stop cleanly at 5h 20m (19200s) so the job never gets hard-killed
+            if [ "$SECONDS" -ge 19200 ]; then
+              echo "Approaching job time limit. Stopping cleanly — re-run with resume=true to continue."
+              break
+            fi
+          done
