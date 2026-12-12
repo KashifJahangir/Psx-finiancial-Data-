@@ -28,7 +28,7 @@ except ImportError:
 urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
 
 PKT = timezone(timedelta(hours=5))
-DEFAULT_YIELDS_PATH = "yields.json"  # Matches repo-root yields.json
+DEFAULT_YIELDS_PATH = "yields.json"
 
 HEADERS = {
     "User-Agent": (
@@ -39,7 +39,7 @@ HEADERS = {
     "Accept-Language": "en-US,en;q=0.9",
 }
 
-# Verified Dec 2026 fallbacks matching the exact schema of your root yields.json
+# Verified Dec 2026 fallbacks matching the exact schema of root yields.json
 DEFAULTS = {
     "cpi": {
         "latest": {
@@ -104,6 +104,7 @@ DEFAULTS = {
         "industrial_electricity_pkr_kwh": 31.05,
     },
     "energy": {
+        "brent_usd_bbl": 73.5,
         "arab_light_usd_bbl": 74.5,
         "intl_lng_jkm_usd_mmbtu": 13.8,
         "domestic_wellhead_gas_index_yoy_pct": 4.2,
@@ -175,7 +176,7 @@ def safe_get(url: str, timeout: int = 30, extra_headers: dict | None = None) -> 
 
 
 def deep_merge_defaults(target: dict, defaults: dict) -> dict:
-    """Fills missing/null/empty keys without overwriting live values already fetched by your core scraper."""
+    """Fills missing/null/empty keys without overwriting live values already fetched by the core scraper."""
     for k, v in defaults.items():
         cur = target.get(k)
         if cur is None or cur == {} or cur == []:
@@ -216,6 +217,7 @@ def ingest_daily_market_proxies(data: dict) -> None:
 
     brent_now, brent_1y = fetch_yahoo_quote("BZ=F", range_str="1y")
     if brent_now and brent_now > 20:
+        data["energy"]["brent_usd_bbl"] = brent_now
         data["energy"]["arab_light_usd_bbl"] = round(brent_now + 1.15, 2)
         if len(brent_1y) >= 200:
             recent_6m = sum(brent_1y[-120:]) / 120.0
@@ -224,7 +226,7 @@ def ingest_daily_market_proxies(data: dict) -> None:
                 raw_yoy = ((recent_6m - prior_6m) / prior_6m) * 100.0
                 data["energy"]["domestic_wellhead_gas_index_yoy_pct"] = round(raw_yoy * 0.65, 2)
         print(
-            f"   Arab Light proxy: ${data['energy']['arab_light_usd_bbl']}/bbl | "
+            f"   Brent (BZ=F): ${brent_now}/bbl | Arab Light proxy: ${data['energy']['arab_light_usd_bbl']}/bbl | "
             f"Wellhead YoY: {data['energy']['domestic_wellhead_gas_index_yoy_pct']}%"
         )
 
@@ -319,10 +321,9 @@ def ingest_world_bank_pink_sheet(data: dict) -> None:
 
 
 def ingest_sbp_fallbacks_if_needed(data: dict) -> None:
-    """Only queries SBP Inflation Monitor / MPS PDFs if your core scraper didn't already get live EasyData/MPS data."""
+    """Queries SBP Inflation Monitor / MPS PDFs only if the core scraper didn't already fetch live data."""
     print("[3/6] Checking SBP CPI & MPC completeness...")
 
-    # Fix latest_mps_pdf only if missing
     if not data["mpc_monetary_policy"].get("latest_mps_pdf"):
         month_map = {
             "jan": 1, "feb": 2, "mar": 3, "apr": 4, "may": 5, "jun": 6,
@@ -349,7 +350,6 @@ def ingest_sbp_fallbacks_if_needed(data: dict) -> None:
                 pdf_links = sorted(set(pdf_links), key=mps_date_key, reverse=True)
                 data["mpc_monetary_policy"]["latest_mps_pdf"] = pdf_links[0]
 
-    # Only pull SBP Inflation Monitor PDF if EasyData wasn't used
     if data.get("cpi_source") != "SBP EasyData API":
         now_pkt = datetime.now(PKT)
         for months_back in (0, 1, 2):
@@ -368,7 +368,6 @@ def ingest_sbp_fallbacks_if_needed(data: dict) -> None:
                 )
                 if m_cpi:
                     yoy_val = round(float(m_cpi.group(1)), 2)
-                    # Format date as YYYY-MM-28/30/31 to match EasyData's {"date", "value"} schema
                     obs_date = dt.strftime("%Y-%m-28")
                     data["cpi"]["latest"]["CPI_NATIONAL_YOY"] = {"date": obs_date, "value": yoy_val}
                     data["macro"]["cpi_yoy_latest_pct"] = yoy_val
@@ -514,19 +513,21 @@ def ingest_sector_associations_and_nepra(data: dict) -> None:
 
 
 def sync_derived_and_historical(data: dict) -> None:
-    """Computes Asian HRC steel proxy and syncs current-year history from your core script's live macro fields."""
-    print("[6/6] Syncing derived metrics & current-year historical maps...")
+    """Computes Asian HRC steel proxy, syncs current-year history, and sorts year maps chronologically."""
+    print("[6/6] Syncing derived metrics & sorting historical maps...")
     cur_yr = str(datetime.now(PKT).year)
 
     iron_ore = float(data["steel_and_engineering"].get("iron_ore_usd_t") or 0)
     coal = float(data["cement"].get("richards_bay_coal_usd_t") or 0)
     if iron_ore > 30 and coal > 30:
-        data["steel_and_engineering"]["hrc_steel_usd_t"] = round(
-            iron_ore * 1.6 + coal * 0.7 + 300.0, 2
-        )
+        hrc_val = round(iron_ore * 1.6 + coal * 0.7 + 300.0, 2)
+        data["steel_and_engineering"]["hrc_steel_usd_t"] = hrc_val
+        if "hrc_steel_usd_t" in data.get("textiles_and_autos", {}):
+            data["textiles_and_autos"]["hrc_steel_usd_t"] = hrc_val
+        print(f"   China FOB HRC Steel proxy: ${hrc_val}/t")
 
     macro = data.get("macro", {})
-    live_fx = macro.get("usd_pkr") or data.get("macro_fx", {}).get("usd_pkr")
+    live_fx = macro.get("usd_pkr") or data.get("macro_fx", {}).get("usd_pkr_spot") or data.get("macro_fx", {}).get("usd_pkr")
     if live_fx and float(live_fx) > 150:
         fx = float(live_fx)
         ref_fx = float(data["power"].get("nepra_tariff_indexation_usd_pkr") or 278.0)
@@ -545,6 +546,16 @@ def sync_derived_and_historical(data: dict) -> None:
     pib10 = data.get("pibs", {}).get("10Y")
     if isinstance(pib10, (int, float)) and pib10 > 0:
         data["historical_10y_pib_by_year"][cur_yr] = round(float(pib10), 2)
+
+    for hist_key in (
+        "historical_cpi_by_year",
+        "historical_policy_rate_by_year",
+        "historical_usd_pkr_by_year",
+        "historical_kibor_6m_by_year",
+        "historical_10y_pib_by_year",
+    ):
+        if isinstance(data.get(hist_key), dict):
+            data[hist_key] = dict(sorted(data[hist_key].items(), key=lambda kv: str(kv[0])))
 
 
 def main():
