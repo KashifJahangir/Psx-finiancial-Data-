@@ -62,7 +62,7 @@
   "mpc_monetary_policy": {
     "cpi_fy_forecast_pct": 6.0,
     "real_gdp_growth_pct": 4.0,
-    "latest_mps_pdf": "https://www.sbp.org.pk/assets/document/publications/MPS-July-2026-Eng.pdf"
+    "latest_mps_pdf": "https://www.sbp.org.pk/assets/document/publications/MPS-Oct-2026-Eng.pdf"
   },
   "historical_cpi_by_year": {
     "2016": 2.86,
@@ -159,7 +159,7 @@
     "nfmdc_urea_offtake_yoy_pct": 39.0
   },
   "steel_and_engineering": {
-    "hrc_steel_usd_t": 1152.4,
+    "hrc_steel_usd_t": 515.52,
     "iron_ore_usd_t": 90.6,
     "local_rebar_pkr_t": 255000.0
   },
@@ -168,6 +168,6 @@
     "pbs_textile_exports_yoy_pct": 12.15,
     "pama_auto_sales_yoy_pct": -5.6
   },
-  "macro_enrichment_updated_utc": "2026-12-12T13:53:57.240221+00:00",
-  "macro_enrichment_updated_pkt": "2026-12-12 06:53 PM PKT"
+  "macro_enrichment_updated_utc": "2026-12-12T14:06:12.489744+00:00",
+  "macro_enrichment_updated_pkt": "2026-12-12 07:06 PM PKT"
 }
