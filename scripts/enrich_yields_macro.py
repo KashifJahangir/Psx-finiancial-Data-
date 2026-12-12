@@ -3,7 +3,6 @@ import io
 import json
 import os
 import re
-import time
 from datetime import datetime, timedelta, timezone
 from urllib.parse import urljoin
 
@@ -116,7 +115,7 @@ DEFAULTS = {
         "intl_urea_fob_usd_t": 425.0,
         "local_urea_mrp_pkr_bag": 4579.0,          # FFC Sona Urea Prilled MRP
         "intl_dap_usd_t": 890.0,
-        "feed_gas_pkr_mmbtu": 597.0,               # OGRA standard feedstock slab (concessionary/SNGPL: 1597)
+        "feed_gas_pkr_mmbtu": 597.0,               # OGRA standard feedstock slab
         "fuel_gas_pkr_mmbtu": 1597.0,              # OGRA fuel gas slab
         "nfmdc_urea_offtake_yoy_pct": 39.0,
     },
@@ -136,9 +135,13 @@ DEFAULTS = {
 def create_session() -> requests.Session:
     s = requests.Session()
     retry = Retry(
-        total=3, connect=3, read=3, backoff_factor=1.2,
+        total=3,
+        connect=3,
+        read=3,
+        backoff_factor=1.2,
         status_forcelist=[429, 500, 502, 503, 504],
-        allowed_methods=["GET"], raise_on_status=False,
+        allowed_methods=["GET"],
+        raise_on_status=False,
     )
     adapter = HTTPAdapter(max_retries=retry, pool_connections=8, pool_maxsize=8)
     s.mount("https://", adapter)
@@ -204,20 +207,20 @@ def fetch_yahoo_quote(ticker: str, range_str: str = "5d") -> tuple[float | None,
 def ingest_daily_market_proxies(data: dict) -> None:
     print("[1/7] Fetching daily Yahoo Finance commodity proxies...")
 
-    # Brent / WTI -> Arab Light proxy & trailing 6M wellhead gas YoY proxy
+    # Brent -> Arab Light proxy & trailing 6M wellhead gas YoY proxy
     brent_now, brent_1y = fetch_yahoo_quote("BZ=F", range_str="1y")
     if brent_now and brent_now > 20:
-        # Arab Light historically trades ~+$0.80 to +$1.50 vs Brent OSP
         data["energy"]["arab_light_usd_bbl"] = round(brent_now + 1.15, 2)
         if len(brent_1y) >= 200:
-            # OGRA wellhead gas index adjusts semi-annually based on 6-month trailing crude basket YoY
             recent_6m = sum(brent_1y[-120:]) / 120.0
             prior_6m = sum(brent_1y[:120]) / 120.0
             if prior_6m > 0:
                 raw_yoy = ((recent_6m - prior_6m) / prior_6m) * 100.0
-                # Petroleum Policy 2012 sliding-scale elasticity (~0.65x crude move)
                 data["energy"]["domestic_wellhead_gas_index_yoy_pct"] = round(raw_yoy * 0.65, 2)
-        print(f"   Arab Light proxy: ${data['energy']['arab_light_usd_bbl']}/bbl | Wellhead YoY: {data['energy']['domestic_wellhead_gas_index_yoy_pct']}%")
+        print(
+            f"   Arab Light proxy: ${data['energy']['arab_light_usd_bbl']}/bbl | "
+            f"Wellhead YoY: {data['energy']['domestic_wellhead_gas_index_yoy_pct']}%"
+        )
 
     # SGX 62% Fe Iron Ore futures (TIO=F)
     iron_ore, _ = fetch_yahoo_quote("TIO=F")
@@ -225,42 +228,16 @@ def ingest_daily_market_proxies(data: dict) -> None:
         data["steel_and_engineering"]["iron_ore_usd_t"] = iron_ore
         print(f"   Iron Ore (TIO=F): ${iron_ore}/t")
 
-    # US HRC Steel futures (HRC=F) — note: quoted in USD/short ton; China/Asian FOB HRC trades at ~0.72x US HRC
-    hrc_us, _ = fetch_yahoo_quote("HRC=F")
-    if hrc_us and 300 <= hrc_us <= 2000:
-        # Convert short ton to metric ton & apply Asian CFR Pakistan discount (~0.72)
-        hrc_asia_proxy = round(hrc_us * 1.10231 * 0.72, 2)
-        data["steel_and_engineering"]["hrc_steel_usd_t"] = hrc_asia_proxy
-        print(f"   HRC Steel Asia proxy (from HRC=F): ${hrc_asia_proxy}/t")
-
     # Rotterdam Coal proxy (MTF=F) — Richards Bay trades at ~0.92x API2 Rotterdam
     coal_api2, _ = fetch_yahoo_quote("MTF=F")
     if coal_api2 and 50 <= coal_api2 <= 450:
         data["cement"]["richards_bay_coal_usd_t"] = round(coal_api2 * 0.92, 2)
         print(f"   Richards Bay Coal proxy (from MTF=F): ${data['cement']['richards_bay_coal_usd_t']}/t")
 
-    # China PSF proxy derived from Brent petrochemical feedstock curve if direct scrape unavailable
+    # China PSF proxy derived from Brent petrochemical feedstock curve
     brent_ref = brent_now or data.get("brent_usd_bbl") or data.get("commodities", {}).get("brent_usd_bbl")
     if brent_ref and float(brent_ref) > 20:
-        # Empirical PTA/MEG -> China 1.4D PSF conversion formula ($/t)
         data["textiles_and_autos"]["psf_china_usd_t"] = round(580.0 + float(brent_ref) * 6.0, 2)
-
-    # Dynamic Power FX indexation multiplier from live USD/PKR in yields.json
-    live_fx = (
-        data.get("usd_pkr")
-        or data.get("fx", {}).get("usd_pkr")
-        or data.get("macro_fx", {}).get("usd_pkr")
-        or data["historical_usd_pkr_by_year"].get("2026")
-    )
-    if live_fx and float(live_fx) > 150:
-        live_fx_f = float(live_fx)
-        ref_fx = float(data["power"].get("nepra_tariff_indexation_usd_pkr") or 278.0)
-        data["power"]["nepra_fx_indexation_multiplier"] = round(live_fx_f / ref_fx, 4)
-        # Update FY forecast gently anchored to live spot (+3.2% annual real-effective drift)
-        data["macro_fx"]["usd_pkr_fy_forecast"] = round(live_fx_f * 1.032, 2)
-        # Keep current year historical USD/PKR synced
-        cur_yr = str(datetime.now(PKT).year)
-        data["historical_usd_pkr_by_year"][cur_yr] = round(live_fx_f, 2)
 
 
 # =============================================================================
@@ -297,8 +274,6 @@ def ingest_world_bank_pink_sheet(data: dict) -> None:
         ws = wb["Monthly Prices"] if "Monthly Prices" in wb.sheetnames else wb.active
 
         header_row = []
-        latest_row = []
-        prior_yr_row = []
         all_data_rows = []
 
         for row in ws.iter_rows(values_only=True):
@@ -314,12 +289,10 @@ def ingest_world_bank_pink_sheet(data: dict) -> None:
             return
 
         latest_row = all_data_rows[-1]
-        prior_yr_row = all_data_rows[-13] if len(all_data_rows) >= 13 else None
 
         def find_latest_val(substr: str) -> float | None:
             for col_i, h in enumerate(header_row):
                 if substr in h:
-                    # Walk backward up to 3 months in case the latest month cell is '..'
                     for r in reversed(all_data_rows[-4:]):
                         v = r[col_i] if col_i < len(r) else None
                         if isinstance(v, (int, float)) and v > 0:
@@ -347,12 +320,25 @@ def ingest_world_bank_pink_sheet(data: dict) -> None:
 
 
 # =============================================================================
-# 3. SBP MONETARY POLICY STATEMENT, INFLATION MONITOR & EASYDATA HISTORY
+# 3. SBP MONETARY POLICY STATEMENT & INFLATION MONITOR
 # =============================================================================
 def ingest_sbp_mpc_and_cpi(data: dict) -> None:
     print("[3/7] Fetching SBP Monetary Policy Statement & CPI Inflation Monitor...")
 
-    # 3a. Latest MPS PDF URL & FY forecasts
+    month_map = {
+        "jan": 1, "feb": 2, "mar": 3, "apr": 4, "may": 5, "jun": 6,
+        "jul": 7, "aug": 8, "sep": 9, "oct": 10, "nov": 11, "dec": 12,
+    }
+
+    def mps_date_key(url: str) -> tuple[int, int]:
+        yr_m = re.search(r"(20\d{2})", url)
+        mo_m = re.search(r"(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)", url, re.I)
+        return (
+            int(yr_m.group(1)) if yr_m else 0,
+            month_map.get(mo_m.group(1).lower(), 0) if mo_m else 0,
+        )
+
+    # 3a. Latest MPS PDF URL (sorted newest first) & FY forecasts
     mp_resp = safe_get("https://www.sbp.org.pk/m_policy/index.asp", timeout=30)
     if mp_resp:
         soup = BeautifulSoup(mp_resp.text, "lxml")
@@ -363,15 +349,17 @@ def ingest_sbp_mpc_and_cpi(data: dict) -> None:
                 pdf_links.append(urljoin("https://www.sbp.org.pk/m_policy/", href))
 
         if pdf_links:
+            pdf_links = list(dict.fromkeys(pdf_links))
+            pdf_links.sort(key=mps_date_key, reverse=True)
             latest_pdf = pdf_links[0]
             data["mpc_monetary_policy"]["latest_mps_pdf"] = latest_pdf
             pdf_resp = safe_get(latest_pdf, timeout=40)
             if pdf_resp:
                 txt = extract_pdf_text(pdf_resp.content, max_pages=5)
-                # Extract GDP growth range e.g. "3.5 - 4.5 percent" or "3.5 to 4.5%"
                 m_gdp = re.search(
                     r"(?:real\s+)?GDP\s+growth[^.\n]{0,90}?(\d+(?:\.\d+)?)\s*(?:[-–to]+)\s*(\d+(?:\.\d+)?)\s*(?:percent|%)",
-                    txt, re.I,
+                    txt,
+                    re.I,
                 )
                 if m_gdp:
                     mid = round((float(m_gdp.group(1)) + float(m_gdp.group(2))) / 2.0, 2)
@@ -380,7 +368,8 @@ def ingest_sbp_mpc_and_cpi(data: dict) -> None:
 
                 m_cpi_fc = re.search(
                     r"(?:inflation|CPI)[^.\n]{0,90}?(?:target\s+range\s+of\s+|remain\s+within\s+|projected\s+at\s+)(\d+(?:\.\d+)?)\s*(?:[-–to]+)\s*(\d+(?:\.\d+)?)\s*(?:percent|%)",
-                    txt, re.I,
+                    txt,
+                    re.I,
                 )
                 if m_cpi_fc:
                     mid_cpi = round((float(m_cpi_fc.group(1)) + float(m_cpi_fc.group(2))) / 2.0, 2)
@@ -399,7 +388,8 @@ def ingest_sbp_mpc_and_cpi(data: dict) -> None:
             txt = extract_pdf_text(im_resp.content, max_pages=7)
             m_cpi = re.search(
                 r"National\s+CPI\s+Inflation\s*\(YoY\)[^.\n]{0,60}?(\d{1,2}\.\d)\s*(?:percent|%)",
-                txt, re.I,
+                txt,
+                re.I,
             )
             if m_cpi:
                 yoy_val = round(float(m_cpi.group(1)), 2)
@@ -408,7 +398,6 @@ def ingest_sbp_mpc_and_cpi(data: dict) -> None:
                 data["cpi"]["latest"]["period"] = period_str
                 data["macro"]["cpi_yoy_latest_pct"] = yoy_val
 
-                # Append to 12-month history if new month
                 hist = data["cpi"].get("national_yoy_history_12m", [])
                 if not any(isinstance(x, dict) and x.get("period") == period_str for x in hist):
                     hist.append({"period": period_str, "value": yoy_val})
@@ -439,7 +428,6 @@ def ingest_sbp_mpc_and_cpi(data: dict) -> None:
 def ingest_pbs_spi_and_trade(data: dict) -> None:
     print("[4/7] Fetching PBS SPI (Cement / Urea / Rebar) & Trade Summary...")
 
-    # 4a. PBS SPI weekly page
     spi_page = safe_get("https://www.pbs.gov.pk/content/sensitive-price-indicator-spi", timeout=30)
     if spi_page and openpyxl:
         soup = BeautifulSoup(spi_page.text, "lxml")
@@ -468,7 +456,7 @@ def ingest_pbs_spi_and_trade(data: dict) -> None:
                                 valid = [n for n in nums if 2500 <= n <= 9000]
                                 if valid:
                                     data["fertilizer"]["local_urea_mrp_pkr_bag"] = round(valid[0], 2)
-                            elif ("iron bar" in row_str or "saria" in row_str or "rebar" in row_str):
+                            elif "iron bar" in row_str or "saria" in row_str or "rebar" in row_str:
                                 valid = [n for n in nums if 150000 <= n <= 450000]
                                 if valid:
                                     data["steel_and_engineering"]["local_rebar_pkr_t"] = round(valid[0], 2)
@@ -481,7 +469,6 @@ def ingest_pbs_spi_and_trade(data: dict) -> None:
                 except Exception as e:
                     print(f"   [WARN] PBS SPI XLSX parse error: {e}")
 
-    # 4b. PBS Monthly Textile Exports YoY %
     trade_page = safe_get("https://www.pbs.gov.pk/trade-tables", timeout=30)
     if trade_page:
         soup = BeautifulSoup(trade_page.text, "lxml")
@@ -494,7 +481,8 @@ def ingest_pbs_spi_and_trade(data: dict) -> None:
                     pdf_txt = extract_pdf_text(pdf_r.content, max_pages=4)
                     m_tex = re.search(
                         r"Textile\s+Group[^\n]{0,80}?([+-]?\d{1,2}\.\d{1,2})\s*%?",
-                        pdf_txt, re.I,
+                        pdf_txt,
+                        re.I,
                     )
                     if m_tex:
                         val = round(float(m_tex.group(1)), 2)
@@ -510,7 +498,6 @@ def ingest_pbs_spi_and_trade(data: dict) -> None:
 def ingest_sector_associations(data: dict) -> None:
     print("[5/7] Fetching APCMA, PAMA, and NFDC/MNFSR monthly sector stats...")
 
-    # 5a. APCMA Cement Dispatches (Local & Export YoY %)
     apcma = safe_get("https://www.apcma.com/data_monthly.html", timeout=25)
     if apcma:
         soup = BeautifulSoup(apcma.text, "lxml")
@@ -522,7 +509,6 @@ def ingest_sector_associations(data: dict) -> None:
         if m_exp:
             data["cement"]["apcma_export_dispatches_yoy_pct"] = round(float(m_exp.group(1)), 2)
 
-    # 5b. PAMA Monthly Auto Sales Write-up PDF
     pama = safe_get("https://pama.org.pk/", timeout=25)
     if pama:
         soup = BeautifulSoup(pama.text, "lxml")
@@ -534,7 +520,8 @@ def ingest_sector_associations(data: dict) -> None:
                     ptxt = extract_pdf_text(pdf_r.content, max_pages=3)
                     m_car = re.search(
                         r"passenger\s+cars?[^.\n]{0,80}?(?:increased|rose|up|declined|fell|slipped|down)\s+(?:by\s+)?(\d{1,3}(?:\.\d{1,2})?)\s*(?:%|percent)",
-                        ptxt, re.I,
+                        ptxt,
+                        re.I,
                     )
                     if m_car:
                         val = float(m_car.group(1))
@@ -543,7 +530,6 @@ def ingest_sector_associations(data: dict) -> None:
                         print(f"   PAMA Auto Sales YoY: {data['textiles_and_autos']['pama_auto_sales_yoy_pct']}%")
                         break
 
-    # 5c. NFDC / MNFSR Monthly Fertilizer Review PDF (Urea offtake YoY %)
     mnfsr = safe_get("https://mnfsr.gov.pk/", timeout=25)
     if mnfsr:
         soup = BeautifulSoup(mnfsr.text, "lxml")
@@ -555,7 +541,8 @@ def ingest_sector_associations(data: dict) -> None:
                     ftxt = extract_pdf_text(pdf_r.content, max_pages=4)
                     m_ur = re.search(
                         r"Urea\s+offtake[^.\n]{0,80}?(increased|decreased|rose|fell)\s+by\s+(\d{1,2}(?:\.\d{1,2})?)\s*(?:per\s*cent|%)",
-                        ftxt, re.I,
+                        ftxt,
+                        re.I,
                     )
                     if m_ur:
                         sign = -1.0 if m_ur.group(1).lower() in ("decreased", "fell") else 1.0
@@ -569,7 +556,6 @@ def ingest_sector_associations(data: dict) -> None:
 # =============================================================================
 def ingest_nepra_and_ogra(data: dict) -> None:
     print("[6/7] Checking NEPRA tariff notifications & OGRA gas tariff schedule...")
-    # NEPRA latest quarterly/monthly adjustment notification check
     nepra = safe_get("https://nepra.org.pk/tariff/Notifications.php", timeout=25)
     if nepra:
         soup = BeautifulSoup(nepra.text, "lxml")
@@ -582,17 +568,50 @@ def ingest_nepra_and_ogra(data: dict) -> None:
                     m_qta = re.search(r"uniform\s+rate\s+of\s+Rs\.?\s*(\d+\.\d{2,4})\s*/\s*kWh", ntxt, re.I)
                     if m_qta:
                         qta = float(m_qta.group(1))
-                        # B3 industrial energy base (27.00) + latest QTA + est. FCA (2.86)
                         data["macro_fx"]["industrial_electricity_pkr_kwh"] = round(27.0 + qta + 2.86, 2)
-                        print(f"   NEPRA Industrial B3 Tariff updated (QTA Rs {qta}): Rs {data['macro_fx']['industrial_electricity_pkr_kwh']}/kWh")
+                        print(
+                            f"   NEPRA Industrial B3 Tariff updated (QTA Rs {qta}): "
+                            f"Rs {data['macro_fx']['industrial_electricity_pkr_kwh']}/kWh"
+                        )
                         break
 
 
 # =============================================================================
-# 7. MAIN ENTRYPOINT
+# 7. DERIVED METRICS (ASIAN HRC STEEL PROXY & NEPRA FX INDEXATION)
+# =============================================================================
+def compute_derived_metrics(data: dict) -> None:
+    """Computes Asian HRC steel proxy and NEPRA FX multiplier after all live scrapes finish."""
+    iron_ore = float(data["steel_and_engineering"].get("iron_ore_usd_t") or 0)
+    coal = float(data["cement"].get("richards_bay_coal_usd_t") or 0)
+    if iron_ore > 30 and coal > 30:
+        # China FOB HRC blast-furnace cost-plus proxy (1.6t iron ore + 0.7t coal + $300 conversion)
+        data["steel_and_engineering"]["hrc_steel_usd_t"] = round(
+            iron_ore * 1.6 + coal * 0.7 + 300.0, 2
+        )
+        print(f"   China FOB HRC Steel proxy: ${data['steel_and_engineering']['hrc_steel_usd_t']}/t")
+
+    live_fx = (
+        data.get("usd_pkr")
+        or data.get("fx", {}).get("usd_pkr")
+        or data.get("macro_fx", {}).get("usd_pkr")
+        or data["historical_usd_pkr_by_year"].get("2026")
+    )
+    if live_fx and float(live_fx) > 150:
+        live_fx_f = float(live_fx)
+        ref_fx = float(data["power"].get("nepra_tariff_indexation_usd_pkr") or 278.0)
+        data["power"]["nepra_fx_indexation_multiplier"] = round(live_fx_f / ref_fx, 4)
+        data["macro_fx"]["usd_pkr_fy_forecast"] = round(live_fx_f * 1.032, 2)
+        cur_yr = str(datetime.now(PKT).year)
+        data["historical_usd_pkr_by_year"][cur_yr] = round(live_fx_f, 2)
+
+
+# =============================================================================
+# MAIN ENTRYPOINT
 # =============================================================================
 def main():
-    parser = argparse.ArgumentParser(description="Enrich data/yields.json with all missing PakX macro & sector fields.")
+    parser = argparse.ArgumentParser(
+        description="Enrich yields.json with all missing PakX macro & sector fields."
+    )
     parser.add_argument("--path", default=DEFAULT_YIELDS_PATH, help="Path to yields.json")
     parser.add_argument(
         "--cadence",
@@ -613,7 +632,7 @@ def main():
 
     data = deep_merge_defaults(existing, DEFAULTS)
 
-    # Always run daily proxies & dynamic FX indexation
+    # Always run daily proxies
     ingest_daily_market_proxies(data)
 
     if args.cadence in ("all", "weekly", "monthly"):
@@ -624,6 +643,9 @@ def main():
         ingest_sbp_mpc_and_cpi(data)
         ingest_sector_associations(data)
         ingest_nepra_and_ogra(data)
+
+    # Compute HRC steel & FX indexation using the freshest scraped inputs
+    compute_derived_metrics(data)
 
     now_utc = datetime.now(timezone.utc)
     now_pkt = now_utc.astimezone(PKT)
