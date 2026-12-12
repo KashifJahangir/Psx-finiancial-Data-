@@ -1,0 +1,173 @@
+{
+  "cpi": {
+    "latest": {
+      "CPI_NATIONAL_YOY": 9.7,
+      "period": "2026-11"
+    },
+    "national_yoy_history_12m": [
+      {
+        "period": "2025-12",
+        "value": 5.6
+      },
+      {
+        "period": "2026-01",
+        "value": 5.8
+      },
+      {
+        "period": "2026-02",
+        "value": 6.4
+      },
+      {
+        "period": "2026-03",
+        "value": 8.2
+      },
+      {
+        "period": "2026-04",
+        "value": 10.4
+      },
+      {
+        "period": "2026-05",
+        "value": 11.1
+      },
+      {
+        "period": "2026-06",
+        "value": 10.8
+      },
+      {
+        "period": "2026-07",
+        "value": 10.2
+      },
+      {
+        "period": "2026-08",
+        "value": 9.9
+      },
+      {
+        "period": "2026-09",
+        "value": 9.5
+      },
+      {
+        "period": "2026-10",
+        "value": 9.6
+      },
+      {
+        "period": "2026-11",
+        "value": 9.7
+      }
+    ]
+  },
+  "macro": {
+    "cpi_yoy_latest_pct": 9.7,
+    "real_gdp_growth_pct": 4.0
+  },
+  "mpc_monetary_policy": {
+    "cpi_fy_forecast_pct": 6.0,
+    "real_gdp_growth_pct": 4.0,
+    "latest_mps_pdf": "https://www.sbp.org.pk/assets/document/publications/MPS-July-2026-Eng.pdf"
+  },
+  "historical_cpi_by_year": {
+    "2016": 2.86,
+    "2017": 4.16,
+    "2018": 3.93,
+    "2019": 6.74,
+    "2020": 10.74,
+    "2021": 8.9,
+    "2022": 12.15,
+    "2023": 29.18,
+    "2024": 23.41,
+    "2025": 4.5,
+    "2026": 7.1
+  },
+  "historical_policy_rate_by_year": {
+    "2016": 5.75,
+    "2017": 5.75,
+    "2018": 6.5,
+    "2019": 12.25,
+    "2020": 7.0,
+    "2021": 7.0,
+    "2022": 13.75,
+    "2023": 22.0,
+    "2024": 20.5,
+    "2025": 11.0,
+    "2026": 12.0
+  },
+  "historical_usd_pkr_by_year": {
+    "2016": 104.77,
+    "2017": 104.8,
+    "2018": 121.5,
+    "2019": 160.05,
+    "2020": 168.05,
+    "2021": 157.54,
+    "2022": 204.85,
+    "2023": 286.0,
+    "2024": 278.34,
+    "2025": 281.5,
+    "2026": 276.37
+  },
+  "historical_kibor_6m_by_year": {
+    "2016": 6.05,
+    "2017": 6.14,
+    "2018": 7.04,
+    "2019": 13.15,
+    "2020": 7.35,
+    "2021": 7.69,
+    "2022": 15.35,
+    "2023": 22.97,
+    "2024": 20.14,
+    "2025": 11.2,
+    "2026": 12.25
+  },
+  "historical_10y_pib_by_year": {
+    "2016": 8.05,
+    "2017": 8.15,
+    "2018": 9.03,
+    "2019": 13.72,
+    "2020": 8.69,
+    "2021": 9.94,
+    "2022": 12.92,
+    "2023": 15.32,
+    "2024": 14.09,
+    "2025": 12.25,
+    "2026": 12.8
+  },
+  "macro_fx": {
+    "usd_pkr_fy_forecast": 285.21,
+    "industrial_electricity_pkr_kwh": 31.05
+  },
+  "energy": {
+    "arab_light_usd_bbl": 90.2,
+    "intl_lng_jkm_usd_mmbtu": 16.66,
+    "domestic_wellhead_gas_index_yoy_pct": 6.4
+  },
+  "power": {
+    "ipp_capacity_factor_pct": 38.5,
+    "nepra_tariff_indexation_usd_pkr": 278.0,
+    "nepra_fx_indexation_multiplier": 0.9941,
+    "circular_debt_pkr_bln": 1675.0
+  },
+  "cement": {
+    "richards_bay_coal_usd_t": 100.8,
+    "local_cement_bag_avg_pkr": 1568.0,
+    "apcma_local_dispatches_yoy_pct": 2.8,
+    "apcma_export_dispatches_yoy_pct": -1.04
+  },
+  "fertilizer": {
+    "intl_urea_fob_usd_t": 414.4,
+    "local_urea_mrp_pkr_bag": 4579.0,
+    "intl_dap_usd_t": 779.8,
+    "feed_gas_pkr_mmbtu": 597.0,
+    "fuel_gas_pkr_mmbtu": 1597.0,
+    "nfmdc_urea_offtake_yoy_pct": 39.0
+  },
+  "steel_and_engineering": {
+    "hrc_steel_usd_t": 1152.4,
+    "iron_ore_usd_t": 90.6,
+    "local_rebar_pkr_t": 255000.0
+  },
+  "textiles_and_autos": {
+    "psf_china_usd_t": 1078.24,
+    "pbs_textile_exports_yoy_pct": 12.15,
+    "pama_auto_sales_yoy_pct": -5.6
+  },
+  "macro_enrichment_updated_utc": "2026-12-12T13:53:57.240221+00:00",
+  "macro_enrichment_updated_pkt": "2026-12-12 06:53 PM PKT"
+}
