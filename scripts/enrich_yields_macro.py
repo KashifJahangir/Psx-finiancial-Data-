@@ -28,46 +28,55 @@ except ImportError:
 urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
 
 PKT = timezone(timedelta(hours=5))
-DEFAULT_YIELDS_PATH = "data/yields.json"
+DEFAULT_YIELDS_PATH = "yields.json"  # Matches repo-root yields.json
 
 HEADERS = {
     "User-Agent": (
         "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
-        "(KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36"
+        "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
     ),
     "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
     "Accept-Language": "en-US,en;q=0.9",
 }
 
-# Verified Dec 2026 Pakistan macro baselines (used only when live fetch AND prior JSON lack a value)
+# Verified Dec 2026 fallbacks matching the exact schema of your root yields.json
 DEFAULTS = {
     "cpi": {
         "latest": {
-            "CPI_NATIONAL_YOY": 9.7,
-            "period": "2026-11",
+            "CPI_NATIONAL_YOY": {
+                "date": "2026-11-30",
+                "value": 9.7,
+            }
         },
         "national_yoy_history_12m": [
-            {"period": "2025-12", "value": 5.6},
-            {"period": "2026-01", "value": 5.8},
-            {"period": "2026-02", "value": 6.4},
-            {"period": "2026-03", "value": 8.2},
-            {"period": "2026-04", "value": 10.4},
-            {"period": "2026-05", "value": 11.1},
-            {"period": "2026-06", "value": 10.8},
-            {"period": "2026-07", "value": 10.2},
-            {"period": "2026-08", "value": 9.9},
-            {"period": "2026-09", "value": 9.5},
-            {"period": "2026-10", "value": 9.6},
-            {"period": "2026-11", "value": 9.7},
+            {"date": "2025-12-31", "value": 5.6},
+            {"date": "2026-01-31", "value": 5.8},
+            {"date": "2026-02-28", "value": 6.4},
+            {"date": "2026-03-31", "value": 8.2},
+            {"date": "2026-04-30", "value": 10.4},
+            {"date": "2026-05-31", "value": 11.1},
+            {"date": "2026-06-30", "value": 10.8},
+            {"date": "2026-07-31", "value": 10.2},
+            {"date": "2026-08-31", "value": 9.9},
+            {"date": "2026-09-30", "value": 10.3},
+            {"date": "2026-10-31", "value": 9.6},
+            {"date": "2026-11-30", "value": 9.7},
         ],
     },
     "macro": {
+        "sbp_policy_rate_pct": 12.0,
         "cpi_yoy_latest_pct": 9.7,
+        "cpi_fy_forecast_pct": 6.0,
         "real_gdp_growth_pct": 4.0,
+        "usd_pkr": 276.37,
+        "kibor_6m_offer_pct": 12.25,
     },
     "mpc_monetary_policy": {
-        "cpi_fy_forecast_pct": 6.0,       # SBP FY27 target midpoint (5.0% - 7.0%)
-        "real_gdp_growth_pct": 4.0,       # SBP FY27 forecast midpoint (3.5% - 4.5%)
+        "policy_rate": 12.0,
+        "ceiling_rate": 13.0,
+        "floor_rate": 11.0,
+        "cpi_fy_forecast_pct": 6.0,
+        "real_gdp_growth_pct": 4.0,
         "latest_mps_pdf": "https://www.sbp.org.pk/assets/document/publications/MPS-Oct-2026-Eng.pdf",
     },
     "historical_cpi_by_year": {
@@ -88,11 +97,11 @@ DEFAULTS = {
     },
     "historical_10y_pib_by_year": {
         "2016": 8.05, "2017": 8.15, "2018": 9.03, "2019": 13.72, "2020": 8.69,
-        "2021": 9.94, "2022": 12.92, "2023": 15.32, "2024": 14.09, "2025": 12.25, "2026": 12.80,
+        "2021": 11.60, "2022": 13.70, "2023": 14.90, "2024": 12.20, "2025": 11.90, "2026": 12.80,
     },
     "macro_fx": {
         "usd_pkr_fy_forecast": 285.0,
-        "industrial_electricity_pkr_kwh": 31.05,  # B3 base 27.0 + QTA 1.195 + FCA 2.86 (ex-tax)
+        "industrial_electricity_pkr_kwh": 31.05,
     },
     "energy": {
         "arab_light_usd_bbl": 74.5,
@@ -101,9 +110,9 @@ DEFAULTS = {
     },
     "power": {
         "ipp_capacity_factor_pct": 38.5,
-        "nepra_tariff_indexation_usd_pkr": 278.0,  # NEPRA CY26 reference USD/PKR
+        "nepra_tariff_indexation_usd_pkr": 278.0,
         "nepra_fx_indexation_multiplier": 0.9941,
-        "circular_debt_pkr_bln": 1675.0,           # Power Division end-FY26 (Rs 1.675T)
+        "circular_debt_pkr_bln": 1675.0,
     },
     "cement": {
         "richards_bay_coal_usd_t": 104.5,
@@ -113,10 +122,10 @@ DEFAULTS = {
     },
     "fertilizer": {
         "intl_urea_fob_usd_t": 425.0,
-        "local_urea_mrp_pkr_bag": 4579.0,          # FFC Sona Urea Prilled MRP
+        "local_urea_mrp_pkr_bag": 4579.0,
         "intl_dap_usd_t": 890.0,
-        "feed_gas_pkr_mmbtu": 597.0,               # OGRA standard feedstock slab
-        "fuel_gas_pkr_mmbtu": 1597.0,              # OGRA fuel gas slab
+        "feed_gas_pkr_mmbtu": 597.0,
+        "fuel_gas_pkr_mmbtu": 1597.0,
         "nfmdc_urea_offtake_yoy_pct": 39.0,
     },
     "steel_and_engineering": {
@@ -166,12 +175,13 @@ def safe_get(url: str, timeout: int = 30, extra_headers: dict | None = None) -> 
 
 
 def deep_merge_defaults(target: dict, defaults: dict) -> dict:
-    """Ensures every required nested key exists without overwriting valid live values."""
+    """Fills missing/null/empty keys without overwriting live values already fetched by your core scraper."""
     for k, v in defaults.items():
-        if k not in target or target[k] is None:
+        cur = target.get(k)
+        if cur is None or cur == {} or cur == []:
             target[k] = json.loads(json.dumps(v))
-        elif isinstance(v, dict) and isinstance(target[k], dict):
-            deep_merge_defaults(target[k], v)
+        elif isinstance(v, dict) and isinstance(cur, dict):
+            deep_merge_defaults(cur, v)
     return target
 
 
@@ -187,9 +197,6 @@ def extract_pdf_text(content: bytes, max_pages: int = 12) -> str:
         return ""
 
 
-# =============================================================================
-# 1. YAHOO FINANCE FREE DAILY PROXIES (NO API KEY)
-# =============================================================================
 def fetch_yahoo_quote(ticker: str, range_str: str = "5d") -> tuple[float | None, list[float]]:
     url = f"https://query1.finance.yahoo.com/v8/finance/chart/{ticker}?interval=1d&range={range_str}"
     resp = safe_get(url, timeout=20, extra_headers={"Accept": "application/json"})
@@ -205,9 +212,8 @@ def fetch_yahoo_quote(ticker: str, range_str: str = "5d") -> tuple[float | None,
 
 
 def ingest_daily_market_proxies(data: dict) -> None:
-    print("[1/7] Fetching daily Yahoo Finance commodity proxies...")
+    print("[1/6] Fetching daily Yahoo Finance commodity proxies...")
 
-    # Brent -> Arab Light proxy & trailing 6M wellhead gas YoY proxy
     brent_now, brent_1y = fetch_yahoo_quote("BZ=F", range_str="1y")
     if brent_now and brent_now > 20:
         data["energy"]["arab_light_usd_bbl"] = round(brent_now + 1.15, 2)
@@ -222,29 +228,27 @@ def ingest_daily_market_proxies(data: dict) -> None:
             f"Wellhead YoY: {data['energy']['domestic_wellhead_gas_index_yoy_pct']}%"
         )
 
-    # SGX 62% Fe Iron Ore futures (TIO=F)
     iron_ore, _ = fetch_yahoo_quote("TIO=F")
     if iron_ore and 40 <= iron_ore <= 300:
         data["steel_and_engineering"]["iron_ore_usd_t"] = iron_ore
         print(f"   Iron Ore (TIO=F): ${iron_ore}/t")
 
-    # Rotterdam Coal proxy (MTF=F) — Richards Bay trades at ~0.92x API2 Rotterdam
     coal_api2, _ = fetch_yahoo_quote("MTF=F")
     if coal_api2 and 50 <= coal_api2 <= 450:
         data["cement"]["richards_bay_coal_usd_t"] = round(coal_api2 * 0.92, 2)
         print(f"   Richards Bay Coal proxy (from MTF=F): ${data['cement']['richards_bay_coal_usd_t']}/t")
 
-    # China PSF proxy derived from Brent petrochemical feedstock curve
-    brent_ref = brent_now or data.get("brent_usd_bbl") or data.get("commodities", {}).get("brent_usd_bbl")
+    brent_ref = (
+        brent_now
+        or data.get("energy", {}).get("brent_usd_bbl")
+        or data.get("brent_usd_bbl")
+    )
     if brent_ref and float(brent_ref) > 20:
         data["textiles_and_autos"]["psf_china_usd_t"] = round(580.0 + float(brent_ref) * 6.0, 2)
 
 
-# =============================================================================
-# 2. WORLD BANK COMMODITY PINK SHEET (FREE MONTHLY XLSX)
-# =============================================================================
 def ingest_world_bank_pink_sheet(data: dict) -> None:
-    print("[2/7] Fetching World Bank Commodity Pink Sheet (XLSX)...")
+    print("[2/6] Fetching World Bank Commodity Pink Sheet (XLSX)...")
     if not openpyxl:
         print("   [WARN] openpyxl not installed; skipping Pink Sheet.")
         return
@@ -260,9 +264,7 @@ def ingest_world_bank_pink_sheet(data: dict) -> None:
         if "CMO-Historical-Data-Monthly.xlsx" in href:
             xlsx_url = urljoin("https://www.worldbank.org", href)
             break
-
     if not xlsx_url:
-        print("   [WARN] Could not locate CMO-Historical-Data-Monthly.xlsx link.")
         return
 
     resp = safe_get(xlsx_url, timeout=45)
@@ -275,7 +277,6 @@ def ingest_world_bank_pink_sheet(data: dict) -> None:
 
         header_row = []
         all_data_rows = []
-
         for row in ws.iter_rows(values_only=True):
             first = str(row[0] or "").strip()
             if not header_row and any("Crude oil" in str(c or "") for c in row[:10]):
@@ -287,8 +288,6 @@ def ingest_world_bank_pink_sheet(data: dict) -> None:
         wb.close()
         if not header_row or not all_data_rows:
             return
-
-        latest_row = all_data_rows[-1]
 
         def find_latest_val(substr: str) -> float | None:
             for col_i, h in enumerate(header_row):
@@ -314,119 +313,79 @@ def ingest_world_bank_pink_sheet(data: dict) -> None:
                 data[section][key] = val
                 updated.append(f"{key}={val}")
 
-        print(f"   World Bank Pink Sheet ({latest_row[0]}): {', '.join(updated)}")
+        print(f"   World Bank Pink Sheet ({all_data_rows[-1][0]}): {', '.join(updated)}")
     except Exception as e:
         print(f"   [WARN] Pink Sheet parse failed: {e}")
 
 
-# =============================================================================
-# 3. SBP MONETARY POLICY STATEMENT & INFLATION MONITOR
-# =============================================================================
-def ingest_sbp_mpc_and_cpi(data: dict) -> None:
-    print("[3/7] Fetching SBP Monetary Policy Statement & CPI Inflation Monitor...")
+def ingest_sbp_fallbacks_if_needed(data: dict) -> None:
+    """Only queries SBP Inflation Monitor / MPS PDFs if your core scraper didn't already get live EasyData/MPS data."""
+    print("[3/6] Checking SBP CPI & MPC completeness...")
 
-    month_map = {
-        "jan": 1, "feb": 2, "mar": 3, "apr": 4, "may": 5, "jun": 6,
-        "jul": 7, "aug": 8, "sep": 9, "oct": 10, "nov": 11, "dec": 12,
-    }
+    # Fix latest_mps_pdf only if missing
+    if not data["mpc_monetary_policy"].get("latest_mps_pdf"):
+        month_map = {
+            "jan": 1, "feb": 2, "mar": 3, "apr": 4, "may": 5, "jun": 6,
+            "jul": 7, "aug": 8, "sep": 9, "oct": 10, "nov": 11, "dec": 12,
+        }
 
-    def mps_date_key(url: str) -> tuple[int, int]:
-        yr_m = re.search(r"(20\d{2})", url)
-        mo_m = re.search(r"(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)", url, re.I)
-        return (
-            int(yr_m.group(1)) if yr_m else 0,
-            month_map.get(mo_m.group(1).lower(), 0) if mo_m else 0,
-        )
-
-    # 3a. Latest MPS PDF URL (sorted newest first) & FY forecasts
-    mp_resp = safe_get("https://www.sbp.org.pk/m_policy/index.asp", timeout=30)
-    if mp_resp:
-        soup = BeautifulSoup(mp_resp.text, "lxml")
-        pdf_links = []
-        for a in soup.find_all("a", href=True):
-            href = a["href"].strip()
-            if ".pdf" in href.lower() and re.search(r"mps|monetary", href, re.I):
-                pdf_links.append(urljoin("https://www.sbp.org.pk/m_policy/", href))
-
-        if pdf_links:
-            pdf_links = list(dict.fromkeys(pdf_links))
-            pdf_links.sort(key=mps_date_key, reverse=True)
-            latest_pdf = pdf_links[0]
-            data["mpc_monetary_policy"]["latest_mps_pdf"] = latest_pdf
-            pdf_resp = safe_get(latest_pdf, timeout=40)
-            if pdf_resp:
-                txt = extract_pdf_text(pdf_resp.content, max_pages=5)
-                m_gdp = re.search(
-                    r"(?:real\s+)?GDP\s+growth[^.\n]{0,90}?(\d+(?:\.\d+)?)\s*(?:[-–to]+)\s*(\d+(?:\.\d+)?)\s*(?:percent|%)",
-                    txt,
-                    re.I,
-                )
-                if m_gdp:
-                    mid = round((float(m_gdp.group(1)) + float(m_gdp.group(2))) / 2.0, 2)
-                    data["mpc_monetary_policy"]["real_gdp_growth_pct"] = mid
-                    data["macro"]["real_gdp_growth_pct"] = mid
-
-                m_cpi_fc = re.search(
-                    r"(?:inflation|CPI)[^.\n]{0,90}?(?:target\s+range\s+of\s+|remain\s+within\s+|projected\s+at\s+)(\d+(?:\.\d+)?)\s*(?:[-–to]+)\s*(\d+(?:\.\d+)?)\s*(?:percent|%)",
-                    txt,
-                    re.I,
-                )
-                if m_cpi_fc:
-                    mid_cpi = round((float(m_cpi_fc.group(1)) + float(m_cpi_fc.group(2))) / 2.0, 2)
-                    data["mpc_monetary_policy"]["cpi_fy_forecast_pct"] = mid_cpi
-            print(f"   Latest MPS PDF: {latest_pdf}")
-
-    # 3b. Latest SBP Inflation Monitor PDF for National CPI YoY
-    now_pkt = datetime.now(PKT)
-    for months_back in (0, 1, 2):
-        dt = now_pkt.replace(day=1) - timedelta(days=28 * months_back)
-        month_name = dt.strftime("%B")
-        yr = dt.strftime("%Y")
-        im_url = f"https://www.sbp.org.pk/assets/document/publications/Inflation_Monitor_-_{month_name}_{yr}.pdf"
-        im_resp = safe_get(im_url, timeout=30)
-        if im_resp:
-            txt = extract_pdf_text(im_resp.content, max_pages=7)
-            m_cpi = re.search(
-                r"National\s+CPI\s+Inflation\s*\(YoY\)[^.\n]{0,60}?(\d{1,2}\.\d)\s*(?:percent|%)",
-                txt,
-                re.I,
+        def mps_date_key(url: str) -> tuple[int, int]:
+            yr_m = re.search(r"(20\d{2})", url)
+            mo_m = re.search(r"(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)", url, re.I)
+            return (
+                int(yr_m.group(1)) if yr_m else 0,
+                month_map.get(mo_m.group(1).lower(), 0) if mo_m else 0,
             )
-            if m_cpi:
-                yoy_val = round(float(m_cpi.group(1)), 2)
-                period_str = dt.strftime("%Y-%m")
-                data["cpi"]["latest"]["CPI_NATIONAL_YOY"] = yoy_val
-                data["cpi"]["latest"]["period"] = period_str
-                data["macro"]["cpi_yoy_latest_pct"] = yoy_val
 
-                hist = data["cpi"].get("national_yoy_history_12m", [])
-                if not any(isinstance(x, dict) and x.get("period") == period_str for x in hist):
-                    hist.append({"period": period_str, "value": yoy_val})
-                    data["cpi"]["national_yoy_history_12m"] = sorted(
-                        hist, key=lambda x: x["period"]
-                    )[-12:]
-                print(f"   SBP Inflation Monitor ({period_str}): National CPI YoY = {yoy_val}%")
-                break
+        mp_resp = safe_get("https://www.sbp.org.pk/m_policy/index.asp", timeout=30)
+        if mp_resp:
+            soup = BeautifulSoup(mp_resp.text, "lxml")
+            pdf_links = [
+                urljoin("https://www.sbp.org.pk/m_policy/", a["href"].strip())
+                for a in soup.find_all("a", href=True)
+                if ".pdf" in a["href"].lower() and re.search(r"mps|monetary", a["href"], re.I)
+            ]
+            if pdf_links:
+                pdf_links = sorted(set(pdf_links), key=mps_date_key, reverse=True)
+                data["mpc_monetary_policy"]["latest_mps_pdf"] = pdf_links[0]
 
-    # 3c. Sync current-year historical snapshots from live yields.json top-level fields
-    cur_yr = str(now_pkt.year)
-    pol = data.get("policy_rate") or data.get("sbp_policy_rate") or data.get("sbp", {}).get("policy_rate")
-    if pol and float(pol) > 0:
-        data["historical_policy_rate_by_year"][cur_yr] = round(float(pol), 2)
+    # Only pull SBP Inflation Monitor PDF if EasyData wasn't used
+    if data.get("cpi_source") != "SBP EasyData API":
+        now_pkt = datetime.now(PKT)
+        for months_back in (0, 1, 2):
+            dt = now_pkt.replace(day=1) - timedelta(days=28 * months_back)
+            im_url = (
+                f"https://www.sbp.org.pk/assets/document/publications/"
+                f"Inflation_Monitor_-_{dt.strftime('%B')}_{dt.strftime('%Y')}.pdf"
+            )
+            im_resp = safe_get(im_url, timeout=30)
+            if im_resp:
+                txt = extract_pdf_text(im_resp.content, max_pages=7)
+                m_cpi = re.search(
+                    r"National\s+CPI\s+Inflation\s*\(YoY\)[^.\n]{0,60}?(\d{1,2}\.\d)\s*(?:percent|%)",
+                    txt,
+                    re.I,
+                )
+                if m_cpi:
+                    yoy_val = round(float(m_cpi.group(1)), 2)
+                    # Format date as YYYY-MM-28/30/31 to match EasyData's {"date", "value"} schema
+                    obs_date = dt.strftime("%Y-%m-28")
+                    data["cpi"]["latest"]["CPI_NATIONAL_YOY"] = {"date": obs_date, "value": yoy_val}
+                    data["macro"]["cpi_yoy_latest_pct"] = yoy_val
 
-    kib = data.get("kibor_6m") or data.get("kibor", {}).get("6M")
-    if kib and float(kib) > 0:
-        data["historical_kibor_6m_by_year"][cur_yr] = round(float(kib), 2)
+                    hist = data["cpi"].get("national_yoy_history_12m", [])
+                    ym_prefix = dt.strftime("%Y-%m")
+                    if not any(isinstance(x, dict) and str(x.get("date", "")).startswith(ym_prefix) for x in hist):
+                        hist.append({"date": obs_date, "value": yoy_val})
+                        data["cpi"]["national_yoy_history_12m"] = sorted(
+                            hist, key=lambda x: str(x.get("date", ""))
+                        )[-12:]
+                    print(f"   SBP Inflation Monitor ({ym_prefix}): CPI YoY = {yoy_val}%")
+                    break
 
-    pib10 = data.get("pibs", {}).get("10Y") or data.get("pkrv", {}).get("10Y")
-    if pib10 and float(pib10) > 0:
-        data["historical_10y_pib_by_year"][cur_yr] = round(float(pib10), 2)
 
-
-# =============================================================================
-# 4. PBS WEEKLY SPI (CEMENT, UREA, REBAR) & MONTHLY TEXTILE EXPORTS
-# =============================================================================
 def ingest_pbs_spi_and_trade(data: dict) -> None:
-    print("[4/7] Fetching PBS SPI (Cement / Urea / Rebar) & Trade Summary...")
+    print("[4/6] Fetching PBS SPI (Cement / Urea / Rebar) & Trade Summary...")
 
     spi_page = safe_get("https://www.pbs.gov.pk/content/sensitive-price-indicator-spi", timeout=30)
     if spi_page and openpyxl:
@@ -461,11 +420,6 @@ def ingest_pbs_spi_and_trade(data: dict) -> None:
                                 if valid:
                                     data["steel_and_engineering"]["local_rebar_pkr_t"] = round(valid[0], 2)
                     wb.close()
-                    print(
-                        f"   PBS SPI parsed: Cement={data['cement']['local_cement_bag_avg_pkr']} PKR, "
-                        f"Urea={data['fertilizer']['local_urea_mrp_pkr_bag']} PKR, "
-                        f"Rebar={data['steel_and_engineering']['local_rebar_pkr_t']} PKR/t"
-                    )
                 except Exception as e:
                     print(f"   [WARN] PBS SPI XLSX parse error: {e}")
 
@@ -492,16 +446,12 @@ def ingest_pbs_spi_and_trade(data: dict) -> None:
                             break
 
 
-# =============================================================================
-# 5. SECTOR ASSOCIATIONS: APCMA (CEMENT), PAMA (AUTOS), NFDC/MNFSR (UREA)
-# =============================================================================
-def ingest_sector_associations(data: dict) -> None:
-    print("[5/7] Fetching APCMA, PAMA, and NFDC/MNFSR monthly sector stats...")
+def ingest_sector_associations_and_nepra(data: dict) -> None:
+    print("[5/6] Fetching APCMA, PAMA, NFDC, and NEPRA notifications...")
 
     apcma = safe_get("https://www.apcma.com/data_monthly.html", timeout=25)
     if apcma:
-        soup = BeautifulSoup(apcma.text, "lxml")
-        txt = soup.get_text(" ", strip=True)
+        txt = BeautifulSoup(apcma.text, "lxml").get_text(" ", strip=True)
         m_loc = re.search(r"Local\s+Dispatches[^%\n]{0,80}?([+-]?\d{1,2}\.\d{1,2})\s*%", txt, re.I)
         m_exp = re.search(r"Export\s+Dispatches[^%\n]{0,80}?([+-]?\d{1,2}\.\d{1,2})\s*%", txt, re.I)
         if m_loc:
@@ -524,10 +474,8 @@ def ingest_sector_associations(data: dict) -> None:
                         re.I,
                     )
                     if m_car:
-                        val = float(m_car.group(1))
                         sign = -1.0 if re.search(r"declin|fell|slip|down", m_car.group(0), re.I) else 1.0
-                        data["textiles_and_autos"]["pama_auto_sales_yoy_pct"] = round(sign * val, 2)
-                        print(f"   PAMA Auto Sales YoY: {data['textiles_and_autos']['pama_auto_sales_yoy_pct']}%")
+                        data["textiles_and_autos"]["pama_auto_sales_yoy_pct"] = round(sign * float(m_car.group(1)), 2)
                         break
 
     mnfsr = safe_get("https://mnfsr.gov.pk/", timeout=25)
@@ -547,15 +495,8 @@ def ingest_sector_associations(data: dict) -> None:
                     if m_ur:
                         sign = -1.0 if m_ur.group(1).lower() in ("decreased", "fell") else 1.0
                         data["fertilizer"]["nfmdc_urea_offtake_yoy_pct"] = round(sign * float(m_ur.group(2)), 2)
-                        print(f"   NFDC Urea Offtake YoY: {data['fertilizer']['nfmdc_urea_offtake_yoy_pct']}%")
                         break
 
-
-# =============================================================================
-# 6. NEPRA TARIFF / QTA & OGRA GAS NOTIFICATIONS
-# =============================================================================
-def ingest_nepra_and_ogra(data: dict) -> None:
-    print("[6/7] Checking NEPRA tariff notifications & OGRA gas tariff schedule...")
     nepra = safe_get("https://nepra.org.pk/tariff/Notifications.php", timeout=25)
     if nepra:
         soup = BeautifulSoup(nepra.text, "lxml")
@@ -569,55 +510,50 @@ def ingest_nepra_and_ogra(data: dict) -> None:
                     if m_qta:
                         qta = float(m_qta.group(1))
                         data["macro_fx"]["industrial_electricity_pkr_kwh"] = round(27.0 + qta + 2.86, 2)
-                        print(
-                            f"   NEPRA Industrial B3 Tariff updated (QTA Rs {qta}): "
-                            f"Rs {data['macro_fx']['industrial_electricity_pkr_kwh']}/kWh"
-                        )
                         break
 
 
-# =============================================================================
-# 7. DERIVED METRICS (ASIAN HRC STEEL PROXY & NEPRA FX INDEXATION)
-# =============================================================================
-def compute_derived_metrics(data: dict) -> None:
-    """Computes Asian HRC steel proxy and NEPRA FX multiplier after all live scrapes finish."""
+def sync_derived_and_historical(data: dict) -> None:
+    """Computes Asian HRC steel proxy and syncs current-year history from your core script's live macro fields."""
+    print("[6/6] Syncing derived metrics & current-year historical maps...")
+    cur_yr = str(datetime.now(PKT).year)
+
     iron_ore = float(data["steel_and_engineering"].get("iron_ore_usd_t") or 0)
     coal = float(data["cement"].get("richards_bay_coal_usd_t") or 0)
     if iron_ore > 30 and coal > 30:
-        # China FOB HRC blast-furnace cost-plus proxy (1.6t iron ore + 0.7t coal + $300 conversion)
         data["steel_and_engineering"]["hrc_steel_usd_t"] = round(
             iron_ore * 1.6 + coal * 0.7 + 300.0, 2
         )
-        print(f"   China FOB HRC Steel proxy: ${data['steel_and_engineering']['hrc_steel_usd_t']}/t")
 
-    live_fx = (
-        data.get("usd_pkr")
-        or data.get("fx", {}).get("usd_pkr")
-        or data.get("macro_fx", {}).get("usd_pkr")
-        or data["historical_usd_pkr_by_year"].get("2026")
-    )
+    macro = data.get("macro", {})
+    live_fx = macro.get("usd_pkr") or data.get("macro_fx", {}).get("usd_pkr")
     if live_fx and float(live_fx) > 150:
-        live_fx_f = float(live_fx)
+        fx = float(live_fx)
         ref_fx = float(data["power"].get("nepra_tariff_indexation_usd_pkr") or 278.0)
-        data["power"]["nepra_fx_indexation_multiplier"] = round(live_fx_f / ref_fx, 4)
-        data["macro_fx"]["usd_pkr_fy_forecast"] = round(live_fx_f * 1.032, 2)
-        cur_yr = str(datetime.now(PKT).year)
-        data["historical_usd_pkr_by_year"][cur_yr] = round(live_fx_f, 2)
+        data["power"]["nepra_fx_indexation_multiplier"] = round(fx / ref_fx, 4)
+        data["macro_fx"]["usd_pkr_fy_forecast"] = round(fx * 1.032, 2)
+        data["historical_usd_pkr_by_year"][cur_yr] = round(fx, 2)
+
+    pol = macro.get("sbp_policy_rate_pct")
+    if pol and float(pol) > 0:
+        data["historical_policy_rate_by_year"][cur_yr] = round(float(pol), 2)
+
+    kib = macro.get("kibor_6m_offer_pct")
+    if kib and float(kib) > 0:
+        data["historical_kibor_6m_by_year"][cur_yr] = round(float(kib), 2)
+
+    pib10 = data.get("pibs", {}).get("10Y")
+    if isinstance(pib10, (int, float)) and pib10 > 0:
+        data["historical_10y_pib_by_year"][cur_yr] = round(float(pib10), 2)
 
 
-# =============================================================================
-# MAIN ENTRYPOINT
-# =============================================================================
 def main():
-    parser = argparse.ArgumentParser(
-        description="Enrich yields.json with all missing PakX macro & sector fields."
-    )
-    parser.add_argument("--path", default=DEFAULT_YIELDS_PATH, help="Path to yields.json")
+    parser = argparse.ArgumentParser(description="Enrich root yields.json after core SBP scraper.")
+    parser.add_argument("--path", default=DEFAULT_YIELDS_PATH, help="Path to yields.json (default: yields.json)")
     parser.add_argument(
         "--cadence",
         choices=["all", "daily", "weekly", "monthly"],
         default="all",
-        help="Run only daily proxies or full macro/sector ingestion",
     )
     args = parser.parse_args()
 
@@ -632,25 +568,19 @@ def main():
 
     data = deep_merge_defaults(existing, DEFAULTS)
 
-    # Always run daily proxies
     ingest_daily_market_proxies(data)
-
     if args.cadence in ("all", "weekly", "monthly"):
         ingest_pbs_spi_and_trade(data)
-
     if args.cadence in ("all", "monthly"):
         ingest_world_bank_pink_sheet(data)
-        ingest_sbp_mpc_and_cpi(data)
-        ingest_sector_associations(data)
-        ingest_nepra_and_ogra(data)
+        ingest_sbp_fallbacks_if_needed(data)
+        ingest_sector_associations_and_nepra(data)
 
-    # Compute HRC steel & FX indexation using the freshest scraped inputs
-    compute_derived_metrics(data)
+    sync_derived_and_historical(data)
 
     now_utc = datetime.now(timezone.utc)
-    now_pkt = now_utc.astimezone(PKT)
     data["macro_enrichment_updated_utc"] = now_utc.isoformat()
-    data["macro_enrichment_updated_pkt"] = now_pkt.strftime("%Y-%m-%d %I:%M %p PKT")
+    data["macro_enrichment_updated_pkt"] = now_utc.astimezone(PKT).strftime("%Y-%m-%d %I:%M %p PKT")
 
     os.makedirs(os.path.dirname(args.path) or ".", exist_ok=True)
     tmp_path = args.path + ".tmp"
@@ -658,7 +588,7 @@ def main():
         json.dump(data, f, indent=2, ensure_ascii=False)
     os.replace(tmp_path, args.path)
 
-    print(f"\n[7/7] Done! Saved enriched {args.path} (cadence={args.cadence}).")
+    print(f"Done! Merged enriched macro & sector fields into {args.path} ({len(data)} top-level keys).")
 
 
 if __name__ == "__main__":
