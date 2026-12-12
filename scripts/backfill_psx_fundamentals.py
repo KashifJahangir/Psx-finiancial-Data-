@@ -1,10 +1,11 @@
 import argparse
-import io
 import json
 import os
 import random
 import re
+import threading
 import time
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timedelta, timezone
 from urllib.parse import urljoin
 
@@ -35,7 +36,6 @@ HEADERS = {
     "Accept-Language": "en-US,en;q=0.9",
 }
 
-# Known historical KSE-100 / KSE-30 / KMI-30 merged or delisted tickers for survivorship-free backtests
 KNOWN_HISTORICAL_TICKERS = {
     "FFBL": {"name": "Fauji Fertilizer Bin Qasim Limited (Merged into FFC)", "sector": "Fertilizer", "delisted_date": "2024-12-31"},
     "BYCO": {"name": "Byco Petroleum Pakistan Limited (Renamed CNERGY)", "sector": "Refinery", "delisted_date": "2021-11-15"},
@@ -73,15 +73,15 @@ KNOWN_HISTORICAL_TICKERS = {
 def create_session() -> requests.Session:
     s = requests.Session()
     retry = Retry(
-        total=3,
-        connect=3,
-        read=3,
-        backoff_factor=1.5,
-        status_forcelist=[429, 500, 502, 503, 504],
+        total=1,
+        connect=1,
+        read=1,
+        backoff_factor=0.5,
+        status_forcelist=[500, 502, 503, 504],
         allowed_methods=["GET"],
         raise_on_status=False,
     )
-    adapter = HTTPAdapter(max_retries=retry, pool_connections=10, pool_maxsize=10)
+    adapter = HTTPAdapter(max_retries=retry, pool_connections=12, pool_maxsize=12)
     s.mount("https://", adapter)
     s.mount("http://", adapter)
     s.headers.update(HEADERS)
@@ -89,20 +89,17 @@ def create_session() -> requests.Session:
 
 
 SESSION = create_session()
+STATE_LOCK = threading.Lock()
+SA_CONSECUTIVE_BLOCKS = 0
+SA_BLOCKED = False
 
 
-def safe_get(url: str, timeout: int = 30, extra_headers: dict | None = None) -> requests.Response | None:
-    hdrs = dict(HEADERS)
-    if extra_headers:
-        hdrs.update(extra_headers)
+def safe_get(url: str, timeout: tuple[int, int] = (6, 12)) -> tuple[requests.Response | None, int]:
     try:
-        r = SESSION.get(url, headers=hdrs, timeout=timeout, verify=False)
-        if r.status_code == 429:
-            time.sleep(8.0)
-            r = SESSION.get(url, headers=hdrs, timeout=timeout, verify=False)
-        return r if r.status_code == 200 else None
+        r = SESSION.get(url, headers=HEADERS, timeout=timeout, verify=False)
+        return (r if r.status_code == 200 else None), r.status_code
     except Exception:
-        return None
+        return None, 0
 
 
 def parse_num(raw: str | float | int | None) -> float | None:
@@ -154,13 +151,12 @@ def prev_business_day(date_str: str, offset_days: int = 1) -> str:
     remaining = offset_days
     while remaining > 0:
         dt -= timedelta(days=1)
-        if dt.weekday() < 5:  # Mon-Fri
+        if dt.weekday() < 5:
             remaining -= 1
     return dt.strftime("%Y-%m-%d")
 
 
 def detect_schema_keys(records: list[dict]) -> dict[str, str]:
-    """Detects whether PSX_All_Fundamentals.json uses snake_case or camelCase keys."""
     sample_keys = set()
     for r in records[:25]:
         sample_keys.update(r.keys())
@@ -200,13 +196,7 @@ def detect_schema_keys(records: list[dict]) -> dict[str, str]:
     }
 
 
-# =============================================================================
-# 1. STOCKANALYSIS QUARTERLY STATEMENTS (16–24 QUARTERS DEEP)
-# =============================================================================
 def parse_stockanalysis_table(html: str, max_quarters: int = 24) -> dict[str, dict[str, float]]:
-    """
-    Parses StockAnalysis quarterly financial tables into {metric_name: {quarter_label: value}}.
-    """
     soup = BeautifulSoup(html, "lxml")
     table = soup.find("table")
     if not table:
@@ -215,13 +205,10 @@ def parse_stockanalysis_table(html: str, max_quarters: int = 24) -> dict[str, di
     headers = []
     thead = table.find("thead")
     if thead:
-        ths = thead.find_all("th")
-        headers = [th.get_text(" ", strip=True) for th in ths]
-
+        headers = [th.get_text(" ", strip=True) for th in thead.find_all("th")]
     if len(headers) < 2:
         return {}
 
-    # Quarter columns start at index 1; skip TTM column if present
     q_cols: list[tuple[int, str]] = []
     for idx, h in enumerate(headers[1:], start=1):
         clean_h = h.strip()
@@ -230,7 +217,6 @@ def parse_stockanalysis_table(html: str, max_quarters: int = 24) -> dict[str, di
         q_cols.append((idx, clean_h))
         if len(q_cols) >= max_quarters:
             break
-
     if not q_cols:
         return {}
 
@@ -257,6 +243,10 @@ def parse_stockanalysis_table(html: str, max_quarters: int = 24) -> dict[str, di
 
 
 def fetch_stockanalysis_quarterly(symbol: str) -> dict:
+    global SA_CONSECUTIVE_BLOCKS, SA_BLOCKED
+    if SA_BLOCKED:
+        return {}
+
     sym_lower = symbol.lower()
     endpoints = {
         "income": f"https://stockanalysis.com/quote/psx/{sym_lower}/financials/?p=quarterly",
@@ -267,18 +257,31 @@ def fetch_stockanalysis_quarterly(symbol: str) -> dict:
 
     parsed = {}
     for key, url in endpoints.items():
-        resp = safe_get(url, timeout=25)
+        if SA_BLOCKED:
+            break
+        resp, status = safe_get(url, timeout=(6, 12))
+        if status in (429, 403):
+            with STATE_LOCK:
+                SA_CONSECUTIVE_BLOCKS += 1
+                if SA_CONSECUTIVE_BLOCKS >= 4 and not SA_BLOCKED:
+                    SA_BLOCKED = True
+                    print("   [CIRCUIT BREAKER] StockAnalysis rate-limited (429/403); using PSX DPS fallback for remaining batch.")
+            break
         if resp:
+            with STATE_LOCK:
+                SA_CONSECUTIVE_BLOCKS = 0
             tbl = parse_stockanalysis_table(resp.text, max_quarters=24)
             if tbl:
                 parsed[key] = tbl
-        time.sleep(random.uniform(0.35, 0.75))
+        elif status == 404:
+            # Symbol not listed on StockAnalysis; skip remaining 3 tabs immediately
+            break
+        time.sleep(random.uniform(0.15, 0.35))
 
     return parsed
 
 
 def build_quarterly_summary_list(inc_q: dict[str, dict[str, float]]) -> list[dict]:
-    """Builds compact chronological/reverse-chronological quarterly list for TTM & margin deltas."""
     if not inc_q:
         return []
 
@@ -314,14 +317,7 @@ def build_quarterly_summary_list(inc_q: dict[str, dict[str, float]]) -> list[dic
     return out
 
 
-# =============================================================================
-# 2. PSX DPS COMPANY PAGE: EQUITY PROFILE, PAYOUTS, EX-DATES & QTR FALLBACK
-# =============================================================================
 def parse_payout_announcement(title: str, posting_date: str | None) -> dict | None:
-    """
-    Extracts dividend %, bonus %, right %, and Book Closure / Ex-Date from PSX payout titles.
-    Example: 'Book Closure of FFC - 100% (D) (Interim)' or '25% (D) 10% (B) Book Closure: 20-10-2026 to 26-10-2026'
-    """
     div_m = re.search(r"(\d+(?:\.\d+)?)\s*%\s*\(?\s*D\s*\)?", title, re.I)
     bon_m = re.search(r"(\d+(?:\.\d+)?)\s*%\s*\(?\s*B\s*\)?", title, re.I)
     rgt_m = re.search(r"(\d+(?:\.\d+)?)\s*%\s*\(?\s*R\s*\)?", title, re.I)
@@ -359,7 +355,7 @@ def parse_payout_announcement(title: str, posting_date: str | None) -> dict | No
 
 def scrape_psx_company_page(symbol: str) -> dict:
     url = f"https://dps.psx.com.pk/company/{symbol.upper()}"
-    resp = safe_get(url, timeout=25)
+    resp, _ = safe_get(url, timeout=(6, 12))
     if not resp:
         return {}
 
@@ -367,7 +363,6 @@ def scrape_psx_company_page(symbol: str) -> dict:
     full_text = soup.get_text("\n", strip=True)
     result: dict = {}
 
-    # 2a. Equity Profile: Market Cap (000's), Total Shares, Free Float, Free Float %
     m_mcap = re.search(r"Market\s+Cap\s*\(000'?s\)\s*([\d,]+(?:\.\d+)?)", full_text, re.I)
     if m_mcap:
         val = parse_num(m_mcap.group(1))
@@ -397,7 +392,6 @@ def scrape_psx_company_page(symbol: str) -> dict:
     elif result.get("total_shares") and result.get("free_float_pct") and "free_float" not in result:
         result["free_float"] = round(result["total_shares"] * (result["free_float_pct"] / 100.0))
 
-    # 2b. Payouts & Ex-Dividend Dates from tables & announcements
     payouts = []
     for tr in soup.find_all("tr"):
         cols = [re.sub(r"\s+", " ", td.get_text(" ", strip=True)) for td in tr.find_all(["td", "th"])]
@@ -410,7 +404,6 @@ def scrape_psx_company_page(symbol: str) -> dict:
             if parsed_p:
                 payouts.append(parsed_p)
 
-    # Deduplicate payouts by (ex_date, payout_text)
     seen_p = set()
     unique_payouts = []
     for p in payouts:
@@ -422,7 +415,6 @@ def scrape_psx_company_page(symbol: str) -> dict:
     if unique_payouts:
         result["payouts"] = unique_payouts
 
-    # 2c. DPS Quarterly Financials fallback (Sales, Profit after Taxation, EPS)
     dps_quarters = []
     for tbl in soup.find_all("table"):
         ths = [th.get_text(" ", strip=True) for th in tbl.find_all("th")]
@@ -457,12 +449,8 @@ def scrape_psx_company_page(symbol: str) -> dict:
     return result
 
 
-# =============================================================================
-# 3. PSX BULK SCREENER (FREE-FLOAT & SHARES SNAPSHOT)
-# =============================================================================
 def fetch_psx_screener_bulk() -> dict[str, dict]:
-    """Pulls bulk snapshot from dps.psx.com.pk/screener to fill missing shares/float across all symbols."""
-    resp = safe_get("https://dps.psx.com.pk/screener", timeout=30)
+    resp, _ = safe_get("https://dps.psx.com.pk/screener", timeout=(6, 15))
     if not resp:
         return {}
 
@@ -503,10 +491,14 @@ def fetch_psx_screener_bulk() -> dict[str, dict]:
     return bulk
 
 
-# =============================================================================
-# 4. PSX REBALANCING NOTICES & SURVIVORSHIP-FREE INDEX CONSTITUENTS
-# =============================================================================
 def scrape_index_rebalancing_history(out_path: str = "data/index_constituents_history.json") -> dict:
+    # Skip if already refreshed within the last 7 days to keep batch runs fast
+    if os.path.exists(out_path):
+        age_days = (time.time() - os.path.getmtime(out_path)) / 86400.0
+        if age_days < 7.0:
+            print(f"[Index History] Skipping (cached {age_days:.1f}d ago).")
+            return {}
+
     print("[Index History] Checking PSX index recomposition notices...")
     index_pages = {
         "KSE100": "https://www.psx.com.pk/psx/product-and-services/indices/kse-100-index",
@@ -519,7 +511,7 @@ def scrape_index_rebalancing_history(out_path: str = "data/index_constituents_hi
     }
 
     for idx_name, page_url in index_pages.items():
-        resp = safe_get(page_url, timeout=30)
+        resp, _ = safe_get(page_url, timeout=(6, 12))
         if not resp:
             continue
         soup = BeautifulSoup(resp.text, "lxml")
@@ -531,19 +523,18 @@ def scrape_index_rebalancing_history(out_path: str = "data/index_constituents_hi
                 pdf_notices.append((label, urljoin(page_url, href)))
 
         events = []
-        for label, pdf_url in pdf_notices[:8]:
+        for label, pdf_url in pdf_notices[:4]:
             dt_m = re.search(r"(\d{1,2}[-/][A-Za-z]+[-/]20\d{2})", label)
             eff_date = standardize_date(dt_m.group(1)) if dt_m else None
             added, removed = [], []
 
             if fitz:
-                pdf_r = safe_get(pdf_url, timeout=30)
+                pdf_r, _ = safe_get(pdf_url, timeout=(6, 12))
                 if pdf_r and b"%PDF" in pdf_r.content[:1024]:
                     try:
                         doc = fitz.open(stream=pdf_r.content, filetype="pdf")
-                        txt = "\n".join(doc[i].get_text("text") for i in range(min(4, len(doc))))
+                        txt = "\n".join(doc[i].get_text("text") for i in range(min(3, len(doc))))
                         doc.close()
-                        # Extract uppercase PSX ticker symbols (3-7 chars) in Incoming / Outgoing sections
                         inc_m = re.search(r"(?:Incoming|Added|Included)(.*?)(?:Outgoing|Excluded|Removed|$)", txt, re.I | re.S)
                         out_m = re.search(r"(?:Outgoing|Excluded|Removed)(.*?)$", txt, re.I | re.S)
                         if inc_m:
@@ -570,11 +561,7 @@ def scrape_index_rebalancing_history(out_path: str = "data/index_constituents_hi
     return history
 
 
-# =============================================================================
-# 5. MERGE & PRIORITIZED BATCH ORCHESTRATOR
-# =============================================================================
 def needs_backfill(rec: dict, keys: dict[str, str], stale_days: int) -> tuple[int, bool]:
-    """Returns (priority_score, should_update). Higher score = more missing fields."""
     score = 0
     if not rec.get(keys["income_statement_quarterly"]):
         score += 40
@@ -596,15 +583,38 @@ def needs_backfill(rec: dict, keys: dict[str, str], stale_days: int) -> tuple[in
     except Exception:
         return score + 50, True
 
-    return score, score >= 40
+    return score, False
+
+
+def scrape_single_symbol(sym: str) -> tuple[str, dict, dict]:
+    dps_data = scrape_psx_company_page(sym)
+    sa_q = fetch_stockanalysis_quarterly(sym)
+    return sym, dps_data, sa_q
+
+
+def save_checkpoint(path: str, container, stocks: list[dict], is_wrapped: bool, now_iso: str) -> None:
+    if is_wrapped:
+        container["updated_at_utc"] = now_iso
+        container["stocks"] = stocks
+        payload = container
+    else:
+        payload = stocks
+
+    tmp_out = path + ".tmp"
+    with open(tmp_out, "w", encoding="utf-8") as f:
+        json.dump(payload, f, separators=(",", ":"), ensure_ascii=False)
+    os.replace(tmp_out, path)
 
 
 def main():
+    t_start = time.time()
     parser = argparse.ArgumentParser(description="Backfill quarterly statements, ex-dividends, free-float & delisted tickers.")
     parser.add_argument("--input", default="PSX_All_Fundamentals.json", help="Path to PSX_All_Fundamentals.json")
-    parser.add_argument("--batch-size", type=int, default=85, help="Max symbols to scrape per run (prevents IP rate-limit)")
+    parser.add_argument("--batch-size", type=int, default=65, help="Max symbols to scrape per run")
     parser.add_argument("--stale-days", type=int, default=14, help="Re-scrape symbols older than N days")
-    parser.add_argument("--symbols", default="", help="Optional comma-separated symbols to force-refresh (e.g. FFC,SYS,OGDC)")
+    parser.add_argument("--max-minutes", type=float, default=18.0, help="Graceful runtime cutoff in minutes")
+    parser.add_argument("--workers", type=int, default=4, help="Concurrent worker threads")
+    parser.add_argument("--symbols", default="", help="Optional comma-separated symbols (e.g. FFC,SYS,OGDC)")
     args = parser.parse_args()
 
     if not os.path.exists(args.input):
@@ -616,7 +626,7 @@ def main():
     is_wrapped = isinstance(container, dict) and isinstance(container.get("stocks"), list)
     stocks: list[dict] = container["stocks"] if is_wrapped else container
     keys = detect_schema_keys(stocks)
-    print(f"Loaded {len(stocks)} records from {args.input} (schema sample keys: {keys['income_statement_quarterly']}, {keys['total_shares']}).")
+    print(f"Loaded {len(stocks)} records from {args.input}.")
 
     by_sym: dict[str, dict] = {}
     for rec in stocks:
@@ -625,7 +635,7 @@ def main():
             rec["symbol"] = sym
             by_sym[sym] = rec
 
-    # 1. Backfill survivorship-free historical/delisted tickers if missing
+    # 1. Survivorship-free historical/delisted tickers
     added_hist = 0
     for h_sym, meta in KNOWN_HISTORICAL_TICKERS.items():
         if h_sym not in by_sym:
@@ -643,12 +653,12 @@ def main():
             by_sym[h_sym]["is_delisted"] = True
             by_sym[h_sym]["delisted_date"] = meta["delisted_date"]
     if added_hist:
-        print(f"Added {added_hist} historical/delisted tickers for survivorship-free EQBT backtests.")
+        print(f"Added {added_hist} historical/delisted tickers.")
 
-    # 2. Update index rebalancing history JSON
+    # 2. Index rebalancing history (cached 7 days)
     scrape_index_rebalancing_history("data/index_constituents_history.json")
 
-    # 3. Bulk PSX Screener snapshot (fast single-request update for market cap & free float)
+    # 3. Bulk PSX Screener snapshot
     screener_map = fetch_psx_screener_bulk()
     for sym, sc_data in screener_map.items():
         if sym in by_sym:
@@ -660,7 +670,7 @@ def main():
             if sc_data.get("free_float_pct") and not rec.get(keys["free_float_pct"]):
                 rec[keys["free_float_pct"]] = sc_data["free_float_pct"]
 
-    # 4. Select prioritized batch of symbols for deep quarterly & ex-dividend scraping
+    # 4. Select prioritized batch
     forced = [s.strip().upper() for s in args.symbols.split(",") if s.strip()]
     if forced:
         targets = [s for s in forced if s in by_sym]
@@ -675,75 +685,79 @@ def main():
         candidates.sort(key=lambda x: (-x[0], x[1]))
         targets = [sym for _, sym in candidates[: args.batch_size]]
 
-    print(f"Deep-scraping {len(targets)} symbols in this batch...")
-    now_iso = datetime.now(timezone.utc).isoformat()
+    print(f"Deep-scraping {len(targets)} symbols with {args.workers} workers (soft limit {args.max_minutes}m)...")
+    budget_sec = args.max_minutes * 60.0
+    completed = 0
 
-    for idx, sym in enumerate(targets, start=1):
-        rec = by_sym[sym]
-        print(f"  [{idx}/{len(targets)}] {sym}...")
+    with ThreadPoolExecutor(max_workers=args.workers) as pool:
+        future_map = {pool.submit(scrape_single_symbol, sym): sym for sym in targets}
+        for future in as_completed(future_map):
+            sym, dps_data, sa_q = future.result()
+            rec = by_sym[sym]
+            now_iso = datetime.now(timezone.utc).isoformat()
 
-        # 4a. PSX DPS Company Page (Equity Profile + Standardized Ex-Dividends + DPS Quarterly Fallback)
-        dps_data = scrape_psx_company_page(sym)
-        if dps_data.get("market_cap_000s"):
-            rec[keys["market_cap_000s"]] = dps_data["market_cap_000s"]
-        if dps_data.get("total_shares"):
-            rec[keys["total_shares"]] = dps_data["total_shares"]
-        if dps_data.get("free_float"):
-            rec[keys["free_float"]] = dps_data["free_float"]
-        if dps_data.get("free_float_pct") is not None:
-            rec[keys["free_float_pct"]] = dps_data["free_float_pct"]
+            if dps_data.get("market_cap_000s"):
+                rec[keys["market_cap_000s"]] = dps_data["market_cap_000s"]
+            if dps_data.get("total_shares"):
+                rec[keys["total_shares"]] = dps_data["total_shares"]
+            if dps_data.get("free_float"):
+                rec[keys["free_float"]] = dps_data["free_float"]
+            if dps_data.get("free_float_pct") is not None:
+                rec[keys["free_float_pct"]] = dps_data["free_float_pct"]
 
-        if dps_data.get("payouts"):
-            rec[keys["payouts"]] = dps_data["payouts"]
-            ex_dates = [p["ex_date"] for p in dps_data["payouts"] if p.get("ex_date")]
-            div_block = rec.get(keys["dividends"]) if isinstance(rec.get(keys["dividends"]), dict) else {}
-            summary = div_block.get("summary") if isinstance(div_block.get("summary"), dict) else {}
-            if ex_dates:
-                summary["last_ex_dividend_date"] = ex_dates[0]
-            div_block["summary"] = summary
-            div_block["history"] = [
-                {
-                    "ex_date": p["ex_date"],
-                    "book_closure_from": p["book_closure_from"],
-                    "cash_dividend_pct": p["cash_dividend_pct"],
-                    "bonus_pct": p["bonus_pct"],
-                    "right_pct": p["right_pct"],
-                    "payout_text": p["payout_text"],
-                }
-                for p in dps_data["payouts"]
-            ]
-            rec[keys["dividends"]] = div_block
+            if dps_data.get("payouts"):
+                rec[keys["payouts"]] = dps_data["payouts"]
+                ex_dates = [p["ex_date"] for p in dps_data["payouts"] if p.get("ex_date")]
+                div_block = rec.get(keys["dividends"]) if isinstance(rec.get(keys["dividends"]), dict) else {}
+                summary = div_block.get("summary") if isinstance(div_block.get("summary"), dict) else {}
+                if ex_dates:
+                    summary["last_ex_dividend_date"] = ex_dates[0]
+                div_block["summary"] = summary
+                div_block["history"] = [
+                    {
+                        "ex_date": p["ex_date"],
+                        "book_closure_from": p["book_closure_from"],
+                        "cash_dividend_pct": p["cash_dividend_pct"],
+                        "bonus_pct": p["bonus_pct"],
+                        "right_pct": p["right_pct"],
+                        "payout_text": p["payout_text"],
+                    }
+                    for p in dps_data["payouts"]
+                ]
+                rec[keys["dividends"]] = div_block
 
-        # 4b. StockAnalysis 16-24 Quarter Statements
-        sa_q = fetch_stockanalysis_quarterly(sym)
-        if sa_q.get("income"):
-            rec[keys["income_statement_quarterly"]] = sa_q["income"]
-            q_summary = build_quarterly_summary_list(sa_q["income"])
-            if q_summary:
-                rec[keys["quarterly"]] = q_summary
-        elif dps_data.get("dps_quarterly") and not rec.get(keys["quarterly"]):
-            rec[keys["quarterly"]] = dps_data["dps_quarterly"]
+            if sa_q.get("income"):
+                rec[keys["income_statement_quarterly"]] = sa_q["income"]
+                q_summary = build_quarterly_summary_list(sa_q["income"])
+                if q_summary:
+                    rec[keys["quarterly"]] = q_summary
+            elif dps_data.get("dps_quarterly") and not rec.get(keys["quarterly"]):
+                rec[keys["quarterly"]] = dps_data["dps_quarterly"]
 
-        if sa_q.get("balance"):
-            rec[keys["balance_sheet_quarterly"]] = sa_q["balance"]
-        if sa_q.get("cashflow"):
-            rec[keys["cash_flow_quarterly"]] = sa_q["cashflow"]
-        if sa_q.get("ratios"):
-            rec[keys["ratios_quarterly"]] = sa_q["ratios"]
+            if sa_q.get("balance"):
+                rec[keys["balance_sheet_quarterly"]] = sa_q["balance"]
+            if sa_q.get("cashflow"):
+                rec[keys["cash_flow_quarterly"]] = sa_q["cashflow"]
+            if sa_q.get("ratios"):
+                rec[keys["ratios_quarterly"]] = sa_q["ratios"]
 
-        rec["backfill_updated_utc"] = now_iso
+            rec["backfill_updated_utc"] = now_iso
+            completed += 1
 
-    if is_wrapped:
-        container["updated_at_utc"] = now_iso
-        container["stocks"] = stocks
-    else:
-        container = stocks
+            if completed % 15 == 0 or completed == len(targets):
+                elapsed_m = (time.time() - t_start) / 60.0
+                print(f"   Progress: {completed}/{len(targets)} symbols ({elapsed_m:.1f}m elapsed)")
+                save_checkpoint(args.input, container, stocks, is_wrapped, now_iso)
 
-    tmp_out = args.input + ".tmp"
-    with open(tmp_out, "w", encoding="utf-8") as f:
-        json.dump(container, f, separators=(",", ":"), ensure_ascii=False)
-    os.replace(tmp_out, args.input)
-    print(f"Saved updated {args.input} ({len(stocks)} total records).")
+            if (time.time() - t_start) >= budget_sec:
+                print(f"   Reached {args.max_minutes}m soft time limit at {completed}/{len(targets)} symbols. Stopping gracefully.")
+                for pending in future_map:
+                    pending.cancel()
+                break
+
+    final_iso = datetime.now(timezone.utc).isoformat()
+    save_checkpoint(args.input, container, stocks, is_wrapped, final_iso)
+    print(f"Done! Saved {args.input} ({completed} symbols updated in {(time.time() - t_start) / 60.0:.1f}m).")
 
 
 if __name__ == "__main__":
