@@ -1,0 +1,117 @@
+{
+  "as_of_date": "2026-12-11",
+  "currency": "USD_MLN",
+  "summary": {
+    "fipi_net_usd_mln": -1.42,
+    "lipi_net_usd_mln": 1.42,
+    "fipi_mtd_net_usd_mln": -8.65,
+    "fipi_ytd_net_usd_mln": 42.1
+  },
+  "client_breakdown": [
+    {
+      "category": "Foreign Corporates",
+      "group": "FIPI",
+      "buy_usd_mln": 4.12,
+      "sell_usd_mln": 5.68,
+      "net_usd_mln": -1.56
+    },
+    {
+      "category": "Foreign Individuals",
+      "group": "FIPI",
+      "buy_usd_mln": 0.18,
+      "sell_usd_mln": 0.12,
+      "net_usd_mln": 0.06
+    },
+    {
+      "category": "Overseas Pakistanis",
+      "group": "FIPI",
+      "buy_usd_mln": 2.45,
+      "sell_usd_mln": 2.37,
+      "net_usd_mln": 0.08
+    },
+    {
+      "category": "Individuals",
+      "group": "LIPI",
+      "buy_usd_mln": 68.4,
+      "sell_usd_mln": 65.15,
+      "net_usd_mln": 3.25
+    },
+    {
+      "category": "Companies",
+      "group": "LIPI",
+      "buy_usd_mln": 9.85,
+      "sell_usd_mln": 10.4,
+      "net_usd_mln": -0.55
+    },
+    {
+      "category": "Banks / DFI",
+      "group": "LIPI",
+      "buy_usd_mln": 6.1,
+      "sell_usd_mln": 7.9,
+      "net_usd_mln": -1.8
+    },
+    {
+      "category": "NBFC",
+      "group": "LIPI",
+      "buy_usd_mln": 0.35,
+      "sell_usd_mln": 0.28,
+      "net_usd_mln": 0.07
+    },
+    {
+      "category": "Mutual Funds",
+      "group": "LIPI",
+      "buy_usd_mln": 11.2,
+      "sell_usd_mln": 9.65,
+      "net_usd_mln": 1.55
+    },
+    {
+      "category": "Other Organization",
+      "group": "LIPI",
+      "buy_usd_mln": 2.15,
+      "sell_usd_mln": 2.45,
+      "net_usd_mln": -0.3
+    },
+    {
+      "category": "Broker Proprietary Trading",
+      "group": "LIPI",
+      "buy_usd_mln": 14.3,
+      "sell_usd_mln": 15.8,
+      "net_usd_mln": -1.5
+    },
+    {
+      "category": "Insurance Companies",
+      "group": "LIPI",
+      "buy_usd_mln": 3.9,
+      "sell_usd_mln": 3.2,
+      "net_usd_mln": 0.7
+    }
+  ],
+  "sector_fipi_net_usd_mln": [
+    {
+      "sector": "Commercial Banks",
+      "net_usd_mln": -0.68
+    },
+    {
+      "sector": "Oil & Gas Exploration",
+      "net_usd_mln": -0.42
+    },
+    {
+      "sector": "Fertilizer",
+      "net_usd_mln": 0.31
+    },
+    {
+      "sector": "Cement",
+      "net_usd_mln": -0.24
+    },
+    {
+      "sector": "Technology & Communication",
+      "net_usd_mln": 0.19
+    },
+    {
+      "sector": "Power Generation",
+      "net_usd_mln": -0.15
+    }
+  ],
+  "updated_at_utc": "2026-12-12T19:20:36.921802+00:00",
+  "source": "NCCPL Baseline"
+}

@@ -1,0 +1,234 @@
+{
+  "updated_at_utc": "2026-12-12T19:20:45.852314+00:00",
+  "covered_companies": 19,
+  "companies": {
+    "ABL": {
+      "symbol": "ABL",
+      "name": "Allied Bank Ltd.",
+      "subsidiaries": [],
+      "associates": [],
+      "credit_rating": {
+        "agency": "PACRA",
+        "long_term": "AAA",
+        "short_term": "A1+",
+        "outlook": "Stable"
+      }
+    },
+    "BAFL": {
+      "symbol": "BAFL",
+      "name": "Bank Alfalah Ltd.",
+      "subsidiaries": [],
+      "associates": [],
+      "credit_rating": {
+        "agency": "PACRA",
+        "long_term": "AAA",
+        "short_term": "A1+",
+        "outlook": "Stable"
+      }
+    },
+    "BAHL": {
+      "symbol": "BAHL",
+      "name": "Bank AL Habib Ltd.",
+      "subsidiaries": [],
+      "associates": [],
+      "credit_rating": {
+        "agency": "PACRA",
+        "long_term": "AAA",
+        "short_term": "A1+",
+        "outlook": "Stable"
+      }
+    },
+    "DGKC": {
+      "symbol": "DGKC",
+      "name": "D.G. Khan Cement Co. Ltd.",
+      "subsidiaries": [],
+      "associates": [],
+      "credit_rating": {
+        "agency": "PACRA",
+        "long_term": "AA-",
+        "short_term": "A1+",
+        "outlook": "Stable"
+      }
+    },
+    "EFERT": {
+      "symbol": "EFERT",
+      "name": "Engro Fertilizers Ltd.",
+      "subsidiaries": [],
+      "associates": [],
+      "credit_rating": {
+        "agency": "PACRA",
+        "long_term": "AA",
+        "short_term": "A1+",
+        "outlook": "Stable"
+      }
+    },
+    "FFC": {
+      "symbol": "FFC",
+      "name": "Fauji Fertilizer Company Ltd.",
+      "subsidiaries": [],
+      "associates": [],
+      "credit_rating": {
+        "agency": "PACRA",
+        "long_term": "AA+",
+        "short_term": "A1+",
+        "outlook": "Stable"
+      }
+    },
+    "HBL": {
+      "symbol": "HBL",
+      "name": "Habib Bank Ltd.",
+      "subsidiaries": [],
+      "associates": [],
+      "credit_rating": {
+        "agency": "VIS",
+        "long_term": "AAA",
+        "short_term": "A-1+",
+        "outlook": "Stable"
+      }
+    },
+    "HUBC": {
+      "symbol": "HUBC",
+      "name": "The Hub Power Company Ltd.",
+      "subsidiaries": [],
+      "associates": [],
+      "credit_rating": {
+        "agency": "PACRA",
+        "long_term": "AA+",
+        "short_term": "A1+",
+        "outlook": "Stable"
+      }
+    },
+    "INIL": {
+      "symbol": "INIL",
+      "name": "International Industries Ltd.",
+      "subsidiaries": [],
+      "associates": [],
+      "credit_rating": {
+        "agency": "PACRA",
+        "long_term": "AA-",
+        "short_term": "A1+",
+        "outlook": "Stable"
+      }
+    },
+    "ISL": {
+      "symbol": "ISL",
+      "name": "International Steels Ltd.",
+      "subsidiaries": [],
+      "associates": [],
+      "credit_rating": {
+        "agency": "PACRA",
+        "long_term": "A+",
+        "short_term": "A1",
+        "outlook": "Stable"
+      }
+    },
+    "KEL": {
+      "symbol": "KEL",
+      "name": "K-Electric Ltd.",
+      "subsidiaries": [],
+      "associates": [],
+      "credit_rating": {
+        "agency": "VIS / PACRA",
+        "long_term": "AA",
+        "short_term": "A-1",
+        "outlook": "Stable"
+      }
+    },
+    "LUCK": {
+      "symbol": "LUCK",
+      "name": "Lucky Cement Ltd.",
+      "subsidiaries": [],
+      "associates": [],
+      "credit_rating": {
+        "agency": "VIS",
+        "long_term": "AA+",
+        "short_term": "A-1+",
+        "outlook": "Stable"
+      }
+    },
+    "MCB": {
+      "symbol": "MCB",
+      "name": "MCB Bank Ltd.",
+      "subsidiaries": [],
+      "associates": [],
+      "credit_rating": {
+        "agency": "PACRA",
+        "long_term": "AAA",
+        "short_term": "A1+",
+        "outlook": "Stable"
+      }
+    },
+    "MEBL": {
+      "symbol": "MEBL",
+      "name": "Meezan Bank Ltd.",
+      "subsidiaries": [],
+      "associates": [],
+      "credit_rating": {
+        "agency": "VIS",
+        "long_term": "AAA",
+        "short_term": "A-1+",
+        "outlook": "Stable"
+      }
+    },
+    "MLCF": {
+      "symbol": "MLCF",
+      "name": "Maple Leaf Cement Factory Ltd.",
+      "subsidiaries": [],
+      "associates": [],
+      "credit_rating": {
+        "agency": "PACRA",
+        "long_term": "A+",
+        "short_term": "A1",
+        "outlook": "Stable"
+      }
+    },
+    "NBP": {
+      "symbol": "NBP",
+      "name": "National Bank of Pakistan",
+      "subsidiaries": [],
+      "associates": [],
+      "credit_rating": {
+        "agency": "PACRA / VIS",
+        "long_term": "AAA",
+        "short_term": "A1+",
+        "outlook": "Stable"
+      }
+    },
+    "PSO": {
+      "symbol": "PSO",
+      "name": "Pakistan State Oil Company Ltd.",
+      "subsidiaries": [],
+      "associates": [],
+      "credit_rating": {
+        "agency": "VIS",
+        "long_term": "AA+",
+        "short_term": "A-1+",
+        "outlook": "Stable"
+      }
+    },
+    "SYS": {
+      "symbol": "SYS",
+      "name": "Systems Ltd.",
+      "subsidiaries": [],
+      "associates": [],
+      "credit_rating": {
+        "agency": "VIS",
+        "long_term": "AA",
+        "short_term": "A-1+",
+        "outlook": "Positive"
+      }
+    },
+    "UBL": {
+      "symbol": "UBL",
+      "name": "United Bank Ltd.",
+      "subsidiaries": [],
+      "associates": [],
+      "credit_rating": {
+        "agency": "VIS",
+        "long_term": "AAA",
+        "short_term": "A-1+",
+        "outlook": "Stable"
+      }
+    }
+  }
+}

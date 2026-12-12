@@ -1,0 +1,62 @@
+{
+  "updated_at_utc": "2026-12-12T19:20:41.306355+00:00",
+  "macro_events": [
+    {
+      "date": "2026-12-14",
+      "category": "SBP_MPC",
+      "title": "SBP Monetary Policy Committee (MPC) Decision",
+      "importance": "HIGH",
+      "consensus": "Hold at 12.00%"
+    },
+    {
+      "date": "2026-12-16",
+      "category": "AUCTION",
+      "title": "SBP MTB (3M/6M/12M T-Bills) Auction",
+      "importance": "MEDIUM",
+      "consensus": "Target PKR 450 Bln"
+    },
+    {
+      "date": "2026-12-23",
+      "category": "AUCTION",
+      "title": "SBP PIB Fixed & Floater Auction",
+      "importance": "MEDIUM",
+      "consensus": "Target PKR 200 Bln"
+    },
+    {
+      "date": "2026-12-30",
+      "category": "AUCTION",
+      "title": "PSX GoP Ijara Sukuk (GIS) Auction",
+      "importance": "MEDIUM",
+      "consensus": "Target PKR 250 Bln"
+    },
+    {
+      "date": "2027-01-01",
+      "category": "MACRO_DATA",
+      "title": "PBS Monthly CPI Inflation Release (Dec 2026)",
+      "importance": "HIGH",
+      "consensus": "~9.4% YoY"
+    },
+    {
+      "date": "2027-01-27",
+      "category": "SBP_MPC",
+      "title": "SBP Monetary Policy Committee (MPC) Decision",
+      "importance": "HIGH",
+      "consensus": "TBD"
+    },
+    {
+      "date": "2027-02-02",
+      "category": "MACRO_DATA",
+      "title": "PBS Monthly CPI Inflation Release (Jan 2027)",
+      "importance": "HIGH",
+      "consensus": "TBD"
+    },
+    {
+      "date": "2027-03-16",
+      "category": "SBP_MPC",
+      "title": "SBP Monetary Policy Committee (MPC) Decision",
+      "importance": "HIGH",
+      "consensus": "TBD"
+    }
+  ],
+  "upcoming_board_meetings": []
+}

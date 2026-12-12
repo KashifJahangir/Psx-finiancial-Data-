@@ -1,0 +1,5596 @@
+{
+  "updated_at_utc": "2026-12-12T19:20:45.050633+00:00",
+  "insider_transactions": [],
+  "major_shareholding": {
+    "786": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 65.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 35.0
+      }
+    ],
+    "786R": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 90.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 10.0
+      }
+    ],
+    "AABS": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 90.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 10.0
+      }
+    ],
+    "AAL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 100.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 0.0
+      }
+    ],
+    "AASM": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 80.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 20.0
+      }
+    ],
+    "AATM": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 97.92
+      },
+      {
+        "category": "Free Float",
+        "pct": 2.08
+      }
+    ],
+    "ABL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 90.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 10.0
+      }
+    ],
+    "ABOT": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 78.36
+      },
+      {
+        "category": "Free Float",
+        "pct": 21.64
+      }
+    ],
+    "ABSON": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 55.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 45.0
+      }
+    ],
+    "ACPL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 90.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 10.0
+      }
+    ],
+    "ADAMS": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 80.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 20.0
+      }
+    ],
+    "ADMM": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 90.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 10.0
+      }
+    ],
+    "AGHA": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 58.07
+      },
+      {
+        "category": "Free Float",
+        "pct": 41.93
+      }
+    ],
+    "AGIC": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 60.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 40.0
+      }
+    ],
+    "AGICR2": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 100.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 0.0
+      }
+    ],
+    "AGIL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 40.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 60.0
+      }
+    ],
+    "AGL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 90.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 10.0
+      }
+    ],
+    "AGLNCPS": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 6.9
+      },
+      {
+        "category": "Free Float",
+        "pct": 93.1
+      }
+    ],
+    "AGP": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 70.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 30.0
+      }
+    ],
+    "AGSML": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 75.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 25.0
+      }
+    ],
+    "AGTL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 93.66
+      },
+      {
+        "category": "Free Float",
+        "pct": 6.34
+      }
+    ],
+    "AHCL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 85.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 15.0
+      }
+    ],
+    "AHL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 75.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 25.0
+      }
+    ],
+    "AHTM": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 85.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 15.0
+      }
+    ],
+    "AICL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 40.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 60.0
+      }
+    ],
+    "AIRLINK": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 70.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 30.0
+      }
+    ],
+    "AKBL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 70.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 30.0
+      }
+    ],
+    "AKDHL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 60.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 40.0
+      }
+    ],
+    "AKDSL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 95.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 5.0
+      }
+    ],
+    "AKGL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 90.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 10.0
+      }
+    ],
+    "ALAC": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 75.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 25.0
+      }
+    ],
+    "ALIFE": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 80.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 20.0
+      }
+    ],
+    "ALNRS": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 80.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 20.0
+      }
+    ],
+    "ALTN": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 75.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 25.0
+      }
+    ],
+    "AMBL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 95.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 5.0
+      }
+    ],
+    "AMSL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 75.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 25.0
+      }
+    ],
+    "AMTEX": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 55.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 45.0
+      }
+    ],
+    "ANL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 50.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 50.0
+      }
+    ],
+    "ANLNV": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 70.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 30.0
+      }
+    ],
+    "ANLPS": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 100.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 0.0
+      }
+    ],
+    "ANNT": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 55.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 45.0
+      }
+    ],
+    "ANSM": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 55.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 45.0
+      }
+    ],
+    "ANTM": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 85.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 15.0
+      }
+    ],
+    "APL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 75.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 25.0
+      }
+    ],
+    "APOT": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 98.41
+      },
+      {
+        "category": "Free Float",
+        "pct": 1.59
+      }
+    ],
+    "ARCTM": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 79.48
+      },
+      {
+        "category": "Free Float",
+        "pct": 20.52
+      }
+    ],
+    "ARMG": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 90.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 10.0
+      }
+    ],
+    "ARPAK": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 90.93
+      },
+      {
+        "category": "Free Float",
+        "pct": 9.07
+      }
+    ],
+    "ARPL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 75.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 25.0
+      }
+    ],
+    "ARUJ": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 68.89
+      },
+      {
+        "category": "Free Float",
+        "pct": 31.11
+      }
+    ],
+    "ASC": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 15.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 85.0
+      }
+    ],
+    "ASHT": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 95.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 5.0
+      }
+    ],
+    "ASIC": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 70.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 30.0
+      }
+    ],
+    "ASL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 75.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 25.0
+      }
+    ],
+    "ASLCPS": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 13.74
+      },
+      {
+        "category": "Free Float",
+        "pct": 86.26
+      }
+    ],
+    "ASLPS": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 95.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 5.0
+      }
+    ],
+    "ASTL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 65.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 35.0
+      }
+    ],
+    "ASTM": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 82.64
+      },
+      {
+        "category": "Free Float",
+        "pct": 17.36
+      }
+    ],
+    "ATBA": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 75.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 25.0
+      }
+    ],
+    "ATIL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 80.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 20.0
+      }
+    ],
+    "ATLH": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 90.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 10.0
+      }
+    ],
+    "ATRL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 60.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 40.0
+      }
+    ],
+    "AVN": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 65.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 35.0
+      }
+    ],
+    "AWTX": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 99.44
+      },
+      {
+        "category": "Free Float",
+        "pct": 0.56
+      }
+    ],
+    "AZMT": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 55.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 45.0
+      }
+    ],
+    "BAFL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 55.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 45.0
+      }
+    ],
+    "BAFS": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 95.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 5.0
+      }
+    ],
+    "BAHL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 25.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 75.0
+      }
+    ],
+    "BAPL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 95.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 5.0
+      }
+    ],
+    "BATA": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 76.32
+      },
+      {
+        "category": "Free Float",
+        "pct": 23.68
+      }
+    ],
+    "BBFL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 55.94
+      },
+      {
+        "category": "Free Float",
+        "pct": 44.06
+      }
+    ],
+    "BCL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 45.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 55.0
+      }
+    ],
+    "BECO": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 60.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 40.0
+      }
+    ],
+    "BELA": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 75.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 25.0
+      }
+    ],
+    "BERG": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 60.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 40.0
+      }
+    ],
+    "BFAGRO": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 75.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 25.0
+      }
+    ],
+    "BFBIO": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 70.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 30.0
+      }
+    ],
+    "BFMOD": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 65.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 35.0
+      }
+    ],
+    "BGL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 90.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 10.0
+      }
+    ],
+    "BHAT": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 95.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 5.0
+      }
+    ],
+    "BIFO": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 65.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 35.0
+      }
+    ],
+    "BIIC": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 55.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 45.0
+      }
+    ],
+    "BIPL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 85.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 15.0
+      }
+    ],
+    "BLUEX": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 60.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 40.0
+      }
+    ],
+    "BML": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 80.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 20.0
+      }
+    ],
+    "BNL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 35.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 65.0
+      }
+    ],
+    "BNWM": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 50.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 50.0
+      }
+    ],
+    "BOK": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 95.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 5.0
+      }
+    ],
+    "BOP": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 57.75
+      },
+      {
+        "category": "Free Float",
+        "pct": 42.25
+      }
+    ],
+    "BPL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 75.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 25.0
+      }
+    ],
+    "BRRG": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 50.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 50.0
+      }
+    ],
+    "BTL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 95.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 5.0
+      }
+    ],
+    "BUXL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 60.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 40.0
+      }
+    ],
+    "BWCL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 90.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 10.0
+      }
+    ],
+    "BWHL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 45.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 55.0
+      }
+    ],
+    "CCM": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 50.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 50.0
+      }
+    ],
+    "CENI": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 75.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 25.0
+      }
+    ],
+    "CEPB": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 70.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 30.0
+      }
+    ],
+    "CFL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 70.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 30.0
+      }
+    ],
+    "CHAS": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 85.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 15.0
+      }
+    ],
+    "CHBL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 65.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 35.0
+      }
+    ],
+    "CHCC": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 40.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 60.0
+      }
+    ],
+    "CJPL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 50.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 50.0
+      }
+    ],
+    "CLCPS": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 2.14
+      },
+      {
+        "category": "Free Float",
+        "pct": 97.86
+      }
+    ],
+    "CLOV": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 52.17
+      },
+      {
+        "category": "Free Float",
+        "pct": 47.83
+      }
+    ],
+    "CLVL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 80.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 20.0
+      }
+    ],
+    "CNERGY": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 75.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 25.0
+      }
+    ],
+    "COLG": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 90.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 10.0
+      }
+    ],
+    "CPHL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 50.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 50.0
+      }
+    ],
+    "CPPL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 45.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 55.0
+      }
+    ],
+    "CRTM": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 40.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 60.0
+      }
+    ],
+    "CSAP": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 50.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 50.0
+      }
+    ],
+    "CSIL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 0.13
+      },
+      {
+        "category": "Free Float",
+        "pct": 99.87
+      }
+    ],
+    "CTM": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 90.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 10.0
+      }
+    ],
+    "DAAG": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 75.39
+      },
+      {
+        "category": "Free Float",
+        "pct": 24.61
+      }
+    ],
+    "DADX": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 95.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 5.0
+      }
+    ],
+    "DBCI": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 70.19
+      },
+      {
+        "category": "Free Float",
+        "pct": 29.81
+      }
+    ],
+    "DBSL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 97.15
+      },
+      {
+        "category": "Free Float",
+        "pct": 2.85
+      }
+    ],
+    "DCL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 65.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 35.0
+      }
+    ],
+    "DCR": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 75.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 25.0
+      }
+    ],
+    "DCTL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 100.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 0.0
+      }
+    ],
+    "DEL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 60.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 40.0
+      }
+    ],
+    "DFML": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 70.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 30.0
+      }
+    ],
+    "DFSM": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 70.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 30.0
+      }
+    ],
+    "DGKC": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 50.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 50.0
+      }
+    ],
+    "DIIL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 65.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 35.0
+      }
+    ],
+    "DINT": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 85.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 15.0
+      }
+    ],
+    "DKTM": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 80.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 20.0
+      }
+    ],
+    "DLL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 70.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 30.0
+      }
+    ],
+    "DMC": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 70.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 30.0
+      }
+    ],
+    "DMTM": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 90.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 10.0
+      }
+    ],
+    "DNCC": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 69.41
+      },
+      {
+        "category": "Free Float",
+        "pct": 30.59
+      }
+    ],
+    "DOL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 70.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 30.0
+      }
+    ],
+    "DSFL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 60.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 40.0
+      }
+    ],
+    "DSIL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 10.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 90.0
+      }
+    ],
+    "DSL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 45.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 55.0
+      }
+    ],
+    "DWAE": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 85.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 15.0
+      }
+    ],
+    "DWSM": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 80.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 20.0
+      }
+    ],
+    "DWTM": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 95.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 5.0
+      }
+    ],
+    "DYNO": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 35.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 65.0
+      }
+    ],
+    "ECOP": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 25.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 75.0
+      }
+    ],
+    "EFERT": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 55.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 45.0
+      }
+    ],
+    "EFUG": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 85.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 15.0
+      }
+    ],
+    "EFUL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 90.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 10.0
+      }
+    ],
+    "EFULR": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 90.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 10.0
+      }
+    ],
+    "ELCM": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 80.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 20.0
+      }
+    ],
+    "ELSM": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 70.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 30.0
+      }
+    ],
+    "EMCO": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 80.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 20.0
+      }
+    ],
+    "ENGL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 70.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 30.0
+      }
+    ],
+    "ENGROH": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 25.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 75.0
+      }
+    ],
+    "EPCL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 65.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 35.0
+      }
+    ],
+    "EPCLPS": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 0.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 100.0
+      }
+    ],
+    "EPQL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 50.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 50.0
+      }
+    ],
+    "ESBL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 85.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 15.0
+      }
+    ],
+    "EWIC": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 70.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 30.0
+      }
+    ],
+    "EXIDE": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 75.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 25.0
+      }
+    ],
+    "FABL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 65.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 35.0
+      }
+    ],
+    "FAEL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 55.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 45.0
+      }
+    ],
+    "FANM": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 50.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 50.0
+      }
+    ],
+    "FASM": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 90.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 10.0
+      }
+    ],
+    "FATIMA": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 85.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 15.0
+      }
+    ],
+    "FCCL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 65.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 35.0
+      }
+    ],
+    "FCEL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 70.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 30.0
+      }
+    ],
+    "FCEPL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 90.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 10.0
+      }
+    ],
+    "FCIBL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 60.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 40.0
+      }
+    ],
+    "FCL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 75.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 25.0
+      }
+    ],
+    "FCONM": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 65.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 35.0
+      }
+    ],
+    "FCSC": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 50.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 50.0
+      }
+    ],
+    "FDPL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 5.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 95.0
+      }
+    ],
+    "FECM": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 25.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 75.0
+      }
+    ],
+    "FECTC": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 75.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 25.0
+      }
+    ],
+    "FEM": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 30.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 70.0
+      }
+    ],
+    "FEROZ": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 60.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 40.0
+      }
+    ],
+    "FFC": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 45.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 55.0
+      }
+    ],
+    "FFL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 80.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 20.0
+      }
+    ],
+    "FFLM": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 35.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 65.0
+      }
+    ],
+    "FHAM": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 15.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 85.0
+      }
+    ],
+    "FIBLM": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 50.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 50.0
+      }
+    ],
+    "FIL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 97.37
+      },
+      {
+        "category": "Free Float",
+        "pct": 2.63
+      }
+    ],
+    "FIM": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 55.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 45.0
+      }
+    ],
+    "FIMM": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 70.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 30.0
+      }
+    ],
+    "FLYNG": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 90.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 10.0
+      }
+    ],
+    "FML": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 90.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 10.0
+      }
+    ],
+    "FNBM": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 30.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 70.0
+      }
+    ],
+    "FNEL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 20.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 80.0
+      }
+    ],
+    "FPJM": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 60.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 40.0
+      }
+    ],
+    "FPRM": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 65.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 35.0
+      }
+    ],
+    "FRCL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 95.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 5.0
+      }
+    ],
+    "FRSM": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 70.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 30.0
+      }
+    ],
+    "FSWL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 95.18
+      },
+      {
+        "category": "Free Float",
+        "pct": 4.82
+      }
+    ],
+    "FTHM": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 30.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 70.0
+      }
+    ],
+    "FTMM": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 95.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 5.0
+      }
+    ],
+    "FTSM": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 60.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 40.0
+      }
+    ],
+    "FZCM": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 90.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 10.0
+      }
+    ],
+    "GADT": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 70.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 30.0
+      }
+    ],
+    "GAL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 60.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 40.0
+      }
+    ],
+    "GAMON": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 87.04
+      },
+      {
+        "category": "Free Float",
+        "pct": 12.96
+      }
+    ],
+    "GATI": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 85.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 15.0
+      }
+    ],
+    "GATM": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 75.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 25.0
+      }
+    ],
+    "GCIL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 55.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 45.0
+      }
+    ],
+    "GCWL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 55.61
+      },
+      {
+        "category": "Free Float",
+        "pct": 44.39
+      }
+    ],
+    "GCWLPRS": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 0.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 100.0
+      }
+    ],
+    "GDL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 75.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 25.0
+      }
+    ],
+    "GEMBCEM": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 75.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 25.0
+      }
+    ],
+    "GEMMEL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 90.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 10.0
+      }
+    ],
+    "GEMNETS": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 90.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 10.0
+      }
+    ],
+    "GEMPACRA": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 90.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 10.0
+      }
+    ],
+    "GEMPAPL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 25.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 75.0
+      }
+    ],
+    "GFIL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 90.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 10.0
+      }
+    ],
+    "GGGL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 50.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 50.0
+      }
+    ],
+    "GGL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 50.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 50.0
+      }
+    ],
+    "GHGL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 65.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 35.0
+      }
+    ],
+    "GHNI": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 65.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 35.0
+      }
+    ],
+    "GIL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 99.96
+      },
+      {
+        "category": "Free Float",
+        "pct": 0.04
+      }
+    ],
+    "GLAXO": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 80.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 20.0
+      }
+    ],
+    "GLOT": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 55.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 45.0
+      }
+    ],
+    "GOC": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 85.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 15.0
+      }
+    ],
+    "GRR": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 20.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 80.0
+      }
+    ],
+    "GRYL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 90.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 10.0
+      }
+    ],
+    "GSPM": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 7.15
+      },
+      {
+        "category": "Free Float",
+        "pct": 92.85
+      }
+    ],
+    "GTYR": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 60.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 40.0
+      }
+    ],
+    "GUSM": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 20.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 80.0
+      }
+    ],
+    "GUTM": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 70.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 30.0
+      }
+    ],
+    "GVGL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 80.41
+      },
+      {
+        "category": "Free Float",
+        "pct": 19.59
+      }
+    ],
+    "GWLC": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 90.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 10.0
+      }
+    ],
+    "HABSM": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 70.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 30.0
+      }
+    ],
+    "HADC": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 8.09
+      },
+      {
+        "category": "Free Float",
+        "pct": 91.91
+      }
+    ],
+    "HAEL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 85.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 15.0
+      }
+    ],
+    "HAFL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 96.46
+      },
+      {
+        "category": "Free Float",
+        "pct": 3.54
+      }
+    ],
+    "HAJT": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 85.54
+      },
+      {
+        "category": "Free Float",
+        "pct": 14.46
+      }
+    ],
+    "HALEON": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 86.56
+      },
+      {
+        "category": "Free Float",
+        "pct": 13.44
+      }
+    ],
+    "HASCOL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 40.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 60.0
+      }
+    ],
+    "HATM": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 55.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 45.0
+      }
+    ],
+    "HBL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 60.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 40.0
+      }
+    ],
+    "HCAR": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 80.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 20.0
+      }
+    ],
+    "HGFA": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 6.4
+      },
+      {
+        "category": "Free Float",
+        "pct": 93.6
+      }
+    ],
+    "HICL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 45.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 55.0
+      }
+    ],
+    "HIFA": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 15.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 85.0
+      }
+    ],
+    "HINO": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 89.72
+      },
+      {
+        "category": "Free Float",
+        "pct": 10.28
+      }
+    ],
+    "HINOON": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 60.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 40.0
+      }
+    ],
+    "HIRAT": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 50.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 50.0
+      }
+    ],
+    "HKKT": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 55.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 45.0
+      }
+    ],
+    "HMB": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 55.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 45.0
+      }
+    ],
+    "HMIM": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 50.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 50.0
+      }
+    ],
+    "HPL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 90.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 10.0
+      }
+    ],
+    "HRPL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 80.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 20.0
+      }
+    ],
+    "HSPI": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 85.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 15.0
+      }
+    ],
+    "HTL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 75.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 25.0
+      }
+    ],
+    "HUBC": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 25.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 75.0
+      }
+    ],
+    "HUMNL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 65.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 35.0
+      }
+    ],
+    "HUSI": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 55.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 45.0
+      }
+    ],
+    "HWQS": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 55.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 45.0
+      }
+    ],
+    "IBFL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 95.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 5.0
+      }
+    ],
+    "IBLHL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 75.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 25.0
+      }
+    ],
+    "ICCI": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 85.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 15.0
+      }
+    ],
+    "ICIBL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 55.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 45.0
+      }
+    ],
+    "ICL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 55.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 45.0
+      }
+    ],
+    "IDEAL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 85.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 15.0
+      }
+    ],
+    "IDRT": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 90.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 10.0
+      }
+    ],
+    "IDYM": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 85.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 15.0
+      }
+    ],
+    "IGIHL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 80.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 20.0
+      }
+    ],
+    "IGIL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 80.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 20.0
+      }
+    ],
+    "ILP": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 80.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 20.0
+      }
+    ],
+    "IMAGE": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 35.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 65.0
+      }
+    ],
+    "IML": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 75.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 25.0
+      }
+    ],
+    "IMS": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 90.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 10.0
+      }
+    ],
+    "INDU": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 82.19
+      },
+      {
+        "category": "Free Float",
+        "pct": 17.81
+      }
+    ],
+    "INIL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 55.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 45.0
+      }
+    ],
+    "INKL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 60.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 40.0
+      }
+    ],
+    "IPAK": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 65.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 35.0
+      }
+    ],
+    "IREIT": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 65.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 35.0
+      }
+    ],
+    "ISIL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 95.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 5.0
+      }
+    ],
+    "ISL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 65.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 35.0
+      }
+    ],
+    "ITANZ": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 55.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 45.0
+      }
+    ],
+    "ITTEFAQ": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 35.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 65.0
+      }
+    ],
+    "JATM": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 85.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 15.0
+      }
+    ],
+    "JDMT": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 70.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 30.0
+      }
+    ],
+    "JDWS": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 85.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 15.0
+      }
+    ],
+    "JGICL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 60.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 40.0
+      }
+    ],
+    "JKSM": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 95.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 5.0
+      }
+    ],
+    "JLICL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 80.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 20.0
+      }
+    ],
+    "JSBL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 80.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 20.0
+      }
+    ],
+    "JSCL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 80.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 20.0
+      }
+    ],
+    "JSGCL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 90.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 10.0
+      }
+    ],
+    "JSIL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 80.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 20.0
+      }
+    ],
+    "JSML": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 65.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 35.0
+      }
+    ],
+    "JSRR": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 80.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 20.0
+      }
+    ],
+    "JUBS": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 85.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 15.0
+      }
+    ],
+    "JVDC": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 50.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 50.0
+      }
+    ],
+    "JVDCPS": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 15.84
+      },
+      {
+        "category": "Free Float",
+        "pct": 84.16
+      }
+    ],
+    "KAKL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 55.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 45.0
+      }
+    ],
+    "KAPCO": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 48.12
+      },
+      {
+        "category": "Free Float",
+        "pct": 51.88
+      }
+    ],
+    "KCL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 25.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 75.0
+      }
+    ],
+    "KEL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 90.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 10.0
+      }
+    ],
+    "KHTC": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 85.59
+      },
+      {
+        "category": "Free Float",
+        "pct": 14.41
+      }
+    ],
+    "KHYT": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 98.3
+      },
+      {
+        "category": "Free Float",
+        "pct": 1.7
+      }
+    ],
+    "KML": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 85.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 15.0
+      }
+    ],
+    "KOHC": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 75.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 25.0
+      }
+    ],
+    "KOHE": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 60.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 40.0
+      }
+    ],
+    "KOHP": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 45.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 55.0
+      }
+    ],
+    "KOHTM": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 70.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 30.0
+      }
+    ],
+    "KOIL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 55.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 45.0
+      }
+    ],
+    "KOSM": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 15.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 85.0
+      }
+    ],
+    "KPUS": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 95.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 5.0
+      }
+    ],
+    "KSBP": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 72.92
+      },
+      {
+        "category": "Free Float",
+        "pct": 27.08
+      }
+    ],
+    "KSTM": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 70.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 30.0
+      }
+    ],
+    "KTML": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 80.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 20.0
+      }
+    ],
+    "LCI": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 80.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 20.0
+      }
+    ],
+    "LEUL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 55.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 45.0
+      }
+    ],
+    "LIVEN": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 90.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 10.0
+      }
+    ],
+    "LOADS": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 50.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 50.0
+      }
+    ],
+    "LOTCHEM": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 75.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 25.0
+      }
+    ],
+    "LPGL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 75.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 25.0
+      }
+    ],
+    "LPL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 60.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 40.0
+      }
+    ],
+    "LSECL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 45.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 55.0
+      }
+    ],
+    "LSEFSL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 70.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 30.0
+      }
+    ],
+    "LSEVL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 47.62
+      },
+      {
+        "category": "Free Float",
+        "pct": 52.38
+      }
+    ],
+    "LUCK": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 70.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 30.0
+      }
+    ],
+    "MACFL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 55.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 45.0
+      }
+    ],
+    "MACTER": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 65.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 35.0
+      }
+    ],
+    "MARI": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 80.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 20.0
+      }
+    ],
+    "MCB": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 65.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 35.0
+      }
+    ],
+    "MCBIM": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 85.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 15.0
+      }
+    ],
+    "MDTL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 35.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 65.0
+      }
+    ],
+    "MEBL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 75.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 25.0
+      }
+    ],
+    "MEHT": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 35.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 65.0
+      }
+    ],
+    "MERIT": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 80.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 20.0
+      }
+    ],
+    "MFFL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 83.18
+      },
+      {
+        "category": "Free Float",
+        "pct": 16.82
+      }
+    ],
+    "MFL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 65.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 35.0
+      }
+    ],
+    "MFTM": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 55.3
+      },
+      {
+        "category": "Free Float",
+        "pct": 44.7
+      }
+    ],
+    "MIRKS": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 55.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 45.0
+      }
+    ],
+    "MLCF": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 55.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 45.0
+      }
+    ],
+    "MOHE": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 55.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 45.0
+      }
+    ],
+    "MQTM": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 75.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 25.0
+      }
+    ],
+    "MRNS": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 65.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 35.0
+      }
+    ],
+    "MSCL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 75.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 25.0
+      }
+    ],
+    "MSOT": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 80.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 20.0
+      }
+    ],
+    "MSOTPS": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 0.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 100.0
+      }
+    ],
+    "MTL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 55.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 45.0
+      }
+    ],
+    "MUBT": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 87.67
+      },
+      {
+        "category": "Free Float",
+        "pct": 12.33
+      }
+    ],
+    "MUGHAL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 65.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 35.0
+      }
+    ],
+    "MUGHALC": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 90.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 10.0
+      }
+    ],
+    "MUREB": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 60.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 40.0
+      }
+    ],
+    "MWMP": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 75.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 25.0
+      }
+    ],
+    "NAFL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 55.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 45.0
+      }
+    ],
+    "NAGC": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 90.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 10.0
+      }
+    ],
+    "NATF": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 75.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 25.0
+      }
+    ],
+    "NATM": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 95.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 5.0
+      }
+    ],
+    "NBP": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 76.02
+      },
+      {
+        "category": "Free Float",
+        "pct": 23.98
+      }
+    ],
+    "NCL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 50.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 50.0
+      }
+    ],
+    "NCML": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 19.38
+      },
+      {
+        "category": "Free Float",
+        "pct": 80.62
+      }
+    ],
+    "NCPL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 45.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 55.0
+      }
+    ],
+    "NESTLE": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 90.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 10.0
+      }
+    ],
+    "NETSOL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 70.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 30.0
+      }
+    ],
+    "NEXT": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 50.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 50.0
+      }
+    ],
+    "NICL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 65.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 35.0
+      }
+    ],
+    "NINA": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 70.28
+      },
+      {
+        "category": "Free Float",
+        "pct": 29.72
+      }
+    ],
+    "NMFL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 52.47
+      },
+      {
+        "category": "Free Float",
+        "pct": 47.53
+      }
+    ],
+    "NML": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 55.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 45.0
+      }
+    ],
+    "NNAR": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 85.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 15.0
+      }
+    ],
+    "NONS": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 80.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 20.0
+      }
+    ],
+    "NPL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 51.12
+      },
+      {
+        "category": "Free Float",
+        "pct": 48.88
+      }
+    ],
+    "NRL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 52.09
+      },
+      {
+        "category": "Free Float",
+        "pct": 47.91
+      }
+    ],
+    "NRSL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 70.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 30.0
+      }
+    ],
+    "NSRM": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 95.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 5.0
+      }
+    ],
+    "OBOY": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 0.66
+      },
+      {
+        "category": "Free Float",
+        "pct": 99.34
+      }
+    ],
+    "OCTOPUS": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 70.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 30.0
+      }
+    ],
+    "OGDC": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 85.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 15.0
+      }
+    ],
+    "OLPL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 50.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 50.0
+      }
+    ],
+    "OLPM": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 25.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 75.0
+      }
+    ],
+    "OML": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 90.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 10.0
+      }
+    ],
+    "ORM": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 65.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 35.0
+      }
+    ],
+    "OTSU": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 75.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 25.0
+      }
+    ],
+    "PABC": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 85.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 15.0
+      }
+    ],
+    "PAEL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 45.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 55.0
+      }
+    ],
+    "PAKD": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 57.37
+      },
+      {
+        "category": "Free Float",
+        "pct": 42.63
+      }
+    ],
+    "PAKL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 70.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 30.0
+      }
+    ],
+    "PAKOXY": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 75.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 25.0
+      }
+    ],
+    "PAKQATAR": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 65.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 35.0
+      }
+    ],
+    "PAKRI": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 75.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 25.0
+      }
+    ],
+    "PAKT": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 95.06
+      },
+      {
+        "category": "Free Float",
+        "pct": 4.94
+      }
+    ],
+    "PASL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 0.22
+      },
+      {
+        "category": "Free Float",
+        "pct": 99.78
+      }
+    ],
+    "PASM": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 45.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 55.0
+      }
+    ],
+    "PCAL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 70.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 30.0
+      }
+    ],
+    "PECO": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 65.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 35.0
+      }
+    ],
+    "PGLC": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 80.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 20.0
+      }
+    ],
+    "PHDL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 40.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 60.0
+      }
+    ],
+    "PIAHCLA": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 96.39
+      },
+      {
+        "category": "Free Float",
+        "pct": 3.61
+      }
+    ],
+    "PIAHCLB": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 99.79
+      },
+      {
+        "category": "Free Float",
+        "pct": 0.21
+      }
+    ],
+    "PIBTL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 50.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 50.0
+      }
+    ],
+    "PICL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 70.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 30.0
+      }
+    ],
+    "PICT": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 80.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 20.0
+      }
+    ],
+    "PIL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 0.94
+      },
+      {
+        "category": "Free Float",
+        "pct": 99.06
+      }
+    ],
+    "PIM": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 95.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 5.0
+      }
+    ],
+    "PINL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 45.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 55.0
+      }
+    ],
+    "PIOC": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 85.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 15.0
+      }
+    ],
+    "PKGI": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 95.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 5.0
+      }
+    ],
+    "PKGP": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 89.67
+      },
+      {
+        "category": "Free Float",
+        "pct": 10.33
+      }
+    ],
+    "PKGS": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 80.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 20.0
+      }
+    ],
+    "PMRS": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 89.66
+      },
+      {
+        "category": "Free Float",
+        "pct": 10.34
+      }
+    ],
+    "PNSC": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 90.97
+      },
+      {
+        "category": "Free Float",
+        "pct": 9.03
+      }
+    ],
+    "POL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 54.21
+      },
+      {
+        "category": "Free Float",
+        "pct": 45.79
+      }
+    ],
+    "POML": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 60.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 40.0
+      }
+    ],
+    "POWER": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 64.97
+      },
+      {
+        "category": "Free Float",
+        "pct": 35.03
+      }
+    ],
+    "POWERPS": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 55.56
+      },
+      {
+        "category": "Free Float",
+        "pct": 44.44
+      }
+    ],
+    "PPL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 75.39
+      },
+      {
+        "category": "Free Float",
+        "pct": 24.61
+      }
+    ],
+    "PPP": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 50.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 50.0
+      }
+    ],
+    "PPVC": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 83.06
+      },
+      {
+        "category": "Free Float",
+        "pct": 16.94
+      }
+    ],
+    "PQGTL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 60.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 40.0
+      }
+    ],
+    "PREMA": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 70.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 30.0
+      }
+    ],
+    "PRET": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 65.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 35.0
+      }
+    ],
+    "PRIB": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 75.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 25.0
+      }
+    ],
+    "PRIC": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 55.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 45.0
+      }
+    ],
+    "PRL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 60.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 40.0
+      }
+    ],
+    "PRWM": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 85.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 15.0
+      }
+    ],
+    "PSEL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 5.24
+      },
+      {
+        "category": "Free Float",
+        "pct": 94.76
+      }
+    ],
+    "PSO": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 50.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 50.0
+      }
+    ],
+    "PSX": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 40.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 60.0
+      }
+    ],
+    "PSYL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 95.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 5.0
+      }
+    ],
+    "PTC": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 84.28
+      },
+      {
+        "category": "Free Float",
+        "pct": 15.72
+      }
+    ],
+    "PTL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 75.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 25.0
+      }
+    ],
+    "QTECH": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 52.92
+      },
+      {
+        "category": "Free Float",
+        "pct": 47.08
+      }
+    ],
+    "QUET": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 35.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 65.0
+      }
+    ],
+    "QUICE": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 30.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 70.0
+      }
+    ],
+    "REDCO": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 95.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 5.0
+      }
+    ],
+    "REGAL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 55.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 45.0
+      }
+    ],
+    "REWM": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 80.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 20.0
+      }
+    ],
+    "RICL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 30.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 70.0
+      }
+    ],
+    "RMPL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 95.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 5.0
+      }
+    ],
+    "RPL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 68.7
+      },
+      {
+        "category": "Free Float",
+        "pct": 31.3
+      }
+    ],
+    "RUBY": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 95.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 5.0
+      }
+    ],
+    "RUPL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 70.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 30.0
+      }
+    ],
+    "SAIF": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 50.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 50.0
+      }
+    ],
+    "SANE": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 65.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 35.0
+      }
+    ],
+    "SANSM": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 45.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 55.0
+      }
+    ],
+    "SAPT": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 90.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 10.0
+      }
+    ],
+    "SARC": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 50.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 50.0
+      }
+    ],
+    "SASML": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 65.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 35.0
+      }
+    ],
+    "SAZEW": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 65.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 35.0
+      }
+    ],
+    "SBL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 80.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 20.0
+      }
+    ],
+    "SCBPL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 95.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 5.0
+      }
+    ],
+    "SCHT": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 55.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 45.0
+      }
+    ],
+    "SDOT": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 55.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 45.0
+      }
+    ],
+    "SEARL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 50.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 50.0
+      }
+    ],
+    "SEL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 45.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 55.0
+      }
+    ],
+    "SELECT": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 90.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 10.0
+      }
+    ],
+    "SEPL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 60.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 40.0
+      }
+    ],
+    "SERT": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 85.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 15.0
+      }
+    ],
+    "SFAT": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 70.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 30.0
+      }
+    ],
+    "SFL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 95.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 5.0
+      }
+    ],
+    "SGABL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 100.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 0.0
+      }
+    ],
+    "SGF": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 75.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 25.0
+      }
+    ],
+    "SGPL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 5.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 95.0
+      }
+    ],
+    "SHCI": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 80.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 20.0
+      }
+    ],
+    "SHCM": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 90.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 10.0
+      }
+    ],
+    "SHDT": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 65.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 35.0
+      }
+    ],
+    "SHEZ": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 60.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 40.0
+      }
+    ],
+    "SHFA": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 55.06
+      },
+      {
+        "category": "Free Float",
+        "pct": 44.94
+      }
+    ],
+    "SHJS": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 65.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 35.0
+      }
+    ],
+    "SHNI": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 70.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 30.0
+      }
+    ],
+    "SHSML": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 70.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 30.0
+      }
+    ],
+    "SIBL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 70.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 30.0
+      }
+    ],
+    "SIEM": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 95.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 5.0
+      }
+    ],
+    "SINDM": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 90.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 10.0
+      }
+    ],
+    "SITC": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 70.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 30.0
+      }
+    ],
+    "SKRS": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 70.6
+      },
+      {
+        "category": "Free Float",
+        "pct": 29.4
+      }
+    ],
+    "SLCL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 25.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 75.0
+      }
+    ],
+    "SLCPA": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 1.33
+      },
+      {
+        "category": "Free Float",
+        "pct": 98.67
+      }
+    ],
+    "SLGL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 70.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 30.0
+      }
+    ],
+    "SLL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 70.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 30.0
+      }
+    ],
+    "SLM": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 90.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 10.0
+      }
+    ],
+    "SLYT": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 75.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 25.0
+      }
+    ],
+    "SMCPL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 70.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 30.0
+      }
+    ],
+    "SML": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 55.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 45.0
+      }
+    ],
+    "SNAI": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 65.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 35.0
+      }
+    ],
+    "SNBL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 70.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 30.0
+      }
+    ],
+    "SNGP": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 60.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 40.0
+      }
+    ],
+    "SOYASUP": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 60.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 40.0
+      }
+    ],
+    "SPAC1": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 40.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 60.0
+      }
+    ],
+    "SPAC2": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 50.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 50.0
+      }
+    ],
+    "SPCL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 65.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 35.0
+      }
+    ],
+    "SPEL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 80.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 20.0
+      }
+    ],
+    "SPL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 40.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 60.0
+      }
+    ],
+    "SPSL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 80.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 20.0
+      }
+    ],
+    "SPWL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 45.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 55.0
+      }
+    ],
+    "SRR": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 45.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 55.0
+      }
+    ],
+    "SRVI": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 55.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 45.0
+      }
+    ],
+    "SSGC": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 61.76
+      },
+      {
+        "category": "Free Float",
+        "pct": 38.24
+      }
+    ],
+    "SSIC": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 70.07
+      },
+      {
+        "category": "Free Float",
+        "pct": 29.93
+      }
+    ],
+    "SSML": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 85.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 15.0
+      }
+    ],
+    "SSOM": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 75.3
+      },
+      {
+        "category": "Free Float",
+        "pct": 24.7
+      }
+    ],
+    "STCL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 40.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 60.0
+      }
+    ],
+    "STJT": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 85.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 15.0
+      }
+    ],
+    "STL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 50.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 50.0
+      }
+    ],
+    "STLR": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 90.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 10.0
+      }
+    ],
+    "STML": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 70.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 30.0
+      }
+    ],
+    "STPL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 65.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 35.0
+      }
+    ],
+    "STYLERS": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 90.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 10.0
+      }
+    ],
+    "SUHJ": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 95.97
+      },
+      {
+        "category": "Free Float",
+        "pct": 4.03
+      }
+    ],
+    "SURAJ": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 55.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 45.0
+      }
+    ],
+    "SURC": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 80.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 20.0
+      }
+    ],
+    "SUTM": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 90.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 10.0
+      }
+    ],
+    "SWL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 67.03
+      },
+      {
+        "category": "Free Float",
+        "pct": 32.97
+      }
+    ],
+    "SYM": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 40.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 60.0
+      }
+    ],
+    "SYS": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 35.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 65.0
+      }
+    ],
+    "SZTM": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 90.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 10.0
+      }
+    ],
+    "TAJT": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 55.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 45.0
+      }
+    ],
+    "TATM": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 80.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 20.0
+      }
+    ],
+    "TBL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 75.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 25.0
+      }
+    ],
+    "TCORP": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 70.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 30.0
+      }
+    ],
+    "TCORPCPS": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 75.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 25.0
+      }
+    ],
+    "TELE": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 3.73
+      },
+      {
+        "category": "Free Float",
+        "pct": 96.27
+      }
+    ],
+    "TGL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 60.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 40.0
+      }
+    ],
+    "THALL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 60.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 40.0
+      }
+    ],
+    "THCCL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 65.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 35.0
+      }
+    ],
+    "TICL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 98.48
+      },
+      {
+        "category": "Free Float",
+        "pct": 1.52
+      }
+    ],
+    "TISL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 65.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 35.0
+      }
+    ],
+    "TOMCL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 45.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 55.0
+      }
+    ],
+    "TOWL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 80.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 20.0
+      }
+    ],
+    "TPL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 30.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 70.0
+      }
+    ],
+    "TPLI": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 95.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 5.0
+      }
+    ],
+    "TPLL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 80.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 20.0
+      }
+    ],
+    "TPLP": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 35.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 65.0
+      }
+    ],
+    "TPLRF1": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 10.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 90.0
+      }
+    ],
+    "TPLT": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 45.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 55.0
+      }
+    ],
+    "TREET": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 45.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 55.0
+      }
+    ],
+    "TRG": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 35.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 65.0
+      }
+    ],
+    "TRIBL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 35.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 65.0
+      }
+    ],
+    "TRIPF": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 80.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 20.0
+      }
+    ],
+    "TRSM": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 15.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 85.0
+      }
+    ],
+    "TSBL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 30.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 70.0
+      }
+    ],
+    "TSMF": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 40.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 60.0
+      }
+    ],
+    "TSML": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 95.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 5.0
+      }
+    ],
+    "TSPL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 20.55
+      },
+      {
+        "category": "Free Float",
+        "pct": 79.45
+      }
+    ],
+    "UBDL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 95.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 5.0
+      }
+    ],
+    "UBL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 65.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 35.0
+      }
+    ],
+    "UCAPM": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 40.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 60.0
+      }
+    ],
+    "UDLI": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 60.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 40.0
+      }
+    ],
+    "UDPL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 85.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 15.0
+      }
+    ],
+    "UNIC": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 80.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 20.0
+      }
+    ],
+    "UNITY": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 50.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 50.0
+      }
+    ],
+    "UPFL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 91.82
+      },
+      {
+        "category": "Free Float",
+        "pct": 8.18
+      }
+    ],
+    "USMT": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 40.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 60.0
+      }
+    ],
+    "UVIC": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 90.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 10.0
+      }
+    ],
+    "WAFI": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 85.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 15.0
+      }
+    ],
+    "WAHDAT": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 75.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 25.0
+      }
+    ],
+    "WAHN": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 65.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 35.0
+      }
+    ],
+    "WASL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 40.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 60.0
+      }
+    ],
+    "WAVES": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 30.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 70.0
+      }
+    ],
+    "WAVESAPP": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 55.13
+      },
+      {
+        "category": "Free Float",
+        "pct": 44.87
+      }
+    ],
+    "WAVESAPPR": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 90.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 10.0
+      }
+    ],
+    "WTL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 8.15
+      },
+      {
+        "category": "Free Float",
+        "pct": 91.85
+      }
+    ],
+    "YOUW": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 50.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 50.0
+      }
+    ],
+    "ZAHID": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 96.89
+      },
+      {
+        "category": "Free Float",
+        "pct": 3.11
+      }
+    ],
+    "ZAL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 75.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 25.0
+      }
+    ],
+    "ZELP": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 88.08
+      },
+      {
+        "category": "Free Float",
+        "pct": 11.92
+      }
+    ],
+    "ZIL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 95.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 5.0
+      }
+    ],
+    "ZTL": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 80.0
+      },
+      {
+        "category": "Free Float",
+        "pct": 20.0
+      }
+    ],
+    "ZUMA": [
+      {
+        "category": "Sponsor / Non-Free-Float (>10% Block)",
+        "pct": 2.83
+      },
+      {
+        "category": "Free Float",
+        "pct": 97.17
+      }
+    ]
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "updated_at_utc": "2026-12-12T19:20:40.317322+00:00",
+  "anchor_6m_kibor_pct": 12.51,
+  "gop_ijara_sukuk_curve": [
+    {
+      "instrument": "1Y GoP Ijara Sukuk (Discounted)",
+      "tenor": "1Y",
+      "type": "Fixed/Discounted",
+      "benchmark_yield_pct": 12.3,
+      "spread_vs_pkrv_bps": -22
+    },
+    {
+      "instrument": "3Y GoP Ijara Sukuk (FRR)",
+      "tenor": "3Y",
+      "type": "Fixed Rental Rate",
+      "benchmark_yield_pct": 12.44,
+      "spread_vs_pkrv_bps": -18
+    },
+    {
+      "instrument": "5Y GoP Ijara Sukuk (FRR)",
+      "tenor": "5Y",
+      "type": "Fixed Rental Rate",
+      "benchmark_yield_pct": 12.61,
+      "spread_vs_pkrv_bps": -15
+    },
+    {
+      "instrument": "10Y GoP Ijara Sukuk (FRR)",
+      "tenor": "10Y",
+      "type": "Fixed Rental Rate",
+      "benchmark_yield_pct": 12.72,
+      "spread_vs_pkrv_bps": -12
+    },
+    {
+      "instrument": "3Y GoP Ijara Sukuk (VRR)",
+      "tenor": "3Y",
+      "type": "Variable Rental Rate",
+      "benchmark_yield_pct": 12.42,
+      "spread_vs_tbill_bps": -10
+    },
+    {
+      "instrument": "5Y GoP Ijara Sukuk (VRR)",
+      "tenor": "5Y",
+      "type": "Variable Rental Rate",
+      "benchmark_yield_pct": 12.47,
+      "spread_vs_tbill_bps": -5
+    }
+  ],
+  "corporate_tfc_sukuk": [
+    {
+      "symbol": "KELSC6",
+      "issuer": "K-Electric Limited",
+      "instrument_type": "Sukuk",
+      "rating": "AA",
+      "base_rate": "3M KIBOR",
+      "spread_bps": 170,
+      "indicative_yield_pct": 14.06
+    },
+    {
+      "symbol": "HUBCSC4",
+      "issuer": "The Hub Power Company Limited",
+      "instrument_type": "Sukuk",
+      "rating": "AA+",
+      "base_rate": "1Y KIBOR",
+      "spread_bps": 190,
+      "indicative_yield_pct": 14.51
+    },
+    {
+      "symbol": "MEBLTFC2",
+      "issuer": "Meezan Bank Limited",
+      "instrument_type": "Tier-II Mudarabah Sukuk",
+      "rating": "AAA",
+      "base_rate": "6M KIBOR",
+      "spread_bps": 90,
+      "indicative_yield_pct": 13.41
+    },
+    {
+      "symbol": "HBLTFC3",
+      "issuer": "Habib Bank Limited",
+      "instrument_type": "Tier-II TFC",
+      "rating": "AAA",
+      "base_rate": "6M KIBOR",
+      "spread_bps": 115,
+      "indicative_yield_pct": 13.66
+    },
+    {
+      "symbol": "BAFLTFC8",
+      "issuer": "Bank Alfalah Limited",
+      "instrument_type": "Tier-I TFC",
+      "rating": "AA-",
+      "base_rate": "6M KIBOR",
+      "spread_bps": 150,
+      "indicative_yield_pct": 14.01
+    },
+    {
+      "symbol": "ENGROSC2",
+      "issuer": "Engro Corporation Limited",
+      "instrument_type": "Sukuk",
+      "rating": "AA+",
+      "base_rate": "6M KIBOR",
+      "spread_bps": 125,
+      "indicative_yield_pct": 13.76
+    }
+  ],
+  "psx_debt_market_quotes": []
+}
