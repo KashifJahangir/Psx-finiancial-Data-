@@ -34,14 +34,53 @@ HEADERS = {
     "Accept-Language": "en-US,en;q=0.9",
 }
 
-KNOWN_BROKERS = [
-    "Arif Habib Limited", "AKD Securities", "Topline Securities", "JS Global",
-    "BMA Capital", "Ismail Iqbal Securities", "Intermarket Securities",
-    "Foundation Securities", "Taurus Securities", "Next Capital",
-    "Chase Securities", "Alfalah CLSA", "Optimus Capital", "Insight Securities",
-    "Sherman Securities", "Darson Securities", "ABA Ali Habib", "IGI Securities",
-    "BMA", "AHL", "AKD", "Topline", "JSGCL", "IMS", "FSL", "TSL", "IIS", "IGI", "Insight", "Foundation",
-]
+BROKER_NAME_MAP = {
+    "ahl": "Arif Habib Limited",
+    "arif habib": "Arif Habib Limited",
+    "arif habib limited": "Arif Habib Limited",
+    "akd": "AKD Securities",
+    "akd securities": "AKD Securities",
+    "topline": "Topline Securities",
+    "topline securities": "Topline Securities",
+    "js": "JS Global",
+    "js global": "JS Global",
+    "jsgcl": "JS Global",
+    "bma": "BMA Capital",
+    "bma capital": "BMA Capital",
+    "inter": "Intermarket Securities",
+    "intermarket": "Intermarket Securities",
+    "intermarket securities": "Intermarket Securities",
+    "ims": "Intermarket Securities",
+    "igi": "IGI Securities",
+    "igi securities": "IGI Securities",
+    "insight": "Insight Securities",
+    "insight securities": "Insight Securities",
+    "taurus": "Taurus Securities",
+    "taurus securities": "Taurus Securities",
+    "tsl": "Taurus Securities",
+    "ismail iqbal": "Ismail Iqbal Securities",
+    "ismail iqbal securities": "Ismail Iqbal Securities",
+    "iis": "Ismail Iqbal Securities",
+    "foundation": "Foundation Securities",
+    "foundation securities": "Foundation Securities",
+    "fsl": "Foundation Securities",
+    "chase": "Chase Securities",
+    "chase securities": "Chase Securities",
+    "ab": "ABA Ali Habib",
+    "aba": "ABA Ali Habib",
+    "aba ali habib": "ABA Ali Habib",
+    "alpha": "Alpha Capital",
+    "alpha capital": "Alpha Capital",
+    "alfalah": "Alfalah CLSA",
+    "alfalah clsa": "Alfalah CLSA",
+    "optimus": "Optimus Capital",
+    "optimus capital": "Optimus Capital",
+    "next": "Next Capital",
+    "next capital": "Next Capital",
+    "sherman": "Sherman Securities",
+    "darson": "Darson Securities",
+    "scstrade": "SCSTrade Research",
+}
 
 
 def load_valid_psx_symbols() -> set[str]:
@@ -60,6 +99,59 @@ def load_valid_psx_symbols() -> set[str]:
 
 
 VALID_SYMBOLS = load_valid_psx_symbols()
+
+
+def normalize_broker_name(raw: str) -> str:
+    txt = re.sub(r"\s+", " ", raw).strip(" -:|•·\t\n")
+    low = txt.lower()
+    if low in BROKER_NAME_MAP:
+        return BROKER_NAME_MAP[low]
+    for k, v in BROKER_NAME_MAP.items():
+        if len(k) >= 3 and low.startswith(k):
+            return v
+    return txt
+
+
+def parse_tooltip_string(raw_text: str) -> dict | None:
+    """
+    Parses tooltip strings from circular broker badges:
+      - 'IGI · Target: PKR 460'
+      - 'Inter · Target: PKR 380'
+      - 'Inter · Alpha Stock'
+    """
+    clean = re.sub(r"\s+", " ", raw_text).strip()
+    if not clean or len(clean) > 140:
+        return None
+
+    m = re.search(
+        r"^([A-Za-z0-9&.\s-]{2,35}?)\s*[·•|\-]\s*(?:Target\s*:?\s*(?:PKR|Rs\.?)\s*([\d,]+(?:\.\d+)?)|(Alpha\s+Stock|Top\s+Pick|Buy|Outperform))",
+        clean,
+        re.I,
+    )
+    if not m:
+        return None
+
+    broker_raw = m.group(1).strip()
+    if not broker_raw or broker_raw.upper() in ("STOCK", "BROKERS", "TARGET", "PKR"):
+        return None
+
+    tp_str = m.group(2)
+    tag_str = m.group(3)
+    tp_val = None
+    if tp_str:
+        try:
+            val = float(tp_str.replace(",", ""))
+            if 1.0 <= val <= 50000.0:
+                tp_val = round(val, 2)
+        except ValueError:
+            pass
+
+    stance = "ALPHA STOCK" if (tag_str and "alpha" in tag_str.lower()) else "BUY"
+    return {
+        "broker": normalize_broker_name(broker_raw),
+        "target_price_pkr": tp_val,
+        "rating": stance,
+    }
 
 
 def clean_clerk_host(raw_host: str) -> str:
@@ -136,7 +228,7 @@ def mint_clerk_session() -> dict | None:
                 jwt_val = tok_resp.json().get("jwt")
 
         if jwt_val:
-            print("   Authenticated Clerk session ready for Chromium & API requests.")
+            print("   Authenticated Clerk session ready for Chromium.")
             return {
                 "jwt": jwt_val,
                 "client_uat": str(client_uat),
@@ -168,30 +260,6 @@ def atomic_write_json(path: str, payload: dict) -> None:
     os.replace(tmp, path)
 
 
-def normalize_broker_name(raw: str) -> str:
-    txt = re.sub(r"\s+", " ", raw).strip(" -:|•\t\n")
-    mapping = {
-        "ahl": "Arif Habib Limited",
-        "arif habib": "Arif Habib Limited",
-        "akd": "AKD Securities",
-        "topline": "Topline Securities",
-        "js": "JS Global",
-        "jsgcl": "JS Global",
-        "bma": "BMA Capital",
-        "ims": "Intermarket Securities",
-        "intermarket": "Intermarket Securities",
-        "fsl": "Foundation Securities",
-        "foundation": "Foundation Securities",
-        "tsl": "Taurus Securities",
-        "taurus": "Taurus Securities",
-        "iis": "Ismail Iqbal Securities",
-        "ismail iqbal": "Ismail Iqbal Securities",
-        "igi": "IGI Securities",
-        "insight": "Insight Securities",
-    }
-    return mapping.get(txt.lower(), txt)
-
-
 def merge_broker_target_list(existing_list: list[dict], new_list: list[dict]) -> list[dict]:
     by_broker: dict[str, dict] = {}
     for item in existing_list + new_list:
@@ -218,42 +286,6 @@ def merge_broker_target_list(existing_list: list[dict], new_list: list[dict]) ->
     )
 
 
-def extract_broker_pairs_from_text(text: str, forced_broker: str | None = None) -> list[dict]:
-    found: list[dict] = []
-    if forced_broker:
-        tp_m = re.search(r"(?:TP|Target)\s*:?\s*(?:PKR|Rs\.?)\s*([\d,]+(?:\.\d+)?)", text, re.I)
-        tp_val = float(tp_m.group(1).replace(",", "")) if tp_m else None
-        found.append({
-            "broker": normalize_broker_name(forced_broker),
-            "target_price_pkr": round(tp_val, 2) if tp_val and 1.0 <= tp_val <= 50000.0 else None,
-            "rating": "BUY",
-        })
-        return found
-
-    for b_name in KNOWN_BROKERS:
-        b_pat = re.compile(
-            rf"\b({re.escape(b_name)}[A-Za-z\s]*?)\b[^A-Za-z0-9]{{0,25}}(?:TP\s*:?\s*)?(?:PKR|Rs\.?)\s*([\d,]+(?:\.\d+)?)",
-            re.I,
-        )
-        matched_with_tp = False
-        for bm in b_pat.finditer(text):
-            b_tp = float(bm.group(2).replace(",", ""))
-            if 1.0 <= b_tp <= 50000.0:
-                found.append({
-                    "broker": normalize_broker_name(bm.group(1)),
-                    "target_price_pkr": round(b_tp, 2),
-                    "rating": "BUY",
-                })
-                matched_with_tp = True
-        if not matched_with_tp and re.search(rf"\b{re.escape(b_name)}\b", text, re.I):
-            found.append({
-                "broker": normalize_broker_name(b_name),
-                "target_price_pkr": None,
-                "rating": "BUY",
-            })
-    return found
-
-
 def _walk_json_for_picks(node, out: dict[str, dict], total_brokers: int) -> None:
     if isinstance(node, list):
         for item in node:
@@ -276,7 +308,6 @@ def _walk_json_for_picks(node, out: dict[str, dict], total_brokers: int) -> None
                     or node.get("brokerCount")
                     or node.get("recommendationsCount")
                 )
-                upside = node.get("upside") or node.get("upsidePct") or node.get("impliedUpside")
 
                 nested_brokers: list[dict] = []
                 for list_key in ("brokers", "brokerPicks", "recommendations", "picksList", "targets", "analysts"):
@@ -297,7 +328,6 @@ def _walk_json_for_picks(node, out: dict[str, dict], total_brokers: int) -> None
                                     or b_item.get("tp")
                                     or b_item.get("priceTarget")
                                 )
-                                b_up = b_item.get("upside") or b_item.get("upsidePct")
                                 b_rat = b_item.get("rating") or b_item.get("stance") or "BUY"
                                 if b_name:
                                     try:
@@ -308,10 +338,7 @@ def _walk_json_for_picks(node, out: dict[str, dict], total_brokers: int) -> None
                                         "broker": str(b_name),
                                         "target_price_pkr": round(b_tp_f, 2) if b_tp_f and b_tp_f > 0 else None,
                                         "rating": str(b_rat).upper(),
-                                        "implied_upside_pct": float(b_up) if isinstance(b_up, (int, float)) else None,
                                     })
-                            elif isinstance(b_item, str) and len(b_item.strip()) >= 2:
-                                nested_brokers.append({"broker": b_item.strip(), "target_price_pkr": None, "rating": "BUY"})
 
                 try:
                     tp_val = float(str(tp).replace(",", "")) if tp is not None else None
@@ -325,23 +352,11 @@ def _walk_json_for_picks(node, out: dict[str, dict], total_brokers: int) -> None
                 if (tp_val and tp_val > 1.0) or (cnt_val and cnt_val >= 1) or nested_brokers:
                     cur = out.get(clean_sym, {"symbol": clean_sym, "broker_targets": []})
                     merged_bt = merge_broker_target_list(cur.get("broker_targets", []), nested_brokers)
-                    if not cnt_val and merged_bt:
-                        cnt_val = len(merged_bt)
-                    if not tp_val and merged_bt:
-                        valid_tps = [x["target_price_pkr"] for x in merged_bt if x.get("target_price_pkr")]
-                        if valid_tps:
-                            tp_val = round(sum(valid_tps) / len(valid_tps), 2)
-
                     out[clean_sym] = {
                         "symbol": clean_sym,
-                        "target_price_pkr": round(tp_val, 2) if tp_val else cur.get("target_price_pkr"),
+                        "fallback_tp": round(tp_val, 2) if tp_val else cur.get("fallback_tp"),
                         "broker_picks_count": cnt_val if cnt_val else cur.get("broker_picks_count"),
                         "total_brokers": total_brokers,
-                        "implied_upside_pct": (
-                            round(float(upside), 2)
-                            if isinstance(upside, (int, float))
-                            else cur.get("implied_upside_pct")
-                        ),
                         "broker_targets": merged_bt,
                     }
 
@@ -353,13 +368,6 @@ def _walk_json_for_picks(node, out: dict[str, dict], total_brokers: int) -> None
 def extract_ssr_payloads(text: str, total_brokers: int) -> dict[str, dict]:
     extracted: dict[str, dict] = {}
     soup = BeautifulSoup(text, "lxml")
-
-    next_data = soup.find("script", id="__NEXT_DATA__")
-    if next_data and next_data.string:
-        try:
-            _walk_json_for_picks(json.loads(next_data.string), extracted, total_brokers)
-        except Exception:
-            pass
 
     chunks = [text]
     for sc in soup.find_all("script"):
@@ -381,127 +389,30 @@ def extract_ssr_payloads(text: str, total_brokers: int) -> dict[str, dict]:
     return extracted
 
 
-def extract_isolated_dom_cards(
-    html: str, total_brokers: int, forced_broker: str | None = None
-) -> dict[str, dict]:
-    soup = BeautifulSoup(html, "lxml")
-    picks: dict[str, dict] = {}
-
-    for a in soup.find_all("a", href=True):
-        href = a["href"].strip()
-        sym_m = re.search(r"/(?:company|stocks?|quote)/([A-Za-z0-9]{2,8})(?:[/?#]|$)", href)
-        if not sym_m:
-            continue
-        sym = sym_m.group(1).upper()
-        if VALID_SYMBOLS and sym not in VALID_SYMBOLS:
-            continue
-
-        best_card = a
-        node = a
-        for _ in range(5):
-            parent = node.parent
-            if not parent:
-                break
-            other_syms = set()
-            for link in parent.find_all("a", href=True):
-                m2 = re.search(r"/(?:company|stocks?|quote)/([A-Za-z0-9]{2,8})(?:[/?#]|$)", link["href"])
-                if m2:
-                    other_syms.add(m2.group(1).upper())
-            if len(other_syms) == 1 and sym in other_syms:
-                best_card = parent
-                node = parent
-            else:
-                break
-
-        card_text = re.sub(r"\s+", " ", best_card.get_text(" ", strip=True))
-        if len(card_text) > 1500:
-            continue
-
-        tp_m = re.search(r"(?:TP|Target)\s*:?\s*(?:PKR|Rs\.?)\s*([\d,]+(?:\.\d+)?)", card_text, re.I)
-        cnt_m = re.search(
-            r"(?:Picked\s+by\s+)?(\d{1,2})\s*/\s*(\d{1,2})(?:\s*brokers?)?|(\d{1,2})\s+picks?",
-            card_text,
-            re.I,
-        )
-        up_m = re.search(r"([+-]?\d{1,3}(?:\.\d+)?)\s*%\s*(?:upside|potential)", card_text, re.I)
-
-        tp_val = float(tp_m.group(1).replace(",", "")) if tp_m else None
-        cnt_val = int(cnt_m.group(1) or cnt_m.group(3)) if cnt_m else None
-        broker_targets = extract_broker_pairs_from_text(card_text, forced_broker=forced_broker)
-
-        if tp_val or cnt_val or broker_targets:
-            prev = picks.get(sym, {"symbol": sym, "broker_targets": []})
-            picks[sym] = {
-                "symbol": sym,
-                "target_price_pkr": round(tp_val, 2) if tp_val and not forced_broker else prev.get("target_price_pkr"),
-                "broker_picks_count": cnt_val if cnt_val else prev.get("broker_picks_count"),
-                "total_brokers": total_brokers,
-                "implied_upside_pct": float(up_m.group(1)) if up_m else prev.get("implied_upside_pct"),
-                "broker_targets": merge_broker_target_list(prev.get("broker_targets", []), broker_targets),
-            }
-
-    for tr in soup.find_all("tr"):
-        row_text = re.sub(r"\s+", " ", tr.get_text(" ", strip=True))
-        if len(row_text) > 600:
-            continue
-        tokens = re.findall(r"\b[A-Z0-9]{2,8}\b", row_text)
-        sym = next((t for t in tokens if VALID_SYMBOLS and t in VALID_SYMBOLS), None)
-        if not sym:
-            continue
-
-        tp_m = re.search(r"(?:TP|Target|PKR|Rs\.?)\s*:?\s*([\d,]+(?:\.\d+)?)", row_text, re.I)
-        cnt_m = re.search(r"(\d{1,2})\s*/\s*(\d{1,2})|(\d{1,2})\s+picks?", row_text, re.I)
-        up_m = re.search(r"([+-]?\d{1,3}(?:\.\d+)?)\s*%", row_text)
-
-        tp_val = float(tp_m.group(1).replace(",", "")) if tp_m else None
-        if tp_val and not (1.0 <= tp_val <= 50000.0):
-            tp_val = None
-        cnt_val = int(cnt_m.group(1) or cnt_m.group(3)) if cnt_m else None
-        broker_targets = extract_broker_pairs_from_text(row_text, forced_broker=forced_broker)
-
-        if tp_val or cnt_val or broker_targets:
-            prev = picks.get(sym, {"symbol": sym, "broker_targets": []})
-            picks[sym] = {
-                "symbol": sym,
-                "target_price_pkr": round(tp_val, 2) if tp_val and not forced_broker else prev.get("target_price_pkr"),
-                "broker_picks_count": cnt_val if cnt_val else prev.get("broker_picks_count"),
-                "total_brokers": total_brokers,
-                "implied_upside_pct": float(up_m.group(1)) if up_m else prev.get("implied_upside_pct"),
-                "broker_targets": merge_broker_target_list(prev.get("broker_targets", []), broker_targets),
-            }
-
-    return picks
-
-
 async def scrape_with_playwright(clerk_auth: dict | None, total_brokers: int) -> dict[str, dict]:
     if async_playwright is None:
         return {}
 
     collected: dict[str, dict] = {}
 
-    def merge_into_collected(batch: dict[str, dict]) -> None:
-        for sym, row in batch.items():
-            cur = collected.get(sym, {"symbol": sym, "broker_targets": []})
-            collected[sym] = {
-                "symbol": sym,
-                "target_price_pkr": row.get("target_price_pkr") or cur.get("target_price_pkr"),
-                "broker_picks_count": row.get("broker_picks_count") or cur.get("broker_picks_count"),
-                "total_brokers": total_brokers,
-                "implied_upside_pct": (
-                    row.get("implied_upside_pct")
-                    if row.get("implied_upside_pct") is not None
-                    else cur.get("implied_upside_pct")
-                ),
-                "broker_targets": merge_broker_target_list(
-                    cur.get("broker_targets", []), row.get("broker_targets", [])
-                ),
-            }
+    def merge_row(sym: str, pick_cnt: int | None, bt_list: list[dict], fallback_tp: float | None = None):
+        if VALID_SYMBOLS and sym not in VALID_SYMBOLS:
+            return
+        cur = collected.get(sym, {"symbol": sym, "broker_targets": []})
+        merged_bt = merge_broker_target_list(cur.get("broker_targets", []), bt_list)
+        collected[sym] = {
+            "symbol": sym,
+            "fallback_tp": fallback_tp or cur.get("fallback_tp"),
+            "broker_picks_count": pick_cnt or cur.get("broker_picks_count") or (len(merged_bt) if merged_bt else None),
+            "total_brokers": total_brokers,
+            "broker_targets": merged_bt,
+        }
 
     async with async_playwright() as p:
         browser = await p.chromium.launch(headless=True)
         context = await browser.new_context(
             user_agent=HEADERS["User-Agent"],
-            viewport={"width": 1440, "height": 900},
+            viewport={"width": 1440, "height": 1100},
         )
 
         if clerk_auth:
@@ -553,7 +464,8 @@ async def scrape_with_playwright(clerk_auth: dict | None, total_brokers: int) ->
                 ctype = resp.headers.get("content-type", "")
                 if any(t in ctype for t in ("json", "text/x-component", "text/plain")) or "_rsc=" in url:
                     body = await resp.text()
-                    merge_into_collected(extract_ssr_payloads(body, total_brokers))
+                    for sym, row in extract_ssr_payloads(body, total_brokers).items():
+                        merge_row(sym, row.get("broker_picks_count"), row.get("broker_targets", []), row.get("fallback_tp"))
             except Exception:
                 pass
 
@@ -561,75 +473,173 @@ async def scrape_with_playwright(clerk_auth: dict | None, total_brokers: int) ->
 
         try:
             await page.goto(BROKER_PICKS_URL, wait_until="networkidle", timeout=35000)
-            await page.wait_for_timeout(2500)
+            await page.wait_for_timeout(2000)
 
             if clerk_auth:
                 await page.reload(wait_until="networkidle", timeout=35000)
                 await page.wait_for_timeout(2000)
 
-            for _ in range(8):
-                await page.mouse.wheel(0, 1400)
-                await page.wait_for_timeout(300)
+            # Scroll smoothly down the page so lazy/virtualized rows render
+            for _ in range(10):
+                await page.mouse.wheel(0, 1200)
+                await page.wait_for_timeout(250)
+            await page.evaluate("window.scrollTo(0, 0)")
+            await page.wait_for_timeout(400)
 
-            html_initial = await page.content()
-            merge_into_collected(extract_isolated_dom_cards(html_initial, total_brokers))
-            merge_into_collected(extract_ssr_payloads(html_initial, total_brokers))
+            # STEP A: Inspect all table/grid rows + React fiber props + img alt/src attributes
+            dom_rows = await page.evaluate(
+                """() => {
+                    const results = [];
+                    const candidates = Array.from(document.querySelectorAll('tr, [role="row"], div'));
+                    const seenSyms = new Set();
 
-            # Iterate through any <select> broker dropdown options so each broker's picks are attributed
-            selects = page.locator("select")
-            sel_count = await selects.count()
-            for s_idx in range(sel_count):
-                sel = selects.nth(s_idx)
-                options = await sel.locator("option").all_inner_texts()
-                if any(b.lower() in " ".join(options).lower() for b in ("BMA", "Taurus", "Insight", "Foundation", "Arif", "AKD")):
-                    for opt_label in options:
-                        clean_opt = opt_label.strip()
-                        if not clean_opt or clean_opt.lower() in ("all", "all brokers"):
-                            continue
+                    for (const el of candidates) {
+                        const imgs = Array.from(el.querySelectorAll('img'));
+                        // A stock row has 1 stock icon + 1..15 circular broker logos (total 2..18 imgs)
+                        if (imgs.length < 2 || imgs.length > 20) continue;
+
+                        const text = (el.innerText || '').trim();
+                        if (!text || text.length > 260) continue;
+
+                        const lines = text.split(/\\n+/).map(s => s.trim()).filter(Boolean);
+                        if (!lines.length) continue;
+
+                        const symMatch = lines[0].match(/^([A-Z0-9]{2,8})$/);
+                        if (!symMatch) continue;
+                        const sym = symMatch[1];
+                        if (seenSyms.has(sym)) continue;
+
+                        let pickCount = null;
+                        if (lines.length >= 2 && /^\\d{1,2}$/.test(lines[1])) {
+                            pickCount = parseInt(lines[1], 10);
+                        }
+
+                        // Inspect React fiber / props and HTML attributes on each circular broker badge
+                        const tooltipStrings = [];
+                        const imgAlts = [];
+                        for (const img of imgs) {
+                            if (img.alt) imgAlts.push(img.alt);
+                            let cur = img;
+                            for (let d = 0; d < 4 && cur; d++) {
+                                if (cur.title) tooltipStrings.push(cur.title);
+                                const aria = cur.getAttribute && cur.getAttribute('aria-label');
+                                if (aria) tooltipStrings.push(aria);
+
+                                for (const k of Object.keys(cur)) {
+                                    if (k.startsWith('__reactProps') || k.startsWith('__reactFiber')) {
+                                        try {
+                                            const raw = JSON.stringify(cur[k], (key, val) => {
+                                                if (key === 'children' || key === 'stateNode' || key === 'return' || key === 'alternate' || key === 'sibling') {
+                                                    return typeof val === 'string' ? val : undefined;
+                                                }
+                                                return val;
+                                            });
+                                            if (raw && (raw.includes('Target:') || raw.includes('Alpha Stock'))) {
+                                                tooltipStrings.push(raw);
+                                            }
+                                        } catch (e) {}
+                                    }
+                                }
+                                cur = cur.parentElement;
+                            }
+                        }
+
+                        seenSyms.add(sym);
+                        results.push({ sym, pickCount, imgCount: imgs.length, tooltipStrings, imgAlts });
+                    }
+                    return results;
+                }"""
+            )
+
+            print(f"   Found {len(dom_rows)} stock rows on /broker-picks.")
+
+            for row in dom_rows:
+                sym = row["sym"]
+                bt_from_props: list[dict] = []
+                for blob in row.get("tooltipStrings", []):
+                    for m in re.finditer(
+                        r"([A-Za-z0-9&.\s-]{2,30}?)\s*[·•]\s*(Target\s*:?\s*(?:PKR|Rs\.?)\s*[\d,]+(?:\.\d+)?|Alpha\s+Stock)",
+                        blob,
+                        re.I,
+                    ):
+                        parsed = parse_tooltip_string(m.group(0))
+                        if parsed:
+                            bt_from_props.append(parsed)
+                merge_row(sym, row.get("pickCount"), bt_from_props)
+
+            # STEP B: Hover over every circular broker logo badge in rows still missing per-broker targets
+            rows_needing_hover = [
+                r["sym"]
+                for r in dom_rows
+                if len(collected.get(r["sym"], {}).get("broker_targets", [])) < (r.get("pickCount") or 1)
+            ]
+
+            if rows_needing_hover:
+                print(f"   Hovering circular broker badges across {len(rows_needing_hover)} stocks to read tooltips...")
+                row_locators = page.locator("tr, [role='row'], div")
+                total_loc = await row_locators.count()
+
+                visited_syms: set[str] = set()
+                for idx in range(total_loc):
+                    if len(visited_syms) >= len(rows_needing_hover):
+                        break
+                    el = row_locators.nth(idx)
+                    try:
+                        txt = await el.inner_text(timeout=200)
+                    except Exception:
+                        continue
+                    if not txt or len(txt) > 260:
+                        continue
+                    first_line = txt.strip().splitlines()[0].strip() if txt.strip() else ""
+                    if first_line not in rows_needing_hover or first_line in visited_syms:
+                        continue
+
+                    imgs = el.locator("img")
+                    img_cnt = await imgs.count()
+                    if img_cnt < 2 or img_cnt > 20:
+                        continue
+
+                    visited_syms.add(first_line)
+                    await el.scroll_into_view_if_needed(timeout=1500)
+
+                    hovered_targets: list[dict] = []
+                    # Index 0 is usually the company logo on the left; indices 1..img_cnt-1 are the circular broker badges
+                    for b_i in range(img_cnt):
+                        badge = imgs.nth(b_i)
                         try:
-                            await sel.select_option(label=opt_label)
-                            await page.wait_for_timeout(700)
-                            filtered_html = await page.content()
-                            merge_into_collected(
-                                extract_isolated_dom_cards(filtered_html, total_brokers, forced_broker=clean_opt)
+                            await badge.hover(force=True, timeout=600)
+                            await page.wait_for_timeout(85)
+
+                            tip_text = await page.evaluate(
+                                """() => {
+                                    const selectors = [
+                                        '[role="tooltip"]',
+                                        '[data-radix-popper-content-wrapper]',
+                                        '[data-state="open"]',
+                                        'div'
+                                    ];
+                                    for (const sel of selectors) {
+                                        const nodes = document.querySelectorAll(sel);
+                                        for (let i = nodes.length - 1; i >= 0; i--) {
+                                            const t = (nodes[i].innerText || '').trim();
+                                            if (t.length > 4 && t.length < 90 && (t.includes('Target:') || t.includes('Alpha Stock'))) {
+                                                return t;
+                                            }
+                                        }
+                                    }
+                                    return '';
+                                }"""
                             )
+                            if tip_text:
+                                parsed = parse_tooltip_string(tip_text)
+                                if parsed:
+                                    hovered_targets.append(parsed)
                         except Exception:
                             continue
-                    # Reset filter back to All
-                    try:
-                        await sel.select_option(index=0)
-                    except Exception:
-                        pass
 
-            # Expand interactive stock rows to reveal individual broker names & TPs
-            row_locators = page.locator("tr, [role='button'], button")
-            count = await row_locators.count()
-            clicked = 0
-            for i in range(min(count, 180)):
-                if clicked >= 80:
-                    break
-                try:
-                    el = row_locators.nth(i)
-                    txt = re.sub(r"\s+", " ", (await el.inner_text(timeout=350)).strip())
-                    tokens = re.findall(r"\b[A-Z0-9]{2,8}\b", txt)
-                    sym = next((t for t in tokens if VALID_SYMBOLS and t in VALID_SYMBOLS), None)
-                    if not sym or not re.search(r"PKR|picks?|/\s*15", txt, re.I):
-                        continue
-                    await el.click(timeout=500)
-                    await page.wait_for_timeout(150)
-                    clicked += 1
+                    if hovered_targets:
+                        merge_row(first_line, None, hovered_targets)
 
-                    expanded_html = await page.content()
-                    dom_after = extract_isolated_dom_cards(expanded_html, total_brokers)
-                    if sym in dom_after:
-                        merge_into_collected({sym: dom_after[sym]})
-                except Exception:
-                    continue
-
-            await page.goto(HOME_URL, wait_until="networkidle", timeout=25000)
-            await page.wait_for_timeout(1200)
-            home_html = await page.content()
-            merge_into_collected(extract_isolated_dom_cards(home_html, total_brokers))
         finally:
             await browser.close()
 
@@ -648,6 +658,7 @@ def rating_from_consensus(picks_count: int | None, total_brokers: int) -> str:
 
 
 def main():
+    t0 = time.time()
     print("[Broker Picks] Scraping TickerAnalysts with per-broker target attribution...")
     total_brokers = 15
     clerk_auth = mint_clerk_session()
@@ -664,17 +675,21 @@ def main():
     updated_count = 0
 
     for sym, item in picks.items():
-        tp = item.get("target_price_pkr")
         cnt = item.get("broker_picks_count")
         bt_list = item.get("broker_targets") or []
-        if not tp and not cnt and not bt_list:
+        fallback_tp = item.get("fallback_tp")
+        if not cnt and not bt_list and not fallback_tp:
             continue
 
         existing = estimates.get(sym, {})
         merged_bt = merge_broker_target_list(existing.get("broker_targets", []), bt_list)
         valid_tps = [x["target_price_pkr"] for x in merged_bt if isinstance(x.get("target_price_pkr"), (int, float))]
 
-        final_tp = tp or (round(sum(valid_tps) / len(valid_tps), 2) if valid_tps else existing.get("target_price_pkr"))
+        final_tp = (
+            round(sum(valid_tps) / len(valid_tps), 2)
+            if valid_tps
+            else (fallback_tp or existing.get("target_price_pkr"))
+        )
         final_cnt = cnt or (len(merged_bt) if merged_bt else existing.get("broker_picks_count"))
 
         estimates[sym] = {
@@ -688,11 +703,7 @@ def main():
             "target_price_pkr": final_tp,
             "min_target_pkr": round(min(valid_tps), 2) if valid_tps else final_tp,
             "max_target_pkr": round(max(valid_tps), 2) if valid_tps else final_tp,
-            "implied_upside_pct": (
-                item.get("implied_upside_pct")
-                if item.get("implied_upside_pct") is not None
-                else existing.get("implied_upside_pct")
-            ),
+            "implied_upside_pct": existing.get("implied_upside_pct"),
             "eps_fy1_pkr": existing.get("eps_fy1_pkr"),
             "eps_fy2_pkr": existing.get("eps_fy2_pkr"),
             "broker_picks_count": final_cnt,
@@ -710,7 +721,7 @@ def main():
 
     atomic_write_json(consensus_path, consensus_data)
     print(
-        f"Done! Merged {updated_count} TickerAnalysts stocks into {consensus_path} "
+        f"Done in {time.time() - t0:.1f}s! Merged {updated_count} TickerAnalysts stocks into {consensus_path} "
         f"(Total Covered: {len(estimates)})."
     )
 
