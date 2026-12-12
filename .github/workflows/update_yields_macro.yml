@@ -1,0 +1,68 @@
+name: Update PSX Macro & Yields Data
+
+on:
+  schedule:
+    # Mon–Thu at 4:15 PM PKT (11:15 UTC)
+    - cron: '15 11 * * 1-4'
+    # Friday at 5:15 PM PKT (12:15 UTC)
+    - cron: '15 12 * * 5'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-yields-macro:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install requests beautifulsoup4 lxml urllib3 openpyxl pymupdf
+
+      - name: Run core macro scraper (PKRV / SBP / KIBOR / FX)
+        run: |
+          if [ -f scripts/macro_scraper.py ]; then
+            python scripts/macro_scraper.py
+          elif [ -f macro_scraper.py ]; then
+            python macro_scraper.py
+          else
+            echo "macro_scraper.py not found; running enrichment only."
+          fi
+
+      - name: Enrich yields.json with macro & sector indicators
+        run: |
+          DAY_OF_MONTH=$(date -u +%d)
+          DAY_OF_WEEK=$(date -u +%u)
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ "$DAY_OF_MONTH" = "02" ] || [ "$DAY_OF_MONTH" = "16" ]; then
+            CADENCE="all"
+          elif [ "$DAY_OF_WEEK" = "5" ]; then
+            CADENCE="weekly"
+          else
+            CADENCE="daily"
+          fi
+          echo "Running macro enrichment with cadence=$CADENCE"
+          python scripts/enrich_yields_macro.py --path data/yields.json --cadence "$CADENCE"
+
+      - name: Commit and push updated yields.json
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add data/yields.json
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: update macro yields & sector indicators"
+            git pull --rebase origin "${{ github.ref_name }}" || true
+            git push
+          else
+            echo "No changes to data/yields.json"
+          fi
