@@ -1,237 +1,7 @@
 {
-  "updated_at_utc": "2026-12-12T19:20:54.642502+00:00",
+  "updated_at_utc": "2026-12-12T19:53:29.983118+00:00",
   "covered_symbols": 32,
   "estimates": {
-    "PPL": {
-      "symbol": "PPL",
-      "source": "StockAnalysis Consensus",
-      "consensus_rating": "Strong Buy",
-      "target_price_pkr": null,
-      "implied_upside_pct": null,
-      "eps_fy1_pkr": 36.21,
-      "eps_fy2_pkr": 39.85,
-      "updated_at_utc": "2026-12-12T19:20:46.140545+00:00"
-    },
-    "POL": {
-      "symbol": "POL",
-      "source": "StockAnalysis Consensus",
-      "consensus_rating": "Strong Buy",
-      "target_price_pkr": null,
-      "implied_upside_pct": null,
-      "eps_fy1_pkr": 119.08,
-      "eps_fy2_pkr": 104.3,
-      "updated_at_utc": "2026-12-12T19:20:46.332893+00:00"
-    },
-    "MARI": {
-      "symbol": "MARI",
-      "source": "StockAnalysis Consensus",
-      "consensus_rating": "Buy",
-      "target_price_pkr": null,
-      "implied_upside_pct": null,
-      "eps_fy1_pkr": 72.52,
-      "eps_fy2_pkr": 71.4,
-      "updated_at_utc": "2026-12-12T19:20:46.479103+00:00"
-    },
-    "OGDC": {
-      "symbol": "OGDC",
-      "source": "StockAnalysis Consensus",
-      "consensus_rating": "Strong Buy",
-      "target_price_pkr": null,
-      "implied_upside_pct": null,
-      "eps_fy1_pkr": 56.35,
-      "eps_fy2_pkr": 51.9,
-      "updated_at_utc": "2026-12-12T19:20:46.723642+00:00"
-    },
-    "HUBC": {
-      "symbol": "HUBC",
-      "source": "StockAnalysis Consensus",
-      "consensus_rating": "Buy",
-      "target_price_pkr": null,
-      "implied_upside_pct": null,
-      "eps_fy1_pkr": 38.26,
-      "eps_fy2_pkr": 37.28,
-      "updated_at_utc": "2026-12-12T19:20:47.121560+00:00"
-    },
-    "KAPCO": {
-      "symbol": "KAPCO",
-      "source": "StockAnalysis Consensus",
-      "consensus_rating": "Strong Buy",
-      "target_price_pkr": null,
-      "implied_upside_pct": null,
-      "eps_fy1_pkr": 2.86,
-      "eps_fy2_pkr": 4.46,
-      "updated_at_utc": "2026-12-12T19:20:47.287075+00:00"
-    },
-    "MEBL": {
-      "symbol": "MEBL",
-      "source": "StockAnalysis Consensus",
-      "consensus_rating": "Strong Buy",
-      "target_price_pkr": null,
-      "implied_upside_pct": null,
-      "eps_fy1_pkr": 50.15,
-      "eps_fy2_pkr": 54.22,
-      "updated_at_utc": "2026-12-12T19:20:47.451113+00:00"
-    },
-    "UBL": {
-      "symbol": "UBL",
-      "source": "StockAnalysis Consensus",
-      "consensus_rating": "Buy",
-      "target_price_pkr": null,
-      "implied_upside_pct": null,
-      "eps_fy1_pkr": 52.13,
-      "eps_fy2_pkr": 58.6,
-      "updated_at_utc": "2026-12-12T19:20:47.640738+00:00"
-    },
-    "HBL": {
-      "symbol": "HBL",
-      "source": "StockAnalysis Consensus",
-      "consensus_rating": "Strong Buy",
-      "target_price_pkr": null,
-      "implied_upside_pct": null,
-      "eps_fy1_pkr": 45.48,
-      "eps_fy2_pkr": 50.96,
-      "updated_at_utc": "2026-12-12T19:20:47.861136+00:00"
-    },
-    "BAFL": {
-      "symbol": "BAFL",
-      "source": "StockAnalysis Consensus",
-      "consensus_rating": "Strong Buy",
-      "target_price_pkr": null,
-      "implied_upside_pct": null,
-      "eps_fy1_pkr": 8.81,
-      "eps_fy2_pkr": 11.06,
-      "updated_at_utc": "2026-12-12T19:20:48.210362+00:00"
-    },
-    "NBP": {
-      "symbol": "NBP",
-      "source": "StockAnalysis Consensus",
-      "consensus_rating": "Strong Buy",
-      "target_price_pkr": null,
-      "implied_upside_pct": null,
-      "eps_fy1_pkr": 2026.0,
-      "eps_fy2_pkr": 2027.0,
-      "updated_at_utc": "2026-12-12T19:20:48.550669+00:00"
-    },
-    "FFC": {
-      "symbol": "FFC",
-      "source": "StockAnalysis Consensus",
-      "consensus_rating": "Strong Buy",
-      "target_price_pkr": null,
-      "implied_upside_pct": null,
-      "eps_fy1_pkr": 51.69,
-      "eps_fy2_pkr": 62.5,
-      "updated_at_utc": "2026-12-12T19:20:48.739519+00:00"
-    },
-    "EFERT": {
-      "symbol": "EFERT",
-      "source": "StockAnalysis Consensus",
-      "consensus_rating": "Buy",
-      "target_price_pkr": null,
-      "implied_upside_pct": null,
-      "eps_fy1_pkr": 16.95,
-      "eps_fy2_pkr": 19.48,
-      "updated_at_utc": "2026-12-12T19:20:48.868381+00:00"
-    },
-    "FATIMA": {
-      "symbol": "FATIMA",
-      "source": "StockAnalysis Consensus",
-      "consensus_rating": "Buy",
-      "target_price_pkr": null,
-      "implied_upside_pct": null,
-      "eps_fy1_pkr": 20.03,
-      "eps_fy2_pkr": 21.16,
-      "updated_at_utc": "2026-12-12T19:20:49.060699+00:00"
-    },
-    "LUCK": {
-      "symbol": "LUCK",
-      "source": "StockAnalysis Consensus",
-      "consensus_rating": "Buy",
-      "target_price_pkr": null,
-      "implied_upside_pct": null,
-      "eps_fy1_pkr": 31.83,
-      "eps_fy2_pkr": 68.34,
-      "updated_at_utc": "2026-12-12T19:20:49.263441+00:00"
-    },
-    "MLCF": {
-      "symbol": "MLCF",
-      "source": "StockAnalysis Consensus",
-      "consensus_rating": "Strong Buy",
-      "target_price_pkr": null,
-      "implied_upside_pct": null,
-      "eps_fy1_pkr": 11.34,
-      "eps_fy2_pkr": 16.5,
-      "updated_at_utc": "2026-12-12T19:20:49.501301+00:00"
-    },
-    "DGKC": {
-      "symbol": "DGKC",
-      "source": "StockAnalysis Consensus",
-      "consensus_rating": "Strong Buy",
-      "target_price_pkr": null,
-      "implied_upside_pct": null,
-      "eps_fy1_pkr": 26.08,
-      "eps_fy2_pkr": 25.05,
-      "updated_at_utc": "2026-12-12T19:20:49.674565+00:00"
-    },
-    "FCCL": {
-      "symbol": "FCCL",
-      "source": "StockAnalysis Consensus",
-      "consensus_rating": "Strong Buy",
-      "target_price_pkr": null,
-      "implied_upside_pct": null,
-      "eps_fy1_pkr": 6.6,
-      "eps_fy2_pkr": 8.3,
-      "updated_at_utc": "2026-12-12T19:20:49.839124+00:00"
-    },
-    "CHCC": {
-      "symbol": "CHCC",
-      "source": "StockAnalysis Consensus",
-      "consensus_rating": "Strong Buy",
-      "target_price_pkr": null,
-      "implied_upside_pct": null,
-      "eps_fy1_pkr": 37.34,
-      "eps_fy2_pkr": 41.92,
-      "updated_at_utc": "2026-12-12T19:20:49.948710+00:00"
-    },
-    "PIOC": {
-      "symbol": "PIOC",
-      "source": "StockAnalysis Consensus",
-      "consensus_rating": "Buy",
-      "target_price_pkr": null,
-      "implied_upside_pct": null,
-      "eps_fy1_pkr": 29.03,
-      "eps_fy2_pkr": 32.82,
-      "updated_at_utc": "2026-12-12T19:20:50.116897+00:00"
-    },
-    "SYS": {
-      "symbol": "SYS",
-      "source": "StockAnalysis Consensus",
-      "consensus_rating": "Strong Buy",
-      "target_price_pkr": null,
-      "implied_upside_pct": null,
-      "eps_fy1_pkr": 7.44,
-      "eps_fy2_pkr": 8.19,
-      "updated_at_utc": "2026-12-12T19:20:50.513689+00:00"
-    },
-    "KOHC": {
-      "symbol": "KOHC",
-      "source": "StockAnalysis Consensus",
-      "consensus_rating": "Strong Buy",
-      "target_price_pkr": null,
-      "implied_upside_pct": null,
-      "eps_fy1_pkr": 11.64,
-      "eps_fy2_pkr": 13.89,
-      "updated_at_utc": "2026-12-12T19:20:50.661314+00:00"
-    },
-    "PSO": {
-      "symbol": "PSO",
-      "source": "StockAnalysis Consensus",
-      "consensus_rating": "Strong Buy",
-      "target_price_pkr": null,
-      "implied_upside_pct": null,
-      "eps_fy1_pkr": 32.1,
-      "eps_fy2_pkr": 81.09,
-      "updated_at_utc": "2026-12-12T19:20:50.990600+00:00"
-    },
     "APL": {
       "symbol": "APL",
       "source": "StockAnalysis Consensus",
@@ -240,7 +10,7 @@
       "implied_upside_pct": null,
       "eps_fy1_pkr": 136.31,
       "eps_fy2_pkr": 84.45,
-      "updated_at_utc": "2026-12-12T19:20:51.427358+00:00"
+      "updated_at_utc": "2026-12-12T19:53:24.487141+00:00"
     },
     "ATRL": {
       "symbol": "ATRL",
@@ -250,7 +20,89 @@
       "implied_upside_pct": null,
       "eps_fy1_pkr": 244.55,
       "eps_fy2_pkr": 331.69,
-      "updated_at_utc": "2026-12-12T19:20:52.051497+00:00"
+      "updated_at_utc": "2026-12-12T19:53:27.303293+00:00"
+    },
+    "BAFL": {
+      "symbol": "BAFL",
+      "source": "StockAnalysis Consensus",
+      "consensus_rating": "Strong Buy",
+      "target_price_pkr": null,
+      "implied_upside_pct": null,
+      "eps_fy1_pkr": 8.81,
+      "eps_fy2_pkr": 11.06,
+      "updated_at_utc": "2026-12-12T19:53:21.189147+00:00"
+    },
+    "CHCC": {
+      "symbol": "CHCC",
+      "source": "StockAnalysis Consensus",
+      "consensus_rating": "Strong Buy",
+      "target_price_pkr": null,
+      "implied_upside_pct": null,
+      "eps_fy1_pkr": 37.34,
+      "eps_fy2_pkr": 41.92,
+      "updated_at_utc": "2026-12-12T19:53:22.820044+00:00"
+    },
+    "DGKC": {
+      "symbol": "DGKC",
+      "source": "StockAnalysis Consensus",
+      "consensus_rating": "Strong Buy",
+      "target_price_pkr": null,
+      "implied_upside_pct": null,
+      "eps_fy1_pkr": 26.08,
+      "eps_fy2_pkr": 25.05,
+      "updated_at_utc": "2026-12-12T19:53:22.422535+00:00"
+    },
+    "EFERT": {
+      "symbol": "EFERT",
+      "source": "StockAnalysis Consensus",
+      "consensus_rating": "Buy",
+      "target_price_pkr": null,
+      "implied_upside_pct": null,
+      "eps_fy1_pkr": 16.95,
+      "eps_fy2_pkr": 19.48,
+      "updated_at_utc": "2026-12-12T19:53:21.891126+00:00"
+    },
+    "FATIMA": {
+      "symbol": "FATIMA",
+      "source": "StockAnalysis Consensus",
+      "consensus_rating": "Buy",
+      "target_price_pkr": null,
+      "implied_upside_pct": null,
+      "eps_fy1_pkr": 20.03,
+      "eps_fy2_pkr": 21.16,
+      "updated_at_utc": "2026-12-12T19:53:22.028402+00:00"
+    },
+    "FCCL": {
+      "symbol": "FCCL",
+      "source": "StockAnalysis Consensus",
+      "consensus_rating": "Strong Buy",
+      "target_price_pkr": null,
+      "implied_upside_pct": null,
+      "eps_fy1_pkr": 6.6,
+      "eps_fy2_pkr": 8.3,
+      "updated_at_utc": "2026-12-12T19:53:22.662900+00:00"
+    },
+    "FFC": {
+      "symbol": "FFC",
+      "source": "TickerAnalysts (14/15 Brokers)",
+      "consensus_rating": "Strong Buy",
+      "target_price_pkr": 308.0,
+      "implied_upside_pct": null,
+      "eps_fy1_pkr": 51.69,
+      "eps_fy2_pkr": 62.5,
+      "broker_picks_count": 14,
+      "total_brokers": 15,
+      "updated_at_utc": "2026-12-12T19:53:29.983118+00:00"
+    },
+    "HBL": {
+      "symbol": "HBL",
+      "source": "StockAnalysis Consensus",
+      "consensus_rating": "Strong Buy",
+      "target_price_pkr": null,
+      "implied_upside_pct": null,
+      "eps_fy1_pkr": 45.48,
+      "eps_fy2_pkr": 50.96,
+      "updated_at_utc": "2026-12-12T19:53:20.794233+00:00"
     },
     "HCAR": {
       "symbol": "HCAR",
@@ -260,27 +112,17 @@
       "implied_upside_pct": null,
       "eps_fy1_pkr": 22.64,
       "eps_fy2_pkr": 34.97,
-      "updated_at_utc": "2026-12-12T19:20:52.462811+00:00"
+      "updated_at_utc": "2026-12-12T19:53:25.599234+00:00"
     },
-    "INDU": {
-      "symbol": "INDU",
+    "HUBC": {
+      "symbol": "HUBC",
       "source": "StockAnalysis Consensus",
-      "consensus_rating": "Strong Buy",
+      "consensus_rating": "Buy",
       "target_price_pkr": null,
       "implied_upside_pct": null,
-      "eps_fy1_pkr": 324.5,
-      "eps_fy2_pkr": 352.45,
-      "updated_at_utc": "2026-12-12T19:20:52.630256+00:00"
-    },
-    "SAZEW": {
-      "symbol": "SAZEW",
-      "source": "StockAnalysis Consensus",
-      "consensus_rating": "Strong Buy",
-      "target_price_pkr": null,
-      "implied_upside_pct": null,
-      "eps_fy1_pkr": 390.51,
-      "eps_fy2_pkr": 263.4,
-      "updated_at_utc": "2026-12-12T19:20:52.777871+00:00"
+      "eps_fy1_pkr": 38.26,
+      "eps_fy2_pkr": 37.28,
+      "updated_at_utc": "2026-12-12T19:53:19.832013+00:00"
     },
     "ILP": {
       "symbol": "ILP",
@@ -290,17 +132,17 @@
       "implied_upside_pct": null,
       "eps_fy1_pkr": 9.38,
       "eps_fy2_pkr": 12.5,
-      "updated_at_utc": "2026-12-12T19:20:53.060132+00:00"
+      "updated_at_utc": "2026-12-12T19:53:26.109667+00:00"
     },
-    "NML": {
-      "symbol": "NML",
+    "INDU": {
+      "symbol": "INDU",
       "source": "StockAnalysis Consensus",
       "consensus_rating": "Strong Buy",
       "target_price_pkr": null,
       "implied_upside_pct": null,
-      "eps_fy1_pkr": 15.59,
-      "eps_fy2_pkr": 28.0,
-      "updated_at_utc": "2026-12-12T19:20:53.298042+00:00"
+      "eps_fy1_pkr": 324.5,
+      "eps_fy2_pkr": 352.45,
+      "updated_at_utc": "2026-12-12T19:53:25.362054+00:00"
     },
     "ISL": {
       "symbol": "ISL",
@@ -310,7 +152,69 @@
       "implied_upside_pct": null,
       "eps_fy1_pkr": 8.44,
       "eps_fy2_pkr": 10.1,
-      "updated_at_utc": "2026-12-12T19:20:53.542858+00:00"
+      "updated_at_utc": "2026-12-12T19:53:26.667395+00:00"
+    },
+    "KAPCO": {
+      "symbol": "KAPCO",
+      "source": "StockAnalysis Consensus",
+      "consensus_rating": "Strong Buy",
+      "target_price_pkr": null,
+      "implied_upside_pct": null,
+      "eps_fy1_pkr": 2.86,
+      "eps_fy2_pkr": 4.46,
+      "updated_at_utc": "2026-12-12T19:53:20.437178+00:00"
+    },
+    "KOHC": {
+      "symbol": "KOHC",
+      "source": "StockAnalysis Consensus",
+      "consensus_rating": "Strong Buy",
+      "target_price_pkr": null,
+      "implied_upside_pct": null,
+      "eps_fy1_pkr": 11.64,
+      "eps_fy2_pkr": 13.89,
+      "updated_at_utc": "2026-12-12T19:53:23.664492+00:00"
+    },
+    "LUCK": {
+      "symbol": "LUCK",
+      "source": "StockAnalysis Consensus",
+      "consensus_rating": "Buy",
+      "target_price_pkr": null,
+      "implied_upside_pct": null,
+      "eps_fy1_pkr": 31.83,
+      "eps_fy2_pkr": 68.34,
+      "updated_at_utc": "2026-12-12T19:53:22.137108+00:00"
+    },
+    "MARI": {
+      "symbol": "MARI",
+      "source": "StockAnalysis Consensus",
+      "consensus_rating": "Buy",
+      "target_price_pkr": null,
+      "implied_upside_pct": null,
+      "eps_fy1_pkr": 72.52,
+      "eps_fy2_pkr": 71.4,
+      "updated_at_utc": "2026-12-12T19:53:19.190273+00:00"
+    },
+    "MEBL": {
+      "symbol": "MEBL",
+      "source": "StockAnalysis Consensus",
+      "consensus_rating": "Strong Buy",
+      "target_price_pkr": null,
+      "implied_upside_pct": null,
+      "eps_fy1_pkr": 50.15,
+      "eps_fy2_pkr": 54.22,
+      "updated_at_utc": "2026-12-12T19:53:20.209907+00:00"
+    },
+    "MLCF": {
+      "symbol": "MLCF",
+      "source": "TickerAnalysts (14/15 Brokers)",
+      "consensus_rating": "Strong Buy",
+      "target_price_pkr": 308.0,
+      "implied_upside_pct": null,
+      "eps_fy1_pkr": 11.34,
+      "eps_fy2_pkr": 16.5,
+      "broker_picks_count": 14,
+      "total_brokers": 15,
+      "updated_at_utc": "2026-12-12T19:53:29.983118+00:00"
     },
     "MUGHAL": {
       "symbol": "MUGHAL",
@@ -320,7 +224,115 @@
       "implied_upside_pct": null,
       "eps_fy1_pkr": 5.95,
       "eps_fy2_pkr": 15.6,
-      "updated_at_utc": "2026-12-12T19:20:53.647086+00:00"
+      "updated_at_utc": "2026-12-12T19:53:26.914699+00:00"
+    },
+    "NBP": {
+      "symbol": "NBP",
+      "source": "StockAnalysis Consensus",
+      "consensus_rating": "Strong Buy",
+      "target_price_pkr": null,
+      "implied_upside_pct": null,
+      "eps_fy1_pkr": 2026.0,
+      "eps_fy2_pkr": 2027.0,
+      "updated_at_utc": "2026-12-12T19:53:21.295634+00:00"
+    },
+    "NML": {
+      "symbol": "NML",
+      "source": "StockAnalysis Consensus",
+      "consensus_rating": "Strong Buy",
+      "target_price_pkr": null,
+      "implied_upside_pct": null,
+      "eps_fy1_pkr": 15.59,
+      "eps_fy2_pkr": 28.0,
+      "updated_at_utc": "2026-12-12T19:53:25.864614+00:00"
+    },
+    "OGDC": {
+      "symbol": "OGDC",
+      "source": "TickerAnalysts (14/15 Brokers)",
+      "consensus_rating": "Strong Buy",
+      "target_price_pkr": 308.0,
+      "implied_upside_pct": null,
+      "eps_fy1_pkr": 56.35,
+      "eps_fy2_pkr": 51.9,
+      "broker_picks_count": 14,
+      "total_brokers": 15,
+      "updated_at_utc": "2026-12-12T19:53:29.983118+00:00"
+    },
+    "PIOC": {
+      "symbol": "PIOC",
+      "source": "StockAnalysis Consensus",
+      "consensus_rating": "Buy",
+      "target_price_pkr": null,
+      "implied_upside_pct": null,
+      "eps_fy1_pkr": 29.03,
+      "eps_fy2_pkr": 32.82,
+      "updated_at_utc": "2026-12-12T19:53:22.991921+00:00"
+    },
+    "POL": {
+      "symbol": "POL",
+      "source": "StockAnalysis Consensus",
+      "consensus_rating": "Strong Buy",
+      "target_price_pkr": null,
+      "implied_upside_pct": null,
+      "eps_fy1_pkr": 119.08,
+      "eps_fy2_pkr": 104.3,
+      "updated_at_utc": "2026-12-12T19:53:19.381678+00:00"
+    },
+    "PPL": {
+      "symbol": "PPL",
+      "source": "TickerAnalysts (14/15 Brokers)",
+      "consensus_rating": "Strong Buy",
+      "target_price_pkr": 308.0,
+      "implied_upside_pct": null,
+      "eps_fy1_pkr": 36.21,
+      "eps_fy2_pkr": 39.85,
+      "broker_picks_count": 14,
+      "total_brokers": 15,
+      "updated_at_utc": "2026-12-12T19:53:29.983118+00:00"
+    },
+    "PSO": {
+      "symbol": "PSO",
+      "source": "TickerAnalysts (14/15 Brokers)",
+      "consensus_rating": "Strong Buy",
+      "target_price_pkr": 308.0,
+      "implied_upside_pct": null,
+      "eps_fy1_pkr": 32.1,
+      "eps_fy2_pkr": 81.09,
+      "broker_picks_count": 14,
+      "total_brokers": 15,
+      "updated_at_utc": "2026-12-12T19:53:29.983118+00:00"
+    },
+    "SAZEW": {
+      "symbol": "SAZEW",
+      "source": "StockAnalysis Consensus",
+      "consensus_rating": "Strong Buy",
+      "target_price_pkr": null,
+      "implied_upside_pct": null,
+      "eps_fy1_pkr": 390.51,
+      "eps_fy2_pkr": 263.4,
+      "updated_at_utc": "2026-12-12T19:53:25.725687+00:00"
+    },
+    "SYS": {
+      "symbol": "SYS",
+      "source": "StockAnalysis Consensus",
+      "consensus_rating": "Strong Buy",
+      "target_price_pkr": null,
+      "implied_upside_pct": null,
+      "eps_fy1_pkr": 7.44,
+      "eps_fy2_pkr": 8.19,
+      "updated_at_utc": "2026-12-12T19:53:23.909849+00:00"
+    },
+    "UBL": {
+      "symbol": "UBL",
+      "source": "StockAnalysis Consensus",
+      "consensus_rating": "Buy",
+      "target_price_pkr": null,
+      "implied_upside_pct": null,
+      "eps_fy1_pkr": 52.13,
+      "eps_fy2_pkr": 58.6,
+      "updated_at_utc": "2026-12-12T19:53:21.444547+00:00"
     }
-  }
+  },
+  "kse100_broker_target_index": 210200,
+  "broker_houses_surveyed": 15
 }
