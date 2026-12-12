@@ -9,7 +9,7 @@ on:
       batch_size:
         description: 'Number of symbols to backfill in this run'
         required: false
-        default: '85'
+        default: '65'
       symbols:
         description: 'Optional comma-separated symbols (e.g. FFC,SYS,OGDC)'
         required: false
@@ -21,7 +21,7 @@ permissions:
 jobs:
   backfill-and-rebuild:
     runs-on: ubuntu-latest
-    timeout-minutes: 35
+    timeout-minutes: 30
 
     steps:
       - name: Checkout repository
@@ -39,12 +39,12 @@ jobs:
 
       - name: Run prioritized backfill batch
         run: |
-          BATCH="${{ github.event.inputs.batch_size || '85' }}"
+          BATCH="${{ github.event.inputs.batch_size || '65' }}"
           SYMS="${{ github.event.inputs.symbols || '' }}"
           if [ -n "$SYMS" ]; then
-            python scripts/backfill_psx_fundamentals.py --input PSX_All_Fundamentals.json --symbols "$SYMS"
+            python scripts/backfill_psx_fundamentals.py --input PSX_All_Fundamentals.json --symbols "$SYMS" --max-minutes 18
           else
-            python scripts/backfill_psx_fundamentals.py --input PSX_All_Fundamentals.json --batch-size "$BATCH" --stale-days 14
+            python scripts/backfill_psx_fundamentals.py --input PSX_All_Fundamentals.json --batch-size "$BATCH" --stale-days 14 --max-minutes 18
           fi
 
       - name: Rebuild compressed SQLite (PSX_All_Fundamentals.db.gz)
