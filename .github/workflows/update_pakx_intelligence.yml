@@ -4,7 +4,7 @@ on:
   schedule:
     # Daily market feeds (FIPI/LIPI, Global Markets, Sukuk/Debt, Macro Calendar) Mon-Fri 5:30 PM PKT
     - cron: '30 12 * * 1-5'
-    # Corporate intelligence (Filings, Insider Trades, Corporate Structure, Consensus) Daily 7:00 PM PKT
+    # Corporate intelligence & Broker Picks (Filings, Insider, Structure, Consensus) Daily 7:00 PM PKT
     - cron: '0 14 * * *'
   workflow_dispatch:
 
@@ -36,7 +36,13 @@ jobs:
       - name: 2. Build corporate intelligence (Filings, Insider, Structure, Consensus)
         run: python scripts/build_corporate_intelligence.py --fundamentals PSX_All_Fundamentals.json --max-consensus 50
 
-      - name: 3. Commit and push all 8 datasets
+      - name: 3. Merge TickerAnalysts 2026 Broker Top Picks & Target Prices
+        env:
+          TICKERANALYSTS_CLERK_HOST: ${{ secrets.TICKERANALYSTS_CLERK_HOST }}
+          TICKERANALYSTS_CLERK_COOKIE: ${{ secrets.TICKERANALYSTS_CLERK_COOKIE }}
+        run: python scripts/scrape_broker_picks.py
+
+      - name: 4. Commit and push all 8 datasets
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
