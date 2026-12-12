@@ -1,0 +1,67 @@
+name: Backfill PSX Quarterly, Dividends, Free-Float & Rebuild DB
+
+on:
+  schedule:
+    # Twice daily (6:00 AM & 6:00 PM PKT / 01:00 & 13:00 UTC)
+    - cron: '0 1,13 * * *'
+  workflow_dispatch:
+    inputs:
+      batch_size:
+        description: 'Number of symbols to backfill in this run'
+        required: false
+        default: '85'
+      symbols:
+        description: 'Optional comma-separated symbols (e.g. FFC,SYS,OGDC)'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+jobs:
+  backfill-and-rebuild:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install requests beautifulsoup4 lxml urllib3 pymupdf
+
+      - name: Run prioritized backfill batch
+        run: |
+          BATCH="${{ github.event.inputs.batch_size || '85' }}"
+          SYMS="${{ github.event.inputs.symbols || '' }}"
+          if [ -n "$SYMS" ]; then
+            python scripts/backfill_psx_fundamentals.py --input PSX_All_Fundamentals.json --symbols "$SYMS"
+          else
+            python scripts/backfill_psx_fundamentals.py --input PSX_All_Fundamentals.json --batch-size "$BATCH" --stale-days 14
+          fi
+
+      - name: Rebuild compressed SQLite (PSX_All_Fundamentals.db.gz)
+        run: |
+          python scripts/build_fundamentals_db.py \
+            --input PSX_All_Fundamentals.json \
+            --output PSX_All_Fundamentals.db.gz
+
+      - name: Commit and push updated fundamentals & SQLite archive
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add PSX_All_Fundamentals.json PSX_All_Fundamentals.db.gz data/index_constituents_history.json
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: backfill PSX quarterly statements, ex-dividends & free-float"
+            git pull --rebase origin "${{ github.ref_name }}" || true
+            git push
+          else
+            echo "No changes detected."
+          fi
