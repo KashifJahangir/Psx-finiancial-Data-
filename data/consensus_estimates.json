@@ -1,7 +1,172 @@
 {
-  "updated_at_utc": "2026-12-12T20:15:08.215884+00:00",
-  "covered_symbols": 33,
+  "updated_at_utc": "2026-12-12T20:22:33.361872+00:00",
+  "covered_symbols": 79,
   "estimates": {
+    "ABOT": {
+      "symbol": "ABOT",
+      "source": "TickerAnalysts (2/15 Brokers)",
+      "consensus_rating": "Outperform",
+      "target_price_pkr": null,
+      "min_target_pkr": null,
+      "max_target_pkr": null,
+      "implied_upside_pct": null,
+      "eps_fy1_pkr": null,
+      "eps_fy2_pkr": null,
+      "broker_picks_count": 2,
+      "total_brokers": 15,
+      "broker_targets": [
+        {
+          "broker": "Ismail Iqbal Securities",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        },
+        {
+          "broker": "Taurus Securities",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        }
+      ],
+      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+    },
+    "ACPL": {
+      "symbol": "ACPL",
+      "source": "TickerAnalysts (1/15 Brokers)",
+      "consensus_rating": "Outperform",
+      "target_price_pkr": 347.0,
+      "min_target_pkr": 347.0,
+      "max_target_pkr": 347.0,
+      "implied_upside_pct": null,
+      "eps_fy1_pkr": null,
+      "eps_fy2_pkr": null,
+      "broker_picks_count": 1,
+      "total_brokers": 15,
+      "broker_targets": [
+        {
+          "broker": "JS Global",
+          "target_price_pkr": 347.0,
+          "rating": "BUY"
+        }
+      ],
+      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+    },
+    "AGP": {
+      "symbol": "AGP",
+      "source": "TickerAnalysts (5/15 Brokers)",
+      "consensus_rating": "Buy",
+      "target_price_pkr": 266.67,
+      "min_target_pkr": 250.0,
+      "max_target_pkr": 285.0,
+      "implied_upside_pct": null,
+      "eps_fy1_pkr": null,
+      "eps_fy2_pkr": null,
+      "broker_picks_count": 5,
+      "total_brokers": 15,
+      "broker_targets": [
+        {
+          "broker": "IGI Securities",
+          "target_price_pkr": 285.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "JS Global",
+          "target_price_pkr": 265.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Taurus Securities",
+          "target_price_pkr": 250.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Darson Securities",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        },
+        {
+          "broker": "K-Trade",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        }
+      ],
+      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+    },
+    "AIRLINK": {
+      "symbol": "AIRLINK",
+      "source": "TickerAnalysts (6/15 Brokers)",
+      "consensus_rating": "Buy",
+      "target_price_pkr": 230.76,
+      "min_target_pkr": 151.0,
+      "max_target_pkr": 268.8,
+      "implied_upside_pct": null,
+      "eps_fy1_pkr": null,
+      "eps_fy2_pkr": null,
+      "broker_picks_count": 6,
+      "total_brokers": 15,
+      "broker_targets": [
+        {
+          "broker": "Arif Habib Limited",
+          "target_price_pkr": 268.8,
+          "rating": "BUY"
+        },
+        {
+          "broker": "IGI Securities",
+          "target_price_pkr": 259.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Foundation Securities",
+          "target_price_pkr": 256.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Al-Habib",
+          "target_price_pkr": 219.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "AKD Securities",
+          "target_price_pkr": 151.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "BMA Capital",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        }
+      ],
+      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+    },
+    "AKBL": {
+      "symbol": "AKBL",
+      "source": "TickerAnalysts (3/15 Brokers)",
+      "consensus_rating": "Outperform",
+      "target_price_pkr": 130.0,
+      "min_target_pkr": 130.0,
+      "max_target_pkr": 130.0,
+      "implied_upside_pct": null,
+      "eps_fy1_pkr": null,
+      "eps_fy2_pkr": null,
+      "broker_picks_count": 3,
+      "total_brokers": 15,
+      "broker_targets": [
+        {
+          "broker": "JS Global",
+          "target_price_pkr": 130.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Intermarket Securities",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        },
+        {
+          "broker": "K-Trade",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        }
+      ],
+      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+    },
     "APL": {
       "symbol": "APL",
       "source": "StockAnalysis Consensus",
@@ -10,7 +175,38 @@
       "implied_upside_pct": null,
       "eps_fy1_pkr": 136.31,
       "eps_fy2_pkr": 84.45,
-      "updated_at_utc": "2026-12-12T20:13:58.553456+00:00"
+      "updated_at_utc": "2026-12-12T20:20:24.480635+00:00"
+    },
+    "ATLH": {
+      "symbol": "ATLH",
+      "source": "TickerAnalysts (3/15 Brokers)",
+      "consensus_rating": "Outperform",
+      "target_price_pkr": null,
+      "min_target_pkr": null,
+      "max_target_pkr": null,
+      "implied_upside_pct": null,
+      "eps_fy1_pkr": null,
+      "eps_fy2_pkr": null,
+      "broker_picks_count": 3,
+      "total_brokers": 15,
+      "broker_targets": [
+        {
+          "broker": "BMA Capital",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        },
+        {
+          "broker": "Intermarket Securities",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        },
+        {
+          "broker": "Topline Securities",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        }
+      ],
+      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
     },
     "ATRL": {
       "symbol": "ATRL",
@@ -20,92 +216,883 @@
       "implied_upside_pct": null,
       "eps_fy1_pkr": 244.55,
       "eps_fy2_pkr": 331.69,
-      "updated_at_utc": "2026-12-12T20:13:58.802810+00:00"
+      "updated_at_utc": "2026-12-12T20:20:25.249633+00:00"
     },
     "BAFL": {
       "symbol": "BAFL",
-      "source": "StockAnalysis Consensus",
-      "consensus_rating": "Strong Buy",
-      "target_price_pkr": null,
+      "source": "TickerAnalysts (5/15 Brokers)",
+      "consensus_rating": "Buy",
+      "target_price_pkr": 135.75,
+      "min_target_pkr": 130.0,
+      "max_target_pkr": 144.0,
       "implied_upside_pct": null,
       "eps_fy1_pkr": 8.81,
       "eps_fy2_pkr": 11.06,
-      "updated_at_utc": "2026-12-12T20:13:55.465553+00:00"
+      "broker_picks_count": 5,
+      "total_brokers": 15,
+      "broker_targets": [
+        {
+          "broker": "K-Trade",
+          "target_price_pkr": 144.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Foundation Securities",
+          "target_price_pkr": 136.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Al-Habib",
+          "target_price_pkr": 133.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "JS Global",
+          "target_price_pkr": 130.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "IGI Securities",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        }
+      ],
+      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+    },
+    "BAHL": {
+      "symbol": "BAHL",
+      "source": "TickerAnalysts (2/15 Brokers)",
+      "consensus_rating": "Outperform",
+      "target_price_pkr": 269.0,
+      "min_target_pkr": 220.0,
+      "max_target_pkr": 318.0,
+      "implied_upside_pct": null,
+      "eps_fy1_pkr": null,
+      "eps_fy2_pkr": null,
+      "broker_picks_count": 2,
+      "total_brokers": 15,
+      "broker_targets": [
+        {
+          "broker": "AKD Securities",
+          "target_price_pkr": 318.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "JS Global",
+          "target_price_pkr": 220.0,
+          "rating": "BUY"
+        }
+      ],
+      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+    },
+    "BBFL": {
+      "symbol": "BBFL",
+      "source": "TickerAnalysts (3/15 Brokers)",
+      "consensus_rating": "Outperform",
+      "target_price_pkr": null,
+      "min_target_pkr": null,
+      "max_target_pkr": null,
+      "implied_upside_pct": null,
+      "eps_fy1_pkr": null,
+      "eps_fy2_pkr": null,
+      "broker_picks_count": 3,
+      "total_brokers": 15,
+      "broker_targets": [
+        {
+          "broker": "Alpha Capital",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        },
+        {
+          "broker": "Darson Securities",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        },
+        {
+          "broker": "Taurus Securities",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        }
+      ],
+      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+    },
+    "BFAGRO": {
+      "symbol": "BFAGRO",
+      "source": "TickerAnalysts (1/15 Brokers)",
+      "consensus_rating": "Outperform",
+      "target_price_pkr": 57.0,
+      "min_target_pkr": 57.0,
+      "max_target_pkr": 57.0,
+      "implied_upside_pct": null,
+      "eps_fy1_pkr": null,
+      "eps_fy2_pkr": null,
+      "broker_picks_count": 1,
+      "total_brokers": 15,
+      "broker_targets": [
+        {
+          "broker": "JS Global",
+          "target_price_pkr": 57.0,
+          "rating": "BUY"
+        }
+      ],
+      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+    },
+    "BOP": {
+      "symbol": "BOP",
+      "source": "TickerAnalysts (2/15 Brokers)",
+      "consensus_rating": "Outperform",
+      "target_price_pkr": 46.0,
+      "min_target_pkr": 46.0,
+      "max_target_pkr": 46.0,
+      "implied_upside_pct": null,
+      "eps_fy1_pkr": null,
+      "eps_fy2_pkr": null,
+      "broker_picks_count": 2,
+      "total_brokers": 15,
+      "broker_targets": [
+        {
+          "broker": "Taurus Securities",
+          "target_price_pkr": 46.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "BMA Capital",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        }
+      ],
+      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+    },
+    "BWHL": {
+      "symbol": "BWHL",
+      "source": "TickerAnalysts (1/15 Brokers)",
+      "consensus_rating": "Outperform",
+      "target_price_pkr": 58.0,
+      "min_target_pkr": 58.0,
+      "max_target_pkr": 58.0,
+      "implied_upside_pct": null,
+      "eps_fy1_pkr": null,
+      "eps_fy2_pkr": null,
+      "broker_picks_count": 1,
+      "total_brokers": 15,
+      "broker_targets": [
+        {
+          "broker": "BMA Capital",
+          "target_price_pkr": 58.0,
+          "rating": "ALPHA STOCK"
+        }
+      ],
+      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
     },
     "CHCC": {
       "symbol": "CHCC",
-      "source": "StockAnalysis Consensus",
-      "consensus_rating": "Strong Buy",
-      "target_price_pkr": null,
+      "source": "TickerAnalysts (4/15 Brokers)",
+      "consensus_rating": "Buy",
+      "target_price_pkr": 489.5,
+      "min_target_pkr": 467.0,
+      "max_target_pkr": 512.0,
       "implied_upside_pct": null,
       "eps_fy1_pkr": 37.34,
       "eps_fy2_pkr": 41.92,
-      "updated_at_utc": "2026-12-12T20:13:56.808273+00:00"
+      "broker_picks_count": 4,
+      "total_brokers": 15,
+      "broker_targets": [
+        {
+          "broker": "IGI Securities",
+          "target_price_pkr": 512.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "JS Global",
+          "target_price_pkr": 467.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "BMA Capital",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        },
+        {
+          "broker": "Topline Securities",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        }
+      ],
+      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+    },
+    "CNERGY": {
+      "symbol": "CNERGY",
+      "source": "TickerAnalysts (1/15 Brokers)",
+      "consensus_rating": "Outperform",
+      "target_price_pkr": 12.0,
+      "min_target_pkr": 12.0,
+      "max_target_pkr": 12.0,
+      "implied_upside_pct": null,
+      "eps_fy1_pkr": null,
+      "eps_fy2_pkr": null,
+      "broker_picks_count": 1,
+      "total_brokers": 15,
+      "broker_targets": [
+        {
+          "broker": "Taurus Securities",
+          "target_price_pkr": 12.0,
+          "rating": "BUY"
+        }
+      ],
+      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+    },
+    "CPHL": {
+      "symbol": "CPHL",
+      "source": "TickerAnalysts (1/15 Brokers)",
+      "consensus_rating": "Outperform",
+      "target_price_pkr": null,
+      "min_target_pkr": null,
+      "max_target_pkr": null,
+      "implied_upside_pct": null,
+      "eps_fy1_pkr": null,
+      "eps_fy2_pkr": null,
+      "broker_picks_count": 1,
+      "total_brokers": 15,
+      "broker_targets": [
+        {
+          "broker": "Taurus Securities",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        }
+      ],
+      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
     },
     "DGKC": {
       "symbol": "DGKC",
-      "source": "StockAnalysis Consensus",
-      "consensus_rating": "Strong Buy",
-      "target_price_pkr": null,
+      "source": "TickerAnalysts (4/15 Brokers)",
+      "consensus_rating": "Buy",
+      "target_price_pkr": 354.0,
+      "min_target_pkr": 325.0,
+      "max_target_pkr": 389.0,
       "implied_upside_pct": null,
       "eps_fy1_pkr": 26.08,
       "eps_fy2_pkr": 25.05,
-      "updated_at_utc": "2026-12-12T20:13:56.574711+00:00"
+      "broker_picks_count": 4,
+      "total_brokers": 15,
+      "broker_targets": [
+        {
+          "broker": "AKD Securities",
+          "target_price_pkr": 389.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "BMA Capital",
+          "target_price_pkr": 348.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "JS Global",
+          "target_price_pkr": 325.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "K-Trade",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        }
+      ],
+      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
     },
     "EFERT": {
       "symbol": "EFERT",
-      "source": "StockAnalysis Consensus",
+      "source": "TickerAnalysts (4/15 Brokers)",
       "consensus_rating": "Buy",
-      "target_price_pkr": null,
+      "target_price_pkr": 255.25,
+      "min_target_pkr": 239.0,
+      "max_target_pkr": 278.0,
       "implied_upside_pct": null,
       "eps_fy1_pkr": 16.95,
       "eps_fy2_pkr": 19.48,
-      "updated_at_utc": "2026-12-12T20:13:55.994064+00:00"
+      "broker_picks_count": 4,
+      "total_brokers": 15,
+      "broker_targets": [
+        {
+          "broker": "Foundation Securities",
+          "target_price_pkr": 278.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Al-Habib",
+          "target_price_pkr": 254.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "JS Global",
+          "target_price_pkr": 250.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "K-Trade",
+          "target_price_pkr": 239.0,
+          "rating": "BUY"
+        }
+      ],
+      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+    },
+    "ENGROH": {
+      "symbol": "ENGROH",
+      "source": "TickerAnalysts (3/15 Brokers)",
+      "consensus_rating": "Outperform",
+      "target_price_pkr": 351.0,
+      "min_target_pkr": 351.0,
+      "max_target_pkr": 351.0,
+      "implied_upside_pct": null,
+      "eps_fy1_pkr": null,
+      "eps_fy2_pkr": null,
+      "broker_picks_count": 3,
+      "total_brokers": 15,
+      "broker_targets": [
+        {
+          "broker": "AKD Securities",
+          "target_price_pkr": 351.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "K-Trade",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        },
+        {
+          "broker": "Topline Securities",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        }
+      ],
+      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+    },
+    "EPCL": {
+      "symbol": "EPCL",
+      "source": "TickerAnalysts (1/15 Brokers)",
+      "consensus_rating": "Outperform",
+      "target_price_pkr": 32.0,
+      "min_target_pkr": 32.0,
+      "max_target_pkr": 32.0,
+      "implied_upside_pct": null,
+      "eps_fy1_pkr": null,
+      "eps_fy2_pkr": null,
+      "broker_picks_count": 1,
+      "total_brokers": 15,
+      "broker_targets": [
+        {
+          "broker": "JS Global",
+          "target_price_pkr": 32.0,
+          "rating": "BUY"
+        }
+      ],
+      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+    },
+    "FABL": {
+      "symbol": "FABL",
+      "source": "TickerAnalysts (2/15 Brokers)",
+      "consensus_rating": "Outperform",
+      "target_price_pkr": 120.0,
+      "min_target_pkr": 120.0,
+      "max_target_pkr": 120.0,
+      "implied_upside_pct": null,
+      "eps_fy1_pkr": null,
+      "eps_fy2_pkr": null,
+      "broker_picks_count": 2,
+      "total_brokers": 15,
+      "broker_targets": [
+        {
+          "broker": "JS Global",
+          "target_price_pkr": 120.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Intermarket Securities",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        }
+      ],
+      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
     },
     "FATIMA": {
       "symbol": "FATIMA",
-      "source": "StockAnalysis Consensus",
-      "consensus_rating": "Buy",
-      "target_price_pkr": null,
+      "source": "TickerAnalysts (3/15 Brokers)",
+      "consensus_rating": "Outperform",
+      "target_price_pkr": 185.5,
+      "min_target_pkr": 166.0,
+      "max_target_pkr": 205.0,
       "implied_upside_pct": null,
       "eps_fy1_pkr": 20.03,
       "eps_fy2_pkr": 21.16,
-      "updated_at_utc": "2026-12-12T20:13:56.121296+00:00"
+      "broker_picks_count": 3,
+      "total_brokers": 15,
+      "broker_targets": [
+        {
+          "broker": "Ismail Iqbal Securities",
+          "target_price_pkr": 205.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "K-Trade",
+          "target_price_pkr": 166.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Alpha Capital",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        }
+      ],
+      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
     },
     "FCCL": {
       "symbol": "FCCL",
-      "source": "StockAnalysis Consensus",
+      "source": "TickerAnalysts (11/15 Brokers)",
       "consensus_rating": "Strong Buy",
-      "target_price_pkr": null,
+      "target_price_pkr": 77.74,
+      "min_target_pkr": 68.0,
+      "max_target_pkr": 89.0,
       "implied_upside_pct": null,
       "eps_fy1_pkr": 6.6,
       "eps_fy2_pkr": 8.3,
-      "updated_at_utc": "2026-12-12T20:13:56.924378+00:00"
+      "broker_picks_count": 11,
+      "total_brokers": 15,
+      "broker_targets": [
+        {
+          "broker": "Taurus Securities",
+          "target_price_pkr": 89.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "AKD Securities",
+          "target_price_pkr": 88.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Al-Habib",
+          "target_price_pkr": 81.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "BMA Capital",
+          "target_price_pkr": 78.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Darson Securities",
+          "target_price_pkr": 77.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Insight Securities",
+          "target_price_pkr": 77.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "K-Trade",
+          "target_price_pkr": 77.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "JS Global",
+          "target_price_pkr": 72.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Arif Habib Limited",
+          "target_price_pkr": 70.4,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Alpha Capital",
+          "target_price_pkr": 68.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Topline Securities",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        }
+      ],
+      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
     },
     "FFC": {
       "symbol": "FFC",
       "source": "TickerAnalysts (11/15 Brokers)",
       "consensus_rating": "Strong Buy",
-      "target_price_pkr": 692.0,
-      "min_target_pkr": 692.0,
-      "max_target_pkr": 692.0,
+      "target_price_pkr": 691.6,
+      "min_target_pkr": 634.0,
+      "max_target_pkr": 801.0,
       "implied_upside_pct": null,
       "eps_fy1_pkr": 51.69,
       "eps_fy2_pkr": 62.5,
       "broker_picks_count": 11,
       "total_brokers": 15,
-      "broker_targets": [],
-      "updated_at_utc": "2026-12-12T20:14:47.633461+00:00"
+      "broker_targets": [
+        {
+          "broker": "AKD Securities",
+          "target_price_pkr": 801.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Arif Habib Limited",
+          "target_price_pkr": 712.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Ismail Iqbal Securities",
+          "target_price_pkr": 709.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "JS Global",
+          "target_price_pkr": 700.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Al-Habib",
+          "target_price_pkr": 678.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "IGI Securities",
+          "target_price_pkr": 678.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Darson Securities",
+          "target_price_pkr": 674.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Taurus Securities",
+          "target_price_pkr": 670.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Alpha Capital",
+          "target_price_pkr": 660.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "K-Trade",
+          "target_price_pkr": 634.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Topline Securities",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        }
+      ],
+      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+    },
+    "GAL": {
+      "symbol": "GAL",
+      "source": "TickerAnalysts (4/15 Brokers)",
+      "consensus_rating": "Buy",
+      "target_price_pkr": 787.5,
+      "min_target_pkr": 780.0,
+      "max_target_pkr": 795.0,
+      "implied_upside_pct": null,
+      "eps_fy1_pkr": null,
+      "eps_fy2_pkr": null,
+      "broker_picks_count": 4,
+      "total_brokers": 15,
+      "broker_targets": [
+        {
+          "broker": "IGI Securities",
+          "target_price_pkr": 795.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "JS Global",
+          "target_price_pkr": 780.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "BMA Capital",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        },
+        {
+          "broker": "Topline Securities",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        }
+      ],
+      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+    },
+    "GCIL": {
+      "symbol": "GCIL",
+      "source": "TickerAnalysts (5/15 Brokers)",
+      "consensus_rating": "Buy",
+      "target_price_pkr": null,
+      "min_target_pkr": null,
+      "max_target_pkr": null,
+      "implied_upside_pct": null,
+      "eps_fy1_pkr": null,
+      "eps_fy2_pkr": null,
+      "broker_picks_count": 5,
+      "total_brokers": 15,
+      "broker_targets": [
+        {
+          "broker": "Alpha Capital",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        },
+        {
+          "broker": "BMA Capital",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        },
+        {
+          "broker": "IGI Securities",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        },
+        {
+          "broker": "Insight Securities",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        },
+        {
+          "broker": "Taurus Securities",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        }
+      ],
+      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+    },
+    "GCWL": {
+      "symbol": "GCWL",
+      "source": "TickerAnalysts (3/15 Brokers)",
+      "consensus_rating": "Outperform",
+      "target_price_pkr": null,
+      "min_target_pkr": null,
+      "max_target_pkr": null,
+      "implied_upside_pct": null,
+      "eps_fy1_pkr": null,
+      "eps_fy2_pkr": null,
+      "broker_picks_count": 3,
+      "total_brokers": 15,
+      "broker_targets": [
+        {
+          "broker": "Arif Habib Limited",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        },
+        {
+          "broker": "Darson Securities",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        },
+        {
+          "broker": "Intermarket Securities",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        }
+      ],
+      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+    },
+    "GHGL": {
+      "symbol": "GHGL",
+      "source": "TickerAnalysts (1/15 Brokers)",
+      "consensus_rating": "Outperform",
+      "target_price_pkr": 58.0,
+      "min_target_pkr": 58.0,
+      "max_target_pkr": 58.0,
+      "implied_upside_pct": null,
+      "eps_fy1_pkr": null,
+      "eps_fy2_pkr": null,
+      "broker_picks_count": 1,
+      "total_brokers": 15,
+      "broker_targets": [
+        {
+          "broker": "BMA Capital",
+          "target_price_pkr": 58.0,
+          "rating": "BUY"
+        }
+      ],
+      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+    },
+    "GHNI": {
+      "symbol": "GHNI",
+      "source": "TickerAnalysts (2/15 Brokers)",
+      "consensus_rating": "Outperform",
+      "target_price_pkr": null,
+      "min_target_pkr": null,
+      "max_target_pkr": null,
+      "implied_upside_pct": null,
+      "eps_fy1_pkr": null,
+      "eps_fy2_pkr": null,
+      "broker_picks_count": 2,
+      "total_brokers": 15,
+      "broker_targets": [
+        {
+          "broker": "Arif Habib Limited",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        },
+        {
+          "broker": "Intermarket Securities",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        }
+      ],
+      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+    },
+    "GLAXO": {
+      "symbol": "GLAXO",
+      "source": "TickerAnalysts (3/15 Brokers)",
+      "consensus_rating": "Outperform",
+      "target_price_pkr": 600.0,
+      "min_target_pkr": 600.0,
+      "max_target_pkr": 600.0,
+      "implied_upside_pct": null,
+      "eps_fy1_pkr": null,
+      "eps_fy2_pkr": null,
+      "broker_picks_count": 3,
+      "total_brokers": 15,
+      "broker_targets": [
+        {
+          "broker": "JS Global",
+          "target_price_pkr": 600.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "BMA Capital",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        },
+        {
+          "broker": "Topline Securities",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        }
+      ],
+      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+    },
+    "GWLC": {
+      "symbol": "GWLC",
+      "source": "TickerAnalysts (3/15 Brokers)",
+      "consensus_rating": "Outperform",
+      "target_price_pkr": 87.0,
+      "min_target_pkr": 87.0,
+      "max_target_pkr": 87.0,
+      "implied_upside_pct": null,
+      "eps_fy1_pkr": null,
+      "eps_fy2_pkr": null,
+      "broker_picks_count": 3,
+      "total_brokers": 15,
+      "broker_targets": [
+        {
+          "broker": "BMA Capital",
+          "target_price_pkr": 87.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Intermarket Securities",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        },
+        {
+          "broker": "K-Trade",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        }
+      ],
+      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+    },
+    "HALEON": {
+      "symbol": "HALEON",
+      "source": "TickerAnalysts (5/15 Brokers)",
+      "consensus_rating": "Buy",
+      "target_price_pkr": 1246.0,
+      "min_target_pkr": 1174.0,
+      "max_target_pkr": 1318.0,
+      "implied_upside_pct": null,
+      "eps_fy1_pkr": null,
+      "eps_fy2_pkr": null,
+      "broker_picks_count": 5,
+      "total_brokers": 15,
+      "broker_targets": [
+        {
+          "broker": "BMA Capital",
+          "target_price_pkr": 1318.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "IGI Securities",
+          "target_price_pkr": 1174.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Alpha Capital",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        },
+        {
+          "broker": "Darson Securities",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        },
+        {
+          "broker": "Ismail Iqbal Securities",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        }
+      ],
+      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
     },
     "HBL": {
       "symbol": "HBL",
-      "source": "StockAnalysis Consensus",
-      "consensus_rating": "Strong Buy",
-      "target_price_pkr": null,
+      "source": "TickerAnalysts (7/15 Brokers)",
+      "consensus_rating": "Buy",
+      "target_price_pkr": 392.83,
+      "min_target_pkr": 346.0,
+      "max_target_pkr": 483.0,
       "implied_upside_pct": null,
       "eps_fy1_pkr": 45.48,
       "eps_fy2_pkr": 50.96,
-      "updated_at_utc": "2026-12-12T20:13:54.984805+00:00"
+      "broker_picks_count": 7,
+      "total_brokers": 15,
+      "broker_targets": [
+        {
+          "broker": "AKD Securities",
+          "target_price_pkr": 483.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Taurus Securities",
+          "target_price_pkr": 400.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Intermarket Securities",
+          "target_price_pkr": 380.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Al-Habib",
+          "target_price_pkr": 378.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "K-Trade",
+          "target_price_pkr": 370.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "JS Global",
+          "target_price_pkr": 346.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Topline Securities",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        }
+      ],
+      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
     },
     "HCAR": {
       "symbol": "HCAR",
@@ -115,47 +1102,291 @@
       "implied_upside_pct": null,
       "eps_fy1_pkr": 22.64,
       "eps_fy2_pkr": 34.97,
-      "updated_at_utc": "2026-12-12T20:13:59.312018+00:00"
+      "updated_at_utc": "2026-12-12T20:20:25.470158+00:00"
+    },
+    "HINOON": {
+      "symbol": "HINOON",
+      "source": "TickerAnalysts (1/15 Brokers)",
+      "consensus_rating": "Outperform",
+      "target_price_pkr": null,
+      "min_target_pkr": null,
+      "max_target_pkr": null,
+      "implied_upside_pct": null,
+      "eps_fy1_pkr": null,
+      "eps_fy2_pkr": null,
+      "broker_picks_count": 1,
+      "total_brokers": 15,
+      "broker_targets": [
+        {
+          "broker": "Topline Securities",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        }
+      ],
+      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+    },
+    "HMB": {
+      "symbol": "HMB",
+      "source": "TickerAnalysts (1/15 Brokers)",
+      "consensus_rating": "Outperform",
+      "target_price_pkr": 130.0,
+      "min_target_pkr": 130.0,
+      "max_target_pkr": 130.0,
+      "implied_upside_pct": null,
+      "eps_fy1_pkr": null,
+      "eps_fy2_pkr": null,
+      "broker_picks_count": 1,
+      "total_brokers": 15,
+      "broker_targets": [
+        {
+          "broker": "JS Global",
+          "target_price_pkr": 130.0,
+          "rating": "BUY"
+        }
+      ],
+      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+    },
+    "HTL": {
+      "symbol": "HTL",
+      "source": "TickerAnalysts (2/15 Brokers)",
+      "consensus_rating": "Outperform",
+      "target_price_pkr": null,
+      "min_target_pkr": null,
+      "max_target_pkr": null,
+      "implied_upside_pct": null,
+      "eps_fy1_pkr": null,
+      "eps_fy2_pkr": null,
+      "broker_picks_count": 2,
+      "total_brokers": 15,
+      "broker_targets": [
+        {
+          "broker": "Darson Securities",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        },
+        {
+          "broker": "Intermarket Securities",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        }
+      ],
+      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
     },
     "HUBC": {
       "symbol": "HUBC",
-      "source": "StockAnalysis Consensus",
-      "consensus_rating": "Buy",
-      "target_price_pkr": null,
+      "source": "TickerAnalysts (1/15 Brokers)",
+      "consensus_rating": "Outperform",
+      "target_price_pkr": 220.0,
+      "min_target_pkr": 220.0,
+      "max_target_pkr": 220.0,
       "implied_upside_pct": null,
       "eps_fy1_pkr": 38.26,
       "eps_fy2_pkr": 37.28,
-      "updated_at_utc": "2026-12-12T20:13:54.221028+00:00"
+      "broker_picks_count": 1,
+      "total_brokers": 15,
+      "broker_targets": [
+        {
+          "broker": "JS Global",
+          "target_price_pkr": 220.0,
+          "rating": "BUY"
+        }
+      ],
+      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+    },
+    "ICL": {
+      "symbol": "ICL",
+      "source": "TickerAnalysts (1/15 Brokers)",
+      "consensus_rating": "Outperform",
+      "target_price_pkr": null,
+      "min_target_pkr": null,
+      "max_target_pkr": null,
+      "implied_upside_pct": null,
+      "eps_fy1_pkr": null,
+      "eps_fy2_pkr": null,
+      "broker_picks_count": 1,
+      "total_brokers": 15,
+      "broker_targets": [
+        {
+          "broker": "Arif Habib Limited",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        }
+      ],
+      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
     },
     "ILP": {
       "symbol": "ILP",
-      "source": "StockAnalysis Consensus",
+      "source": "TickerAnalysts (8/15 Brokers)",
       "consensus_rating": "Strong Buy",
-      "target_price_pkr": null,
+      "target_price_pkr": 106.71,
+      "min_target_pkr": 97.0,
+      "max_target_pkr": 122.0,
       "implied_upside_pct": null,
       "eps_fy1_pkr": 9.38,
       "eps_fy2_pkr": 12.5,
-      "updated_at_utc": "2026-12-12T20:13:59.796297+00:00"
+      "broker_picks_count": 8,
+      "total_brokers": 15,
+      "broker_targets": [
+        {
+          "broker": "AKD Securities",
+          "target_price_pkr": 122.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Ismail Iqbal Securities",
+          "target_price_pkr": 116.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "JS Global",
+          "target_price_pkr": 108.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "IGI Securities",
+          "target_price_pkr": 103.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Foundation Securities",
+          "target_price_pkr": 101.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Taurus Securities",
+          "target_price_pkr": 100.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Al-Habib",
+          "target_price_pkr": 97.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Topline Securities",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        }
+      ],
+      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
     },
     "INDU": {
       "symbol": "INDU",
-      "source": "StockAnalysis Consensus",
-      "consensus_rating": "Strong Buy",
-      "target_price_pkr": null,
+      "source": "TickerAnalysts (7/15 Brokers)",
+      "consensus_rating": "Buy",
+      "target_price_pkr": 2875.33,
+      "min_target_pkr": 2270.0,
+      "max_target_pkr": 3966.0,
       "implied_upside_pct": null,
       "eps_fy1_pkr": 324.5,
       "eps_fy2_pkr": 352.45,
-      "updated_at_utc": "2026-12-12T20:13:58.963057+00:00"
+      "broker_picks_count": 7,
+      "total_brokers": 15,
+      "broker_targets": [
+        {
+          "broker": "AKD Securities",
+          "target_price_pkr": 3966.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Darson Securities",
+          "target_price_pkr": 2969.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "IGI Securities",
+          "target_price_pkr": 2750.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Taurus Securities",
+          "target_price_pkr": 2700.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Al-Habib",
+          "target_price_pkr": 2597.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Arif Habib Limited",
+          "target_price_pkr": 2270.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Topline Securities",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        }
+      ],
+      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+    },
+    "INIL": {
+      "symbol": "INIL",
+      "source": "TickerAnalysts (1/15 Brokers)",
+      "consensus_rating": "Outperform",
+      "target_price_pkr": 12.0,
+      "min_target_pkr": 12.0,
+      "max_target_pkr": 12.0,
+      "implied_upside_pct": null,
+      "eps_fy1_pkr": null,
+      "eps_fy2_pkr": null,
+      "broker_picks_count": 1,
+      "total_brokers": 15,
+      "broker_targets": [
+        {
+          "broker": "Taurus Securities",
+          "target_price_pkr": 12.0,
+          "rating": "ALPHA STOCK"
+        }
+      ],
+      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
     },
     "ISL": {
       "symbol": "ISL",
-      "source": "StockAnalysis Consensus",
+      "source": "TickerAnalysts (6/15 Brokers)",
       "consensus_rating": "Buy",
-      "target_price_pkr": null,
+      "target_price_pkr": 153.6,
+      "min_target_pkr": 138.0,
+      "max_target_pkr": 160.0,
       "implied_upside_pct": null,
       "eps_fy1_pkr": 8.44,
       "eps_fy2_pkr": 10.1,
-      "updated_at_utc": "2026-12-12T20:14:00.947473+00:00"
+      "broker_picks_count": 6,
+      "total_brokers": 15,
+      "broker_targets": [
+        {
+          "broker": "Foundation Securities",
+          "target_price_pkr": 160.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "IGI Securities",
+          "target_price_pkr": 160.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "BMA Capital",
+          "target_price_pkr": 159.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "AKD Securities",
+          "target_price_pkr": 151.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Taurus Securities",
+          "target_price_pkr": 138.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Alpha Capital",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        }
+      ],
+      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
     },
     "KAPCO": {
       "symbol": "KAPCO",
@@ -165,29 +1396,61 @@
       "implied_upside_pct": null,
       "eps_fy1_pkr": 2.86,
       "eps_fy2_pkr": 4.46,
-      "updated_at_utc": "2026-12-12T20:13:54.352485+00:00"
+      "updated_at_utc": "2026-12-12T20:20:20.513094+00:00"
     },
     "KOHC": {
       "symbol": "KOHC",
-      "source": "StockAnalysis Consensus",
-      "consensus_rating": "Strong Buy",
-      "target_price_pkr": null,
+      "source": "TickerAnalysts (5/15 Brokers)",
+      "consensus_rating": "Buy",
+      "target_price_pkr": 151.64,
+      "min_target_pkr": 143.0,
+      "max_target_pkr": 167.6,
       "implied_upside_pct": null,
       "eps_fy1_pkr": 11.64,
       "eps_fy2_pkr": 13.89,
-      "updated_at_utc": "2026-12-12T20:13:57.672886+00:00"
+      "broker_picks_count": 5,
+      "total_brokers": 15,
+      "broker_targets": [
+        {
+          "broker": "Darson Securities",
+          "target_price_pkr": 167.6,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Arif Habib Limited",
+          "target_price_pkr": 154.6,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Intermarket Securities",
+          "target_price_pkr": 150.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Insight Securities",
+          "target_price_pkr": 143.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "JS Global",
+          "target_price_pkr": 143.0,
+          "rating": "BUY"
+        }
+      ],
+      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
     },
     "LUCK": {
       "symbol": "LUCK",
-      "source": "Multi-Broker (Arif Habib Limited)",
-      "consensus_rating": "Buy",
-      "target_price_pkr": 1359.2,
+      "source": "TickerAnalysts (9/15 Brokers)",
+      "consensus_rating": "Strong Buy",
+      "target_price_pkr": 696.58,
+      "min_target_pkr": 560.0,
+      "max_target_pkr": 1359.2,
       "implied_upside_pct": null,
       "eps_fy1_pkr": 31.83,
       "eps_fy2_pkr": 68.34,
-      "updated_at_utc": "2026-12-12T20:15:08.215884+00:00",
-      "min_target_pkr": 1359.2,
-      "max_target_pkr": 1359.2,
+      "broker_picks_count": 9,
+      "total_brokers": 15,
       "broker_targets": [
         {
           "broker": "Arif Habib Limited",
@@ -196,20 +1459,67 @@
           "target_horizon": "Dec 2026",
           "report_date": "2026-12-12",
           "pdf_url": "https://www.arifhabibltd.com/downloads/Daily_Call/LuckyCementLimited-2021-02-16.pdf"
+        },
+        {
+          "broker": "AKD Securities",
+          "target_price_pkr": 731.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Taurus Securities",
+          "target_price_pkr": 619.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Foundation Securities",
+          "target_price_pkr": 615.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "K-Trade",
+          "target_price_pkr": 615.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Ismail Iqbal Securities",
+          "target_price_pkr": 604.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Al-Habib",
+          "target_price_pkr": 596.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "JS Global",
+          "target_price_pkr": 570.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "IGI Securities",
+          "target_price_pkr": 560.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Topline Securities",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
         }
-      ]
+      ],
+      "updated_at_utc": "2026-12-12T20:22:33.361872+00:00"
     },
     "MARI": {
       "symbol": "MARI",
-      "source": "Multi-Broker (Arif Habib Limited)",
-      "consensus_rating": "Buy",
-      "target_price_pkr": 1962.5,
+      "source": "TickerAnalysts (1/15 Brokers)",
+      "consensus_rating": "Outperform",
+      "target_price_pkr": 1358.75,
+      "min_target_pkr": 755.0,
+      "max_target_pkr": 1962.5,
       "implied_upside_pct": null,
       "eps_fy1_pkr": 72.52,
       "eps_fy2_pkr": 71.4,
-      "updated_at_utc": "2026-12-12T20:15:08.215884+00:00",
-      "min_target_pkr": 1962.5,
-      "max_target_pkr": 1962.5,
+      "broker_picks_count": 1,
+      "total_brokers": 15,
       "broker_targets": [
         {
           "broker": "Arif Habib Limited",
@@ -218,53 +1528,361 @@
           "target_horizon": "Dec 2026",
           "report_date": "2026-12-12",
           "pdf_url": "https://www.arifhabibltd.com/downloads/Daily_Call/MARI-DecappingofDividends-2021-02-04.pdf"
+        },
+        {
+          "broker": "JS Global",
+          "target_price_pkr": 755.0,
+          "rating": "BUY"
         }
-      ]
+      ],
+      "updated_at_utc": "2026-12-12T20:22:33.361872+00:00"
+    },
+    "MCB": {
+      "symbol": "MCB",
+      "source": "TickerAnalysts (7/15 Brokers)",
+      "consensus_rating": "Buy",
+      "target_price_pkr": 456.17,
+      "min_target_pkr": 435.0,
+      "max_target_pkr": 487.0,
+      "implied_upside_pct": null,
+      "eps_fy1_pkr": null,
+      "eps_fy2_pkr": null,
+      "broker_picks_count": 7,
+      "total_brokers": 15,
+      "broker_targets": [
+        {
+          "broker": "Ismail Iqbal Securities",
+          "target_price_pkr": 487.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Taurus Securities",
+          "target_price_pkr": 468.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "IGI Securities",
+          "target_price_pkr": 467.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Intermarket Securities",
+          "target_price_pkr": 440.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "JS Global",
+          "target_price_pkr": 440.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Alpha Capital",
+          "target_price_pkr": 435.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "K-Trade",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        }
+      ],
+      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
     },
     "MEBL": {
       "symbol": "MEBL",
-      "source": "StockAnalysis Consensus",
+      "source": "TickerAnalysts (9/15 Brokers)",
       "consensus_rating": "Strong Buy",
-      "target_price_pkr": null,
+      "target_price_pkr": 566.86,
+      "min_target_pkr": 528.0,
+      "max_target_pkr": 672.0,
       "implied_upside_pct": null,
       "eps_fy1_pkr": 50.15,
       "eps_fy2_pkr": 54.22,
-      "updated_at_utc": "2026-12-12T20:13:54.882051+00:00"
+      "broker_picks_count": 9,
+      "total_brokers": 15,
+      "broker_targets": [
+        {
+          "broker": "AKD Securities",
+          "target_price_pkr": 672.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Taurus Securities",
+          "target_price_pkr": 623.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Al-Habib",
+          "target_price_pkr": 544.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Intermarket Securities",
+          "target_price_pkr": 540.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Arif Habib Limited",
+          "target_price_pkr": 531.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "JS Global",
+          "target_price_pkr": 530.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Darson Securities",
+          "target_price_pkr": 528.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "K-Trade",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        },
+        {
+          "broker": "Topline Securities",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        }
+      ],
+      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
     },
     "MLCF": {
       "symbol": "MLCF",
       "source": "TickerAnalysts (11/15 Brokers)",
       "consensus_rating": "Strong Buy",
-      "target_price_pkr": 158.0,
-      "min_target_pkr": 158.0,
-      "max_target_pkr": 158.0,
+      "target_price_pkr": 158.3,
+      "min_target_pkr": 150.0,
+      "max_target_pkr": 172.0,
       "implied_upside_pct": null,
       "eps_fy1_pkr": 11.34,
       "eps_fy2_pkr": 16.5,
       "broker_picks_count": 11,
       "total_brokers": 15,
-      "broker_targets": [],
-      "updated_at_utc": "2026-12-12T20:14:47.633461+00:00"
+      "broker_targets": [
+        {
+          "broker": "Ismail Iqbal Securities",
+          "target_price_pkr": 172.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "IGI Securities",
+          "target_price_pkr": 165.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "JS Global",
+          "target_price_pkr": 164.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Foundation Securities",
+          "target_price_pkr": 162.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Al-Habib",
+          "target_price_pkr": 156.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Alpha Capital",
+          "target_price_pkr": 156.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Taurus Securities",
+          "target_price_pkr": 156.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "BMA Capital",
+          "target_price_pkr": 151.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "K-Trade",
+          "target_price_pkr": 151.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Intermarket Securities",
+          "target_price_pkr": 150.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Topline Securities",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        }
+      ],
+      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
     },
     "MUGHAL": {
       "symbol": "MUGHAL",
-      "source": "StockAnalysis Consensus",
+      "source": "TickerAnalysts (7/15 Brokers)",
       "consensus_rating": "Buy",
-      "target_price_pkr": null,
+      "target_price_pkr": 137.0,
+      "min_target_pkr": 123.0,
+      "max_target_pkr": 157.0,
       "implied_upside_pct": null,
       "eps_fy1_pkr": 5.95,
       "eps_fy2_pkr": 15.6,
-      "updated_at_utc": "2026-12-12T20:14:01.655734+00:00"
+      "broker_picks_count": 7,
+      "total_brokers": 15,
+      "broker_targets": [
+        {
+          "broker": "Ismail Iqbal Securities",
+          "target_price_pkr": 157.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "BMA Capital",
+          "target_price_pkr": 140.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "JS Global",
+          "target_price_pkr": 135.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Foundation Securities",
+          "target_price_pkr": 130.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Taurus Securities",
+          "target_price_pkr": 123.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Intermarket Securities",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        },
+        {
+          "broker": "K-Trade",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        }
+      ],
+      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+    },
+    "NATF": {
+      "symbol": "NATF",
+      "source": "TickerAnalysts (5/15 Brokers)",
+      "consensus_rating": "Buy",
+      "target_price_pkr": 502.0,
+      "min_target_pkr": 502.0,
+      "max_target_pkr": 502.0,
+      "implied_upside_pct": null,
+      "eps_fy1_pkr": null,
+      "eps_fy2_pkr": null,
+      "broker_picks_count": 5,
+      "total_brokers": 15,
+      "broker_targets": [
+        {
+          "broker": "JS Global",
+          "target_price_pkr": 502.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "BMA Capital",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        },
+        {
+          "broker": "IGI Securities",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        },
+        {
+          "broker": "Insight Securities",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        },
+        {
+          "broker": "Ismail Iqbal Securities",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        }
+      ],
+      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
     },
     "NBP": {
       "symbol": "NBP",
-      "source": "StockAnalysis Consensus",
-      "consensus_rating": "Strong Buy",
-      "target_price_pkr": null,
+      "source": "TickerAnalysts (6/15 Brokers)",
+      "consensus_rating": "Buy",
+      "target_price_pkr": 263.5,
+      "min_target_pkr": 257.0,
+      "max_target_pkr": 273.5,
       "implied_upside_pct": null,
       "eps_fy1_pkr": 2026.0,
       "eps_fy2_pkr": 2027.0,
-      "updated_at_utc": "2026-12-12T20:13:55.684174+00:00"
+      "broker_picks_count": 6,
+      "total_brokers": 15,
+      "broker_targets": [
+        {
+          "broker": "Arif Habib Limited",
+          "target_price_pkr": 273.5,
+          "rating": "BUY"
+        },
+        {
+          "broker": "IGI Securities",
+          "target_price_pkr": 260.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "K-Trade",
+          "target_price_pkr": 257.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "BMA Capital",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        },
+        {
+          "broker": "Intermarket Securities",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        },
+        {
+          "broker": "Ismail Iqbal Securities",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        }
+      ],
+      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+    },
+    "NCPL": {
+      "symbol": "NCPL",
+      "source": "TickerAnalysts (2/15 Brokers)",
+      "consensus_rating": "Outperform",
+      "target_price_pkr": 74.7,
+      "min_target_pkr": 74.7,
+      "max_target_pkr": 74.7,
+      "implied_upside_pct": null,
+      "eps_fy1_pkr": null,
+      "eps_fy2_pkr": null,
+      "broker_picks_count": 2,
+      "total_brokers": 15,
+      "broker_targets": [
+        {
+          "broker": "Arif Habib Limited",
+          "target_price_pkr": 74.7,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Intermarket Securities",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        }
+      ],
+      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
     },
     "NEXT": {
       "symbol": "NEXT",
@@ -289,108 +1907,891 @@
     },
     "NML": {
       "symbol": "NML",
-      "source": "StockAnalysis Consensus",
-      "consensus_rating": "Strong Buy",
-      "target_price_pkr": null,
+      "source": "TickerAnalysts (2/15 Brokers)",
+      "consensus_rating": "Outperform",
+      "target_price_pkr": 318.0,
+      "min_target_pkr": 318.0,
+      "max_target_pkr": 318.0,
       "implied_upside_pct": null,
       "eps_fy1_pkr": 15.59,
       "eps_fy2_pkr": 28.0,
-      "updated_at_utc": "2026-12-12T20:13:59.976380+00:00"
+      "broker_picks_count": 2,
+      "total_brokers": 15,
+      "broker_targets": [
+        {
+          "broker": "AKD Securities",
+          "target_price_pkr": 318.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Intermarket Securities",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        }
+      ],
+      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+    },
+    "NPL": {
+      "symbol": "NPL",
+      "source": "TickerAnalysts (2/15 Brokers)",
+      "consensus_rating": "Outperform",
+      "target_price_pkr": 90.0,
+      "min_target_pkr": 90.0,
+      "max_target_pkr": 90.0,
+      "implied_upside_pct": null,
+      "eps_fy1_pkr": null,
+      "eps_fy2_pkr": null,
+      "broker_picks_count": 2,
+      "total_brokers": 15,
+      "broker_targets": [
+        {
+          "broker": "Arif Habib Limited",
+          "target_price_pkr": 90.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Topline Securities",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        }
+      ],
+      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+    },
+    "NRL": {
+      "symbol": "NRL",
+      "source": "TickerAnalysts (1/15 Brokers)",
+      "consensus_rating": "Outperform",
+      "target_price_pkr": 90.0,
+      "min_target_pkr": 90.0,
+      "max_target_pkr": 90.0,
+      "implied_upside_pct": null,
+      "eps_fy1_pkr": null,
+      "eps_fy2_pkr": null,
+      "broker_picks_count": 1,
+      "total_brokers": 15,
+      "broker_targets": [
+        {
+          "broker": "Arif Habib Limited",
+          "target_price_pkr": 90.0,
+          "rating": "ALPHA STOCK"
+        }
+      ],
+      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
     },
     "OGDC": {
       "symbol": "OGDC",
       "source": "TickerAnalysts (11/15 Brokers)",
       "consensus_rating": "Strong Buy",
-      "target_price_pkr": 375.0,
-      "min_target_pkr": 375.0,
-      "max_target_pkr": 375.0,
+      "target_price_pkr": 374.75,
+      "min_target_pkr": 331.0,
+      "max_target_pkr": 522.0,
       "implied_upside_pct": null,
       "eps_fy1_pkr": 56.35,
       "eps_fy2_pkr": 51.9,
       "broker_picks_count": 11,
       "total_brokers": 15,
-      "broker_targets": [],
-      "updated_at_utc": "2026-12-12T20:14:47.633461+00:00"
+      "broker_targets": [
+        {
+          "broker": "AKD Securities",
+          "target_price_pkr": 522.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Taurus Securities",
+          "target_price_pkr": 392.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Foundation Securities",
+          "target_price_pkr": 375.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "JS Global",
+          "target_price_pkr": 370.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "IGI Securities",
+          "target_price_pkr": 368.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Ismail Iqbal Securities",
+          "target_price_pkr": 365.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Arif Habib Limited",
+          "target_price_pkr": 347.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Intermarket Securities",
+          "target_price_pkr": 340.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Darson Securities",
+          "target_price_pkr": 337.5,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Al-Habib",
+          "target_price_pkr": 331.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Topline Securities",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        }
+      ],
+      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+    },
+    "PABC": {
+      "symbol": "PABC",
+      "source": "TickerAnalysts (1/15 Brokers)",
+      "consensus_rating": "Outperform",
+      "target_price_pkr": 129.0,
+      "min_target_pkr": 129.0,
+      "max_target_pkr": 129.0,
+      "implied_upside_pct": null,
+      "eps_fy1_pkr": null,
+      "eps_fy2_pkr": null,
+      "broker_picks_count": 1,
+      "total_brokers": 15,
+      "broker_targets": [
+        {
+          "broker": "JS Global",
+          "target_price_pkr": 129.0,
+          "rating": "BUY"
+        }
+      ],
+      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+    },
+    "PAEL": {
+      "symbol": "PAEL",
+      "source": "TickerAnalysts (5/15 Brokers)",
+      "consensus_rating": "Buy",
+      "target_price_pkr": 77.25,
+      "min_target_pkr": 74.5,
+      "max_target_pkr": 80.0,
+      "implied_upside_pct": null,
+      "eps_fy1_pkr": null,
+      "eps_fy2_pkr": null,
+      "broker_picks_count": 5,
+      "total_brokers": 15,
+      "broker_targets": [
+        {
+          "broker": "Taurus Securities",
+          "target_price_pkr": 80.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Arif Habib Limited",
+          "target_price_pkr": 74.5,
+          "rating": "BUY"
+        },
+        {
+          "broker": "BMA Capital",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        },
+        {
+          "broker": "IGI Securities",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        },
+        {
+          "broker": "Topline Securities",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        }
+      ],
+      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+    },
+    "PAKOXY": {
+      "symbol": "PAKOXY",
+      "source": "TickerAnalysts (3/15 Brokers)",
+      "consensus_rating": "Outperform",
+      "target_price_pkr": null,
+      "min_target_pkr": null,
+      "max_target_pkr": null,
+      "implied_upside_pct": null,
+      "eps_fy1_pkr": null,
+      "eps_fy2_pkr": null,
+      "broker_picks_count": 3,
+      "total_brokers": 15,
+      "broker_targets": [
+        {
+          "broker": "Insight Securities",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        },
+        {
+          "broker": "Ismail Iqbal Securities",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        },
+        {
+          "broker": "Topline Securities",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        }
+      ],
+      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+    },
+    "PAKT": {
+      "symbol": "PAKT",
+      "source": "TickerAnalysts (1/15 Brokers)",
+      "consensus_rating": "Outperform",
+      "target_price_pkr": null,
+      "min_target_pkr": null,
+      "max_target_pkr": null,
+      "implied_upside_pct": null,
+      "eps_fy1_pkr": null,
+      "eps_fy2_pkr": null,
+      "broker_picks_count": 1,
+      "total_brokers": 15,
+      "broker_targets": [
+        {
+          "broker": "Intermarket Securities",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        }
+      ],
+      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+    },
+    "PIBTL": {
+      "symbol": "PIBTL",
+      "source": "TickerAnalysts (3/15 Brokers)",
+      "consensus_rating": "Outperform",
+      "target_price_pkr": null,
+      "min_target_pkr": null,
+      "max_target_pkr": null,
+      "implied_upside_pct": null,
+      "eps_fy1_pkr": null,
+      "eps_fy2_pkr": null,
+      "broker_picks_count": 3,
+      "total_brokers": 15,
+      "broker_targets": [
+        {
+          "broker": "Arif Habib Limited",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        },
+        {
+          "broker": "Darson Securities",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        },
+        {
+          "broker": "Taurus Securities",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        }
+      ],
+      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
     },
     "PIOC": {
       "symbol": "PIOC",
-      "source": "StockAnalysis Consensus",
-      "consensus_rating": "Buy",
-      "target_price_pkr": null,
+      "source": "TickerAnalysts (1/15 Brokers)",
+      "consensus_rating": "Outperform",
+      "target_price_pkr": 383.0,
+      "min_target_pkr": 383.0,
+      "max_target_pkr": 383.0,
       "implied_upside_pct": null,
       "eps_fy1_pkr": 29.03,
       "eps_fy2_pkr": 32.82,
-      "updated_at_utc": "2026-12-12T20:13:57.042701+00:00"
+      "broker_picks_count": 1,
+      "total_brokers": 15,
+      "broker_targets": [
+        {
+          "broker": "JS Global",
+          "target_price_pkr": 383.0,
+          "rating": "BUY"
+        }
+      ],
+      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+    },
+    "PKGS": {
+      "symbol": "PKGS",
+      "source": "TickerAnalysts (2/15 Brokers)",
+      "consensus_rating": "Outperform",
+      "target_price_pkr": null,
+      "min_target_pkr": null,
+      "max_target_pkr": null,
+      "implied_upside_pct": null,
+      "eps_fy1_pkr": null,
+      "eps_fy2_pkr": null,
+      "broker_picks_count": 2,
+      "total_brokers": 15,
+      "broker_targets": [
+        {
+          "broker": "IGI Securities",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        },
+        {
+          "broker": "Topline Securities",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        }
+      ],
+      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
     },
     "POL": {
       "symbol": "POL",
-      "source": "StockAnalysis Consensus",
-      "consensus_rating": "Strong Buy",
-      "target_price_pkr": null,
+      "source": "TickerAnalysts (3/15 Brokers)",
+      "consensus_rating": "Outperform",
+      "target_price_pkr": 722.5,
+      "min_target_pkr": 715.0,
+      "max_target_pkr": 730.0,
       "implied_upside_pct": null,
       "eps_fy1_pkr": 119.08,
       "eps_fy2_pkr": 104.3,
-      "updated_at_utc": "2026-12-12T20:13:53.324356+00:00"
+      "broker_picks_count": 3,
+      "total_brokers": 15,
+      "broker_targets": [
+        {
+          "broker": "JS Global",
+          "target_price_pkr": 730.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Intermarket Securities",
+          "target_price_pkr": 715.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "K-Trade",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        }
+      ],
+      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
     },
     "PPL": {
       "symbol": "PPL",
       "source": "TickerAnalysts (14/15 Brokers)",
       "consensus_rating": "Strong Buy",
-      "target_price_pkr": 308.0,
-      "min_target_pkr": 308.0,
-      "max_target_pkr": 308.0,
+      "target_price_pkr": 307.8,
+      "min_target_pkr": 258.4,
+      "max_target_pkr": 419.0,
       "implied_upside_pct": null,
       "eps_fy1_pkr": 36.21,
       "eps_fy2_pkr": 39.85,
       "broker_picks_count": 14,
       "total_brokers": 15,
-      "broker_targets": [],
-      "updated_at_utc": "2026-12-12T20:14:47.633461+00:00"
+      "broker_targets": [
+        {
+          "broker": "Insight Securities",
+          "target_price_pkr": 419.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "AKD Securities",
+          "target_price_pkr": 412.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "JS Global",
+          "target_price_pkr": 330.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Ismail Iqbal Securities",
+          "target_price_pkr": 325.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Alpha Capital",
+          "target_price_pkr": 320.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Taurus Securities",
+          "target_price_pkr": 300.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "IGI Securities",
+          "target_price_pkr": 285.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Intermarket Securities",
+          "target_price_pkr": 285.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Foundation Securities",
+          "target_price_pkr": 275.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Al-Habib",
+          "target_price_pkr": 267.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "K-Trade",
+          "target_price_pkr": 264.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Arif Habib Limited",
+          "target_price_pkr": 261.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Darson Securities",
+          "target_price_pkr": 258.4,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Topline Securities",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        }
+      ],
+      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
     },
     "PSO": {
       "symbol": "PSO",
-      "source": "TickerAnalysts (11/15 Brokers)",
+      "source": "TickerAnalysts (12/15 Brokers)",
       "consensus_rating": "Strong Buy",
-      "target_price_pkr": 668.0,
-      "min_target_pkr": 668.0,
-      "max_target_pkr": 668.0,
+      "target_price_pkr": 667.88,
+      "min_target_pkr": 570.0,
+      "max_target_pkr": 900.0,
       "implied_upside_pct": null,
       "eps_fy1_pkr": 32.1,
       "eps_fy2_pkr": 81.09,
-      "broker_picks_count": 11,
+      "broker_picks_count": 12,
       "total_brokers": 15,
-      "broker_targets": [],
-      "updated_at_utc": "2026-12-12T20:14:47.633461+00:00"
+      "broker_targets": [
+        {
+          "broker": "AKD Securities",
+          "target_price_pkr": 900.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Taurus Securities",
+          "target_price_pkr": 727.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Arif Habib Limited",
+          "target_price_pkr": 711.7,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Insight Securities",
+          "target_price_pkr": 662.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Alpha Capital",
+          "target_price_pkr": 659.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "IGI Securities",
+          "target_price_pkr": 636.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Foundation Securities",
+          "target_price_pkr": 634.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "K-Trade",
+          "target_price_pkr": 627.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "JS Global",
+          "target_price_pkr": 625.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Al-Habib",
+          "target_price_pkr": 595.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Intermarket Securities",
+          "target_price_pkr": 570.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Topline Securities",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        }
+      ],
+      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+    },
+    "PTC": {
+      "symbol": "PTC",
+      "source": "TickerAnalysts (7/15 Brokers)",
+      "consensus_rating": "Buy",
+      "target_price_pkr": 3966.0,
+      "min_target_pkr": 3966.0,
+      "max_target_pkr": 3966.0,
+      "implied_upside_pct": null,
+      "eps_fy1_pkr": null,
+      "eps_fy2_pkr": null,
+      "broker_picks_count": 7,
+      "total_brokers": 15,
+      "broker_targets": [
+        {
+          "broker": "AKD Securities",
+          "target_price_pkr": 3966.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Arif Habib Limited",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        },
+        {
+          "broker": "Intermarket Securities",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        },
+        {
+          "broker": "Ismail Iqbal Securities",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        },
+        {
+          "broker": "K-Trade",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        },
+        {
+          "broker": "Taurus Securities",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        },
+        {
+          "broker": "Topline Securities",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        }
+      ],
+      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
     },
     "SAZEW": {
       "symbol": "SAZEW",
-      "source": "StockAnalysis Consensus",
+      "source": "TickerAnalysts (8/15 Brokers)",
       "consensus_rating": "Strong Buy",
-      "target_price_pkr": null,
+      "target_price_pkr": 2455.33,
+      "min_target_pkr": 2230.0,
+      "max_target_pkr": 2692.0,
       "implied_upside_pct": null,
       "eps_fy1_pkr": 390.51,
       "eps_fy2_pkr": 263.4,
-      "updated_at_utc": "2026-12-12T20:13:59.554022+00:00"
+      "broker_picks_count": 8,
+      "total_brokers": 15,
+      "broker_targets": [
+        {
+          "broker": "Alpha Capital",
+          "target_price_pkr": 2692.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "BMA Capital",
+          "target_price_pkr": 2626.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Insight Securities",
+          "target_price_pkr": 2564.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Foundation Securities",
+          "target_price_pkr": 2313.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Arif Habib Limited",
+          "target_price_pkr": 2307.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Intermarket Securities",
+          "target_price_pkr": 2230.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "K-Trade",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        },
+        {
+          "broker": "Topline Securities",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        }
+      ],
+      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+    },
+    "SEARL": {
+      "symbol": "SEARL",
+      "source": "TickerAnalysts (4/15 Brokers)",
+      "consensus_rating": "Buy",
+      "target_price_pkr": 240.0,
+      "min_target_pkr": 150.0,
+      "max_target_pkr": 330.0,
+      "implied_upside_pct": null,
+      "eps_fy1_pkr": null,
+      "eps_fy2_pkr": null,
+      "broker_picks_count": 4,
+      "total_brokers": 15,
+      "broker_targets": [
+        {
+          "broker": "K-Trade",
+          "target_price_pkr": 330.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Taurus Securities",
+          "target_price_pkr": 150.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Arif Habib Limited",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        },
+        {
+          "broker": "IGI Securities",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        }
+      ],
+      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+    },
+    "SHFA": {
+      "symbol": "SHFA",
+      "source": "TickerAnalysts (3/15 Brokers)",
+      "consensus_rating": "Outperform",
+      "target_price_pkr": null,
+      "min_target_pkr": null,
+      "max_target_pkr": null,
+      "implied_upside_pct": null,
+      "eps_fy1_pkr": null,
+      "eps_fy2_pkr": null,
+      "broker_picks_count": 3,
+      "total_brokers": 15,
+      "broker_targets": [
+        {
+          "broker": "Arif Habib Limited",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        },
+        {
+          "broker": "Insight Securities",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        },
+        {
+          "broker": "Ismail Iqbal Securities",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        }
+      ],
+      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+    },
+    "SITC": {
+      "symbol": "SITC",
+      "source": "TickerAnalysts (2/15 Brokers)",
+      "consensus_rating": "Outperform",
+      "target_price_pkr": 1441.0,
+      "min_target_pkr": 1441.0,
+      "max_target_pkr": 1441.0,
+      "implied_upside_pct": null,
+      "eps_fy1_pkr": null,
+      "eps_fy2_pkr": null,
+      "broker_picks_count": 2,
+      "total_brokers": 15,
+      "broker_targets": [
+        {
+          "broker": "BMA Capital",
+          "target_price_pkr": 1441.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Intermarket Securities",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        }
+      ],
+      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+    },
+    "SRVI": {
+      "symbol": "SRVI",
+      "source": "TickerAnalysts (2/15 Brokers)",
+      "consensus_rating": "Outperform",
+      "target_price_pkr": null,
+      "min_target_pkr": null,
+      "max_target_pkr": null,
+      "implied_upside_pct": null,
+      "eps_fy1_pkr": null,
+      "eps_fy2_pkr": null,
+      "broker_picks_count": 2,
+      "total_brokers": 15,
+      "broker_targets": [
+        {
+          "broker": "IGI Securities",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        },
+        {
+          "broker": "Ismail Iqbal Securities",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        }
+      ],
+      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
     },
     "SYS": {
       "symbol": "SYS",
-      "source": "StockAnalysis Consensus",
-      "consensus_rating": "Strong Buy",
-      "target_price_pkr": null,
+      "source": "TickerAnalysts (6/15 Brokers)",
+      "consensus_rating": "Buy",
+      "target_price_pkr": 225.2,
+      "min_target_pkr": 205.0,
+      "max_target_pkr": 277.0,
       "implied_upside_pct": null,
       "eps_fy1_pkr": 7.44,
       "eps_fy2_pkr": 8.19,
-      "updated_at_utc": "2026-12-12T20:13:57.557221+00:00"
+      "broker_picks_count": 6,
+      "total_brokers": 15,
+      "broker_targets": [
+        {
+          "broker": "AKD Securities",
+          "target_price_pkr": 277.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "K-Trade",
+          "target_price_pkr": 211.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Arif Habib Limited",
+          "target_price_pkr": 207.8,
+          "rating": "BUY"
+        },
+        {
+          "broker": "JS Global",
+          "target_price_pkr": 205.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Alpha Capital",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        },
+        {
+          "broker": "Topline Securities",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        }
+      ],
+      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+    },
+    "TOMCL": {
+      "symbol": "TOMCL",
+      "source": "TickerAnalysts (4/15 Brokers)",
+      "consensus_rating": "Buy",
+      "target_price_pkr": 69.0,
+      "min_target_pkr": 69.0,
+      "max_target_pkr": 69.0,
+      "implied_upside_pct": null,
+      "eps_fy1_pkr": null,
+      "eps_fy2_pkr": null,
+      "broker_picks_count": 4,
+      "total_brokers": 15,
+      "broker_targets": [
+        {
+          "broker": "Al-Habib",
+          "target_price_pkr": 69.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Arif Habib Limited",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        },
+        {
+          "broker": "K-Trade",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        },
+        {
+          "broker": "Taurus Securities",
+          "target_price_pkr": null,
+          "rating": "ALPHA STOCK"
+        }
+      ],
+      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
     },
     "UBL": {
       "symbol": "UBL",
-      "source": "StockAnalysis Consensus",
+      "source": "TickerAnalysts (7/15 Brokers)",
       "consensus_rating": "Buy",
-      "target_price_pkr": null,
+      "target_price_pkr": 516.71,
+      "min_target_pkr": 460.0,
+      "max_target_pkr": 590.0,
       "implied_upside_pct": null,
       "eps_fy1_pkr": 52.13,
       "eps_fy2_pkr": 58.6,
-      "updated_at_utc": "2026-12-12T20:13:55.289247+00:00"
+      "broker_picks_count": 7,
+      "total_brokers": 15,
+      "broker_targets": [
+        {
+          "broker": "AKD Securities",
+          "target_price_pkr": 590.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "K-Trade",
+          "target_price_pkr": 551.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "JS Global",
+          "target_price_pkr": 545.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Ismail Iqbal Securities",
+          "target_price_pkr": 500.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Foundation Securities",
+          "target_price_pkr": 495.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "Darson Securities",
+          "target_price_pkr": 476.0,
+          "rating": "BUY"
+        },
+        {
+          "broker": "IGI Securities",
+          "target_price_pkr": 460.0,
+          "rating": "BUY"
+        }
+      ],
+      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
     }
   },
   "kse100_broker_target_index": 210200,
