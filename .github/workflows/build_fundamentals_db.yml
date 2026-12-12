@@ -1,0 +1,65 @@
+name: Build Compressed Fundamentals SQLite (.db.gz)
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'PSX_All_Fundamentals.json'
+      - 'scripts/build_fundamentals_db.py'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-db-gz:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Build PSX_All_Fundamentals.db.gz
+        run: |
+          python scripts/build_fundamentals_db.py \
+            --input PSX_All_Fundamentals.json \
+            --output PSX_All_Fundamentals.db.gz
+
+      - name: Verify generated SQLite archive
+        run: |
+          python -c "
+          import gzip, sqlite3, tempfile, os
+          with gzip.open('PSX_All_Fundamentals.db.gz', 'rb') as f:
+              data = f.read()
+          fd, p = tempfile.mkstemp(suffix='.db')
+          os.close(fd)
+          try:
+              open(p, 'wb').write(data)
+              c = sqlite3.connect(p)
+              cnt = c.execute('SELECT COUNT(*) FROM stock_records').fetchone()[0]
+              uv = c.execute('PRAGMA user_version').fetchone()[0]
+              print(f'Verified SQLite: {cnt} rows, user_version={uv}')
+              assert cnt > 10 and uv == 1
+          finally:
+              os.remove(p)
+          "
+
+      - name: Commit and push PSX_All_Fundamentals.db.gz
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add PSX_All_Fundamentals.db.gz
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: update compressed fundamentals SQLite (PSX_All_Fundamentals.db.gz)"
+            git pull --rebase origin "${{ github.ref_name }}" || true
+            git push
+          else
+            echo "No changes to PSX_All_Fundamentals.db.gz"
+          fi
