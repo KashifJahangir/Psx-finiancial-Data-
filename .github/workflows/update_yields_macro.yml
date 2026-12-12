@@ -28,19 +28,14 @@ jobs:
       - name: Install dependencies
         run: |
           python -m pip install --upgrade pip
-          pip install requests beautifulsoup4 lxml urllib3 openpyxl pymupdf
+          pip install requests pandas openpyxl beautifulsoup4 lxml urllib3 pypdf pymupdf
 
-      - name: Run core macro scraper (PKRV / SBP / KIBOR / FX)
-        run: |
-          if [ -f scripts/macro_scraper.py ]; then
-            python scripts/macro_scraper.py
-          elif [ -f macro_scraper.py ]; then
-            python macro_scraper.py
-          else
-            echo "macro_scraper.py not found; running enrichment only."
-          fi
+      - name: 1. Run core SBP & sector scraper (writes root yields.json)
+        env:
+          SBP_API_KEY: ${{ secrets.SBP_API_KEY }}
+        run: python <YOUR_EXISTING_YIELD_SCRIPT.py>
 
-      - name: Enrich yields.json with macro & sector indicators
+      - name: 2. Enrich root yields.json with World Bank, PBS, APCMA, PAMA, NFDC, NEPRA
         run: |
           DAY_OF_MONTH=$(date -u +%d)
           DAY_OF_WEEK=$(date -u +%u)
@@ -51,18 +46,17 @@ jobs:
           else
             CADENCE="daily"
           fi
-          echo "Running macro enrichment with cadence=$CADENCE"
-          python scripts/enrich_yields_macro.py --path data/yields.json --cadence "$CADENCE"
+          python scripts/enrich_yields_macro.py --path yields.json --cadence "$CADENCE"
 
-      - name: Commit and push updated yields.json
+      - name: 3. Commit and push merged yields.json
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
-          git add data/yields.json
+          git add yields.json
           if ! git diff --staged --quiet; then
-            git commit -m "chore: update macro yields & sector indicators"
+            git commit -m "chore: update merged SBP yields & macro sector indicators"
             git pull --rebase origin "${{ github.ref_name }}" || true
             git push
           else
-            echo "No changes to data/yields.json"
+            echo "No changes to yields.json"
           fi
