@@ -1,0 +1,51 @@
+name: Update PakX Market & Corporate Intelligence Datasets
+
+on:
+  schedule:
+    # Daily market feeds (FIPI/LIPI, Global Markets, Sukuk/Debt, Macro Calendar) Mon-Fri 5:30 PM PKT
+    - cron: '30 12 * * 1-5'
+    # Corporate intelligence (Filings, Insider Trades, Corporate Structure, Consensus) Daily 7:00 PM PKT
+    - cron: '0 14 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-intelligence-datasets:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install requests beautifulsoup4 lxml urllib3
+
+      - name: 1. Build daily market feeds (FIPI/LIPI, Global, Sukuk/Debt, Calendar)
+        run: python scripts/build_daily_market_feeds.py
+
+      - name: 2. Build corporate intelligence (Filings, Insider, Structure, Consensus)
+        run: python scripts/build_corporate_intelligence.py --fundamentals PSX_All_Fundamentals.json --max-consensus 50
+
+      - name: 3. Commit and push all 8 datasets
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add data/fipi_lipi.json data/macro_calendar.json data/global_markets.json data/sukuk_and_debt.json \
+                  data/insider_and_shareholding.json data/corporate_structure.json data/filing_insights.json data/consensus_estimates.json
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: update PakX market & corporate intelligence datasets"
+            git pull --rebase origin "${{ github.ref_name }}" || true
+            git push
+          else
+            echo "No changes to intelligence datasets."
+          fi
