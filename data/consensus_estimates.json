@@ -1,7 +1,17 @@
 {
-  "updated_at_utc": "2026-12-12T20:22:33.361872+00:00",
-  "covered_symbols": 79,
+  "updated_at_utc": "2026-12-14T04:56:22.895574+00:00",
+  "covered_symbols": 80,
   "estimates": {
+    "ABL": {
+      "symbol": "ABL",
+      "source": "PakX Fundamental Run-Rate",
+      "consensus_rating": "Accumulate",
+      "target_price_pkr": 215.25,
+      "implied_upside_pct": null,
+      "eps_fy1_pkr": 31.57,
+      "eps_fy2_pkr": 35.01,
+      "updated_at_utc": "2026-12-14T04:54:35.242042+00:00"
+    },
     "ABOT": {
       "symbol": "ABOT",
       "source": "TickerAnalysts (2/15 Brokers)",
@@ -26,7 +36,7 @@
           "rating": "ALPHA STOCK"
         }
       ],
-      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+      "updated_at_utc": "2026-12-14T04:55:54.824317+00:00"
     },
     "ACPL": {
       "symbol": "ACPL",
@@ -47,7 +57,7 @@
           "rating": "BUY"
         }
       ],
-      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+      "updated_at_utc": "2026-12-14T04:55:54.824317+00:00"
     },
     "AGP": {
       "symbol": "AGP",
@@ -88,7 +98,7 @@
           "rating": "ALPHA STOCK"
         }
       ],
-      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+      "updated_at_utc": "2026-12-14T04:55:54.824317+00:00"
     },
     "AIRLINK": {
       "symbol": "AIRLINK",
@@ -134,7 +144,7 @@
           "rating": "ALPHA STOCK"
         }
       ],
-      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+      "updated_at_utc": "2026-12-14T04:55:54.824317+00:00"
     },
     "AKBL": {
       "symbol": "AKBL",
@@ -165,7 +175,7 @@
           "rating": "ALPHA STOCK"
         }
       ],
-      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+      "updated_at_utc": "2026-12-14T04:55:54.824317+00:00"
     },
     "APL": {
       "symbol": "APL",
@@ -175,7 +185,7 @@
       "implied_upside_pct": null,
       "eps_fy1_pkr": 136.31,
       "eps_fy2_pkr": 84.45,
-      "updated_at_utc": "2026-12-12T20:20:24.480635+00:00"
+      "updated_at_utc": "2026-12-14T04:54:31.740064+00:00"
     },
     "ATLH": {
       "symbol": "ATLH",
@@ -206,7 +216,7 @@
           "rating": "ALPHA STOCK"
         }
       ],
-      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+      "updated_at_utc": "2026-12-14T04:55:54.824317+00:00"
     },
     "ATRL": {
       "symbol": "ATRL",
@@ -216,7 +226,7 @@
       "implied_upside_pct": null,
       "eps_fy1_pkr": 244.55,
       "eps_fy2_pkr": 331.69,
-      "updated_at_utc": "2026-12-12T20:20:25.249633+00:00"
+      "updated_at_utc": "2026-12-14T04:54:32.318583+00:00"
     },
     "BAFL": {
       "symbol": "BAFL",
@@ -257,7 +267,7 @@
           "rating": "ALPHA STOCK"
         }
       ],
-      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+      "updated_at_utc": "2026-12-14T04:55:54.824317+00:00"
     },
     "BAHL": {
       "symbol": "BAHL",
@@ -283,7 +293,7 @@
           "rating": "BUY"
         }
       ],
-      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+      "updated_at_utc": "2026-12-14T04:55:54.824317+00:00"
     },
     "BBFL": {
       "symbol": "BBFL",
@@ -314,7 +324,7 @@
           "rating": "ALPHA STOCK"
         }
       ],
-      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+      "updated_at_utc": "2026-12-14T04:55:54.824317+00:00"
     },
     "BFAGRO": {
       "symbol": "BFAGRO",
@@ -335,7 +345,7 @@
           "rating": "BUY"
         }
       ],
-      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+      "updated_at_utc": "2026-12-14T04:55:54.824317+00:00"
     },
     "BOP": {
       "symbol": "BOP",
@@ -361,7 +371,7 @@
           "rating": "ALPHA STOCK"
         }
       ],
-      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+      "updated_at_utc": "2026-12-14T04:55:54.824317+00:00"
     },
     "BWHL": {
       "symbol": "BWHL",
@@ -382,7 +392,7 @@
           "rating": "ALPHA STOCK"
         }
       ],
-      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+      "updated_at_utc": "2026-12-14T04:55:54.824317+00:00"
     },
     "CHCC": {
       "symbol": "CHCC",
@@ -418,7 +428,7 @@
           "rating": "ALPHA STOCK"
         }
       ],
-      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+      "updated_at_utc": "2026-12-14T04:55:54.824317+00:00"
     },
     "CNERGY": {
       "symbol": "CNERGY",
@@ -439,7 +449,7 @@
           "rating": "BUY"
         }
       ],
-      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+      "updated_at_utc": "2026-12-14T04:55:54.824317+00:00"
     },
     "CPHL": {
       "symbol": "CPHL",
@@ -460,7 +470,7 @@
           "rating": "ALPHA STOCK"
         }
       ],
-      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+      "updated_at_utc": "2026-12-14T04:55:54.824317+00:00"
     },
     "DGKC": {
       "symbol": "DGKC",
@@ -496,7 +506,7 @@
           "rating": "ALPHA STOCK"
         }
       ],
-      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+      "updated_at_utc": "2026-12-14T04:55:54.824317+00:00"
     },
     "EFERT": {
       "symbol": "EFERT",
@@ -532,7 +542,7 @@
           "rating": "BUY"
         }
       ],
-      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+      "updated_at_utc": "2026-12-14T04:55:54.824317+00:00"
     },
     "ENGROH": {
       "symbol": "ENGROH",
@@ -563,7 +573,7 @@
           "rating": "ALPHA STOCK"
         }
       ],
-      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+      "updated_at_utc": "2026-12-14T04:55:54.824317+00:00"
     },
     "EPCL": {
       "symbol": "EPCL",
@@ -584,7 +594,7 @@
           "rating": "BUY"
         }
       ],
-      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+      "updated_at_utc": "2026-12-14T04:55:54.824317+00:00"
     },
     "FABL": {
       "symbol": "FABL",
@@ -610,7 +620,7 @@
           "rating": "ALPHA STOCK"
         }
       ],
-      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+      "updated_at_utc": "2026-12-14T04:55:54.824317+00:00"
     },
     "FATIMA": {
       "symbol": "FATIMA",
@@ -641,7 +651,7 @@
           "rating": "ALPHA STOCK"
         }
       ],
-      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+      "updated_at_utc": "2026-12-14T04:55:54.824317+00:00"
     },
     "FCCL": {
       "symbol": "FCCL",
@@ -712,7 +722,7 @@
           "rating": "ALPHA STOCK"
         }
       ],
-      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+      "updated_at_utc": "2026-12-14T04:55:54.824317+00:00"
     },
     "FFC": {
       "symbol": "FFC",
@@ -783,7 +793,7 @@
           "rating": "ALPHA STOCK"
         }
       ],
-      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+      "updated_at_utc": "2026-12-14T04:55:54.824317+00:00"
     },
     "GAL": {
       "symbol": "GAL",
@@ -819,7 +829,7 @@
           "rating": "ALPHA STOCK"
         }
       ],
-      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+      "updated_at_utc": "2026-12-14T04:55:54.824317+00:00"
     },
     "GCIL": {
       "symbol": "GCIL",
@@ -860,7 +870,7 @@
           "rating": "ALPHA STOCK"
         }
       ],
-      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+      "updated_at_utc": "2026-12-14T04:55:54.824317+00:00"
     },
     "GCWL": {
       "symbol": "GCWL",
@@ -891,7 +901,7 @@
           "rating": "ALPHA STOCK"
         }
       ],
-      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+      "updated_at_utc": "2026-12-14T04:55:54.824317+00:00"
     },
     "GHGL": {
       "symbol": "GHGL",
@@ -912,7 +922,7 @@
           "rating": "BUY"
         }
       ],
-      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+      "updated_at_utc": "2026-12-14T04:55:54.824317+00:00"
     },
     "GHNI": {
       "symbol": "GHNI",
@@ -938,7 +948,7 @@
           "rating": "ALPHA STOCK"
         }
       ],
-      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+      "updated_at_utc": "2026-12-14T04:55:54.824317+00:00"
     },
     "GLAXO": {
       "symbol": "GLAXO",
@@ -969,7 +979,7 @@
           "rating": "ALPHA STOCK"
         }
       ],
-      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+      "updated_at_utc": "2026-12-14T04:55:54.824317+00:00"
     },
     "GWLC": {
       "symbol": "GWLC",
@@ -1000,7 +1010,7 @@
           "rating": "ALPHA STOCK"
         }
       ],
-      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+      "updated_at_utc": "2026-12-14T04:55:54.824317+00:00"
     },
     "HALEON": {
       "symbol": "HALEON",
@@ -1041,7 +1051,7 @@
           "rating": "ALPHA STOCK"
         }
       ],
-      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+      "updated_at_utc": "2026-12-14T04:55:54.824317+00:00"
     },
     "HBL": {
       "symbol": "HBL",
@@ -1092,7 +1102,7 @@
           "rating": "ALPHA STOCK"
         }
       ],
-      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+      "updated_at_utc": "2026-12-14T04:55:54.824317+00:00"
     },
     "HCAR": {
       "symbol": "HCAR",
@@ -1102,7 +1112,7 @@
       "implied_upside_pct": null,
       "eps_fy1_pkr": 22.64,
       "eps_fy2_pkr": 34.97,
-      "updated_at_utc": "2026-12-12T20:20:25.470158+00:00"
+      "updated_at_utc": "2026-12-14T04:54:32.837024+00:00"
     },
     "HINOON": {
       "symbol": "HINOON",
@@ -1123,7 +1133,7 @@
           "rating": "ALPHA STOCK"
         }
       ],
-      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+      "updated_at_utc": "2026-12-14T04:55:54.824317+00:00"
     },
     "HMB": {
       "symbol": "HMB",
@@ -1144,7 +1154,7 @@
           "rating": "BUY"
         }
       ],
-      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+      "updated_at_utc": "2026-12-14T04:55:54.824317+00:00"
     },
     "HTL": {
       "symbol": "HTL",
@@ -1170,7 +1180,7 @@
           "rating": "ALPHA STOCK"
         }
       ],
-      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+      "updated_at_utc": "2026-12-14T04:55:54.824317+00:00"
     },
     "HUBC": {
       "symbol": "HUBC",
@@ -1191,7 +1201,7 @@
           "rating": "BUY"
         }
       ],
-      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+      "updated_at_utc": "2026-12-14T04:55:54.824317+00:00"
     },
     "ICL": {
       "symbol": "ICL",
@@ -1212,7 +1222,7 @@
           "rating": "ALPHA STOCK"
         }
       ],
-      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+      "updated_at_utc": "2026-12-14T04:55:54.824317+00:00"
     },
     "ILP": {
       "symbol": "ILP",
@@ -1268,7 +1278,7 @@
           "rating": "ALPHA STOCK"
         }
       ],
-      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+      "updated_at_utc": "2026-12-14T04:55:54.824317+00:00"
     },
     "INDU": {
       "symbol": "INDU",
@@ -1319,7 +1329,7 @@
           "rating": "ALPHA STOCK"
         }
       ],
-      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+      "updated_at_utc": "2026-12-14T04:55:54.824317+00:00"
     },
     "INIL": {
       "symbol": "INIL",
@@ -1340,7 +1350,7 @@
           "rating": "ALPHA STOCK"
         }
       ],
-      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+      "updated_at_utc": "2026-12-14T04:55:54.824317+00:00"
     },
     "ISL": {
       "symbol": "ISL",
@@ -1386,7 +1396,7 @@
           "rating": "ALPHA STOCK"
         }
       ],
-      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+      "updated_at_utc": "2026-12-14T04:55:54.824317+00:00"
     },
     "KAPCO": {
       "symbol": "KAPCO",
@@ -1396,7 +1406,7 @@
       "implied_upside_pct": null,
       "eps_fy1_pkr": 2.86,
       "eps_fy2_pkr": 4.46,
-      "updated_at_utc": "2026-12-12T20:20:20.513094+00:00"
+      "updated_at_utc": "2026-12-14T04:54:27.859114+00:00"
     },
     "KOHC": {
       "symbol": "KOHC",
@@ -1437,7 +1447,7 @@
           "rating": "BUY"
         }
       ],
-      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+      "updated_at_utc": "2026-12-14T04:55:54.824317+00:00"
     },
     "LUCK": {
       "symbol": "LUCK",
@@ -1457,7 +1467,7 @@
           "target_price_pkr": 1359.2,
           "rating": "BUY",
           "target_horizon": "Dec 2026",
-          "report_date": "2026-12-12",
+          "report_date": "2026-12-14",
           "pdf_url": "https://www.arifhabibltd.com/downloads/Daily_Call/LuckyCementLimited-2021-02-16.pdf"
         },
         {
@@ -1506,7 +1516,7 @@
           "rating": "ALPHA STOCK"
         }
       ],
-      "updated_at_utc": "2026-12-12T20:22:33.361872+00:00"
+      "updated_at_utc": "2026-12-14T04:56:22.895574+00:00"
     },
     "MARI": {
       "symbol": "MARI",
@@ -1526,7 +1536,7 @@
           "target_price_pkr": 1962.5,
           "rating": "HOLD",
           "target_horizon": "Dec 2026",
-          "report_date": "2026-12-12",
+          "report_date": "2026-12-14",
           "pdf_url": "https://www.arifhabibltd.com/downloads/Daily_Call/MARI-DecappingofDividends-2021-02-04.pdf"
         },
         {
@@ -1535,7 +1545,7 @@
           "rating": "BUY"
         }
       ],
-      "updated_at_utc": "2026-12-12T20:22:33.361872+00:00"
+      "updated_at_utc": "2026-12-14T04:56:22.895574+00:00"
     },
     "MCB": {
       "symbol": "MCB",
@@ -1586,7 +1596,7 @@
           "rating": "ALPHA STOCK"
         }
       ],
-      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+      "updated_at_utc": "2026-12-14T04:55:54.824317+00:00"
     },
     "MEBL": {
       "symbol": "MEBL",
@@ -1647,7 +1657,7 @@
           "rating": "ALPHA STOCK"
         }
       ],
-      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+      "updated_at_utc": "2026-12-14T04:55:54.824317+00:00"
     },
     "MLCF": {
       "symbol": "MLCF",
@@ -1718,7 +1728,7 @@
           "rating": "ALPHA STOCK"
         }
       ],
-      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+      "updated_at_utc": "2026-12-14T04:55:54.824317+00:00"
     },
     "MUGHAL": {
       "symbol": "MUGHAL",
@@ -1769,7 +1779,7 @@
           "rating": "ALPHA STOCK"
         }
       ],
-      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+      "updated_at_utc": "2026-12-14T04:55:54.824317+00:00"
     },
     "NATF": {
       "symbol": "NATF",
@@ -1810,7 +1820,7 @@
           "rating": "ALPHA STOCK"
         }
       ],
-      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+      "updated_at_utc": "2026-12-14T04:55:54.824317+00:00"
     },
     "NBP": {
       "symbol": "NBP",
@@ -1856,7 +1866,7 @@
           "rating": "ALPHA STOCK"
         }
       ],
-      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+      "updated_at_utc": "2026-12-14T04:55:54.824317+00:00"
     },
     "NCPL": {
       "symbol": "NCPL",
@@ -1882,7 +1892,7 @@
           "rating": "ALPHA STOCK"
         }
       ],
-      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+      "updated_at_utc": "2026-12-14T04:55:54.824317+00:00"
     },
     "NEXT": {
       "symbol": "NEXT",
@@ -1929,7 +1939,7 @@
           "rating": "ALPHA STOCK"
         }
       ],
-      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+      "updated_at_utc": "2026-12-14T04:55:54.824317+00:00"
     },
     "NPL": {
       "symbol": "NPL",
@@ -1955,7 +1965,7 @@
           "rating": "ALPHA STOCK"
         }
       ],
-      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+      "updated_at_utc": "2026-12-14T04:55:54.824317+00:00"
     },
     "NRL": {
       "symbol": "NRL",
@@ -1976,7 +1986,7 @@
           "rating": "ALPHA STOCK"
         }
       ],
-      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+      "updated_at_utc": "2026-12-14T04:55:54.824317+00:00"
     },
     "OGDC": {
       "symbol": "OGDC",
@@ -2047,7 +2057,7 @@
           "rating": "ALPHA STOCK"
         }
       ],
-      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+      "updated_at_utc": "2026-12-14T04:55:54.824317+00:00"
     },
     "PABC": {
       "symbol": "PABC",
@@ -2068,7 +2078,7 @@
           "rating": "BUY"
         }
       ],
-      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+      "updated_at_utc": "2026-12-14T04:55:54.824317+00:00"
     },
     "PAEL": {
       "symbol": "PAEL",
@@ -2109,7 +2119,7 @@
           "rating": "ALPHA STOCK"
         }
       ],
-      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+      "updated_at_utc": "2026-12-14T04:55:54.824317+00:00"
     },
     "PAKOXY": {
       "symbol": "PAKOXY",
@@ -2140,7 +2150,7 @@
           "rating": "ALPHA STOCK"
         }
       ],
-      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+      "updated_at_utc": "2026-12-14T04:55:54.824317+00:00"
     },
     "PAKT": {
       "symbol": "PAKT",
@@ -2161,7 +2171,7 @@
           "rating": "ALPHA STOCK"
         }
       ],
-      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+      "updated_at_utc": "2026-12-14T04:55:54.824317+00:00"
     },
     "PIBTL": {
       "symbol": "PIBTL",
@@ -2192,7 +2202,7 @@
           "rating": "ALPHA STOCK"
         }
       ],
-      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+      "updated_at_utc": "2026-12-14T04:55:54.824317+00:00"
     },
     "PIOC": {
       "symbol": "PIOC",
@@ -2213,7 +2223,7 @@
           "rating": "BUY"
         }
       ],
-      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+      "updated_at_utc": "2026-12-14T04:55:54.824317+00:00"
     },
     "PKGS": {
       "symbol": "PKGS",
@@ -2239,7 +2249,7 @@
           "rating": "ALPHA STOCK"
         }
       ],
-      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+      "updated_at_utc": "2026-12-14T04:55:54.824317+00:00"
     },
     "POL": {
       "symbol": "POL",
@@ -2270,7 +2280,7 @@
           "rating": "ALPHA STOCK"
         }
       ],
-      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+      "updated_at_utc": "2026-12-14T04:55:54.824317+00:00"
     },
     "PPL": {
       "symbol": "PPL",
@@ -2356,7 +2366,7 @@
           "rating": "ALPHA STOCK"
         }
       ],
-      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+      "updated_at_utc": "2026-12-14T04:55:54.824317+00:00"
     },
     "PSO": {
       "symbol": "PSO",
@@ -2432,7 +2442,7 @@
           "rating": "ALPHA STOCK"
         }
       ],
-      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+      "updated_at_utc": "2026-12-14T04:55:54.824317+00:00"
     },
     "PTC": {
       "symbol": "PTC",
@@ -2483,7 +2493,7 @@
           "rating": "ALPHA STOCK"
         }
       ],
-      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+      "updated_at_utc": "2026-12-14T04:55:54.824317+00:00"
     },
     "SAZEW": {
       "symbol": "SAZEW",
@@ -2539,7 +2549,7 @@
           "rating": "ALPHA STOCK"
         }
       ],
-      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+      "updated_at_utc": "2026-12-14T04:55:54.824317+00:00"
     },
     "SEARL": {
       "symbol": "SEARL",
@@ -2575,7 +2585,7 @@
           "rating": "ALPHA STOCK"
         }
       ],
-      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+      "updated_at_utc": "2026-12-14T04:55:54.824317+00:00"
     },
     "SHFA": {
       "symbol": "SHFA",
@@ -2606,7 +2616,7 @@
           "rating": "ALPHA STOCK"
         }
       ],
-      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+      "updated_at_utc": "2026-12-14T04:55:54.824317+00:00"
     },
     "SITC": {
       "symbol": "SITC",
@@ -2632,7 +2642,7 @@
           "rating": "ALPHA STOCK"
         }
       ],
-      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+      "updated_at_utc": "2026-12-14T04:55:54.824317+00:00"
     },
     "SRVI": {
       "symbol": "SRVI",
@@ -2658,7 +2668,7 @@
           "rating": "ALPHA STOCK"
         }
       ],
-      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+      "updated_at_utc": "2026-12-14T04:55:54.824317+00:00"
     },
     "SYS": {
       "symbol": "SYS",
@@ -2704,7 +2714,7 @@
           "rating": "ALPHA STOCK"
         }
       ],
-      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+      "updated_at_utc": "2026-12-14T04:55:54.824317+00:00"
     },
     "TOMCL": {
       "symbol": "TOMCL",
@@ -2740,7 +2750,7 @@
           "rating": "ALPHA STOCK"
         }
       ],
-      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+      "updated_at_utc": "2026-12-14T04:55:54.824317+00:00"
     },
     "UBL": {
       "symbol": "UBL",
@@ -2791,7 +2801,7 @@
           "rating": "BUY"
         }
       ],
-      "updated_at_utc": "2026-12-12T20:21:47.756715+00:00"
+      "updated_at_utc": "2026-12-14T04:55:54.824317+00:00"
     }
   },
   "kse100_broker_target_index": 210200,
