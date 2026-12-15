@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-15T03:20:20.750859+00:00",
+  "updated_at_utc": "2026-12-15T15:18:33.236954+00:00",
   "macro_events": [
     {
       "date": "2026-12-14",
@@ -59,6 +59,42 @@
     }
   ],
   "upcoming_board_meetings": [
+    {
+      "date": "2026-12-15",
+      "symbol": "BATA",
+      "company": "Bata Pakistan Limited",
+      "agenda": "Board Meeting Rescheduled (without the entitlement)"
+    },
+    {
+      "date": "2026-12-15",
+      "symbol": "SNBL",
+      "company": "Soneri Bank Limited",
+      "agenda": "Board Meeting Rescheduled- 219th Board Meeting Other Than Financial Results"
+    },
+    {
+      "date": "2026-12-15",
+      "symbol": "LOADS",
+      "company": "Loads Limited",
+      "agenda": "Board Meeting Other Than Financial Results"
+    },
+    {
+      "date": "2026-12-15",
+      "symbol": "SBL",
+      "company": "Samba Bank Limited",
+      "agenda": "BOARD MEETING (Other than Financials)"
+    },
+    {
+      "date": "2026-12-15",
+      "symbol": "BIPL",
+      "company": "BankIslami Pakistan Limited",
+      "agenda": "Board Meeting Other Than Financial Results"
+    },
+    {
+      "date": "2026-12-15",
+      "symbol": "PNSC",
+      "company": "Pakistan National Shipping Corporation",
+      "agenda": "Board Meeting"
+    },
     {
       "date": "2026-12-15",
       "symbol": "EPQL",
@@ -130,54 +166,6 @@
       "symbol": "JAZZSURE",
       "company": "JazzSure Insurance Limited",
       "agenda": "Board Meeting Other Than Financial Results"
-    },
-    {
-      "date": "2026-12-11",
-      "symbol": "SHJS",
-      "company": "Shahtaj Sugar Mills Limited",
-      "agenda": "Board Meeting Other Than Financial Results"
-    },
-    {
-      "date": "2026-12-11",
-      "symbol": "KEL",
-      "company": "K-Electric Limited",
-      "agenda": "Board Meeting Other Than Financial Results"
-    },
-    {
-      "date": "2026-12-11",
-      "symbol": "JDWS",
-      "company": "JDW Sugar Mills Limited",
-      "agenda": "Board Meeting"
-    },
-    {
-      "date": "2026-12-11",
-      "symbol": "GATI",
-      "company": "Gatron (Industries) Limited",
-      "agenda": "EMERGENT BOARD MEETING OTHER THAN FINANCIAL RESULTS"
-    },
-    {
-      "date": "2026-12-11",
-      "symbol": "EFERT",
-      "company": "Engro Fertilizers Limited",
-      "agenda": "Board Meeting Other Than Financial Results"
-    },
-    {
-      "date": "2026-12-11",
-      "symbol": "SANE",
-      "company": "Salman Noman Enterprises Limited",
-      "agenda": "Board Meeting"
-    },
-    {
-      "date": "2026-12-11",
-      "symbol": "UDPL",
-      "company": "United Distributors Pakistan Limited",
-      "agenda": "OUTCOME OF BOARD MEETING - OTHER THAN FINANCIAL RESULTS"
-    },
-    {
-      "date": "2026-12-10",
-      "symbol": "UDPL",
-      "company": "United Distributors Pakistan Limited",
-      "agenda": "Board Meeting in Progress"
     }
   ]
 }

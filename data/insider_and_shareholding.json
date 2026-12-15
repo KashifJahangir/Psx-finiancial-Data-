@@ -1,6 +1,39 @@
 {
-  "updated_at_utc": "2026-12-15T03:20:20.750859+00:00",
+  "updated_at_utc": "2026-12-15T15:18:33.236954+00:00",
   "insider_transactions": [
+    {
+      "date": "2026-12-15",
+      "symbol": "QTECH",
+      "insider_name": "Quantum Data Technologies Limited",
+      "role": "CEO / Executive",
+      "action": "DISCLOSED",
+      "shares": null,
+      "price": null,
+      "post_holding_pct": null,
+      "source_pdf_url": null
+    },
+    {
+      "date": "2026-12-15",
+      "symbol": "LSEVL",
+      "insider_name": "LSE Ventures Limited",
+      "role": "CEO / Executive",
+      "action": "DISCLOSED",
+      "shares": null,
+      "price": null,
+      "post_holding_pct": null,
+      "source_pdf_url": "https://dps.psx.com.pk/download/document/291072.pdf"
+    },
+    {
+      "date": "2026-12-15",
+      "symbol": "SHFA",
+      "insider_name": "Shifa International Hospitals Limited",
+      "role": "CEO / Executive",
+      "action": "DISCLOSED",
+      "shares": null,
+      "price": null,
+      "post_holding_pct": null,
+      "source_pdf_url": "https://dps.psx.com.pk/download/document/291066.pdf"
+    },
     {
       "date": "2026-12-14",
       "symbol": "PIL",
@@ -110,94 +143,6 @@
       "price": null,
       "post_holding_pct": null,
       "source_pdf_url": "https://dps.psx.com.pk/download/document/290963.pdf"
-    },
-    {
-      "date": "2026-12-11",
-      "symbol": "EFUL",
-      "insider_name": "EFU Life Assurance Limited",
-      "role": "CEO / Executive",
-      "action": "DISCLOSED",
-      "shares": null,
-      "price": null,
-      "post_holding_pct": null,
-      "source_pdf_url": "https://dps.psx.com.pk/download/document/290955.pdf"
-    },
-    {
-      "date": "2026-12-11",
-      "symbol": "CJPL",
-      "insider_name": "Crescent Jute Products Limited",
-      "role": "CEO / Executive",
-      "action": "DISCLOSED",
-      "shares": null,
-      "price": null,
-      "post_holding_pct": null,
-      "source_pdf_url": null
-    },
-    {
-      "date": "2026-12-11",
-      "symbol": "EFUG",
-      "insider_name": "EFU General Insurance Limited",
-      "role": "CEO / Executive",
-      "action": "DISCLOSED",
-      "shares": null,
-      "price": null,
-      "post_holding_pct": null,
-      "source_pdf_url": "https://dps.psx.com.pk/download/document/290940.pdf"
-    },
-    {
-      "date": "2026-12-11",
-      "symbol": "CSIL",
-      "insider_name": "Crescent Star Insurance Limited",
-      "role": "CEO / Executive",
-      "action": "DISCLOSED",
-      "shares": null,
-      "price": null,
-      "post_holding_pct": null,
-      "source_pdf_url": "https://dps.psx.com.pk/download/document/290937.pdf"
-    },
-    {
-      "date": "2026-12-11",
-      "symbol": "CSIL",
-      "insider_name": "Crescent Star Insurance Limited",
-      "role": "CEO / Executive",
-      "action": "DISCLOSED",
-      "shares": null,
-      "price": null,
-      "post_holding_pct": null,
-      "source_pdf_url": "https://dps.psx.com.pk/download/document/290936.pdf"
-    },
-    {
-      "date": "2026-12-11",
-      "symbol": "CSIL",
-      "insider_name": "Crescent Star Insurance Limited",
-      "role": "CEO / Executive",
-      "action": "DISCLOSED",
-      "shares": null,
-      "price": null,
-      "post_holding_pct": null,
-      "source_pdf_url": "https://dps.psx.com.pk/download/document/290924.pdf"
-    },
-    {
-      "date": "2026-12-11",
-      "symbol": "UBL",
-      "insider_name": "United Bank Limited",
-      "role": "CEO / Executive",
-      "action": "DISCLOSED",
-      "shares": null,
-      "price": null,
-      "post_holding_pct": null,
-      "source_pdf_url": null
-    },
-    {
-      "date": "2026-12-11",
-      "symbol": "TPL",
-      "insider_name": "TPL Corp Limited",
-      "role": "CEO / Executive",
-      "action": "DISCLOSED",
-      "shares": null,
-      "price": null,
-      "post_holding_pct": null,
-      "source_pdf_url": null
     }
   ],
   "major_shareholding": {
