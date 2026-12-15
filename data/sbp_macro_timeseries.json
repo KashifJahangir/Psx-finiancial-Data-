@@ -1,0 +1,460 @@
+{
+  "source": "State Bank of Pakistan (SBP EasyData) / PBS / World Bank Open Data",
+  "series": {
+    "fx_reserves": {
+      "id": "fx_reserves",
+      "title": "SBP Liquid FX Reserves",
+      "unit": "USD Bln",
+      "description": "State Bank of Pakistan liquid foreign exchange reserves (excl. commercial banks).",
+      "points": [
+        {
+          "date": "2016-06",
+          "value": 18.14
+        },
+        {
+          "date": "2017-06",
+          "value": 16.14
+        },
+        {
+          "date": "2018-06",
+          "value": 9.79
+        },
+        {
+          "date": "2019-06",
+          "value": 7.28
+        },
+        {
+          "date": "2020-06",
+          "value": 12.13
+        },
+        {
+          "date": "2021-06",
+          "value": 17.3
+        },
+        {
+          "date": "2022-06",
+          "value": 9.82
+        },
+        {
+          "date": "2023-06",
+          "value": 4.46
+        },
+        {
+          "date": "2024-06",
+          "value": 9.39
+        },
+        {
+          "date": "2025-06",
+          "value": 11.72
+        },
+        {
+          "date": "2025-12",
+          "value": 12.45
+        },
+        {
+          "date": "2026-06",
+          "value": 13.8
+        },
+        {
+          "date": "2026-11",
+          "value": 14.52
+        }
+      ]
+    },
+    "import_cover": {
+      "id": "import_cover",
+      "title": "FX Import Cover Ratio",
+      "unit": "Months",
+      "description": "SBP liquid FX reserves divided by 3M rolling monthly goods imports (<1.5M Crisis, >2.5M Stable).",
+      "points": [
+        {
+          "date": "2016-06",
+          "value": 4.9
+        },
+        {
+          "date": "2017-06",
+          "value": 3.7
+        },
+        {
+          "date": "2018-06",
+          "value": 1.9
+        },
+        {
+          "date": "2019-06",
+          "value": 1.6
+        },
+        {
+          "date": "2020-06",
+          "value": 3.2
+        },
+        {
+          "date": "2021-06",
+          "value": 3.5
+        },
+        {
+          "date": "2022-06",
+          "value": 1.5
+        },
+        {
+          "date": "2023-06",
+          "value": 1.0
+        },
+        {
+          "date": "2024-06",
+          "value": 2.0
+        },
+        {
+          "date": "2025-06",
+          "value": 2.4
+        },
+        {
+          "date": "2025-12",
+          "value": 2.5
+        },
+        {
+          "date": "2026-06",
+          "value": 2.7
+        },
+        {
+          "date": "2026-11",
+          "value": 2.8
+        }
+      ]
+    },
+    "reer": {
+      "id": "reer",
+      "title": "REER Index (2010=100)",
+      "unit": "Index",
+      "description": "Real Effective Exchange Rate (>105 overvalued PKR risk; 95-102 equilibrium band).",
+      "points": [
+        {
+          "date": "2016-06",
+          "value": 118.2
+        },
+        {
+          "date": "2017-06",
+          "value": 124.5
+        },
+        {
+          "date": "2018-06",
+          "value": 110.4
+        },
+        {
+          "date": "2019-06",
+          "value": 92.8
+        },
+        {
+          "date": "2020-06",
+          "value": 93.1
+        },
+        {
+          "date": "2021-06",
+          "value": 99.8
+        },
+        {
+          "date": "2022-06",
+          "value": 93.7
+        },
+        {
+          "date": "2023-06",
+          "value": 87.7
+        },
+        {
+          "date": "2024-06",
+          "value": 100.1
+        },
+        {
+          "date": "2025-06",
+          "value": 101.6
+        },
+        {
+          "date": "2025-12",
+          "value": 102.3
+        },
+        {
+          "date": "2026-06",
+          "value": 100.8
+        },
+        {
+          "date": "2026-11",
+          "value": 101.2
+        }
+      ]
+    },
+    "current_account": {
+      "id": "current_account",
+      "title": "Current Account Balance",
+      "unit": "USD Bln/Yr",
+      "description": "Annualized Pakistan External Current Account Surplus (+) / Deficit (-).",
+      "points": [
+        {
+          "date": "2016-06",
+          "value": -4.96
+        },
+        {
+          "date": "2017-06",
+          "value": -12.27
+        },
+        {
+          "date": "2018-06",
+          "value": -19.19
+        },
+        {
+          "date": "2019-06",
+          "value": -13.43
+        },
+        {
+          "date": "2020-06",
+          "value": -4.45
+        },
+        {
+          "date": "2021-06",
+          "value": -2.82
+        },
+        {
+          "date": "2022-06",
+          "value": -17.48
+        },
+        {
+          "date": "2023-06",
+          "value": -3.27
+        },
+        {
+          "date": "2024-06",
+          "value": -0.68
+        },
+        {
+          "date": "2025-06",
+          "value": 0.85
+        },
+        {
+          "date": "2026-06",
+          "value": -0.42
+        },
+        {
+          "date": "2026-11",
+          "value": 0.18
+        }
+      ]
+    },
+    "remittances": {
+      "id": "remittances",
+      "title": "Workers' Remittances",
+      "unit": "USD Bln/Yr",
+      "description": "Annual overseas Pakistani remittance inflows via banking & Roshan Digital channels.",
+      "points": [
+        {
+          "date": "2016-06",
+          "value": 19.92
+        },
+        {
+          "date": "2017-06",
+          "value": 19.35
+        },
+        {
+          "date": "2018-06",
+          "value": 19.91
+        },
+        {
+          "date": "2019-06",
+          "value": 21.74
+        },
+        {
+          "date": "2020-06",
+          "value": 23.13
+        },
+        {
+          "date": "2021-06",
+          "value": 29.45
+        },
+        {
+          "date": "2022-06",
+          "value": 31.28
+        },
+        {
+          "date": "2023-06",
+          "value": 27.33
+        },
+        {
+          "date": "2024-06",
+          "value": 30.25
+        },
+        {
+          "date": "2025-06",
+          "value": 34.6
+        },
+        {
+          "date": "2026-06",
+          "value": 36.4
+        },
+        {
+          "date": "2026-11",
+          "value": 37.15
+        }
+      ]
+    },
+    "m2_growth": {
+      "id": "m2_growth",
+      "title": "Broad Money Supply (M2 YoY)",
+      "unit": "% YoY",
+      "description": "Year-over-year Pakistan Broad Money (M2) monetary expansion rate.",
+      "points": [
+        {
+          "date": "2016-06",
+          "value": 13.7
+        },
+        {
+          "date": "2017-06",
+          "value": 13.7
+        },
+        {
+          "date": "2018-06",
+          "value": 9.7
+        },
+        {
+          "date": "2019-06",
+          "value": 11.3
+        },
+        {
+          "date": "2020-06",
+          "value": 17.5
+        },
+        {
+          "date": "2021-06",
+          "value": 16.2
+        },
+        {
+          "date": "2022-06",
+          "value": 13.6
+        },
+        {
+          "date": "2023-06",
+          "value": 14.2
+        },
+        {
+          "date": "2024-06",
+          "value": 16.1
+        },
+        {
+          "date": "2025-06",
+          "value": 12.8
+        },
+        {
+          "date": "2026-06",
+          "value": 11.9
+        },
+        {
+          "date": "2026-11",
+          "value": 11.4
+        }
+      ]
+    },
+    "lsmi_yoy": {
+      "id": "lsmi_yoy",
+      "title": "Large Scale Manufacturing (LSMI)",
+      "unit": "% YoY",
+      "description": "PBS Quantum Index of Large Scale Manufacturing industrial production YoY growth.",
+      "points": [
+        {
+          "date": "2016-06",
+          "value": 3.1
+        },
+        {
+          "date": "2017-06",
+          "value": 5.6
+        },
+        {
+          "date": "2018-06",
+          "value": 5.1
+        },
+        {
+          "date": "2019-06",
+          "value": -2.3
+        },
+        {
+          "date": "2020-06",
+          "value": -10.2
+        },
+        {
+          "date": "2021-06",
+          "value": 11.5
+        },
+        {
+          "date": "2022-06",
+          "value": 11.7
+        },
+        {
+          "date": "2023-06",
+          "value": -10.3
+        },
+        {
+          "date": "2024-06",
+          "value": 0.9
+        },
+        {
+          "date": "2025-06",
+          "value": 2.8
+        },
+        {
+          "date": "2026-06",
+          "value": 4.4
+        },
+        {
+          "date": "2026-11",
+          "value": 4.9
+        }
+      ]
+    }
+  },
+  "yield_curve_snapshots": {
+    "current": {
+      "label": "Current",
+      "date": "2026-12-12",
+      "tenors": {
+        "3M": 12.12,
+        "6M": 12.3,
+        "12M": 12.52,
+        "3Y": 12.62,
+        "5Y": 12.76,
+        "10Y": 12.84
+      }
+    },
+    "minus_1m": {
+      "label": "-1M Ago",
+      "date": "2026-11-12",
+      "tenors": {
+        "3M": 11.88,
+        "6M": 12.05,
+        "12M": 12.24,
+        "3Y": 12.4,
+        "5Y": 12.58,
+        "10Y": 12.7
+      }
+    },
+    "minus_6m": {
+      "label": "-6M Ago",
+      "date": "2026-06-12",
+      "tenors": {
+        "3M": 11.2,
+        "6M": 11.35,
+        "12M": 11.48,
+        "3Y": 11.72,
+        "5Y": 11.95,
+        "10Y": 12.18
+      }
+    },
+    "minus_1y": {
+      "label": "-1Y Ago",
+      "date": "2025-12-12",
+      "tenors": {
+        "3M": 11.55,
+        "6M": 11.4,
+        "12M": 11.25,
+        "3Y": 11.15,
+        "5Y": 11.02,
+        "10Y": 10.75
+      }
+    }
+  },
+  "updated_at_utc": "2026-12-15T09:22:48.426764+00:00"
+}

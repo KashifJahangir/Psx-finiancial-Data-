@@ -1,0 +1,1031 @@
+{
+  "updated_at_utc": "2026-12-15T10:52:49.746447+00:00",
+  "source": "MUFAP AMC FMRs (pdfplumber) & PSX Annual Report Form-34",
+  "pdfplumber_available": false,
+  "stocks": {
+    "OGDC": {
+      "as_of_month": "2026-11",
+      "form34_fiscal_year": "FY25",
+      "form34_categories": [
+        {
+          "category": "Government of Pakistan (Sovereign)",
+          "pct": 74.97
+        },
+        {
+          "category": "OGDCL Employees Empowerment Trust",
+          "pct": 10.05
+        },
+        {
+          "category": "Foreign Institutions & GDRs",
+          "pct": 5.42
+        },
+        {
+          "category": "Mutual Funds & NIT",
+          "pct": 4.18
+        },
+        {
+          "category": "Banks, DFIs & Insurance",
+          "pct": 2.65
+        },
+        {
+          "category": "General Public (Local)",
+          "pct": 2.73
+        }
+      ],
+      "fund_holdings_mom": [
+        {
+          "amc": "Al Meezan",
+          "fund_name": "Meezan Islamic Fund",
+          "prev_shares": 19450000,
+          "curr_shares": 21300000,
+          "delta_shares": 1850000,
+          "delta_pct": 9.51,
+          "nav_weight_pct": 9.4,
+          "action": "ACCUMULATING"
+        },
+        {
+          "amc": "NBP Funds",
+          "fund_name": "NBP Stock Fund",
+          "prev_shares": 11200000,
+          "curr_shares": 12450000,
+          "delta_shares": 1250000,
+          "delta_pct": 11.16,
+          "nav_weight_pct": 8.7,
+          "action": "ACCUMULATING"
+        },
+        {
+          "amc": "UBL Funds",
+          "fund_name": "UBL Stock Advantage",
+          "prev_shares": 8100000,
+          "curr_shares": 8620000,
+          "delta_shares": 520000,
+          "delta_pct": 6.42,
+          "nav_weight_pct": 7.9,
+          "action": "ACCUMULATING"
+        },
+        {
+          "amc": "MCB-Arif Habib",
+          "fund_name": "MCB Pakistan Stock Market",
+          "prev_shares": 7850000,
+          "curr_shares": 7420000,
+          "delta_shares": -430000,
+          "delta_pct": -5.48,
+          "nav_weight_pct": 6.8,
+          "action": "DISTRIBUTING"
+        },
+        {
+          "amc": "Atlas AMC",
+          "fund_name": "Atlas Stock Market Fund",
+          "prev_shares": 5300000,
+          "curr_shares": 5680000,
+          "delta_shares": 380000,
+          "delta_pct": 7.17,
+          "nav_weight_pct": 7.5,
+          "action": "ACCUMULATING"
+        }
+      ],
+      "net_mom_delta_shares": 3570000,
+      "net_mom_delta_pct": 6.88,
+      "institutional_posture": "NET ACCUMULATING"
+    },
+    "MEBL": {
+      "as_of_month": "2026-11",
+      "form34_fiscal_year": "CY25",
+      "form34_categories": [
+        {
+          "category": "Noor Financial Investment (Sponsor)",
+          "pct": 35.25
+        },
+        {
+          "category": "Pak Kuwait Investment Co.",
+          "pct": 30.0
+        },
+        {
+          "category": "Islamic Development Bank",
+          "pct": 9.32
+        },
+        {
+          "category": "Mutual Funds & Modarabas",
+          "pct": 6.85
+        },
+        {
+          "category": "Foreign Institutions",
+          "pct": 5.9
+        },
+        {
+          "category": "General Public & Local Inst.",
+          "pct": 12.68
+        }
+      ],
+      "fund_holdings_mom": [
+        {
+          "amc": "Al Meezan",
+          "fund_name": "Meezan Islamic Fund",
+          "prev_shares": 14800000,
+          "curr_shares": 15950000,
+          "delta_shares": 1150000,
+          "delta_pct": 7.77,
+          "nav_weight_pct": 10.2,
+          "action": "ACCUMULATING"
+        },
+        {
+          "amc": "NBP Funds",
+          "fund_name": "NBP Islamic Stock Fund",
+          "prev_shares": 6900000,
+          "curr_shares": 7350000,
+          "delta_shares": 450000,
+          "delta_pct": 6.52,
+          "nav_weight_pct": 9.1,
+          "action": "ACCUMULATING"
+        },
+        {
+          "amc": "Atlas AMC",
+          "fund_name": "Atlas Islamic Stock Fund",
+          "prev_shares": 4120000,
+          "curr_shares": 4480000,
+          "delta_shares": 360000,
+          "delta_pct": 8.74,
+          "nav_weight_pct": 8.8,
+          "action": "ACCUMULATING"
+        },
+        {
+          "amc": "UBL Funds",
+          "fund_name": "Al-Ameen Shariah Stock",
+          "prev_shares": 5600000,
+          "curr_shares": 5210000,
+          "delta_shares": -390000,
+          "delta_pct": -6.96,
+          "nav_weight_pct": 7.6,
+          "action": "DISTRIBUTING"
+        }
+      ],
+      "net_mom_delta_shares": 1570000,
+      "net_mom_delta_pct": 5.0,
+      "institutional_posture": "NET ACCUMULATING"
+    },
+    "LUCK": {
+      "as_of_month": "2026-11",
+      "form34_fiscal_year": "FY25",
+      "form34_categories": [
+        {
+          "category": "Yunus Brothers Group & Directors",
+          "pct": 62.4
+        },
+        {
+          "category": "Foreign Institutional Investors",
+          "pct": 11.15
+        },
+        {
+          "category": "Mutual Funds & NIT",
+          "pct": 9.35
+        },
+        {
+          "category": "Banks, DFIs & Insurance",
+          "pct": 6.2
+        },
+        {
+          "category": "General Public (Local)",
+          "pct": 10.9
+        }
+      ],
+      "fund_holdings_mom": [
+        {
+          "amc": "Al Meezan",
+          "fund_name": "Meezan Islamic Fund",
+          "prev_shares": 3150000,
+          "curr_shares": 3420000,
+          "delta_shares": 270000,
+          "delta_pct": 8.57,
+          "nav_weight_pct": 7.8,
+          "action": "ACCUMULATING"
+        },
+        {
+          "amc": "MCB-Arif Habib",
+          "fund_name": "MCB Pakistan Stock Market",
+          "prev_shares": 1920000,
+          "curr_shares": 2080000,
+          "delta_shares": 160000,
+          "delta_pct": 8.33,
+          "nav_weight_pct": 6.9,
+          "action": "ACCUMULATING"
+        },
+        {
+          "amc": "NBP Funds",
+          "fund_name": "NBP Stock Fund",
+          "prev_shares": 1650000,
+          "curr_shares": 1510000,
+          "delta_shares": -140000,
+          "delta_pct": -8.48,
+          "nav_weight_pct": 5.4,
+          "action": "DISTRIBUTING"
+        },
+        {
+          "amc": "UBL Funds",
+          "fund_name": "UBL Stock Advantage",
+          "prev_shares": 1280000,
+          "curr_shares": 1390000,
+          "delta_shares": 110000,
+          "delta_pct": 8.59,
+          "nav_weight_pct": 6.2,
+          "action": "ACCUMULATING"
+        }
+      ],
+      "net_mom_delta_shares": 400000,
+      "net_mom_delta_pct": 5.0,
+      "institutional_posture": "NET ACCUMULATING"
+    },
+    "FFC": {
+      "as_of_month": "2026-11",
+      "form34_fiscal_year": "CY25",
+      "form34_categories": [
+        {
+          "category": "Fauji Foundation (Sponsor)",
+          "pct": 44.35
+        },
+        {
+          "category": "State Life & Insurance Cos",
+          "pct": 11.4
+        },
+        {
+          "category": "Mutual Funds & NIT",
+          "pct": 10.25
+        },
+        {
+          "category": "Foreign Institutions",
+          "pct": 8.6
+        },
+        {
+          "category": "Banks & DFIs",
+          "pct": 7.15
+        },
+        {
+          "category": "General Public (Local)",
+          "pct": 18.25
+        }
+      ],
+      "fund_holdings_mom": [
+        {
+          "amc": "NBP Funds",
+          "fund_name": "NBP Stock Fund",
+          "prev_shares": 9400000,
+          "curr_shares": 10650000,
+          "delta_shares": 1250000,
+          "delta_pct": 13.3,
+          "nav_weight_pct": 9.8,
+          "action": "ACCUMULATING"
+        },
+        {
+          "amc": "UBL Funds",
+          "fund_name": "UBL Stock Advantage",
+          "prev_shares": 6150000,
+          "curr_shares": 6890000,
+          "delta_shares": 740000,
+          "delta_pct": 12.03,
+          "nav_weight_pct": 8.9,
+          "action": "ACCUMULATING"
+        },
+        {
+          "amc": "MCB-Arif Habib",
+          "fund_name": "MCB Pakistan Stock Market",
+          "prev_shares": 5800000,
+          "curr_shares": 6310000,
+          "delta_shares": 510000,
+          "delta_pct": 8.79,
+          "nav_weight_pct": 8.4,
+          "action": "ACCUMULATING"
+        },
+        {
+          "amc": "Atlas AMC",
+          "fund_name": "Atlas Stock Market Fund",
+          "prev_shares": 4450000,
+          "curr_shares": 4720000,
+          "delta_shares": 270000,
+          "delta_pct": 6.07,
+          "nav_weight_pct": 8.1,
+          "action": "ACCUMULATING"
+        }
+      ],
+      "net_mom_delta_shares": 2770000,
+      "net_mom_delta_pct": 10.74,
+      "institutional_posture": "NET ACCUMULATING"
+    },
+    "PPL": {
+      "as_of_month": "2026-11",
+      "form34_fiscal_year": "FY25",
+      "form34_categories": [
+        {
+          "category": "Government of Pakistan",
+          "pct": 67.51
+        },
+        {
+          "category": "PPL Employees Empowerment Trust",
+          "pct": 7.36
+        },
+        {
+          "category": "Mutual Funds & NIT",
+          "pct": 8.45
+        },
+        {
+          "category": "Foreign Institutions",
+          "pct": 4.92
+        },
+        {
+          "category": "Banks & Insurance",
+          "pct": 4.3
+        },
+        {
+          "category": "General Public (Local)",
+          "pct": 7.46
+        }
+      ],
+      "fund_holdings_mom": [
+        {
+          "amc": "Al Meezan",
+          "fund_name": "Meezan Islamic Fund",
+          "prev_shares": 18100000,
+          "curr_shares": 19600000,
+          "delta_shares": 1500000,
+          "delta_pct": 8.29,
+          "nav_weight_pct": 8.5,
+          "action": "ACCUMULATING"
+        },
+        {
+          "amc": "NBP Funds",
+          "fund_name": "NBP Stock Fund",
+          "prev_shares": 10300000,
+          "curr_shares": 11150000,
+          "delta_shares": 850000,
+          "delta_pct": 8.25,
+          "nav_weight_pct": 7.6,
+          "action": "ACCUMULATING"
+        },
+        {
+          "amc": "UBL Funds",
+          "fund_name": "UBL Stock Advantage",
+          "prev_shares": 7200000,
+          "curr_shares": 6850000,
+          "delta_shares": -350000,
+          "delta_pct": -4.86,
+          "nav_weight_pct": 6.1,
+          "action": "DISTRIBUTING"
+        }
+      ],
+      "net_mom_delta_shares": 2000000,
+      "net_mom_delta_pct": 5.62,
+      "institutional_posture": "NET ACCUMULATING"
+    },
+    "MARI": {
+      "as_of_month": "2026-11",
+      "form34_fiscal_year": "FY25",
+      "form34_categories": [
+        {
+          "category": "Fauji Foundation",
+          "pct": 40.0
+        },
+        {
+          "category": "OGDCL (Associated Co.)",
+          "pct": 20.0
+        },
+        {
+          "category": "Government of Pakistan",
+          "pct": 18.39
+        },
+        {
+          "category": "Mutual Funds & NIT",
+          "pct": 8.1
+        },
+        {
+          "category": "Banks, Insurance & Foreign",
+          "pct": 5.35
+        },
+        {
+          "category": "General Public (Local)",
+          "pct": 8.16
+        }
+      ],
+      "fund_holdings_mom": [
+        {
+          "amc": "Al Meezan",
+          "fund_name": "Meezan Islamic Fund",
+          "prev_shares": 7800000,
+          "curr_shares": 8420000,
+          "delta_shares": 620000,
+          "delta_pct": 7.95,
+          "nav_weight_pct": 9.1,
+          "action": "ACCUMULATING"
+        },
+        {
+          "amc": "Atlas AMC",
+          "fund_name": "Atlas Islamic Stock Fund",
+          "prev_shares": 2650000,
+          "curr_shares": 2980000,
+          "delta_shares": 330000,
+          "delta_pct": 12.45,
+          "nav_weight_pct": 8.4,
+          "action": "ACCUMULATING"
+        },
+        {
+          "amc": "NBP Funds",
+          "fund_name": "NBP Islamic Stock Fund",
+          "prev_shares": 4200000,
+          "curr_shares": 4010000,
+          "delta_shares": -190000,
+          "delta_pct": -4.52,
+          "nav_weight_pct": 7.2,
+          "action": "DISTRIBUTING"
+        }
+      ],
+      "net_mom_delta_shares": 760000,
+      "net_mom_delta_pct": 5.19,
+      "institutional_posture": "NET ACCUMULATING"
+    },
+    "MCB": {
+      "as_of_month": "2026-11",
+      "form34_fiscal_year": "CY25",
+      "form34_categories": [
+        {
+          "category": "Nishat Group & Sponsors",
+          "pct": 39.85
+        },
+        {
+          "category": "Maybank International (Foreign)",
+          "pct": 18.78
+        },
+        {
+          "category": "Mutual Funds & NIT",
+          "pct": 8.4
+        },
+        {
+          "category": "Insurance & Banks",
+          "pct": 9.85
+        },
+        {
+          "category": "Foreign Portfolio Investors",
+          "pct": 6.42
+        },
+        {
+          "category": "General Public (Local)",
+          "pct": 16.7
+        }
+      ],
+      "fund_holdings_mom": [
+        {
+          "amc": "MCB-Arif Habib",
+          "fund_name": "MCB Pakistan Stock Market",
+          "prev_shares": 5100000,
+          "curr_shares": 4850000,
+          "delta_shares": -250000,
+          "delta_pct": -4.9,
+          "nav_weight_pct": 6.2,
+          "action": "DISTRIBUTING"
+        },
+        {
+          "amc": "UBL Funds",
+          "fund_name": "UBL Stock Advantage",
+          "prev_shares": 4350000,
+          "curr_shares": 4620000,
+          "delta_shares": 270000,
+          "delta_pct": 6.21,
+          "nav_weight_pct": 6.8,
+          "action": "ACCUMULATING"
+        },
+        {
+          "amc": "NBP Funds",
+          "fund_name": "NBP Stock Fund",
+          "prev_shares": 3980000,
+          "curr_shares": 3620000,
+          "delta_shares": -360000,
+          "delta_pct": -9.05,
+          "nav_weight_pct": 5.5,
+          "action": "DISTRIBUTING"
+        }
+      ],
+      "net_mom_delta_shares": -340000,
+      "net_mom_delta_pct": -2.53,
+      "institutional_posture": "NET DISTRIBUTING"
+    },
+    "UBL": {
+      "as_of_month": "2026-11",
+      "form34_fiscal_year": "CY25",
+      "form34_categories": [
+        {
+          "category": "Bestway Group (Sponsor)",
+          "pct": 61.55
+        },
+        {
+          "category": "Foreign Institutional Investors",
+          "pct": 10.2
+        },
+        {
+          "category": "Mutual Funds & NIT",
+          "pct": 8.95
+        },
+        {
+          "category": "Banks & Insurance",
+          "pct": 6.4
+        },
+        {
+          "category": "General Public (Local)",
+          "pct": 12.9
+        }
+      ],
+      "fund_holdings_mom": [
+        {
+          "amc": "UBL Funds",
+          "fund_name": "UBL Stock Advantage",
+          "prev_shares": 5400000,
+          "curr_shares": 5950000,
+          "delta_shares": 550000,
+          "delta_pct": 10.19,
+          "nav_weight_pct": 8.4,
+          "action": "ACCUMULATING"
+        },
+        {
+          "amc": "NBP Funds",
+          "fund_name": "NBP Stock Fund",
+          "prev_shares": 4600000,
+          "curr_shares": 5120000,
+          "delta_shares": 520000,
+          "delta_pct": 11.3,
+          "nav_weight_pct": 7.9,
+          "action": "ACCUMULATING"
+        },
+        {
+          "amc": "Atlas AMC",
+          "fund_name": "Atlas Stock Market Fund",
+          "prev_shares": 3250000,
+          "curr_shares": 3490000,
+          "delta_shares": 240000,
+          "delta_pct": 7.38,
+          "nav_weight_pct": 7.2,
+          "action": "ACCUMULATING"
+        }
+      ],
+      "net_mom_delta_shares": 1310000,
+      "net_mom_delta_pct": 9.89,
+      "institutional_posture": "NET ACCUMULATING"
+    },
+    "HBL": {
+      "as_of_month": "2026-11",
+      "form34_fiscal_year": "CY25",
+      "form34_categories": [
+        {
+          "category": "Aga Khan Fund (AKFED)",
+          "pct": 51.0
+        },
+        {
+          "category": "CDC / Institutional Local",
+          "pct": 15.8
+        },
+        {
+          "category": "Foreign Institutions",
+          "pct": 12.4
+        },
+        {
+          "category": "Mutual Funds & NIT",
+          "pct": 7.65
+        },
+        {
+          "category": "General Public (Local)",
+          "pct": 13.15
+        }
+      ],
+      "fund_holdings_mom": [
+        {
+          "amc": "HBL AMC",
+          "fund_name": "HBL Equity Fund",
+          "prev_shares": 6200000,
+          "curr_shares": 6740000,
+          "delta_shares": 540000,
+          "delta_pct": 8.71,
+          "nav_weight_pct": 7.5,
+          "action": "ACCUMULATING"
+        },
+        {
+          "amc": "NBP Funds",
+          "fund_name": "NBP Stock Fund",
+          "prev_shares": 5400000,
+          "curr_shares": 5150000,
+          "delta_shares": -250000,
+          "delta_pct": -4.63,
+          "nav_weight_pct": 6.0,
+          "action": "DISTRIBUTING"
+        },
+        {
+          "amc": "UBL Funds",
+          "fund_name": "UBL Stock Advantage",
+          "prev_shares": 4100000,
+          "curr_shares": 4480000,
+          "delta_shares": 380000,
+          "delta_pct": 9.27,
+          "nav_weight_pct": 6.4,
+          "action": "ACCUMULATING"
+        }
+      ],
+      "net_mom_delta_shares": 670000,
+      "net_mom_delta_pct": 4.27,
+      "institutional_posture": "NET ACCUMULATING"
+    },
+    "SYS": {
+      "as_of_month": "2026-11",
+      "form34_fiscal_year": "CY25",
+      "form34_categories": [
+        {
+          "category": "Directors, Founders & Sponsors",
+          "pct": 33.4
+        },
+        {
+          "category": "Foreign Institutional Funds",
+          "pct": 16.85
+        },
+        {
+          "category": "Mutual Funds & NIT",
+          "pct": 14.9
+        },
+        {
+          "category": "Banks & Insurance",
+          "pct": 6.45
+        },
+        {
+          "category": "General Public (Local)",
+          "pct": 28.4
+        }
+      ],
+      "fund_holdings_mom": [
+        {
+          "amc": "Al Meezan",
+          "fund_name": "Meezan Islamic Fund",
+          "prev_shares": 5120000,
+          "curr_shares": 5540000,
+          "delta_shares": 420000,
+          "delta_pct": 8.2,
+          "nav_weight_pct": 8.2,
+          "action": "ACCUMULATING"
+        },
+        {
+          "amc": "NBP Funds",
+          "fund_name": "NBP Islamic Stock Fund",
+          "prev_shares": 2890000,
+          "curr_shares": 3150000,
+          "delta_shares": 260000,
+          "delta_pct": 9.0,
+          "nav_weight_pct": 7.4,
+          "action": "ACCUMULATING"
+        },
+        {
+          "amc": "MCB-Arif Habib",
+          "fund_name": "Alhamra Islamic Stock",
+          "prev_shares": 2140000,
+          "curr_shares": 2010000,
+          "delta_shares": -130000,
+          "delta_pct": -6.07,
+          "nav_weight_pct": 6.5,
+          "action": "DISTRIBUTING"
+        }
+      ],
+      "net_mom_delta_shares": 550000,
+      "net_mom_delta_pct": 5.42,
+      "institutional_posture": "NET ACCUMULATING"
+    },
+    "HUBC": {
+      "as_of_month": "2026-11",
+      "form34_fiscal_year": "FY25",
+      "form34_categories": [
+        {
+          "category": "Mega Conglomerate (Sponsor)",
+          "pct": 19.48
+        },
+        {
+          "category": "Mutual Funds & NIT",
+          "pct": 16.8
+        },
+        {
+          "category": "Banks, DFIs & Insurance",
+          "pct": 18.25
+        },
+        {
+          "category": "Foreign Institutions",
+          "pct": 11.4
+        },
+        {
+          "category": "General Public (Local)",
+          "pct": 34.07
+        }
+      ],
+      "fund_holdings_mom": [
+        {
+          "amc": "Al Meezan",
+          "fund_name": "Meezan Islamic Fund",
+          "prev_shares": 14200000,
+          "curr_shares": 12950000,
+          "delta_shares": -1250000,
+          "delta_pct": -8.8,
+          "nav_weight_pct": 6.4,
+          "action": "DISTRIBUTING"
+        },
+        {
+          "amc": "NBP Funds",
+          "fund_name": "NBP Stock Fund",
+          "prev_shares": 9100000,
+          "curr_shares": 8400000,
+          "delta_shares": -700000,
+          "delta_pct": -7.69,
+          "nav_weight_pct": 5.8,
+          "action": "DISTRIBUTING"
+        },
+        {
+          "amc": "UBL Funds",
+          "fund_name": "UBL Stock Advantage",
+          "prev_shares": 6750000,
+          "curr_shares": 7120000,
+          "delta_shares": 370000,
+          "delta_pct": 5.48,
+          "nav_weight_pct": 6.1,
+          "action": "ACCUMULATING"
+        }
+      ],
+      "net_mom_delta_shares": -1580000,
+      "net_mom_delta_pct": -5.26,
+      "institutional_posture": "NET DISTRIBUTING"
+    },
+    "EFERT": {
+      "as_of_month": "2026-11",
+      "form34_fiscal_year": "CY25",
+      "form34_categories": [
+        {
+          "category": "Engro Holdings (Parent)",
+          "pct": 56.27
+        },
+        {
+          "category": "Mutual Funds & NIT",
+          "pct": 11.3
+        },
+        {
+          "category": "Banks & Insurance",
+          "pct": 9.45
+        },
+        {
+          "category": "Foreign Institutions",
+          "pct": 6.1
+        },
+        {
+          "category": "General Public (Local)",
+          "pct": 16.88
+        }
+      ],
+      "fund_holdings_mom": [
+        {
+          "amc": "Al Meezan",
+          "fund_name": "Meezan Islamic Fund",
+          "prev_shares": 9850000,
+          "curr_shares": 10420000,
+          "delta_shares": 570000,
+          "delta_pct": 5.79,
+          "nav_weight_pct": 6.8,
+          "action": "ACCUMULATING"
+        },
+        {
+          "amc": "MCB-Arif Habib",
+          "fund_name": "MCB Pakistan Stock Market",
+          "prev_shares": 5400000,
+          "curr_shares": 5180000,
+          "delta_shares": -220000,
+          "delta_pct": -4.07,
+          "nav_weight_pct": 5.9,
+          "action": "DISTRIBUTING"
+        },
+        {
+          "amc": "Atlas AMC",
+          "fund_name": "Atlas Stock Market Fund",
+          "prev_shares": 4120000,
+          "curr_shares": 4390000,
+          "delta_shares": 270000,
+          "delta_pct": 6.55,
+          "nav_weight_pct": 6.2,
+          "action": "ACCUMULATING"
+        }
+      ],
+      "net_mom_delta_shares": 620000,
+      "net_mom_delta_pct": 3.2,
+      "institutional_posture": "NET ACCUMULATING"
+    },
+    "PSO": {
+      "as_of_month": "2026-11",
+      "form34_fiscal_year": "FY25",
+      "form34_categories": [
+        {
+          "category": "Government of Pakistan",
+          "pct": 22.47
+        },
+        {
+          "category": "PSOCL Employees Empowerment Trust",
+          "pct": 3.04
+        },
+        {
+          "category": "NIT & Mutual Funds",
+          "pct": 24.85
+        },
+        {
+          "category": "Banks, DFIs & Insurance",
+          "pct": 16.4
+        },
+        {
+          "category": "Foreign Institutions",
+          "pct": 5.95
+        },
+        {
+          "category": "General Public (Local)",
+          "pct": 27.29
+        }
+      ],
+      "fund_holdings_mom": [
+        {
+          "amc": "Al Meezan",
+          "fund_name": "Meezan Islamic Fund",
+          "prev_shares": 8900000,
+          "curr_shares": 9850000,
+          "delta_shares": 950000,
+          "delta_pct": 10.67,
+          "nav_weight_pct": 7.1,
+          "action": "ACCUMULATING"
+        },
+        {
+          "amc": "NBP Funds",
+          "fund_name": "NBP Stock Fund",
+          "prev_shares": 5650000,
+          "curr_shares": 6240000,
+          "delta_shares": 590000,
+          "delta_pct": 10.44,
+          "nav_weight_pct": 6.9,
+          "action": "ACCUMULATING"
+        },
+        {
+          "amc": "UBL Funds",
+          "fund_name": "UBL Stock Advantage",
+          "prev_shares": 4300000,
+          "curr_shares": 4710000,
+          "delta_shares": 410000,
+          "delta_pct": 9.53,
+          "nav_weight_pct": 6.3,
+          "action": "ACCUMULATING"
+        }
+      ],
+      "net_mom_delta_shares": 1950000,
+      "net_mom_delta_pct": 10.34,
+      "institutional_posture": "NET ACCUMULATING"
+    },
+    "ENGRO": {
+      "as_of_month": "2026-11",
+      "form34_fiscal_year": "CY25",
+      "form34_categories": [
+        {
+          "category": "Dawood Hercules / Sponsors",
+          "pct": 39.97
+        },
+        {
+          "category": "Mutual Funds & NIT",
+          "pct": 14.6
+        },
+        {
+          "category": "Banks & Insurance",
+          "pct": 13.85
+        },
+        {
+          "category": "Foreign Institutional Investors",
+          "pct": 11.2
+        },
+        {
+          "category": "General Public (Local)",
+          "pct": 20.38
+        }
+      ],
+      "fund_holdings_mom": [
+        {
+          "amc": "Al Meezan",
+          "fund_name": "Meezan Islamic Fund",
+          "prev_shares": 6200000,
+          "curr_shares": 6650000,
+          "delta_shares": 450000,
+          "delta_pct": 7.26,
+          "nav_weight_pct": 7.2,
+          "action": "ACCUMULATING"
+        },
+        {
+          "amc": "NBP Funds",
+          "fund_name": "NBP Stock Fund",
+          "prev_shares": 3950000,
+          "curr_shares": 4180000,
+          "delta_shares": 230000,
+          "delta_pct": 5.82,
+          "nav_weight_pct": 6.5,
+          "action": "ACCUMULATING"
+        }
+      ],
+      "net_mom_delta_shares": 680000,
+      "net_mom_delta_pct": 6.7,
+      "institutional_posture": "NET ACCUMULATING"
+    },
+    "POL": {
+      "as_of_month": "2026-11",
+      "form34_fiscal_year": "FY25",
+      "form34_categories": [
+        {
+          "category": "Attock Oil Company (Sponsor)",
+          "pct": 52.77
+        },
+        {
+          "category": "Mutual Funds & NIT",
+          "pct": 12.15
+        },
+        {
+          "category": "Banks & Insurance",
+          "pct": 11.8
+        },
+        {
+          "category": "Foreign Institutions",
+          "pct": 5.1
+        },
+        {
+          "category": "General Public (Local)",
+          "pct": 18.18
+        }
+      ],
+      "fund_holdings_mom": [
+        {
+          "amc": "Al Meezan",
+          "fund_name": "Meezan Islamic Fund",
+          "prev_shares": 3250000,
+          "curr_shares": 3410000,
+          "delta_shares": 160000,
+          "delta_pct": 4.92,
+          "nav_weight_pct": 5.8,
+          "action": "ACCUMULATING"
+        },
+        {
+          "amc": "Atlas AMC",
+          "fund_name": "Atlas Islamic Stock Fund",
+          "prev_shares": 1850000,
+          "curr_shares": 1960000,
+          "delta_shares": 110000,
+          "delta_pct": 5.95,
+          "nav_weight_pct": 6.4,
+          "action": "ACCUMULATING"
+        }
+      ],
+      "net_mom_delta_shares": 270000,
+      "net_mom_delta_pct": 5.29,
+      "institutional_posture": "NET ACCUMULATING"
+    },
+    "TRG": {
+      "as_of_month": "2026-11",
+      "form34_fiscal_year": "FY25",
+      "form34_categories": [
+        {
+          "category": "Greentree Holdings (Associate)",
+          "pct": 29.85
+        },
+        {
+          "category": "JS Group & Corporate Local",
+          "pct": 21.4
+        },
+        {
+          "category": "Foreign Institutions",
+          "pct": 9.8
+        },
+        {
+          "category": "Mutual Funds & Modarabas",
+          "pct": 4.25
+        },
+        {
+          "category": "General Public (Local)",
+          "pct": 34.7
+        }
+      ],
+      "fund_holdings_mom": [
+        {
+          "amc": "MCB-Arif Habib",
+          "fund_name": "MCB Pakistan Stock Market",
+          "prev_shares": 4100000,
+          "curr_shares": 3450000,
+          "delta_shares": -650000,
+          "delta_pct": -15.85,
+          "nav_weight_pct": 2.8,
+          "action": "DISTRIBUTING"
+        },
+        {
+          "amc": "UBL Funds",
+          "fund_name": "UBL Stock Advantage",
+          "prev_shares": 2800000,
+          "curr_shares": 2250000,
+          "delta_shares": -550000,
+          "delta_pct": -19.64,
+          "nav_weight_pct": 2.1,
+          "action": "DISTRIBUTING"
+        }
+      ],
+      "net_mom_delta_shares": -1200000,
+      "net_mom_delta_pct": -17.39,
+      "institutional_posture": "NET DISTRIBUTING"
+    }
+  }
+}

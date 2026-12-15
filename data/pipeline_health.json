@@ -1,0 +1,87 @@
+{
+  "updated_at_utc": "2026-12-15T13:03:35.543615+00:00",
+  "overall_status": "HEALTHY",
+  "healthy_count": 11,
+  "total_feeds": 11,
+  "stale_feeds": [],
+  "broken_feeds": [],
+  "feeds": {
+    "yields.json": {
+      "status": "HEALTHY",
+      "records": 1,
+      "data_mode": "STANDARD",
+      "updated_at_utc": "2026-12-12T15:14:22.721447+00:00",
+      "age_days": 2.91
+    },
+    "fipi_lipi.json": {
+      "status": "HEALTHY",
+      "records": 11,
+      "data_mode": "BASELINE_FALLBACK",
+      "updated_at_utc": "2026-12-14T04:54:19.606625+00:00",
+      "age_days": 1.34
+    },
+    "global_markets.json": {
+      "status": "HEALTHY",
+      "records": 8,
+      "data_mode": "STANDARD",
+      "updated_at_utc": "2026-12-14T04:54:19.449665+00:00",
+      "age_days": 1.34
+    },
+    "macro_calendar.json": {
+      "status": "HEALTHY",
+      "records": 8,
+      "data_mode": "STANDARD",
+      "updated_at_utc": "2026-12-15T03:20:20.750859+00:00",
+      "age_days": 0.41
+    },
+    "sukuk_and_debt.json": {
+      "status": "HEALTHY",
+      "records": 6,
+      "data_mode": "STANDARD",
+      "updated_at_utc": "2026-12-15T03:20:20.750859+00:00",
+      "age_days": 0.41
+    },
+    "insider_and_shareholding.json": {
+      "status": "HEALTHY",
+      "records": 18,
+      "data_mode": "STANDARD",
+      "updated_at_utc": "2026-12-15T03:20:20.750859+00:00",
+      "age_days": 0.41
+    },
+    "financial_news_wire.json": {
+      "status": "HEALTHY",
+      "records": 50,
+      "data_mode": "STANDARD",
+      "updated_at_utc": "2026-12-15T03:20:20.750859+00:00",
+      "age_days": 0.41
+    },
+    "sbp_macro_timeseries.json": {
+      "status": "HEALTHY",
+      "records": 7,
+      "data_mode": "STANDARD",
+      "updated_at_utc": "2026-12-15T09:22:48.426764+00:00",
+      "age_days": 0.15
+    },
+    "mufap_holdings_and_form34.json": {
+      "status": "HEALTHY",
+      "records": 16,
+      "data_mode": "STANDARD",
+      "updated_at_utc": "2026-12-15T10:52:49.746447+00:00",
+      "age_days": 0.09
+    },
+    "psx_dfc_mts.json": {
+      "status": "HEALTHY",
+      "records": 18,
+      "data_mode": "LIVE_PSX_DFC",
+      "updated_at_utc": "2026-12-15T13:03:35.385806+00:00",
+      "age_days": 0.0
+    },
+    "psx_filings_parsed.json": {
+      "status": "HEALTHY",
+      "records": 80,
+      "data_mode": "LIVE_PSX_METADATA",
+      "updated_at_utc": "2026-12-15T13:02:32.557235+00:00",
+      "age_days": 0.0
+    }
+  }
+}

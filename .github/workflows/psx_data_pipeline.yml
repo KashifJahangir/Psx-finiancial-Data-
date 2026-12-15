@@ -1,0 +1,59 @@
+name: PakX Zero-Cost PSX Data Pipeline
+
+on:
+  schedule:
+    # Daily post-PSX close refresh (12:45 UTC / 17:45 PKT Mon-Fri)
+    - cron: '45 12 * * 1-5'
+    # Second evening sweep after NCCPL FIPI/LIPI EOD publish (14:00 UTC / 19:00 PKT Mon-Fri)
+    - cron: '0 14 * * 1-5'
+  workflow_dispatch:
+
+concurrency:
+  group: psx-data-pipeline
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  refresh-psx-data:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Data Repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install Python Dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install requests beautifulsoup4 lxml yfinance pdfplumber
+
+      - name: Refresh SBP Macro & Sovereign Yields (yields.json + data/yields.json)
+        run: |
+          mkdir -p data
+          python scripts/macro_scraper.py --output yields.json || true
+          if [ -f yields.json ]; then
+            cp yields.json data/yields.json
+          fi
+
+      - name: Refresh PSX Intelligence, Global Markets, 10Y SBP, FIPI/LIPI, MUFAP/Form-34, DFC/MTS & PDF Filings
+        run: |
+          python scripts/psx_intelligence_scraper.py --assets-dir data || true
+          python scripts/sbp_macro_workbench_scraper.py --assets-dir data || true
+          python scripts/fipi_lipi_scraper.py --assets-dir data || true
+          python scripts/mufap_and_form34_scraper.py --assets-dir data || true
+          python scripts/psx_dfc_mts_scraper.py --assets-dir data || true
+          python scripts/psx_pdf_filing_extractor.py --assets-dir data --max-pdfs 30 || true
+          python scripts/data_freshness_watchdog.py --assets-dir data
+
+      - name: Commit & Push Fresh JSON Snapshots
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add yields.json data/yields.json data/fipi_lipi.json data/global_markets.json data/macro_calendar.json data/sukuk_and_debt.json data/insider_and_shareholding.json data/financial_news_wire.json data/sbp_macro_timeseries.json data/mufap_holdings_and_form34.json data/psx_dfc_mts.json data/psx_filings_parsed.json data/pipeline_health.json || true
+          git diff --cached --quiet || git commit -m "chore(data): automated $0 PSX, SBP & derivatives refresh"
+          git push

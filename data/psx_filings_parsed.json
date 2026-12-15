@@ -1,0 +1,728 @@
+{
+  "updated_at_utc": "2026-12-15T13:02:32.557235+00:00",
+  "data_mode": "LIVE_PSX_METADATA",
+  "pdfplumber_available": false,
+  "count": 80,
+  "filings": [
+    {
+      "symbol": "PINL",
+      "company_name": "Premier Insurance Limited",
+      "date": "Dec 15, 2026",
+      "title": "Deceleration of Interim Bonus Share REVOKED",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291092.pdf",
+      "extracted_metrics": {},
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "DSIL",
+      "company_name": "D.S. Industries Limited",
+      "date": "Dec 15, 2026",
+      "title": "Disclosure of Acquisition of More than 10% of the Voting shares of the Company",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291082.pdf",
+      "extracted_metrics": {},
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "PINL",
+      "company_name": "Premier Insurance Limited",
+      "date": "Dec 15, 2026",
+      "title": "Material Information - Declaration of Interim Bonus Shares",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291081.pdf",
+      "extracted_metrics": {},
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "QTECH",
+      "company_name": "Quantum Data Technologies Limited",
+      "date": "Dec 15, 2026",
+      "title": "Disclosure of Interest by a Director CEO, or Executive of a listed company and their Spouses and the Substantial Shareholders u/c 5.6.1.(d) of PSX Regulations",
+      "pdf_url": null,
+      "extracted_metrics": {},
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "ABHI",
+      "company_name": "ABHI Microfinance Bank Limited",
+      "date": "Dec 15, 2026",
+      "title": "120th Board of Directors Meeting of ABHI Microfinance Bank Ltd",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291079.pdf",
+      "extracted_metrics": {},
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "BATA",
+      "company_name": "Bata Pakistan Limited",
+      "date": "Dec 15, 2026",
+      "title": "Board Meeting Rescheduled (without the entitlement)",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291078.pdf",
+      "extracted_metrics": {},
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "SNBL",
+      "company_name": "Soneri Bank Limited",
+      "date": "Dec 15, 2026",
+      "title": "Board Meeting Rescheduled- 219th Board Meeting Other Than Financial Results",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291077.pdf",
+      "extracted_metrics": {},
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "DNCC",
+      "company_name": "Dandot Cement Company Limited",
+      "date": "Dec 15, 2026",
+      "title": "Miscellaneous Information",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291076.pdf",
+      "extracted_metrics": {},
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "KCL",
+      "company_name": "Karam Ceramics Limited",
+      "date": "Dec 15, 2026",
+      "title": "UNUSUAL MOVEMENT IN PRICE OF THE SHARES OF KARAM CERAMICS LIMITED",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291075.pdf",
+      "extracted_metrics": {},
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "LOADS",
+      "company_name": "Loads Limited",
+      "date": "Dec 15, 2026",
+      "title": "Board Meeting Other Than Financial Results",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291074.pdf",
+      "extracted_metrics": {},
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "LSEVL",
+      "company_name": "LSE Ventures Limited",
+      "date": "Dec 15, 2026",
+      "title": "Disclosure of Interest by a Director CEO, or Executive of a listed company and their Spouses and the Substantial Shareholders u/c 5.6.1.(d) of PSX Regulations",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291072.pdf",
+      "extracted_metrics": {},
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "SBL",
+      "company_name": "Samba Bank Limited",
+      "date": "Dec 15, 2026",
+      "title": "BOARD MEETING (Other than Financials)",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291071.pdf",
+      "extracted_metrics": {},
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "BIPL",
+      "company_name": "BankIslami Pakistan Limited",
+      "date": "Dec 15, 2026",
+      "title": "Board Meeting Other Than Financial Results",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291070.pdf",
+      "extracted_metrics": {},
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "ABHI",
+      "company_name": "ABHI Microfinance Bank Limited",
+      "date": "Dec 15, 2026",
+      "title": "Distribution Arrangement with Mahaana Wealth Limited",
+      "pdf_url": null,
+      "extracted_metrics": {},
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "AGL",
+      "company_name": "Agritech Limited",
+      "date": "Dec 15, 2026",
+      "title": "Rescheduling of the Redemption Date of the Term Finance Certificates",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291067.pdf",
+      "extracted_metrics": {},
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "SHFA",
+      "company_name": "Shifa International Hospitals Limited",
+      "date": "Dec 15, 2026",
+      "title": "Disclosure of Interest by a Director CEO, or Executive of a listed company and their Spouses and the Substantial Shareholders u/c 5.6.1.(d) of PSX Regulations",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291066.pdf",
+      "extracted_metrics": {},
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "ESBL",
+      "company_name": "Escorts Investment Bank Limited",
+      "date": "Dec 15, 2026",
+      "title": "Appointment of Company Secretary",
+      "pdf_url": null,
+      "extracted_metrics": {},
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "LOADS",
+      "company_name": "Loads Limited",
+      "date": "Dec 15, 2026",
+      "title": "Resolutions passed in EOGM",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291063.pdf",
+      "extracted_metrics": {},
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "SSGC",
+      "company_name": "Sui Southern Gas Company Limited",
+      "date": "Dec 15, 2026",
+      "title": "Notice of Corporate Briefing Session",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291062.pdf",
+      "extracted_metrics": {},
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "LOADS",
+      "company_name": "Loads Limited",
+      "date": "Dec 15, 2026",
+      "title": "Material Information",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291060.pdf",
+      "extracted_metrics": {},
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "FECTC",
+      "company_name": "Fecto Cement Limited",
+      "date": "Dec 15, 2026",
+      "title": "Material Information - Installation of 5MW Solar Power Plant",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291058.pdf",
+      "extracted_metrics": {},
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "MCBIM-FUNDS",
+      "company_name": "MCBIM-FUNDS",
+      "date": "Dec 15, 2026",
+      "title": "ALHAMRA ISLAMIC MONEY MARKET FUND (ALHIMMF) Daily Dividend Distribution for 14-DEC-26",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291057.pdf",
+      "extracted_metrics": {},
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "MCBIM-FUNDS",
+      "company_name": "MCBIM-FUNDS",
+      "date": "Dec 15, 2026",
+      "title": "ALHAMRA DAILY DIVIDEND FUND (ALHDDF) Daily Dividend Distribution for 14-DEC-26",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291056.pdf",
+      "extracted_metrics": {},
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "MCBIM-FUNDS",
+      "company_name": "MCBIM-FUNDS",
+      "date": "Dec 15, 2026",
+      "title": "PAKISTAN CASH MANAGEMENT FUND (PCF) Daily Dividend Distribution for 14-DEC-26",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291055.pdf",
+      "extracted_metrics": {},
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "BAPL",
+      "company_name": "Bawany Air Products Limited",
+      "date": "Dec 15, 2026",
+      "title": "Auditor Certificate for Un-Subscribed Portion of Right Issue",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291054.pdf",
+      "extracted_metrics": {},
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "GCIL",
+      "company_name": "Ghani Chemical Industries Limited",
+      "date": "Dec 15, 2026",
+      "title": "Intimation of Material Decision through Resolution by Circulation",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291053.pdf",
+      "extracted_metrics": {},
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "NATF",
+      "company_name": "National Foods Limited",
+      "date": "Dec 15, 2026",
+      "title": "INTIMATION REGARDING INCREASE IN SHAREHOLDING PURSUANT TO SUBDIVISION OF SHARE CAPITAL",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291051.pdf",
+      "extracted_metrics": {},
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "GHNI",
+      "company_name": "Ghandhara Industries Limited",
+      "date": "Dec 15, 2026",
+      "title": "Notice to Shareholders for filing claims of Unclaimed Dividends",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291049.pdf",
+      "extracted_metrics": {},
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "AHL",
+      "company_name": "Arif Habib Limited",
+      "date": "Dec 15, 2026",
+      "title": "Publication of Withdrawal of Public Announcement of Intention to acquire significant shareholding of Bank Makramah Limited",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291048.pdf",
+      "extracted_metrics": {},
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "GHGL",
+      "company_name": "Ghani Glass Limited",
+      "date": "Dec 15, 2026",
+      "title": "Certified Copies of Resolutions Passed by the shareholders in the Extraordinary General Meeting",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291047.pdf",
+      "extracted_metrics": {},
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "NCML",
+      "company_name": "Nazir Cotton Mills Limited",
+      "date": "Dec 15, 2026",
+      "title": "CHANGE OF COMPANY NAME FROM NAZIR COTTON MILLS LTD TO NAZIR VENTURES LTD",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291046.pdf",
+      "extracted_metrics": {},
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "UPFL",
+      "company_name": "Unilever Pakistan Foods Limited",
+      "date": "Dec 15, 2026",
+      "title": "DISCLOSURE UNDER SECURITIES ACT, 2015 AND LISTED COMPANIES (SUBSTANTIAL ACQUISITION OF VOTING SHARES AND TAKEOVERS) REGULATIONS 2017",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291045.pdf",
+      "extracted_metrics": {},
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "AGHA",
+      "company_name": "Agha Steel Ind.Ltd",
+      "date": "Dec 15, 2026",
+      "title": "UNUSUAL MOVMENT IN SHARES",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291044.pdf",
+      "extracted_metrics": {},
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "BLUEX",
+      "company_name": "Blue-Ex Limited",
+      "date": "Dec 15, 2026",
+      "title": "General Meetings / Briefing Sessions",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291043.pdf",
+      "extracted_metrics": {},
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "GLAXO",
+      "company_name": "GlaxoSmithKline Pakistan Limited",
+      "date": "Dec 15, 2026",
+      "title": "Appointment of Directors to fill casual vacancies on the Board",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291042.pdf",
+      "extracted_metrics": {},
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "FPRM",
+      "company_name": "First Paramount Modaraba",
+      "date": "Dec 15, 2026",
+      "title": "Removal of restrictions on issuance of Fresh Certificate of Musharaka (COM)",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291039.pdf",
+      "extracted_metrics": {},
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "SIBL",
+      "company_name": "Security Investment Bank Limited",
+      "date": "Dec 15, 2026",
+      "title": "Intimation Regarding Appointment of Acting Chief Executive Officer",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291037.pdf",
+      "extracted_metrics": {},
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "ICCI",
+      "company_name": "ICC Industries Limited",
+      "date": "Dec 15, 2026",
+      "title": "UNUSUAL MOVEMENT IN PRICE OF SHARES",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291036.pdf",
+      "extracted_metrics": {},
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "PNSC",
+      "company_name": "Pakistan National Shipping Corporation",
+      "date": "Dec 15, 2026",
+      "title": "Board Meeting",
+      "pdf_url": null,
+      "extracted_metrics": {},
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "EPQL",
+      "company_name": "Engro Powergen Qadirpur Limited",
+      "date": "Dec 15, 2026",
+      "title": "Board Meeting Other Than Financial Results",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291034.pdf",
+      "extracted_metrics": {},
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "HASCOL",
+      "company_name": "Hascol Petroleum Limited",
+      "date": "Dec 14, 2026",
+      "title": "Board Meeting Other Than Financial Results",
+      "pdf_url": null,
+      "extracted_metrics": {},
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "JSIL",
+      "company_name": "JS Investments Limited",
+      "date": "Dec 14, 2026",
+      "title": "Appointment of Director",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291026.pdf",
+      "extracted_metrics": {},
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "GATI",
+      "company_name": "Gatron (Industries) Limited",
+      "date": "Dec 14, 2026",
+      "title": "BALLOT PAPER FOR VOTING THROUGH POST FOR POLL TO BE HELD ON TUESDAY, DECEMBER 22, 2026 AT EXTRA ORDINARY GENERAL MEETING OF GATRON",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291025.pdf",
+      "extracted_metrics": {},
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "IBFL",
+      "company_name": "Ibrahim Fibres Limited",
+      "date": "Dec 14, 2026",
+      "title": "Board Meeting Other Than Financial Results",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291024.pdf",
+      "extracted_metrics": {},
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "BAHL",
+      "company_name": "Bank AL Habib Limited",
+      "date": "Dec 14, 2026",
+      "title": "Board Meeting Other Than Financial Results",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291023.pdf",
+      "extracted_metrics": {},
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "GATI",
+      "company_name": "Gatron (Industries) Limited",
+      "date": "Dec 14, 2026",
+      "title": "Notice under Section 159(4) of Companies Act 2017, Election of Directors",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291022.pdf",
+      "extracted_metrics": {},
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "EPQL",
+      "company_name": "Engro Powergen Qadirpur Limited",
+      "date": "Dec 14, 2026",
+      "title": "Board Meeting In Progress",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291020.pdf",
+      "extracted_metrics": {},
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "GHGL",
+      "company_name": "Ghani Glass Limited",
+      "date": "Dec 14, 2026",
+      "title": "Election of Directors of Ghani Glass Limited",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291019.pdf",
+      "extracted_metrics": {},
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "GGL",
+      "company_name": "Ghani Global Holdings Limited",
+      "date": "Dec 14, 2026",
+      "title": "INTIMATION OF MATERIAL DECISION THROUGH RESOLUTION BY CIRCULATION",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291018.pdf",
+      "extracted_metrics": {},
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "MARI",
+      "company_name": "Mari Energies Limited",
+      "date": "Dec 14, 2026",
+      "title": "Corporate Briefing Session Presentation - Decemner 15, 2026",
+      "pdf_url": null,
+      "extracted_metrics": {},
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "GEMBCEM",
+      "company_name": "Burj Clean Energy Modaraba(GEM)",
+      "date": "Dec 14, 2026",
+      "title": "Emergent Board Meeting Other Than Financial Results",
+      "pdf_url": null,
+      "extracted_metrics": {},
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "LSEFSL",
+      "company_name": "LSE Financial Services Limited.",
+      "date": "Dec 14, 2026",
+      "title": "Presentation of Corporate Briefing Session",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291013.pdf",
+      "extracted_metrics": {},
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "ARPL",
+      "company_name": "Archroma Pakistan Limited",
+      "date": "Dec 14, 2026",
+      "title": "Ballot Paper for Voting Through Post",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291012.pdf",
+      "extracted_metrics": {},
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "LSECL",
+      "company_name": "LSE Capital Limited.",
+      "date": "Dec 14, 2026",
+      "title": "Presentation of Corporate Briefing Session",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291011.pdf",
+      "extracted_metrics": {},
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "LSEVL",
+      "company_name": "LSE Ventures Limited",
+      "date": "Dec 14, 2026",
+      "title": "Presentation of Corporate Briefing Session",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291009.pdf",
+      "extracted_metrics": {},
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "AHL",
+      "company_name": "Arif Habib Limited",
+      "date": "Dec 14, 2026",
+      "title": "PAO to acquire up to 746,828 (11.73%) ordinary shares of Unilever Pakistan Foods Limited by McCormick & Company, Inc., directly or indirectly, through one or more affiliates",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291008.pdf",
+      "extracted_metrics": {},
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "PIL",
+      "company_name": "PICIC Insurance Limited",
+      "date": "Dec 14, 2026",
+      "title": "Disclosure of Interest by a Director CEO, or Executive of a listed company and their Spouses and the Substantial Shareholders u/c 5.6.1.(d) of PSX Regulations",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291007.pdf",
+      "extracted_metrics": {},
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "CSIL",
+      "company_name": "Crescent Star Insurance Limited",
+      "date": "Dec 14, 2026",
+      "title": "Disclosure of Interest by a Director CEO, or Executive of a listed company and their Spouses and the Substantial Shareholders u/c 5.6.1.(d) of PSX Regulations",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291005.pdf",
+      "extracted_metrics": {},
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "AKBL",
+      "company_name": "Askari Bank Limited",
+      "date": "Dec 14, 2026",
+      "title": "Notice of Book Closure for 17th Semi Annual Profit Payment of TFC VI",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291004.pdf",
+      "extracted_metrics": {},
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "DCL",
+      "company_name": "Dewan Cement Limited",
+      "date": "Dec 14, 2026",
+      "title": "Unusual Movement in Volume of the Company",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291003.pdf",
+      "extracted_metrics": {},
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "JVDC",
+      "company_name": "Javedan Corporation Limited",
+      "date": "Dec 14, 2026",
+      "title": "Disclosure of Interest by a Director CEO, or Executive of a listed company and their Spouses and the Substantial Shareholders u/c 5.6.1.(d) of PSX Regulations",
+      "pdf_url": null,
+      "extracted_metrics": {},
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "GEMPAPL",
+      "company_name": "Pak Agro Packaging Limited(GEM)",
+      "date": "Dec 14, 2026",
+      "title": "Shariah Disclosures",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291001.pdf",
+      "extracted_metrics": {},
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "JGICL",
+      "company_name": "Jubilee General Insurance Company Ltd.",
+      "date": "Dec 14, 2026",
+      "title": "Disclosure of Interest by a Director CEO, or Executive of a listed company and their Spouses and the Substantial Shareholders u/c 5.6.1.(d) of PSX Regulations",
+      "pdf_url": null,
+      "extracted_metrics": {},
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "LSEVL",
+      "company_name": "LSE Ventures Limited",
+      "date": "Dec 14, 2026",
+      "title": "Credit of Ordinary Shares Pursuant to the Sub Division of Shares under Section 85(1)(c) of the Companies Act, 2017",
+      "pdf_url": "https://dps.psx.com.pk/download/document/290998.pdf",
+      "extracted_metrics": {},
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "POWER",
+      "company_name": "Power Cement Limited",
+      "date": "Dec 14, 2026",
+      "title": "Signing of Term Sheet for Additional 7.5 MW Wind Power Project",
+      "pdf_url": "https://dps.psx.com.pk/download/document/290997.pdf",
+      "extracted_metrics": {},
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "HMIM",
+      "company_name": "Haji Mohammad Ismail Mills Limited",
+      "date": "Dec 14, 2026",
+      "title": "CHANGE OF SHARE REGISTRAR",
+      "pdf_url": "https://dps.psx.com.pk/download/document/290996.pdf",
+      "extracted_metrics": {},
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "AGSML",
+      "company_name": "Abdullah Shah Ghazi Sugar Mills Limited",
+      "date": "Dec 14, 2026",
+      "title": "Board Meeting",
+      "pdf_url": "https://dps.psx.com.pk/download/document/290995.pdf",
+      "extracted_metrics": {},
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "NGLEL",
+      "company_name": "Ningbo Green Light Energy Limited",
+      "date": "Dec 14, 2026",
+      "title": "NOTICE U/S 159 (4) OF THE COMPANIES ACT, 2017",
+      "pdf_url": "https://dps.psx.com.pk/download/document/290994.pdf",
+      "extracted_metrics": {},
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "CSIL",
+      "company_name": "Crescent Star Insurance Limited",
+      "date": "Dec 14, 2026",
+      "title": "PSX Unusual movement in price or volume in the shares",
+      "pdf_url": "https://dps.psx.com.pk/download/document/290993.pdf",
+      "extracted_metrics": {},
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "CENI",
+      "company_name": "Century Insurance Company Limited",
+      "date": "Dec 14, 2026",
+      "title": "Disclosure of Interest by a Director CEO, or Executive of a listed company and their Spouses and the Substantial Shareholders u/c 5.6.1.(d) of PSX Regulations",
+      "pdf_url": "https://dps.psx.com.pk/download/document/290992.pdf",
+      "extracted_metrics": {},
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "AGL",
+      "company_name": "Agritech Limited",
+      "date": "Dec 14, 2026",
+      "title": "Board Meeting Other Than Financial Results",
+      "pdf_url": "https://dps.psx.com.pk/download/document/290991.pdf",
+      "extracted_metrics": {},
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "NATF",
+      "company_name": "National Foods Limited",
+      "date": "Dec 14, 2026",
+      "title": "Credit of Ordinary Shares Pursuant to the Sub-Division of Shares under Section 85(1)(c) of the Companies Act, 2017",
+      "pdf_url": "https://dps.psx.com.pk/download/document/290990.pdf",
+      "extracted_metrics": {},
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "MCBIM-FUNDS",
+      "company_name": "MCBIM-FUNDS",
+      "date": "Dec 14, 2026",
+      "title": "PAKISTAN CASH MANAGEMENT FUND (PCF) Daily Dividend Distribution for 13-DEC-26",
+      "pdf_url": "https://dps.psx.com.pk/download/document/290989.pdf",
+      "extracted_metrics": {},
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "MCBIM-FUNDS",
+      "company_name": "MCBIM-FUNDS",
+      "date": "Dec 14, 2026",
+      "title": "ALHAMRA ISLAMIC MONEY MARKET FUND (ALHIMMF) Daily Dividend Distribution for 13-DEC-26",
+      "pdf_url": "https://dps.psx.com.pk/download/document/290988.pdf",
+      "extracted_metrics": {},
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "MCBIM-FUNDS",
+      "company_name": "MCBIM-FUNDS",
+      "date": "Dec 14, 2026",
+      "title": "ALHAMRA DAILY DIVIDEND FUND (ALHDDF) Daily Dividend Distribution for 13-DEC-26",
+      "pdf_url": "https://dps.psx.com.pk/download/document/290987.pdf",
+      "extracted_metrics": {},
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "MCBIM-FUNDS",
+      "company_name": "MCBIM-FUNDS",
+      "date": "Dec 14, 2026",
+      "title": "ALHAMRA DAILY DIVIDEND FUND (ALHDDF) Daily Dividend Distribution for 12-DEC-26",
+      "pdf_url": "https://dps.psx.com.pk/download/document/290986.pdf",
+      "extracted_metrics": {},
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "MCBIM-FUNDS",
+      "company_name": "MCBIM-FUNDS",
+      "date": "Dec 14, 2026",
+      "title": "ALHAMRA ISLAMIC MONEY MARKET FUND (ALHIMMF) Daily Dividend Distribution for 12-DEC-26",
+      "pdf_url": "https://dps.psx.com.pk/download/document/290985.pdf",
+      "extracted_metrics": {},
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "MCBIM-FUNDS",
+      "company_name": "MCBIM-FUNDS",
+      "date": "Dec 14, 2026",
+      "title": "PAKISTAN CASH MANAGEMENT FUND (PCF) Daily Dividend Distribution for 12-DEC-26",
+      "pdf_url": "https://dps.psx.com.pk/download/document/290984.pdf",
+      "extracted_metrics": {},
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "MCBIM-FUNDS",
+      "company_name": "MCBIM-FUNDS",
+      "date": "Dec 14, 2026",
+      "title": "ALHAMRA DAILY DIVIDEND FUND (ALHDDF) Daily Dividend Distribution for 11-DEC-26",
+      "pdf_url": "https://dps.psx.com.pk/download/document/290983.pdf",
+      "extracted_metrics": {},
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "MCBIM-FUNDS",
+      "company_name": "MCBIM-FUNDS",
+      "date": "Dec 14, 2026",
+      "title": "ALHAMRA ISLAMIC MONEY MARKET FUND (ALHIMMF) Daily Dividend Distribution for 11-DEC-26",
+      "pdf_url": "https://dps.psx.com.pk/download/document/290982.pdf",
+      "extracted_metrics": {},
+      "extracted_text_snippet": ""
+    }
+  ]
+}

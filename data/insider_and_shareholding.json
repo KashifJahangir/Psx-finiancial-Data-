@@ -1,6 +1,205 @@
 {
-  "updated_at_utc": "2026-12-15T11:16:04.224061+00:00",
-  "insider_transactions": [],
+  "updated_at_utc": "2026-12-15T03:20:20.750859+00:00",
+  "insider_transactions": [
+    {
+      "date": "2026-12-14",
+      "symbol": "PIL",
+      "insider_name": "PICIC Insurance Limited",
+      "role": "CEO / Executive",
+      "action": "DISCLOSED",
+      "shares": null,
+      "price": null,
+      "post_holding_pct": null,
+      "source_pdf_url": "https://dps.psx.com.pk/download/document/291007.pdf"
+    },
+    {
+      "date": "2026-12-14",
+      "symbol": "CSIL",
+      "insider_name": "Crescent Star Insurance Limited",
+      "role": "CEO / Executive",
+      "action": "DISCLOSED",
+      "shares": null,
+      "price": null,
+      "post_holding_pct": null,
+      "source_pdf_url": "https://dps.psx.com.pk/download/document/291005.pdf"
+    },
+    {
+      "date": "2026-12-14",
+      "symbol": "JVDC",
+      "insider_name": "Javedan Corporation Limited",
+      "role": "CEO / Executive",
+      "action": "DISCLOSED",
+      "shares": null,
+      "price": null,
+      "post_holding_pct": null,
+      "source_pdf_url": null
+    },
+    {
+      "date": "2026-12-14",
+      "symbol": "JGICL",
+      "insider_name": "Jubilee General Insurance Company Ltd.",
+      "role": "CEO / Executive",
+      "action": "DISCLOSED",
+      "shares": null,
+      "price": null,
+      "post_holding_pct": null,
+      "source_pdf_url": null
+    },
+    {
+      "date": "2026-12-14",
+      "symbol": "CENI",
+      "insider_name": "Century Insurance Company Limited",
+      "role": "CEO / Executive",
+      "action": "DISCLOSED",
+      "shares": null,
+      "price": null,
+      "post_holding_pct": null,
+      "source_pdf_url": "https://dps.psx.com.pk/download/document/290992.pdf"
+    },
+    {
+      "date": "2026-12-14",
+      "symbol": "EFUG",
+      "insider_name": "EFU General Insurance Limited",
+      "role": "CEO / Executive",
+      "action": "DISCLOSED",
+      "shares": null,
+      "price": null,
+      "post_holding_pct": null,
+      "source_pdf_url": null
+    },
+    {
+      "date": "2026-12-14",
+      "symbol": "TPLL",
+      "insider_name": "TPL Life Insurance Limited",
+      "role": "CEO / Executive",
+      "action": "DISCLOSED",
+      "shares": null,
+      "price": null,
+      "post_holding_pct": null,
+      "source_pdf_url": null
+    },
+    {
+      "date": "2026-12-14",
+      "symbol": "WAHDAT",
+      "insider_name": "Wahdat Poultry Farm Limited",
+      "role": "CEO / Executive",
+      "action": "DISCLOSED",
+      "shares": null,
+      "price": null,
+      "post_holding_pct": null,
+      "source_pdf_url": null
+    },
+    {
+      "date": "2026-12-14",
+      "symbol": "IPAK",
+      "insider_name": "International Packaging Films Limited",
+      "role": "CEO / Executive",
+      "action": "DISCLOSED",
+      "shares": null,
+      "price": null,
+      "post_holding_pct": null,
+      "source_pdf_url": null
+    },
+    {
+      "date": "2026-12-14",
+      "symbol": "MEHT",
+      "insider_name": "Mehmood Textile Mills Limited",
+      "role": "CEO / Executive",
+      "action": "DISCLOSED",
+      "shares": null,
+      "price": null,
+      "post_holding_pct": null,
+      "source_pdf_url": "https://dps.psx.com.pk/download/document/290963.pdf"
+    },
+    {
+      "date": "2026-12-11",
+      "symbol": "EFUL",
+      "insider_name": "EFU Life Assurance Limited",
+      "role": "CEO / Executive",
+      "action": "DISCLOSED",
+      "shares": null,
+      "price": null,
+      "post_holding_pct": null,
+      "source_pdf_url": "https://dps.psx.com.pk/download/document/290955.pdf"
+    },
+    {
+      "date": "2026-12-11",
+      "symbol": "CJPL",
+      "insider_name": "Crescent Jute Products Limited",
+      "role": "CEO / Executive",
+      "action": "DISCLOSED",
+      "shares": null,
+      "price": null,
+      "post_holding_pct": null,
+      "source_pdf_url": null
+    },
+    {
+      "date": "2026-12-11",
+      "symbol": "EFUG",
+      "insider_name": "EFU General Insurance Limited",
+      "role": "CEO / Executive",
+      "action": "DISCLOSED",
+      "shares": null,
+      "price": null,
+      "post_holding_pct": null,
+      "source_pdf_url": "https://dps.psx.com.pk/download/document/290940.pdf"
+    },
+    {
+      "date": "2026-12-11",
+      "symbol": "CSIL",
+      "insider_name": "Crescent Star Insurance Limited",
+      "role": "CEO / Executive",
+      "action": "DISCLOSED",
+      "shares": null,
+      "price": null,
+      "post_holding_pct": null,
+      "source_pdf_url": "https://dps.psx.com.pk/download/document/290937.pdf"
+    },
+    {
+      "date": "2026-12-11",
+      "symbol": "CSIL",
+      "insider_name": "Crescent Star Insurance Limited",
+      "role": "CEO / Executive",
+      "action": "DISCLOSED",
+      "shares": null,
+      "price": null,
+      "post_holding_pct": null,
+      "source_pdf_url": "https://dps.psx.com.pk/download/document/290936.pdf"
+    },
+    {
+      "date": "2026-12-11",
+      "symbol": "CSIL",
+      "insider_name": "Crescent Star Insurance Limited",
+      "role": "CEO / Executive",
+      "action": "DISCLOSED",
+      "shares": null,
+      "price": null,
+      "post_holding_pct": null,
+      "source_pdf_url": "https://dps.psx.com.pk/download/document/290924.pdf"
+    },
+    {
+      "date": "2026-12-11",
+      "symbol": "UBL",
+      "insider_name": "United Bank Limited",
+      "role": "CEO / Executive",
+      "action": "DISCLOSED",
+      "shares": null,
+      "price": null,
+      "post_holding_pct": null,
+      "source_pdf_url": null
+    },
+    {
+      "date": "2026-12-11",
+      "symbol": "TPL",
+      "insider_name": "TPL Corp Limited",
+      "role": "CEO / Executive",
+      "action": "DISCLOSED",
+      "shares": null,
+      "price": null,
+      "post_holding_pct": null,
+      "source_pdf_url": null
+    }
+  ],
   "major_shareholding": {
     "786": [
       {
@@ -965,11 +1164,11 @@
     "CENI": [
       {
         "category": "Sponsor / Non-Free-Float (>10% Block)",
-        "pct": 86.19
+        "pct": 75.0
       },
       {
         "category": "Free Float",
-        "pct": 13.81
+        "pct": 25.0
       }
     ],
     "CEPB": [
