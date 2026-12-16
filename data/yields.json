@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-15T15:18:15Z",
+  "updated_at_utc": "2026-12-16T21:25:49Z",
   "tbill_source": "SBP EasyData API",
   "tbills": {
     "TBILL_3M_CUTOFF": {
@@ -139,28 +139,28 @@
     "ceiling_rate": 13.0,
     "floor_rate": 11.0,
     "cpi_fy_forecast_pct": 8.5,
-    "real_gdp_growth_pct": 4.0,
-    "latest_mps_pdf": "https://www.sbp.org.pk/assets/document/publications/MPS-Oct-2026-Eng.pdf",
+    "real_gdp_growth_pct": 3.75,
+    "latest_mps_pdf": "https://www.sbp.org.pk/assets/document/publications/MPS-July-2026-Eng.pdf",
     "mps_pdf_parsed": true
   },
   "macro": {
     "sbp_policy_rate_pct": 12.0,
     "cpi_yoy_latest_pct": 9.7,
     "cpi_fy_forecast_pct": 8.5,
-    "real_gdp_growth_pct": 4.0,
-    "usd_pkr": 275.91,
+    "real_gdp_growth_pct": 3.75,
+    "usd_pkr": 276.25,
     "kibor_6m_offer_pct": 12.51
   },
   "macro_fx": {
-    "usd_pkr_spot": 275.91,
+    "usd_pkr_spot": 276.25,
     "usd_pkr_fy_forecast": 287.41,
     "industrial_electricity_pkr_kwh": 38.5
   },
   "energy": {
-    "brent_usd_bbl": 82.31,
+    "brent_usd_bbl": 84.99,
     "arab_light_usd_bbl": 90.2,
     "intl_lng_jkm_usd_mmbtu": 16.66,
-    "domestic_wellhead_gas_index_yoy_pct": 6.4
+    "domestic_wellhead_gas_index_yoy_pct": 6.16
   },
   "power": {
     "ipp_capacity_factor_pct": 42.5,
@@ -188,11 +188,11 @@
     "local_rebar_pkr_t": 248000.0
   },
   "textiles_and_autos": {
-    "cotton_cotlook_a_usc_lb": 90.99,
-    "psf_china_usd_t": 1078.24,
+    "cotton_cotlook_a_usc_lb": 89.42,
+    "psf_china_usd_t": 1090.0,
     "pbs_textile_exports_yoy_pct": 7.5,
     "pama_auto_sales_yoy_pct": 18.0,
-    "usd_jpy": 161.95,
+    "usd_jpy": 162.2,
     "hrc_steel_usd_t": 515.52
   },
   "historical_cpi_by_year": {
@@ -247,6 +247,6 @@
     "2025": 11.18,
     "2026": 12.51
   },
-  "macro_enrichment_updated_utc": "2026-12-12T15:16:18.945393+00:00",
-  "macro_enrichment_updated_pkt": "2026-12-12 08:16 PM PKT"
+  "macro_enrichment_updated_utc": "2026-12-16T20:22:09.030198+00:00",
+  "macro_enrichment_updated_pkt": "2026-12-17 01:22 AM PKT"
 }
