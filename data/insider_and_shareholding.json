@@ -1,6 +1,28 @@
 {
-  "updated_at_utc": "2026-12-16T21:26:01.618455+00:00",
+  "updated_at_utc": "2026-12-16T22:06:03.455292+00:00",
   "insider_transactions": [
+    {
+      "date": "2026-12-16",
+      "symbol": "LSEVL",
+      "insider_name": "LSE Ventures Limited",
+      "role": "CEO / Executive",
+      "action": "DISCLOSED",
+      "shares": null,
+      "price": null,
+      "post_holding_pct": null,
+      "source_pdf_url": "https://dps.psx.com.pk/download/document/291112.pdf"
+    },
+    {
+      "date": "2026-12-16",
+      "symbol": "FATIMA",
+      "insider_name": "Fatima Fertilizer Company Limited",
+      "role": "CEO / Executive",
+      "action": "DISCLOSED",
+      "shares": null,
+      "price": null,
+      "post_holding_pct": null,
+      "source_pdf_url": null
+    },
     {
       "date": "2026-12-15",
       "symbol": "QTECH",
@@ -55,94 +77,6 @@
       "price": null,
       "post_holding_pct": null,
       "source_pdf_url": "https://dps.psx.com.pk/download/document/291005.pdf"
-    },
-    {
-      "date": "2026-12-14",
-      "symbol": "JVDC",
-      "insider_name": "Javedan Corporation Limited",
-      "role": "CEO / Executive",
-      "action": "DISCLOSED",
-      "shares": null,
-      "price": null,
-      "post_holding_pct": null,
-      "source_pdf_url": null
-    },
-    {
-      "date": "2026-12-14",
-      "symbol": "JGICL",
-      "insider_name": "Jubilee General Insurance Company Ltd.",
-      "role": "CEO / Executive",
-      "action": "DISCLOSED",
-      "shares": null,
-      "price": null,
-      "post_holding_pct": null,
-      "source_pdf_url": null
-    },
-    {
-      "date": "2026-12-14",
-      "symbol": "CENI",
-      "insider_name": "Century Insurance Company Limited",
-      "role": "CEO / Executive",
-      "action": "DISCLOSED",
-      "shares": null,
-      "price": null,
-      "post_holding_pct": null,
-      "source_pdf_url": "https://dps.psx.com.pk/download/document/290992.pdf"
-    },
-    {
-      "date": "2026-12-14",
-      "symbol": "EFUG",
-      "insider_name": "EFU General Insurance Limited",
-      "role": "CEO / Executive",
-      "action": "DISCLOSED",
-      "shares": null,
-      "price": null,
-      "post_holding_pct": null,
-      "source_pdf_url": null
-    },
-    {
-      "date": "2026-12-14",
-      "symbol": "TPLL",
-      "insider_name": "TPL Life Insurance Limited",
-      "role": "CEO / Executive",
-      "action": "DISCLOSED",
-      "shares": null,
-      "price": null,
-      "post_holding_pct": null,
-      "source_pdf_url": null
-    },
-    {
-      "date": "2026-12-14",
-      "symbol": "WAHDAT",
-      "insider_name": "Wahdat Poultry Farm Limited",
-      "role": "CEO / Executive",
-      "action": "DISCLOSED",
-      "shares": null,
-      "price": null,
-      "post_holding_pct": null,
-      "source_pdf_url": null
-    },
-    {
-      "date": "2026-12-14",
-      "symbol": "IPAK",
-      "insider_name": "International Packaging Films Limited",
-      "role": "CEO / Executive",
-      "action": "DISCLOSED",
-      "shares": null,
-      "price": null,
-      "post_holding_pct": null,
-      "source_pdf_url": null
-    },
-    {
-      "date": "2026-12-14",
-      "symbol": "MEHT",
-      "insider_name": "Mehmood Textile Mills Limited",
-      "role": "CEO / Executive",
-      "action": "DISCLOSED",
-      "shares": null,
-      "price": null,
-      "post_holding_pct": null,
-      "source_pdf_url": "https://dps.psx.com.pk/download/document/290963.pdf"
     }
   ],
   "major_shareholding": {
