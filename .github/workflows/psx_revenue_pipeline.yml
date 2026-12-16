@@ -1,0 +1,90 @@
+name: PSX Revenue Breakdown Extractor
+
+on:
+  workflow_dispatch:
+    inputs:
+      scope:
+        description: "PSX Universe to extract"
+        required: true
+        default: "kmi30"
+        type: choice
+        options:
+          - kmi30
+          - kse100
+          - all
+      symbols:
+        description: "Optional comma-separated symbols (leave blank to use scope above, e.g. LUCK,UBL,OGDC)"
+        required: false
+        default: ""
+        type: string
+      limit:
+        description: "Optional max stocks to process this run (leave blank for full scope)"
+        required: false
+        default: ""
+        type: string
+      workers:
+        description: "Parallel download workers"
+        required: false
+        default: "4"
+        type: string
+      dl_timeout:
+        description: "Max download seconds per PDF"
+        required: false
+        default: "300"
+        type: string
+      force:
+        description: "Force re-extract already verified stocks?"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run PSX Revenue Breakdown Extractor
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: "gemini-3.5-flash-lite"
+        run: |
+          ARGS="--scope ${{ inputs.scope }} --workers ${{ inputs.workers }} --dl-timeout ${{ inputs.dl_timeout }}"
+          if [ -n "${{ inputs.symbols }}" ]; then
+            ARGS="$ARGS --symbols ${{ inputs.symbols }}"
+          fi
+          if [ -n "${{ inputs.limit }}" ]; then
+            ARGS="$ARGS --limit ${{ inputs.limit }}"
+          fi
+          if [ "${{ inputs.force }}" = "true" ]; then
+            ARGS="$ARGS --force"
+          fi
+          python psx_revenue_extractor.py $ARGS
+
+      - name: Commit and push single JSON & summary CSV
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add output/psx_revenue_breakdowns.json output/batch_summary.csv || true
+          if ! git diff --cached --quiet; then
+            git commit -m "Update PSX revenue breakdowns (${{ inputs.scope }})"
+            git push
+          else
+            echo "No changes to commit."
+          fi
