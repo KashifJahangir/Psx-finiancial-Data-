@@ -1,0 +1,2005 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-12-16T18:27:05",
+  "last_scope": "kmi30",
+  "summary": {
+    "total_stocks": 30,
+    "verified": 27,
+    "review_required": 3,
+    "failed_or_pending": 0
+  },
+  "stocks": {
+    "AIRLINK": {
+      "reconciliation_status": "verified",
+      "reconciliation_message": "Reconciled within 0.00% (computed=104379.10, official=104379.10)",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=260727",
+        "period": "2025",
+        "posting_date": "2025-10-01",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-16T18:21:31",
+      "data": {
+        "symbol": "AIRLINK",
+        "company_name": "Air Link Communication Limited",
+        "period_label": "FY2025",
+        "statement_type": "consolidated",
+        "sector_template": "corporate",
+        "breakdown_level": "net",
+        "breakdown_type": "segment",
+        "original_unit_in_pdf": "Rupees",
+        "official_net_revenue_pkr_mn": 104379.1,
+        "gross_sales_pkr_mn": 119535.69,
+        "sales_deductions_pkr_mn": 15156.59,
+        "inter_segment_eliminations_pkr_mn": 0.0,
+        "segments": [
+          {
+            "name": "Distribution and Retail",
+            "revenue_pkr_mn": 60025.8,
+            "segment_profit_pkr_mn": 6070.29,
+            "sub_products": [],
+            "share_pct": 57.51,
+            "profit_per_100_sales": 10.11
+          },
+          {
+            "name": "Assembly",
+            "revenue_pkr_mn": 44353.3,
+            "segment_profit_pkr_mn": 3473.88,
+            "sub_products": [],
+            "share_pct": 42.49,
+            "profit_per_100_sales": 7.83
+          }
+        ],
+        "source_pages": [
+          231
+        ],
+        "extraction_notes": "Extracted from consolidated operating segment information note 44 in the FY2025 annual report. Revenues are reported at net external customer level summing up to the consolidated revenue."
+      }
+    },
+    "ATRL": {
+      "reconciliation_status": "verified",
+      "reconciliation_message": "Reconciled within 0.00% (computed=301519.96, official=301519.96)",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=260900",
+        "period": "2025",
+        "posting_date": "2025-10-03",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-16T18:21:23",
+      "data": {
+        "symbol": "ATRL",
+        "company_name": "Attock Refinery Limited",
+        "period_label": "FY2025",
+        "statement_type": "consolidated",
+        "sector_template": "corporate",
+        "breakdown_level": "gross",
+        "breakdown_type": "product",
+        "original_unit_in_pdf": "Rupees in thousand",
+        "official_net_revenue_pkr_mn": 301519.955,
+        "gross_sales_pkr_mn": 417133.384,
+        "sales_deductions_pkr_mn": 115613.429,
+        "inter_segment_eliminations_pkr_mn": 0.0,
+        "segments": [
+          {
+            "name": "Premier Motor Gasoline",
+            "revenue_pkr_mn": 175256.288,
+            "segment_profit_pkr_mn": null,
+            "sub_products": [],
+            "share_pct": 42.01,
+            "profit_per_100_sales": null
+          },
+          {
+            "name": "High Speed Diesel",
+            "revenue_pkr_mn": 154627.765,
+            "segment_profit_pkr_mn": null,
+            "sub_products": [],
+            "share_pct": 37.07,
+            "profit_per_100_sales": null
+          },
+          {
+            "name": "Jet Petroleum",
+            "revenue_pkr_mn": 30890.815,
+            "segment_profit_pkr_mn": null,
+            "sub_products": [],
+            "share_pct": 7.41,
+            "profit_per_100_sales": null
+          },
+          {
+            "name": "Furnace Fuel Oil",
+            "revenue_pkr_mn": 24556.067,
+            "segment_profit_pkr_mn": null,
+            "sub_products": [],
+            "share_pct": 5.89,
+            "profit_per_100_sales": null
+          },
+          {
+            "name": "Export sales FFO",
+            "revenue_pkr_mn": 18597.878,
+            "segment_profit_pkr_mn": null,
+            "sub_products": [],
+            "share_pct": 4.46,
+            "profit_per_100_sales": null
+          },
+          {
+            "name": "Others",
+            "revenue_pkr_mn": 13115.223,
+            "segment_profit_pkr_mn": null,
+            "sub_products": [],
+            "share_pct": 3.14,
+            "profit_per_100_sales": null
+          },
+          {
+            "name": "Export sales Naphtha",
+            "revenue_pkr_mn": 89.348,
+            "segment_profit_pkr_mn": null,
+            "sub_products": [],
+            "share_pct": 0.02,
+            "profit_per_100_sales": null
+          }
+        ],
+        "source_pages": [
+          270
+        ],
+        "extraction_notes": "Extracted from Consolidated Note 39 (Operating Segments) for FY2025. Gross sales products/streams are reported before deduction of taxes, duties, levies, discount and price differential as per consolidated accounts."
+      }
+    },
+    "CNERGY": {
+      "reconciliation_status": "verified",
+      "reconciliation_message": "Reconciled within 0.00% (computed=296720.29, official=296720.29)",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=260795",
+        "period": "2025",
+        "posting_date": "2025-10-02",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-16T18:21:33",
+      "data": {
+        "symbol": "CNERGY",
+        "company_name": "Cnergyico Pk Limited",
+        "period_label": "FY2025",
+        "statement_type": "consolidated",
+        "sector_template": "corporate",
+        "breakdown_level": "net",
+        "breakdown_type": "segment",
+        "original_unit_in_pdf": "Rupees in \u2018000",
+        "official_net_revenue_pkr_mn": 296720.293,
+        "gross_sales_pkr_mn": null,
+        "sales_deductions_pkr_mn": null,
+        "inter_segment_eliminations_pkr_mn": 0.0,
+        "segments": [
+          {
+            "name": "Oil Refining Business",
+            "revenue_pkr_mn": 181122.412,
+            "segment_profit_pkr_mn": -215.588,
+            "sub_products": [],
+            "share_pct": 61.04,
+            "profit_per_100_sales": -0.12
+          },
+          {
+            "name": "Petroleum Marketing Business",
+            "revenue_pkr_mn": 115597.881,
+            "segment_profit_pkr_mn": 2008.32,
+            "sub_products": [],
+            "share_pct": 38.96,
+            "profit_per_100_sales": 1.74
+          }
+        ],
+        "source_pages": [
+          90
+        ],
+        "extraction_notes": "Extracted from Note 46 (Operating Segments) of the consolidated financial statements for the year ended June 30, 2025. Segment external revenues are already reported net of inter-segment eliminations."
+      }
+    },
+    "DGKC": {
+      "reconciliation_status": "verified",
+      "reconciliation_message": "Reconciled within 0.00% (computed=78633.91, official=78633.91)",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=260947",
+        "period": "2025",
+        "posting_date": "2025-10-03",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-16T18:21:37",
+      "data": {
+        "symbol": "DGKC",
+        "company_name": "D. G. Khan Cement Company Limited",
+        "period_label": "FY2025",
+        "statement_type": "consolidated",
+        "sector_template": "corporate",
+        "breakdown_level": "net",
+        "breakdown_type": "segment",
+        "original_unit_in_pdf": "Rupees in thousand",
+        "official_net_revenue_pkr_mn": 78633.908,
+        "gross_sales_pkr_mn": 110367.001,
+        "sales_deductions_pkr_mn": 31733.093,
+        "inter_segment_eliminations_pkr_mn": 0.0,
+        "segments": [
+          {
+            "name": "Cement",
+            "revenue_pkr_mn": 71815.276,
+            "segment_profit_pkr_mn": 18505.671,
+            "sub_products": [],
+            "share_pct": 91.33,
+            "profit_per_100_sales": 25.77
+          },
+          {
+            "name": "Dairy",
+            "revenue_pkr_mn": 5791.698,
+            "segment_profit_pkr_mn": 942.786,
+            "sub_products": [],
+            "share_pct": 7.37,
+            "profit_per_100_sales": 16.28
+          },
+          {
+            "name": "Packaging",
+            "revenue_pkr_mn": 1026.934,
+            "segment_profit_pkr_mn": 434.563,
+            "sub_products": [],
+            "share_pct": 1.31,
+            "profit_per_100_sales": 42.32
+          }
+        ],
+        "source_pages": [
+          287,
+          309
+        ],
+        "extraction_notes": "Extracted from Note 47 (Operating Segments) and Note 29 (Revenue) of the consolidated financial statements for FY25. Segment external revenues sum up directly to consolidated net revenue."
+      }
+    },
+    "EFERT": {
+      "reconciliation_status": "verified",
+      "reconciliation_message": "Reconciled within 0.06% (computed=237275.83, official=237130.79)",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=272025",
+        "period": "2025",
+        "posting_date": "2026-03-04",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-16T18:21:56",
+      "data": {
+        "symbol": "EFERT",
+        "company_name": "Engro Fertilizers Limited",
+        "period_label": "FY2025",
+        "statement_type": "consolidated",
+        "sector_template": "corporate",
+        "breakdown_level": "net",
+        "breakdown_type": "segment",
+        "original_unit_in_pdf": "Rupees in thousand",
+        "official_net_revenue_pkr_mn": 237130.786,
+        "gross_sales_pkr_mn": 260106.013,
+        "sales_deductions_pkr_mn": 22975.227,
+        "inter_segment_eliminations_pkr_mn": 10598.5,
+        "segments": [
+          {
+            "name": "Urea",
+            "revenue_pkr_mn": 177808.858,
+            "segment_profit_pkr_mn": 38766.996,
+            "sub_products": [],
+            "share_pct": 71.73,
+            "profit_per_100_sales": 21.8
+          },
+          {
+            "name": "Phosphates and Others",
+            "revenue_pkr_mn": 70065.475,
+            "segment_profit_pkr_mn": 1264.129,
+            "sub_products": [],
+            "share_pct": 28.27,
+            "profit_per_100_sales": 1.8
+          }
+        ],
+        "source_pages": [
+          190
+        ],
+        "extraction_notes": "Extracted from Note 44 'Operating segment results' of the consolidated financial statements for the year ended December 31, 2025. Segment sales for Urea and Phosphates/Others total 247,874,333 thousand, with inter-segment eliminations of 10,598,500 thousand and sales to subsidiary of 145,047 thousand reconciling to net sales of 237,130,786 thousand."
+      }
+    },
+    "ENGROH": {
+      "reconciliation_status": "review_required",
+      "reconciliation_message": "Reconciliation failed: computed=529754.40 vs official=598360.01 (diff=11.47%)",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=273640",
+        "period": "2025",
+        "posting_date": "2026-04-07",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-16T18:21:53",
+      "data": {
+        "symbol": "ENGROH",
+        "company_name": "Engro Holdings Limited",
+        "period_label": "CY2025",
+        "statement_type": "consolidated",
+        "sector_template": "corporate",
+        "breakdown_level": "net",
+        "breakdown_type": "segment",
+        "original_unit_in_pdf": "Rupees in thousand",
+        "official_net_revenue_pkr_mn": 598360.012,
+        "gross_sales_pkr_mn": null,
+        "sales_deductions_pkr_mn": null,
+        "inter_segment_eliminations_pkr_mn": 130301.421,
+        "segments": [
+          {
+            "name": "Fertilizer",
+            "revenue_pkr_mn": 237130.786,
+            "segment_profit_pkr_mn": 22628.044,
+            "sub_products": [],
+            "share_pct": 35.93,
+            "profit_per_100_sales": 9.54
+          },
+          {
+            "name": "Connectivity and telecom",
+            "revenue_pkr_mn": 198258.232,
+            "segment_profit_pkr_mn": 17587.221,
+            "sub_products": [],
+            "share_pct": 30.04,
+            "profit_per_100_sales": 8.87
+          },
+          {
+            "name": "Power and mining",
+            "revenue_pkr_mn": 111020.969,
+            "segment_profit_pkr_mn": 83960.109,
+            "sub_products": [],
+            "share_pct": 16.82,
+            "profit_per_100_sales": 75.63
+          },
+          {
+            "name": "Polymer",
+            "revenue_pkr_mn": 78016.768,
+            "segment_profit_pkr_mn": -3898.186,
+            "sub_products": [],
+            "share_pct": 11.82,
+            "profit_per_100_sales": -5.0
+          },
+          {
+            "name": "Terminal",
+            "revenue_pkr_mn": 19039.523,
+            "segment_profit_pkr_mn": 3537.852,
+            "sub_products": [],
+            "share_pct": 2.88,
+            "profit_per_100_sales": 18.58
+          },
+          {
+            "name": "Other operations",
+            "revenue_pkr_mn": 16589.541,
+            "segment_profit_pkr_mn": -143.628,
+            "sub_products": [],
+            "share_pct": 2.51,
+            "profit_per_100_sales": -0.87
+          }
+        ],
+        "source_pages": [
+          161
+        ],
+        "extraction_notes": "Extracted from Note 52 (Segment Reporting) of the consolidated financial statements for the year ended December 31, 2025. Revenues represent external customer revenues by operating segment."
+      }
+    },
+    "FATIMA": {
+      "reconciliation_status": "verified",
+      "reconciliation_message": "Reconciled within 0.00% (computed=276176.57, official=276176.57)",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=273129",
+        "period": "2025",
+        "posting_date": "2026-03-27",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-16T18:22:01",
+      "data": {
+        "symbol": "FATIMA",
+        "company_name": "Fatima Fertilizer Company Limited",
+        "period_label": "FY2025",
+        "statement_type": "consolidated",
+        "sector_template": "corporate",
+        "breakdown_level": "gross",
+        "breakdown_type": "product",
+        "original_unit_in_pdf": "Rupees in thousand",
+        "official_net_revenue_pkr_mn": 276176.566,
+        "gross_sales_pkr_mn": 305808.488,
+        "sales_deductions_pkr_mn": 29893.922,
+        "inter_segment_eliminations_pkr_mn": 0.0,
+        "segments": [
+          {
+            "name": "Local sales",
+            "revenue_pkr_mn": 275914.618,
+            "segment_profit_pkr_mn": null,
+            "sub_products": [
+              {
+                "name": "Own manufactured",
+                "revenue_pkr_mn": 293066.075,
+                "volume": null,
+                "volume_unit": null,
+                "share_pct": 95.83
+              },
+              {
+                "name": "Mid products",
+                "revenue_pkr_mn": 4396.832,
+                "volume": null,
+                "volume_unit": null,
+                "share_pct": 1.44
+              },
+              {
+                "name": "Purchased for resale",
+                "revenue_pkr_mn": 8345.581,
+                "volume": null,
+                "volume_unit": null,
+                "share_pct": 2.73
+              }
+            ],
+            "share_pct": 99.91,
+            "profit_per_100_sales": null
+          },
+          {
+            "name": "Export sales",
+            "revenue_pkr_mn": 261.948,
+            "segment_profit_pkr_mn": null,
+            "sub_products": [],
+            "share_pct": 0.09,
+            "profit_per_100_sales": null
+          }
+        ],
+        "source_pages": [
+          317
+        ],
+        "extraction_notes": "Extracted consolidated sales breakdown from Note 32 for the year ended December 31, 2025. Local sales are reported at gross values with deductions (Sales tax, FED, Discounts) detailed in Note 32.1."
+      }
+    },
+    "FCCL": {
+      "reconciliation_status": "verified",
+      "reconciliation_message": "Reconciled within 0.00% (computed=88956.33, official=88956.33)",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=259049",
+        "period": "2025",
+        "posting_date": "2025-09-09",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-16T18:22:20",
+      "data": {
+        "symbol": "FCCL",
+        "company_name": "Fauji Cement Company Limited",
+        "period_label": "FY2025",
+        "statement_type": "consolidated",
+        "sector_template": "corporate",
+        "breakdown_level": "gross",
+        "breakdown_type": "geography",
+        "original_unit_in_pdf": "Rupees'000",
+        "official_net_revenue_pkr_mn": 88956.328,
+        "gross_sales_pkr_mn": 131434.552,
+        "sales_deductions_pkr_mn": 42478.224,
+        "inter_segment_eliminations_pkr_mn": 0.0,
+        "segments": [
+          {
+            "name": "Local sales",
+            "revenue_pkr_mn": 124231.885,
+            "segment_profit_pkr_mn": null,
+            "sub_products": [],
+            "share_pct": 94.52,
+            "profit_per_100_sales": null
+          },
+          {
+            "name": "Export sales",
+            "revenue_pkr_mn": 7202.667,
+            "segment_profit_pkr_mn": null,
+            "sub_products": [],
+            "share_pct": 5.48,
+            "profit_per_100_sales": null
+          }
+        ],
+        "source_pages": [
+          280
+        ],
+        "extraction_notes": "Extracted from Note 28 (Revenue - Net) for the year ended June 30, 2025. Values are reported in thousands of rupees and converted to PKR Millions. Gross revenue is broken down into Local and Export sales before deducting sales tax, excise duty, and rebates."
+      }
+    },
+    "FFC": {
+      "reconciliation_status": "verified",
+      "reconciliation_message": "Reconciled within 0.00% (computed=483807.56, official=483807.56)",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=270829",
+        "period": "2025",
+        "posting_date": "2026-02-23",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-16T18:22:04",
+      "data": {
+        "symbol": "FFC",
+        "company_name": "Fauji Fertilizer Company Limited",
+        "period_label": "FY2025",
+        "statement_type": "consolidated",
+        "sector_template": "corporate",
+        "breakdown_level": "net",
+        "breakdown_type": "segment",
+        "original_unit_in_pdf": "Rs \u2018000",
+        "official_net_revenue_pkr_mn": 483807.56,
+        "gross_sales_pkr_mn": null,
+        "sales_deductions_pkr_mn": null,
+        "inter_segment_eliminations_pkr_mn": 18200.674,
+        "segments": [
+          {
+            "name": "Fertilizers",
+            "revenue_pkr_mn": 432410.443,
+            "segment_profit_pkr_mn": 120864.085,
+            "sub_products": [],
+            "share_pct": 86.14,
+            "profit_per_100_sales": 27.95
+          },
+          {
+            "name": "Food",
+            "revenue_pkr_mn": 36603.446,
+            "segment_profit_pkr_mn": 2181.208,
+            "sub_products": [],
+            "share_pct": 7.29,
+            "profit_per_100_sales": 5.96
+          },
+          {
+            "name": "Power",
+            "revenue_pkr_mn": 32195.071,
+            "segment_profit_pkr_mn": 10110.111,
+            "sub_products": [],
+            "share_pct": 6.41,
+            "profit_per_100_sales": 31.4
+          },
+          {
+            "name": "Technical Services",
+            "revenue_pkr_mn": 799.274,
+            "segment_profit_pkr_mn": 401.401,
+            "sub_products": [],
+            "share_pct": 0.16,
+            "profit_per_100_sales": 50.22
+          }
+        ],
+        "source_pages": [
+          517,
+          518
+        ],
+        "extraction_notes": "Extracted from Note 43 (Operating Segments) of the consolidated financial statements for the year ended December 31, 2025. Segment revenues are reported inclusive of inter-segment sales, which are reconciled via total adjustments/eliminations."
+      }
+    },
+    "FFL": {
+      "reconciliation_status": "verified",
+      "reconciliation_message": "Reconciled within 0.00% (computed=28886.86, official=28886.86)",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=270678",
+        "period": "2025",
+        "posting_date": "2026-02-20",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-16T18:22:07",
+      "data": {
+        "symbol": "FFL",
+        "company_name": "Fauji Foods Limited",
+        "period_label": "FY2025",
+        "statement_type": "consolidated",
+        "sector_template": "corporate",
+        "breakdown_level": "gross",
+        "breakdown_type": "product",
+        "original_unit_in_pdf": "Rupees",
+        "official_net_revenue_pkr_mn": 28886.859208,
+        "gross_sales_pkr_mn": 34965.265718,
+        "sales_deductions_pkr_mn": 6078.40651,
+        "inter_segment_eliminations_pkr_mn": 0.0,
+        "segments": [
+          {
+            "name": "Dairy",
+            "revenue_pkr_mn": 32348.160065,
+            "segment_profit_pkr_mn": null,
+            "sub_products": [],
+            "share_pct": 92.52,
+            "profit_per_100_sales": null
+          },
+          {
+            "name": "Cereals",
+            "revenue_pkr_mn": 2496.391089,
+            "segment_profit_pkr_mn": null,
+            "sub_products": [],
+            "share_pct": 7.14,
+            "profit_per_100_sales": null
+          },
+          {
+            "name": "Pasta",
+            "revenue_pkr_mn": 68.1547,
+            "segment_profit_pkr_mn": null,
+            "sub_products": [],
+            "share_pct": 0.19,
+            "profit_per_100_sales": null
+          },
+          {
+            "name": "Tolling services",
+            "revenue_pkr_mn": 52.559864,
+            "segment_profit_pkr_mn": null,
+            "sub_products": [],
+            "share_pct": 0.15,
+            "profit_per_100_sales": null
+          }
+        ],
+        "source_pages": [
+          192
+        ],
+        "extraction_notes": "Extracted from Consolidated Note 31 (Revenue from contracts with customers - net) for the year ended December 31, 2025. Values are converted from exact Rupees to PKR Millions."
+      }
+    },
+    "GHNI": {
+      "reconciliation_status": "verified",
+      "reconciliation_message": "Reconciled within 0.00% (computed=37462.87, official=37462.87)",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=260994",
+        "period": "2025",
+        "posting_date": "2025-10-03",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-16T18:22:28",
+      "data": {
+        "symbol": "GHNI",
+        "company_name": "Ghandhara Industries Limited",
+        "period_label": "FY2025",
+        "statement_type": "unconsolidated",
+        "sector_template": "corporate",
+        "breakdown_level": "gross",
+        "breakdown_type": "product",
+        "original_unit_in_pdf": "Rupees in '000",
+        "official_net_revenue_pkr_mn": 37462.866,
+        "gross_sales_pkr_mn": 44568.716,
+        "sales_deductions_pkr_mn": 7105.85,
+        "inter_segment_eliminations_pkr_mn": 0.0,
+        "segments": [
+          {
+            "name": "Manufactured goods",
+            "revenue_pkr_mn": 44341.145,
+            "segment_profit_pkr_mn": null,
+            "sub_products": [
+              {
+                "name": "Local Manufactured Goods",
+                "revenue_pkr_mn": 44161.9,
+                "volume": null,
+                "volume_unit": null,
+                "share_pct": 99.6
+              },
+              {
+                "name": "Export Manufactured Goods",
+                "revenue_pkr_mn": 179.245,
+                "volume": null,
+                "volume_unit": null,
+                "share_pct": 0.4
+              }
+            ],
+            "share_pct": 99.49,
+            "profit_per_100_sales": null
+          },
+          {
+            "name": "Trading goods",
+            "revenue_pkr_mn": 227.571,
+            "segment_profit_pkr_mn": null,
+            "sub_products": [
+              {
+                "name": "Local Trading Goods",
+                "revenue_pkr_mn": 227.571,
+                "volume": null,
+                "volume_unit": null,
+                "share_pct": 100.0
+              },
+              {
+                "name": "Export Trading Goods",
+                "revenue_pkr_mn": 0.0,
+                "volume": null,
+                "volume_unit": null,
+                "share_pct": 0.0
+              }
+            ],
+            "share_pct": 0.51,
+            "profit_per_100_sales": null
+          }
+        ],
+        "source_pages": [
+          147
+        ],
+        "extraction_notes": "Extracted from Note 29 (Sales - Net) for the year ended June 30, 2025. The segment note indicated a single reportable operating segment, so product/stream disaggregation from Note 29 was used as per rules. Gross sales of manufactured and trading goods reconciled with corresponding sales tax/duty deductions to arrive at net revenue."
+      }
+    },
+    "HUBC": {
+      "reconciliation_status": "verified",
+      "reconciliation_message": "Reconciled within 0.00% (computed=83351.49, official=83351.49)",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=259628",
+        "period": "2025",
+        "posting_date": "2025-09-19",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-16T18:23:06",
+      "data": {
+        "symbol": "HUBC",
+        "company_name": "The Hub Power Company Limited",
+        "period_label": "FY2025",
+        "statement_type": "consolidated",
+        "sector_template": "corporate",
+        "breakdown_level": "net",
+        "breakdown_type": "segment",
+        "original_unit_in_pdf": "Rupees in '000",
+        "official_net_revenue_pkr_mn": 83351.49,
+        "gross_sales_pkr_mn": null,
+        "sales_deductions_pkr_mn": null,
+        "inter_segment_eliminations_pkr_mn": 4212.21,
+        "segments": [
+          {
+            "name": "TEL plant",
+            "revenue_pkr_mn": 55291.99,
+            "segment_profit_pkr_mn": 10627.28,
+            "sub_products": [],
+            "share_pct": 63.14,
+            "profit_per_100_sales": 19.22
+          },
+          {
+            "name": "Hub plant",
+            "revenue_pkr_mn": 13209.51,
+            "segment_profit_pkr_mn": 5238.79,
+            "sub_products": [],
+            "share_pct": 15.09,
+            "profit_per_100_sales": 39.66
+          },
+          {
+            "name": "Laraib plant",
+            "revenue_pkr_mn": 8774.3,
+            "segment_profit_pkr_mn": 5912.46,
+            "sub_products": [],
+            "share_pct": 10.02,
+            "profit_per_100_sales": 67.38
+          },
+          {
+            "name": "Narowal plant",
+            "revenue_pkr_mn": 6075.69,
+            "segment_profit_pkr_mn": -101.53,
+            "sub_products": [],
+            "share_pct": 6.94,
+            "profit_per_100_sales": -1.67
+          },
+          {
+            "name": "Operations & Maintenance",
+            "revenue_pkr_mn": 4212.21,
+            "segment_profit_pkr_mn": 719.59,
+            "sub_products": [],
+            "share_pct": 4.81,
+            "profit_per_100_sales": 17.08
+          }
+        ],
+        "source_pages": [
+          356
+        ],
+        "extraction_notes": "Extracted from Note 34.1 Segment Information (Segment Analysis) for FY2025. Segment revenues are inclusive of inter-segment revenue which is eliminated to reconcile with the consolidated revenue of Rs. 83,351.49 million."
+      }
+    },
+    "LUCK": {
+      "reconciliation_status": "review_required",
+      "reconciliation_message": "Reconciliation failed: computed=349629.95 vs official=449629.95 (diff=22.24%)",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=258917",
+        "period": "2025",
+        "posting_date": "2025-09-05",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-16T18:23:26",
+      "data": {
+        "symbol": "LUCK",
+        "company_name": "Lucky Cement Limited",
+        "period_label": "FY 2025",
+        "statement_type": "consolidated",
+        "sector_template": "corporate",
+        "breakdown_level": "gross",
+        "breakdown_type": "segment",
+        "original_unit_in_pdf": "Rupees in thousand",
+        "official_net_revenue_pkr_mn": 449629.947,
+        "gross_sales_pkr_mn": 559204.434,
+        "sales_deductions_pkr_mn": 109574.487,
+        "inter_segment_eliminations_pkr_mn": 2625.904,
+        "segments": [
+          {
+            "name": "Cement",
+            "revenue_pkr_mn": 139580.49,
+            "segment_profit_pkr_mn": null,
+            "sub_products": [],
+            "share_pct": 30.22,
+            "profit_per_100_sales": null
+          },
+          {
+            "name": "Automobiles & mobile phones assembling",
+            "revenue_pkr_mn": 128919.297,
+            "segment_profit_pkr_mn": null,
+            "sub_products": [],
+            "share_pct": 27.91,
+            "profit_per_100_sales": null
+          },
+          {
+            "name": "Power Generation",
+            "revenue_pkr_mn": 84157.653,
+            "segment_profit_pkr_mn": null,
+            "sub_products": [],
+            "share_pct": 18.22,
+            "profit_per_100_sales": null
+          },
+          {
+            "name": "Polyester",
+            "revenue_pkr_mn": 38101.455,
+            "segment_profit_pkr_mn": null,
+            "sub_products": [],
+            "share_pct": 8.25,
+            "profit_per_100_sales": null
+          },
+          {
+            "name": "Soda Ash",
+            "revenue_pkr_mn": 31215.11,
+            "segment_profit_pkr_mn": null,
+            "sub_products": [],
+            "share_pct": 6.76,
+            "profit_per_100_sales": null
+          },
+          {
+            "name": "Pharma",
+            "revenue_pkr_mn": 24203.411,
+            "segment_profit_pkr_mn": null,
+            "sub_products": [],
+            "share_pct": 5.24,
+            "profit_per_100_sales": null
+          },
+          {
+            "name": "Life Sciences & Chemicals",
+            "revenue_pkr_mn": 14949.03,
+            "segment_profit_pkr_mn": null,
+            "sub_products": [],
+            "share_pct": 3.24,
+            "profit_per_100_sales": null
+          },
+          {
+            "name": "Others",
+            "revenue_pkr_mn": 703.892,
+            "segment_profit_pkr_mn": null,
+            "sub_products": [],
+            "share_pct": 0.15,
+            "profit_per_100_sales": null
+          }
+        ],
+        "source_pages": [
+          290,
+          348
+        ],
+        "extraction_notes": "Extracted from Note 29 and Note 28 (Segment Reporting referenced on page 348). Reportable segment gross revenues sum to 561,830,338 thousand, with inter-segment eliminations of 2,625,904 thousand yielding official gross revenue of 559,204,434 thousand. Net sales deductions total 109,574,487 thousand to reconcile to consolidated net revenue of 449,629,947 thousand."
+      }
+    },
+    "MARI": {
+      "reconciliation_status": "verified",
+      "reconciliation_message": "Reconciled within 0.00% (computed=177097.10, official=177097.10)",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=258895",
+        "period": "2025",
+        "posting_date": "2025-09-05",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-16T18:22:38",
+      "data": {
+        "symbol": "MARI",
+        "company_name": "Mari Energies Limited",
+        "period_label": "FY2025",
+        "statement_type": "consolidated",
+        "sector_template": "corporate",
+        "breakdown_level": "net",
+        "breakdown_type": "product",
+        "original_unit_in_pdf": "Rupees in thousand",
+        "official_net_revenue_pkr_mn": 177097.104,
+        "gross_sales_pkr_mn": 200214.139,
+        "sales_deductions_pkr_mn": 23117.035,
+        "inter_segment_eliminations_pkr_mn": 0.0,
+        "segments": [
+          {
+            "name": "Natural gas",
+            "revenue_pkr_mn": 169795.071,
+            "segment_profit_pkr_mn": null,
+            "sub_products": [],
+            "share_pct": 95.88,
+            "profit_per_100_sales": null
+          },
+          {
+            "name": "Crude oil",
+            "revenue_pkr_mn": 7254.044,
+            "segment_profit_pkr_mn": null,
+            "sub_products": [],
+            "share_pct": 4.1,
+            "profit_per_100_sales": null
+          },
+          {
+            "name": "Liquefied Petroleum Gas (LPG)",
+            "revenue_pkr_mn": 47.989,
+            "segment_profit_pkr_mn": null,
+            "sub_products": [],
+            "share_pct": 0.03,
+            "profit_per_100_sales": null
+          }
+        ],
+        "source_pages": [
+          178,
+          385
+        ],
+        "extraction_notes": "Extracted product-wise net sales breakdown from Note 26 (Net Sales) of the consolidated financial statements for the year ended June 30, 2025."
+      }
+    },
+    "MEBL": {
+      "reconciliation_status": "verified",
+      "reconciliation_message": "Reconciled within 0.00% (computed=462061.47, official=462061.47)",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=272066",
+        "period": "2025",
+        "posting_date": "2026-03-05",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-16T18:24:09",
+      "data": {
+        "symbol": "MEBL",
+        "company_name": "Meezan Bank Limited",
+        "period_label": "FY2025",
+        "statement_type": "consolidated",
+        "sector_template": "bank",
+        "breakdown_level": "net",
+        "breakdown_type": "segment",
+        "original_unit_in_pdf": "Rupees in \u2018000",
+        "official_net_revenue_pkr_mn": 462061.472,
+        "gross_sales_pkr_mn": null,
+        "sales_deductions_pkr_mn": null,
+        "inter_segment_eliminations_pkr_mn": 328173.42,
+        "segments": [
+          {
+            "name": "Retail banking",
+            "revenue_pkr_mn": 346763.057,
+            "segment_profit_pkr_mn": 160980.588,
+            "sub_products": [],
+            "share_pct": 43.88,
+            "profit_per_100_sales": 46.42
+          },
+          {
+            "name": "Trading and sales",
+            "revenue_pkr_mn": 278454.725,
+            "segment_profit_pkr_mn": 10601.194,
+            "sub_products": [],
+            "share_pct": 35.24,
+            "profit_per_100_sales": 3.81
+          },
+          {
+            "name": "Corporate and Commercial banking",
+            "revenue_pkr_mn": 145492.235,
+            "segment_profit_pkr_mn": 20781.008,
+            "sub_products": [],
+            "share_pct": 18.41,
+            "profit_per_100_sales": 14.28
+          },
+          {
+            "name": "Others",
+            "revenue_pkr_mn": 11815.683,
+            "segment_profit_pkr_mn": 3909.616,
+            "sub_products": [],
+            "share_pct": 1.5,
+            "profit_per_100_sales": 33.09
+          },
+          {
+            "name": "Asset management",
+            "revenue_pkr_mn": 7709.192,
+            "segment_profit_pkr_mn": 4026.332,
+            "sub_products": [],
+            "share_pct": 0.98,
+            "profit_per_100_sales": 52.23
+          }
+        ],
+        "source_pages": [
+          338
+        ],
+        "extraction_notes": "Extracted from Consolidated Segment Information Note 46.1 'Segment details with respect to Business Activities' for the year ended December 31, 2025. Total income reported across segments includes inter-segment revenue of Rs. 328,173,420 thousand."
+      }
+    },
+    "MLCF": {
+      "reconciliation_status": "verified",
+      "reconciliation_message": "Reconciled within 0.00% (computed=68654.00, official=68654.00)",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=260032",
+        "period": "2025",
+        "posting_date": "2025-09-25",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-16T18:23:35",
+      "data": {
+        "symbol": "MLCF",
+        "company_name": "Maple Leaf Cement Factory Limited",
+        "period_label": "FY2025",
+        "statement_type": "consolidated",
+        "sector_template": "corporate",
+        "breakdown_level": "gross",
+        "breakdown_type": "gross_to_net",
+        "original_unit_in_pdf": "Rupees in thousand",
+        "official_net_revenue_pkr_mn": 68654.0,
+        "gross_sales_pkr_mn": 102545.9,
+        "sales_deductions_pkr_mn": 33891.9,
+        "inter_segment_eliminations_pkr_mn": 0.0,
+        "segments": [
+          {
+            "name": "Net local sales",
+            "revenue_pkr_mn": 65341.0,
+            "segment_profit_pkr_mn": null,
+            "sub_products": [],
+            "share_pct": 95.17,
+            "profit_per_100_sales": null
+          },
+          {
+            "name": "Export sales",
+            "revenue_pkr_mn": 3313.0,
+            "segment_profit_pkr_mn": null,
+            "sub_products": [],
+            "share_pct": 4.83,
+            "profit_per_100_sales": null
+          }
+        ],
+        "source_pages": [
+          355
+        ],
+        "extraction_notes": "Extracted from consolidated financial statements note 33 (Revenue from contracts with customers - net). Local gross sales of Rs 99,232.891m minus deductions of Rs 33,891.884m equals net local sales of Rs 65,341.007m, plus export sales of Rs 3,312.992m results in consolidated net revenue of Rs 68,653.999m (rounded to 68,654.0m PKR Millions)."
+      }
+    },
+    "MTL": {
+      "reconciliation_status": "verified",
+      "reconciliation_message": "Reconciled within 0.00% (computed=53346.60, official=53347.60)",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=260894",
+        "period": "2025",
+        "posting_date": "2025-10-03",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-16T18:23:58",
+      "data": {
+        "symbol": "MTL",
+        "company_name": "Millat Tractors Limited",
+        "period_label": "FY2025",
+        "statement_type": "consolidated",
+        "sector_template": "corporate",
+        "breakdown_level": "gross",
+        "breakdown_type": "product",
+        "original_unit_in_pdf": "Rupees in thousand",
+        "official_net_revenue_pkr_mn": 53347.603,
+        "gross_sales_pkr_mn": 61734.875,
+        "sales_deductions_pkr_mn": 8387.272,
+        "inter_segment_eliminations_pkr_mn": 0.0,
+        "segments": [
+          {
+            "name": "Local",
+            "revenue_pkr_mn": 56300.35,
+            "segment_profit_pkr_mn": null,
+            "sub_products": [
+              {
+                "name": "Tractors",
+                "revenue_pkr_mn": 50942.864,
+                "volume": null,
+                "volume_unit": null,
+                "share_pct": 90.48
+              },
+              {
+                "name": "Implements and tractor components",
+                "revenue_pkr_mn": 111.856,
+                "volume": null,
+                "volume_unit": null,
+                "share_pct": 0.2
+              },
+              {
+                "name": "Multi-application products",
+                "revenue_pkr_mn": 434.199,
+                "volume": null,
+                "volume_unit": null,
+                "share_pct": 0.77
+              },
+              {
+                "name": "Trading goods",
+                "revenue_pkr_mn": 2732.819,
+                "volume": null,
+                "volume_unit": null,
+                "share_pct": 4.85
+              },
+              {
+                "name": "Batteries",
+                "revenue_pkr_mn": 1740.933,
+                "volume": null,
+                "volume_unit": null,
+                "share_pct": 3.09
+              },
+              {
+                "name": "Castings",
+                "revenue_pkr_mn": 322.302,
+                "volume": null,
+                "volume_unit": null,
+                "share_pct": 0.57
+              },
+              {
+                "name": "IFS services",
+                "revenue_pkr_mn": 15.377,
+                "volume": null,
+                "volume_unit": null,
+                "share_pct": 0.03
+              }
+            ],
+            "share_pct": 91.2,
+            "profit_per_100_sales": null
+          },
+          {
+            "name": "Export",
+            "revenue_pkr_mn": 5433.525,
+            "segment_profit_pkr_mn": null,
+            "sub_products": [
+              {
+                "name": "Tractors",
+                "revenue_pkr_mn": 5184.424,
+                "volume": null,
+                "volume_unit": null,
+                "share_pct": 95.42
+              },
+              {
+                "name": "Trading goods and tractor components",
+                "revenue_pkr_mn": 97.049,
+                "volume": null,
+                "volume_unit": null,
+                "share_pct": 1.79
+              },
+              {
+                "name": "Implements",
+                "revenue_pkr_mn": 79.483,
+                "volume": null,
+                "volume_unit": null,
+                "share_pct": 1.46
+              },
+              {
+                "name": "IFS services",
+                "revenue_pkr_mn": 9.861,
+                "volume": null,
+                "volume_unit": null,
+                "share_pct": 0.18
+              },
+              {
+                "name": "Batteries",
+                "revenue_pkr_mn": 62.708,
+                "volume": null,
+                "volume_unit": null,
+                "share_pct": 1.15
+              }
+            ],
+            "share_pct": 8.8,
+            "profit_per_100_sales": null
+          }
+        ],
+        "source_pages": [
+          196,
+          253
+        ],
+        "extraction_notes": "Extracted from Note 34 (Revenue from contracts with customers) on page 253. Gross sales include local and export streams, with sales deductions including trade discounts, delayed delivery charges, sales tax and special excise duty, provincial sales tax, and export commission."
+      }
+    },
+    "NCPL": {
+      "reconciliation_status": "verified",
+      "reconciliation_message": "Reconciled within 0.00% (computed=5566.15, official=5566.15)",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261110",
+        "period": "2025",
+        "posting_date": "2025-10-06",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-16T18:24:05",
+      "data": {
+        "symbol": "NCPL",
+        "company_name": "Nishat Chunian Power Limited",
+        "period_label": "FY2025",
+        "statement_type": "unconsolidated",
+        "sector_template": "ipp",
+        "breakdown_level": "net",
+        "breakdown_type": "product",
+        "original_unit_in_pdf": "Rupees in thousand",
+        "official_net_revenue_pkr_mn": 5566.149,
+        "gross_sales_pkr_mn": null,
+        "sales_deductions_pkr_mn": null,
+        "inter_segment_eliminations_pkr_mn": 0.0,
+        "segments": [
+          {
+            "name": "Capacity purchase price revenue",
+            "revenue_pkr_mn": 3176.613,
+            "segment_profit_pkr_mn": null,
+            "sub_products": [],
+            "share_pct": 57.07,
+            "profit_per_100_sales": null
+          },
+          {
+            "name": "Energy purchase price revenue - net",
+            "revenue_pkr_mn": 1886.745,
+            "segment_profit_pkr_mn": null,
+            "sub_products": [],
+            "share_pct": 33.9,
+            "profit_per_100_sales": null
+          },
+          {
+            "name": "Delayed payment mark-up",
+            "revenue_pkr_mn": 502.791,
+            "segment_profit_pkr_mn": null,
+            "sub_products": [],
+            "share_pct": 9.03,
+            "profit_per_100_sales": null
+          }
+        ],
+        "source_pages": [
+          39,
+          73
+        ],
+        "extraction_notes": "Extracted from Note 19 'Revenue from contract with customer' for the year ended June 30, 2025. Values are converted from thousands to millions PKR."
+      }
+    },
+    "NML": {
+      "reconciliation_status": "verified",
+      "reconciliation_message": "Reconciled within 0.00% (computed=207175.26, official=207175.26)",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261424",
+        "period": "2025",
+        "posting_date": "2025-10-06",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-16T18:24:26",
+      "data": {
+        "symbol": "NML",
+        "company_name": "Nishat Mills Limited",
+        "period_label": "FY2025",
+        "statement_type": "consolidated",
+        "sector_template": "corporate",
+        "breakdown_level": "net",
+        "breakdown_type": "segment",
+        "original_unit_in_pdf": "Rupees in thousand",
+        "official_net_revenue_pkr_mn": 207175.255,
+        "gross_sales_pkr_mn": null,
+        "sales_deductions_pkr_mn": 0.0,
+        "inter_segment_eliminations_pkr_mn": 0.0,
+        "segments": [
+          {
+            "name": "Home Textile and Terry",
+            "revenue_pkr_mn": 60293.138,
+            "segment_profit_pkr_mn": 10538.888,
+            "sub_products": [],
+            "share_pct": 29.1,
+            "profit_per_100_sales": 17.48
+          },
+          {
+            "name": "Spinning",
+            "revenue_pkr_mn": 57740.504,
+            "segment_profit_pkr_mn": 4482.91,
+            "sub_products": [],
+            "share_pct": 27.87,
+            "profit_per_100_sales": 7.76
+          },
+          {
+            "name": "Weaving",
+            "revenue_pkr_mn": 35081.766,
+            "segment_profit_pkr_mn": -157.997,
+            "sub_products": [],
+            "share_pct": 16.93,
+            "profit_per_100_sales": -0.45
+          },
+          {
+            "name": "Dyeing",
+            "revenue_pkr_mn": 27988.642,
+            "segment_profit_pkr_mn": 472.733,
+            "sub_products": [],
+            "share_pct": 13.51,
+            "profit_per_100_sales": 1.69
+          },
+          {
+            "name": "Garments",
+            "revenue_pkr_mn": 15565.516,
+            "segment_profit_pkr_mn": -2142.753,
+            "sub_products": [],
+            "share_pct": 7.51,
+            "profit_per_100_sales": -13.77
+          },
+          {
+            "name": "Power Generation",
+            "revenue_pkr_mn": 7264.722,
+            "segment_profit_pkr_mn": 1943.138,
+            "sub_products": [],
+            "share_pct": 3.51,
+            "profit_per_100_sales": 26.75
+          },
+          {
+            "name": "Denim",
+            "revenue_pkr_mn": 1713.067,
+            "segment_profit_pkr_mn": -1226.571,
+            "sub_products": [],
+            "share_pct": 0.83,
+            "profit_per_100_sales": -71.6
+          },
+          {
+            "name": "Work wear",
+            "revenue_pkr_mn": 1076.642,
+            "segment_profit_pkr_mn": -677.243,
+            "sub_products": [],
+            "share_pct": 0.52,
+            "profit_per_100_sales": -62.9
+          },
+          {
+            "name": "Hotel",
+            "revenue_pkr_mn": 451.258,
+            "segment_profit_pkr_mn": 115.577,
+            "sub_products": [],
+            "share_pct": 0.22,
+            "profit_per_100_sales": 25.61
+          }
+        ],
+        "source_pages": [
+          221,
+          236
+        ],
+        "extraction_notes": "Extracted from consolidated segment information (Note 50). Revenues represent external segment revenues for FY2025. Figures normalized to PKR millions from thousands."
+      }
+    },
+    "NRL": {
+      "reconciliation_status": "verified",
+      "reconciliation_message": "Reconciled within 0.00% (computed=307662.85, official=307662.85)",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=258966",
+        "period": "2025",
+        "posting_date": "2025-09-08",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-16T18:24:12",
+      "data": {
+        "symbol": "NRL",
+        "company_name": "National Refinery Limited",
+        "period_label": "FY2025",
+        "statement_type": "unconsolidated",
+        "sector_template": "corporate",
+        "breakdown_level": "gross",
+        "breakdown_type": "product",
+        "original_unit_in_pdf": "Rupees in thousand",
+        "official_net_revenue_pkr_mn": 307662.85,
+        "gross_sales_pkr_mn": 408074.58,
+        "sales_deductions_pkr_mn": 100411.73,
+        "inter_segment_eliminations_pkr_mn": 0.0,
+        "segments": [
+          {
+            "name": "Motor Gasoline (MOGAS) / PMG",
+            "revenue_pkr_mn": 204955.18,
+            "segment_profit_pkr_mn": null,
+            "sub_products": [],
+            "share_pct": 50.22,
+            "profit_per_100_sales": null
+          },
+          {
+            "name": "HSD (High Speed Diesel)",
+            "revenue_pkr_mn": 64312.92,
+            "segment_profit_pkr_mn": null,
+            "sub_products": [],
+            "share_pct": 15.76,
+            "profit_per_100_sales": null
+          },
+          {
+            "name": "Bitumen",
+            "revenue_pkr_mn": 45604.74,
+            "segment_profit_pkr_mn": null,
+            "sub_products": [],
+            "share_pct": 11.18,
+            "profit_per_100_sales": null
+          },
+          {
+            "name": "Others",
+            "revenue_pkr_mn": 39655.41,
+            "segment_profit_pkr_mn": null,
+            "sub_products": [],
+            "share_pct": 9.72,
+            "profit_per_100_sales": null
+          },
+          {
+            "name": "Lube Base Oils",
+            "revenue_pkr_mn": 37836.15,
+            "segment_profit_pkr_mn": null,
+            "sub_products": [],
+            "share_pct": 9.27,
+            "profit_per_100_sales": null
+          },
+          {
+            "name": "Furnace Oil",
+            "revenue_pkr_mn": 15710.18,
+            "segment_profit_pkr_mn": null,
+            "sub_products": [],
+            "share_pct": 3.85,
+            "profit_per_100_sales": null
+          }
+        ],
+        "source_pages": [
+          71,
+          118,
+          132
+        ],
+        "extraction_notes": "Extracted from Note 44.2 (Product-wise revenue breakdown) and Note 29/30 (Revenue and Deductions) for FY2025. Values originally in thousand PKR are converted to PKR Millions."
+      }
+    },
+    "OGDC": {
+      "reconciliation_status": "verified",
+      "reconciliation_message": "Reconciled within 0.00% (computed=401177.97, official=401177.97)",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261312",
+        "period": "2025",
+        "posting_date": "2025-10-06",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-16T18:24:20",
+      "data": {
+        "symbol": "OGDC",
+        "company_name": "Oil and Gas Development Company Limited",
+        "period_label": "FY2025",
+        "statement_type": "consolidated",
+        "sector_template": "corporate",
+        "breakdown_level": "gross",
+        "breakdown_type": "product",
+        "original_unit_in_pdf": "Rupees in thousand",
+        "official_net_revenue_pkr_mn": 401177.969,
+        "gross_sales_pkr_mn": 450123.003,
+        "sales_deductions_pkr_mn": 48945.034,
+        "inter_segment_eliminations_pkr_mn": 0.0,
+        "segments": [
+          {
+            "name": "Gas",
+            "revenue_pkr_mn": 214236.502,
+            "segment_profit_pkr_mn": null,
+            "sub_products": [],
+            "share_pct": 47.6,
+            "profit_per_100_sales": null
+          },
+          {
+            "name": "Crude oil",
+            "revenue_pkr_mn": 187035.698,
+            "segment_profit_pkr_mn": null,
+            "sub_products": [],
+            "share_pct": 41.55,
+            "profit_per_100_sales": null
+          },
+          {
+            "name": "Liquefied petroleum gas",
+            "revenue_pkr_mn": 48098.417,
+            "segment_profit_pkr_mn": null,
+            "sub_products": [],
+            "share_pct": 10.69,
+            "profit_per_100_sales": null
+          },
+          {
+            "name": "Sulphur",
+            "revenue_pkr_mn": 752.386,
+            "segment_profit_pkr_mn": null,
+            "sub_products": [],
+            "share_pct": 0.17,
+            "profit_per_100_sales": null
+          }
+        ],
+        "source_pages": [
+          327
+        ],
+        "extraction_notes": "Extracted from Note 27 (Sales - net) of the consolidated financial statements for the year ended 30 June 2025. The operating segment note indicates only one reportable segment with operations (oil and gas), so product streams from Note 27 are used as per IFRS 15 disaggregation rules to avoid a single 100% bucket. Values are converted from Rupees in thousand to PKR millions."
+      }
+    },
+    "PAEL": {
+      "reconciliation_status": "verified",
+      "reconciliation_message": "Reconciled within 0.00% (computed=83530.00, official=83530.00)",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=273697",
+        "period": "2025",
+        "posting_date": "2026-04-07",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-16T18:25:23",
+      "data": {
+        "symbol": "PAEL",
+        "company_name": "Pak Elektron Limited",
+        "period_label": "FY2025",
+        "statement_type": "unconsolidated",
+        "sector_template": "corporate",
+        "breakdown_level": "net",
+        "breakdown_type": "segment",
+        "original_unit_in_pdf": "Rupees '000",
+        "official_net_revenue_pkr_mn": 83530.003,
+        "gross_sales_pkr_mn": null,
+        "sales_deductions_pkr_mn": null,
+        "inter_segment_eliminations_pkr_mn": 0.0,
+        "segments": [
+          {
+            "name": "Appliances Division",
+            "revenue_pkr_mn": 53849.089,
+            "segment_profit_pkr_mn": 4621.876,
+            "sub_products": [],
+            "share_pct": 64.47,
+            "profit_per_100_sales": 8.58
+          },
+          {
+            "name": "Power Division",
+            "revenue_pkr_mn": 29680.914,
+            "segment_profit_pkr_mn": 1865.278,
+            "sub_products": [],
+            "share_pct": 35.53,
+            "profit_per_100_sales": 6.28
+          }
+        ],
+        "source_pages": [
+          103,
+          104
+        ],
+        "extraction_notes": "Extracted from Note 57 (Segment Reporting) for the year ended December 31, 2025. Figures converted from Rupees in thousand to Rupees in millions."
+      }
+    },
+    "PIBTL": {
+      "reconciliation_status": "verified",
+      "reconciliation_message": "Reconciled within 0.00% (computed=9969.18, official=9969.18)",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=260753",
+        "period": "2025",
+        "posting_date": "2025-10-01",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-16T18:25:11",
+      "data": {
+        "symbol": "PIBTL",
+        "company_name": "Pakistan International Bulk Terminal Limited",
+        "period_label": "FY2025",
+        "statement_type": "consolidated",
+        "sector_template": "corporate",
+        "breakdown_level": "gross",
+        "breakdown_type": "gross_to_net",
+        "original_unit_in_pdf": "Rupees in '000",
+        "official_net_revenue_pkr_mn": 9969.183,
+        "gross_sales_pkr_mn": 11464.56,
+        "sales_deductions_pkr_mn": 1495.377,
+        "inter_segment_eliminations_pkr_mn": 0.0,
+        "segments": [
+          {
+            "name": "Gross Revenue",
+            "revenue_pkr_mn": 11464.56,
+            "segment_profit_pkr_mn": null,
+            "sub_products": [],
+            "share_pct": 115.0,
+            "profit_per_100_sales": null
+          },
+          {
+            "name": "Sales Tax",
+            "revenue_pkr_mn": -1495.377,
+            "segment_profit_pkr_mn": null,
+            "sub_products": [],
+            "share_pct": -15.0,
+            "profit_per_100_sales": null
+          }
+        ],
+        "source_pages": [
+          40,
+          53
+        ],
+        "extraction_notes": "Extracted from Note 19 'Revenue from contracts with customers - net'. Gross revenue of 11,464,560 thousand less sales tax of 1,495,377 thousand equals net revenue of 9,969,183 thousand (PKR 9,969.18 million)."
+      }
+    },
+    "PPL": {
+      "reconciliation_status": "verified",
+      "reconciliation_message": "Reconciled within 0.00% (computed=244977.03, official=244977.03)",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261187",
+        "period": "2025",
+        "posting_date": "2025-10-06",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-16T18:25:14",
+      "data": {
+        "symbol": "PPL",
+        "company_name": "Pakistan Petroleum Limited",
+        "period_label": "FY2025",
+        "statement_type": "consolidated",
+        "sector_template": "corporate",
+        "breakdown_level": "net",
+        "breakdown_type": "product",
+        "original_unit_in_pdf": "Rupees in thousand",
+        "official_net_revenue_pkr_mn": 244977.029,
+        "gross_sales_pkr_mn": 329081.002,
+        "sales_deductions_pkr_mn": 84103.973,
+        "inter_segment_eliminations_pkr_mn": 0.0,
+        "segments": [
+          {
+            "name": "Natural gas",
+            "revenue_pkr_mn": 150584.665,
+            "segment_profit_pkr_mn": null,
+            "sub_products": [],
+            "share_pct": 61.47,
+            "profit_per_100_sales": null
+          },
+          {
+            "name": "Crude oil / Natural gas liquids / Condensate",
+            "revenue_pkr_mn": 73388.295,
+            "segment_profit_pkr_mn": null,
+            "sub_products": [],
+            "share_pct": 29.96,
+            "profit_per_100_sales": null
+          },
+          {
+            "name": "LPG",
+            "revenue_pkr_mn": 16460.589,
+            "segment_profit_pkr_mn": null,
+            "sub_products": [],
+            "share_pct": 6.72,
+            "profit_per_100_sales": null
+          },
+          {
+            "name": "Barytes",
+            "revenue_pkr_mn": 2595.259,
+            "segment_profit_pkr_mn": null,
+            "sub_products": [],
+            "share_pct": 1.06,
+            "profit_per_100_sales": null
+          },
+          {
+            "name": "Gas supplied to Sui villages",
+            "revenue_pkr_mn": 1342.775,
+            "segment_profit_pkr_mn": null,
+            "sub_products": [],
+            "share_pct": 0.55,
+            "profit_per_100_sales": null
+          },
+          {
+            "name": "Internal consumption of gas",
+            "revenue_pkr_mn": 605.446,
+            "segment_profit_pkr_mn": null,
+            "sub_products": [],
+            "share_pct": 0.25,
+            "profit_per_100_sales": null
+          }
+        ],
+        "source_pages": [
+          173
+        ],
+        "extraction_notes": "Extracted consolidated product-wise revenue from Note 26 of the annual report for the year ended June 30, 2025. Figures normalized to PKR millions from Rupees in thousand."
+      }
+    },
+    "PRL": {
+      "reconciliation_status": "verified",
+      "reconciliation_message": "Reconciled within 0.00% (computed=310351.35, official=310351.35)",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=258964",
+        "period": "2025",
+        "posting_date": "2025-09-08",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-16T18:25:37",
+      "data": {
+        "symbol": "PRL",
+        "company_name": "Pakistan Refinery Limited",
+        "period_label": "FY2025",
+        "statement_type": "unconsolidated",
+        "sector_template": "corporate",
+        "breakdown_level": "gross",
+        "breakdown_type": "geography",
+        "original_unit_in_pdf": "Rupees in thousand",
+        "official_net_revenue_pkr_mn": 310351.355,
+        "gross_sales_pkr_mn": 422762.341,
+        "sales_deductions_pkr_mn": 112410.986,
+        "inter_segment_eliminations_pkr_mn": 0.0,
+        "segments": [
+          {
+            "name": "Local sales",
+            "revenue_pkr_mn": 372025.898,
+            "segment_profit_pkr_mn": null,
+            "sub_products": [],
+            "share_pct": 88.0,
+            "profit_per_100_sales": null
+          },
+          {
+            "name": "Exports",
+            "revenue_pkr_mn": 50736.443,
+            "segment_profit_pkr_mn": null,
+            "sub_products": [],
+            "share_pct": 12.0,
+            "profit_per_100_sales": null
+          }
+        ],
+        "source_pages": [
+          69
+        ],
+        "extraction_notes": "Extracted from Note 25 Revenue from contracts with customers. Gross sales breakdown provided for Local Sales and Exports. Deductions include Incremental incentives, Sales tax, Discount allowed, Excise duty and petroleum levy, and Surplus price differential."
+      }
+    },
+    "PSO": {
+      "reconciliation_status": "verified",
+      "reconciliation_message": "Reconciled within 0.00% (computed=3318784.00, official=3318784.00)",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=260771",
+        "period": "2025",
+        "posting_date": "2025-10-02",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-16T18:26:41",
+      "data": {
+        "symbol": "PSO",
+        "company_name": "Pakistan State Oil Company Limited",
+        "period_label": "FY2025",
+        "statement_type": "consolidated",
+        "sector_template": "corporate",
+        "breakdown_level": "net",
+        "breakdown_type": "segment",
+        "original_unit_in_pdf": "Rupees in millions",
+        "official_net_revenue_pkr_mn": 3318784.0,
+        "gross_sales_pkr_mn": 3559885.0,
+        "sales_deductions_pkr_mn": 241101.0,
+        "inter_segment_eliminations_pkr_mn": 140957.0,
+        "segments": [
+          {
+            "name": "Petroleum Products",
+            "revenue_pkr_mn": 2155500.0,
+            "segment_profit_pkr_mn": 42198.0,
+            "sub_products": [],
+            "share_pct": 62.3,
+            "profit_per_100_sales": 1.96
+          },
+          {
+            "name": "LNG",
+            "revenue_pkr_mn": 982256.0,
+            "segment_profit_pkr_mn": 1467.0,
+            "sub_products": [],
+            "share_pct": 28.39,
+            "profit_per_100_sales": 0.15
+          },
+          {
+            "name": "Refining Operation",
+            "revenue_pkr_mn": 310351.0,
+            "segment_profit_pkr_mn": -4117.0,
+            "sub_products": [],
+            "share_pct": 8.97,
+            "profit_per_100_sales": -1.33
+          },
+          {
+            "name": "Others",
+            "revenue_pkr_mn": 11634.0,
+            "segment_profit_pkr_mn": 9411.0,
+            "sub_products": [],
+            "share_pct": 0.34,
+            "profit_per_100_sales": 80.89
+          }
+        ],
+        "source_pages": [
+          346,
+          352
+        ],
+        "extraction_notes": "Extracted from Consolidated Segment Information Note 44.1 and Net Sales Note 33 for the year ended June 30, 2025. Unit converted to PKR Millions."
+      }
+    },
+    "SAZEW": {
+      "reconciliation_status": "verified",
+      "reconciliation_message": "Reconciled within 0.00% (computed=108694.50, official=108694.50)",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=258831",
+        "period": "2025",
+        "posting_date": "2025-09-04",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-16T18:26:37",
+      "data": {
+        "symbol": "SAZEW",
+        "company_name": "Sazgar Engineering Works Limited",
+        "period_label": "FY2025",
+        "statement_type": "unconsolidated",
+        "sector_template": "corporate",
+        "breakdown_level": "net",
+        "breakdown_type": "product",
+        "original_unit_in_pdf": "Rupees in Thousands",
+        "official_net_revenue_pkr_mn": 108694.5,
+        "gross_sales_pkr_mn": null,
+        "sales_deductions_pkr_mn": null,
+        "inter_segment_eliminations_pkr_mn": 0.0,
+        "segments": [
+          {
+            "name": "Automobiles - Four wheeler",
+            "revenue_pkr_mn": 98167.0,
+            "segment_profit_pkr_mn": 27181.821,
+            "sub_products": [],
+            "share_pct": 90.31,
+            "profit_per_100_sales": 27.69
+          },
+          {
+            "name": "Automobiles - Three wheeler",
+            "revenue_pkr_mn": 9824.85,
+            "segment_profit_pkr_mn": 12.839,
+            "sub_products": [],
+            "share_pct": 9.04,
+            "profit_per_100_sales": 0.13
+          },
+          {
+            "name": "Automotive parts",
+            "revenue_pkr_mn": 700.75,
+            "segment_profit_pkr_mn": 0.035,
+            "sub_products": [],
+            "share_pct": 0.64,
+            "profit_per_100_sales": 0.0
+          },
+          {
+            "name": "Household Appliances",
+            "revenue_pkr_mn": 1.9,
+            "segment_profit_pkr_mn": null,
+            "sub_products": [],
+            "share_pct": 0.0,
+            "profit_per_100_sales": null
+          }
+        ],
+        "source_pages": [
+          249
+        ],
+        "extraction_notes": "Extracted from Note 38.2 Segment analysis for the year ended June 30, 2025. Values are converted from Thousands to Millions of PKR."
+      }
+    },
+    "SEARL": {
+      "reconciliation_status": "verified",
+      "reconciliation_message": "Reconciled within 0.00% (computed=28599.83, official=28599.83)",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261651",
+        "period": "2025",
+        "posting_date": "2025-10-07",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-16T18:26:45",
+      "data": {
+        "symbol": "SEARL",
+        "company_name": "The Searle Company Limited",
+        "period_label": "FY2025",
+        "statement_type": "consolidated",
+        "sector_template": "corporate",
+        "breakdown_level": "gross",
+        "breakdown_type": "product",
+        "original_unit_in_pdf": "Rupees in \u2018000",
+        "official_net_revenue_pkr_mn": 28599.834,
+        "gross_sales_pkr_mn": 33201.929,
+        "sales_deductions_pkr_mn": 4602.095,
+        "inter_segment_eliminations_pkr_mn": 0.0,
+        "segments": [
+          {
+            "name": "Local sale of goods",
+            "revenue_pkr_mn": 30565.361,
+            "segment_profit_pkr_mn": null,
+            "sub_products": [],
+            "share_pct": 92.06,
+            "profit_per_100_sales": null
+          },
+          {
+            "name": "Export sales",
+            "revenue_pkr_mn": 2629.587,
+            "segment_profit_pkr_mn": null,
+            "sub_products": [],
+            "share_pct": 7.92,
+            "profit_per_100_sales": null
+          },
+          {
+            "name": "Toll manufacturing",
+            "revenue_pkr_mn": 6.981,
+            "segment_profit_pkr_mn": null,
+            "sub_products": [],
+            "share_pct": 0.02,
+            "profit_per_100_sales": null
+          }
+        ],
+        "source_pages": [
+          289
+        ],
+        "extraction_notes": "Extracted from Consolidated Note 30 'Revenue from contracts with customers' for FY2025. Gross sales total is 33,201.929 PKR mn with total deductions (Sales tax + Discounts/rebates + Sales returns) amounting to 4,602.095 PKR mn, arriving at official net revenue of 28,599.834 PKR mn."
+      }
+    },
+    "SNGP": {
+      "reconciliation_status": "review_required",
+      "reconciliation_message": "Reconciliation failed: computed=1097117.69 vs official=1408551.24 (diff=22.11%)",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=265117",
+        "period": "2025",
+        "posting_date": "2025-11-06",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-16T18:26:34",
+      "data": {
+        "symbol": "SNGP",
+        "company_name": "Sui Northern Gas Pipelines Limited",
+        "period_label": "FY2025",
+        "statement_type": "unconsolidated",
+        "sector_template": "corporate",
+        "breakdown_level": "gross",
+        "breakdown_type": "product",
+        "original_unit_in_pdf": "Rupees in thousand",
+        "official_net_revenue_pkr_mn": 1408551.237,
+        "gross_sales_pkr_mn": 1567524.872,
+        "sales_deductions_pkr_mn": 235203.591,
+        "inter_segment_eliminations_pkr_mn": 0.0,
+        "segments": [
+          {
+            "name": "RLNG",
+            "revenue_pkr_mn": 878020.019,
+            "segment_profit_pkr_mn": null,
+            "sub_products": [],
+            "share_pct": 65.9,
+            "profit_per_100_sales": null
+          },
+          {
+            "name": "Indigenous gas",
+            "revenue_pkr_mn": 454263.745,
+            "segment_profit_pkr_mn": null,
+            "sub_products": [],
+            "share_pct": 34.1,
+            "profit_per_100_sales": null
+          },
+          {
+            "name": "LPG air mix",
+            "revenue_pkr_mn": 37.517,
+            "segment_profit_pkr_mn": null,
+            "sub_products": [],
+            "share_pct": 0.0,
+            "profit_per_100_sales": null
+          }
+        ],
+        "source_pages": [
+          177
+        ],
+        "extraction_notes": "Extracted from Note 33 'Revenue from Contracts with Customers' for FY2025. Gross sales of Rs 1,567,524.872 million minus sales tax of Rs 235,203.591 million equals revenue from contracts of Rs 1,332,321.281 million, which when added to Tariff Adjustment of Rs 76,229.956 million (Note 34) equals Net Turnover of Rs 1,408,551.237 million. Values normalized to PKR Millions."
+      }
+    },
+    "SYS": {
+      "reconciliation_status": "verified",
+      "reconciliation_message": "Reconciled within 0.00% (computed=80391.88, official=80391.88)",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=274532",
+        "period": "2025",
+        "posting_date": "2026-04-20",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-16T18:27:05",
+      "data": {
+        "symbol": "SYS",
+        "company_name": "Systems Limited",
+        "period_label": "FY2025",
+        "statement_type": "consolidated",
+        "sector_template": "corporate",
+        "breakdown_level": "net",
+        "breakdown_type": "segment",
+        "original_unit_in_pdf": "Rupees",
+        "official_net_revenue_pkr_mn": 80391.88,
+        "gross_sales_pkr_mn": null,
+        "sales_deductions_pkr_mn": null,
+        "inter_segment_eliminations_pkr_mn": 0.0,
+        "segments": [
+          {
+            "name": "Banking Financial Services & Insurance (BFSI)",
+            "revenue_pkr_mn": 23904.65,
+            "segment_profit_pkr_mn": 3346.63,
+            "sub_products": [],
+            "share_pct": 29.74,
+            "profit_per_100_sales": 14.0
+          },
+          {
+            "name": "Telco",
+            "revenue_pkr_mn": 20308.29,
+            "segment_profit_pkr_mn": 2733.02,
+            "sub_products": [],
+            "share_pct": 25.26,
+            "profit_per_100_sales": 13.46
+          },
+          {
+            "name": "Others",
+            "revenue_pkr_mn": 18896.82,
+            "segment_profit_pkr_mn": 3079.05,
+            "sub_products": [],
+            "share_pct": 23.51,
+            "profit_per_100_sales": 16.29
+          },
+          {
+            "name": "Technology",
+            "revenue_pkr_mn": 9519.81,
+            "segment_profit_pkr_mn": 1948.74,
+            "sub_products": [],
+            "share_pct": 11.84,
+            "profit_per_100_sales": 20.47
+          },
+          {
+            "name": "Retail & CPG",
+            "revenue_pkr_mn": 7762.31,
+            "segment_profit_pkr_mn": 1894.29,
+            "sub_products": [],
+            "share_pct": 9.66,
+            "profit_per_100_sales": 24.4
+          }
+        ],
+        "source_pages": [
+          254
+        ],
+        "extraction_notes": "Extracted from Note 43 Operating segment information in the consolidated financial statements for FY2025. Segment revenues are reported as external revenue summing up to total net revenue."
+      }
+    }
+  }
+}
