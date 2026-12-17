@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-17T18:00:29.881902+00:00",
+  "updated_at_utc": "2026-12-17T18:05:25.129219+00:00",
   "updated_at_pkt": "2026-12-17 11:00 PM PKT",
   "indices": [
     {
@@ -7,27 +7,27 @@
       "symbol": "^GSPC",
       "name": "S&P 500",
       "unit": "US",
-      "price": 7178.37,
-      "change": 131.8,
-      "change_pct": 1.87
+      "price": 7180.9,
+      "change": 206.82,
+      "change_pct": 2.97
     },
     {
       "code": "NASDAQ",
       "symbol": "^IXIC",
       "name": "NASDAQ Composite",
       "unit": "US",
-      "price": 24342.98,
-      "change": 1008.64,
-      "change_pct": 4.32
+      "price": 24359.48,
+      "change": 910.98,
+      "change_pct": 3.89
     },
     {
       "code": "DOW",
       "symbol": "^DJI",
       "name": "Dow Jones Industrial",
       "unit": "US",
-      "price": 48895.31,
-      "change": -253.28,
-      "change_pct": -0.52
+      "price": 48906.93,
+      "change": 990.51,
+      "change_pct": 2.07
     },
     {
       "code": "FTSE100",
@@ -35,35 +35,35 @@
       "name": "FTSE 100",
       "unit": "UK",
       "price": 10596.25,
-      "change": -281.05,
-      "change_pct": -2.58
+      "change": 99.65,
+      "change_pct": 0.95
     },
     {
       "code": "NIKKEI225",
       "symbol": "^N225",
       "name": "Nikkei 225",
       "unit": "JP",
-      "price": 59765.96,
-      "change": 2201.35,
-      "change_pct": 3.82
+      "price": 58033.11,
+      "change": -165.1,
+      "change_pct": -0.28
     },
     {
       "code": "HANGSENG",
       "symbol": "^HSI",
       "name": "Hang Seng Index",
       "unit": "HK",
-      "price": 21872.67,
-      "change": -551.76,
-      "change_pct": -2.46
+      "price": 21956.81,
+      "change": -169.55,
+      "change_pct": -0.77
     },
     {
       "code": "SHANGHAI",
       "symbol": "000001.SS",
       "name": "SSE Composite",
       "unit": "CN",
-      "price": 3616.04,
-      "change": -13.06,
-      "change_pct": -0.36
+      "price": 3622.14,
+      "change": -5.43,
+      "change_pct": -0.15
     },
     {
       "code": "NIFTY50",
@@ -71,8 +71,8 @@
       "name": "NIFTY 50",
       "unit": "IN",
       "price": 25660.25,
-      "change": -261.55,
-      "change_pct": -1.01
+      "change": -6.45,
+      "change_pct": -0.03
     }
   ],
   "fx": [
@@ -81,36 +81,36 @@
       "symbol": "DX-Y.NYB",
       "name": "US Dollar Index",
       "unit": "USD",
-      "price": 106.158,
-      "change": 0.238,
-      "change_pct": 0.22
+      "price": 106.153,
+      "change": -0.467,
+      "change_pct": -0.44
     },
     {
       "code": "EURUSD",
       "symbol": "EURUSD=X",
       "name": "EUR / USD",
       "unit": "USD",
-      "price": 1.0717,
-      "change": -0.0045,
-      "change_pct": -0.42
+      "price": 1.0716,
+      "change": -0.0044,
+      "change_pct": -0.41
     },
     {
       "code": "GBPUSD",
       "symbol": "GBPUSD=X",
       "name": "GBP / USD",
       "unit": "USD",
-      "price": 1.2773,
-      "change": -0.0135,
-      "change_pct": -1.05
+      "price": 1.2769,
+      "change": -0.0072,
+      "change_pct": -0.56
     },
     {
       "code": "USDJPY",
       "symbol": "JPY=X",
       "name": "USD / JPY",
       "unit": "JPY",
-      "price": 161.539,
-      "change": -0.021,
-      "change_pct": -0.01
+      "price": 161.553,
+      "change": -0.24,
+      "change_pct": -0.15
     },
     {
       "code": "USDCNY",
@@ -118,8 +118,8 @@
       "name": "USD / CNY",
       "unit": "CNY",
       "price": 6.6965,
-      "change": 0.0184,
-      "change_pct": 0.28
+      "change": -0.0039,
+      "change_pct": -0.06
     },
     {
       "code": "USDSAR",
@@ -127,16 +127,16 @@
       "name": "USD / SAR",
       "unit": "SAR",
       "price": 3.7505,
-      "change": 0.1156,
-      "change_pct": 3.18
+      "change": 0.107,
+      "change_pct": 2.94
     },
     {
       "code": "USDAED",
       "symbol": "AED=X",
       "name": "USD / AED",
       "unit": "AED",
-      "price": 3.6726,
-      "change": 0.0011,
+      "price": 3.6727,
+      "change": 0.0012,
       "change_pct": 0.03
     }
   ],
@@ -147,17 +147,17 @@
       "name": "Gold Futures",
       "unit": "USD/oz",
       "price": 3728.7,
-      "change": 39.1,
-      "change_pct": 1.06
+      "change": 89.9,
+      "change_pct": 2.47
     },
     {
       "code": "SILVER",
       "symbol": "SI=F",
       "name": "Silver Futures",
       "unit": "USD/oz",
-      "price": 43.74,
-      "change": 2.02,
-      "change_pct": 4.83
+      "price": 43.69,
+      "change": 2.31,
+      "change_pct": 5.58
     },
     {
       "code": "COPPER",
@@ -165,35 +165,35 @@
       "name": "Copper Futures",
       "unit": "USD/lb",
       "price": 5.48,
-      "change": 0.25,
-      "change_pct": 4.7
+      "change": 0.26,
+      "change_pct": 4.97
     },
     {
       "code": "BRENT",
       "symbol": "BZ=F",
       "name": "Brent Crude",
       "unit": "USD/bbl",
-      "price": 87.13,
-      "change": 2.35,
-      "change_pct": 2.77
+      "price": 87.25,
+      "change": 1.07,
+      "change_pct": 1.24
     },
     {
       "code": "WTI",
       "symbol": "CL=F",
       "name": "WTI Crude",
       "unit": "USD/bbl",
-      "price": 80.54,
-      "change": 3.02,
-      "change_pct": 3.9
+      "price": 80.66,
+      "change": 2.32,
+      "change_pct": 2.96
     },
     {
       "code": "NATGAS",
       "symbol": "NG=F",
       "name": "Henry Hub Natural Gas",
       "unit": "USD/MMBtu",
-      "price": 3.63,
-      "change": -0.31,
-      "change_pct": -7.95
+      "price": 3.62,
+      "change": -0.27,
+      "change_pct": -7.03
     },
     {
       "code": "COTTON",
@@ -201,26 +201,26 @@
       "name": "US Cotton #2",
       "unit": "USc/lb",
       "price": 89.57,
-      "change": -1.42,
-      "change_pct": -1.56
+      "change": 0.19,
+      "change_pct": 0.21
     },
     {
       "code": "WHEAT",
       "symbol": "ZW=F",
       "name": "CBOT Wheat",
       "unit": "USc/bu",
-      "price": 548.75,
-      "change": 20.0,
-      "change_pct": 3.78
+      "price": 549.0,
+      "change": 2.75,
+      "change_pct": 0.5
     },
     {
       "code": "SUGAR",
       "symbol": "SB=F",
       "name": "World Sugar #11",
       "unit": "USc/lb",
-      "price": 17.78,
-      "change": 0.01,
-      "change_pct": 0.06
+      "price": 17.74,
+      "change": 0.19,
+      "change_pct": 1.08
     }
   ]
 }

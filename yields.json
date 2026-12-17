@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-17T17:16:44.720563+00:00",
+  "updated_at_utc": "2026-12-17T18:05:08Z",
   "tbill_source": "SBP EasyData API",
   "tbills": {
     "TBILL_3M_CUTOFF": {
@@ -133,7 +133,7 @@
       }
     ]
   },
-  "mpc_source": "https://www.sbp.org.pk/our-operations/monetary-policy",
+  "mpc_source": "State Bank of Pakistan (sbp.org.pk)",
   "mpc_monetary_policy": {
     "policy_rate": 12.0,
     "ceiling_rate": 13.0,
@@ -148,16 +148,16 @@
     "cpi_yoy_latest_pct": 9.7,
     "cpi_fy_forecast_pct": 8.5,
     "real_gdp_growth_pct": 3.75,
-    "usd_pkr": 278.5,
+    "usd_pkr": 275.89,
     "kibor_6m_offer_pct": 12.51
   },
   "macro_fx": {
-    "usd_pkr_spot": 278.5,
+    "usd_pkr_spot": 275.89,
     "usd_pkr_fy_forecast": 287.41,
     "industrial_electricity_pkr_kwh": 38.5
   },
   "energy": {
-    "brent_usd_bbl": 87.46,
+    "brent_usd_bbl": 87.25,
     "arab_light_usd_bbl": 88.61,
     "intl_lng_jkm_usd_mmbtu": 12.8,
     "domestic_wellhead_gas_index_yoy_pct": 6.02
@@ -188,11 +188,11 @@
     "local_rebar_pkr_t": 248000.0
   },
   "textiles_and_autos": {
-    "cotton_cotlook_a_usc_lb": 82.0,
+    "cotton_cotlook_a_usc_lb": 89.55,
     "psf_china_usd_t": 1104.76,
     "pbs_textile_exports_yoy_pct": 7.5,
     "pama_auto_sales_yoy_pct": 18.0,
-    "usd_jpy": 152.0,
+    "usd_jpy": 161.54,
     "hrc_steel_usd_t": 626.51
   },
   "historical_cpi_by_year": {
