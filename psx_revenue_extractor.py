@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-PSX All-in-One Direct Revenue Breakdown Extractor (GitHub Actions Ready - v10)
+PSX All-in-One Direct Revenue Breakdown Extractor (GitHub Actions Ready - v10.1)
 - Supports KMI-30, KSE-100, All PSX equities, custom symbols, or local PDF folder
 - Stores ALL companies in ONE consolidated JSON file: output/psx_revenue_breakdowns.json
 - Parallel downloads from financials.psx.com.pk with anti-hang timeouts & resume support
@@ -170,18 +170,38 @@ class PSXDirectClient:
         raise RuntimeError(f"Failed fetching {index_code} list: {last_err}")
 
     def fetch_all_psx_equity_symbols(self) -> List[str]:
-        resp = self.session.get(f"{DPS_BASE}/symbols", timeout=(10, 25))
+        """Pulls all listed company symbols from financials.psx.com.pk's company dropdown (with market-watch fallback)."""
+        sym_re = re.compile(r"^[A-Z0-9]{2,12}$")
+
+        # Source 1: financials.psx.com.pk company dropdown (100% matched to annQtrStmts.php)
+        try:
+            resp = self.session.get(f"{FIN_BASE}/", timeout=(10, 25))
+            resp.raise_for_status()
+            soup = BeautifulSoup(resp.text, "html.parser")
+            symbols = []
+            for opt in soup.select("#country option, select option"):
+                val = (opt.get("value") or "").strip().upper()
+                if sym_re.match(val):
+                    symbols.append(val)
+            symbols = sorted(set(symbols))
+            if len(symbols) >= 100:
+                return symbols
+        except Exception as e:
+            log(f"[WARN] financials.psx.com.pk symbol list failed ({e}), trying dps.psx.com.pk/market-watch ...")
+
+        # Source 2: Fallback to dps.psx.com.pk/market-watch
+        resp = self.session.get(f"{DPS_BASE}/market-watch", timeout=(10, 25))
         resp.raise_for_status()
-        items = resp.json()
-        symbols: List[str] = []
-        for row in items:
-            sym = str(row.get("symbol", "")).strip().upper()
-            if not sym or row.get("isDebt") or row.get("isETF"):
-                continue
-            if any(ch in sym for ch in ("-", " ", "/")):
-                continue
-            symbols.append(sym)
-        return sorted(set(symbols))
+        soup = BeautifulSoup(resp.text, "html.parser")
+        symbols = []
+        for a in soup.select('a[href*="/company/"]'):
+            m = re.search(r"/company/([A-Za-z0-9]+)", a.get("href", ""))
+            if m and sym_re.match(m.group(1).upper()):
+                symbols.append(m.group(1).upper())
+        symbols = sorted(set(symbols))
+        if not symbols:
+            raise RuntimeError("Could not fetch PSX equity symbols from financials.psx.com.pk or market-watch.")
+        return symbols
 
     def find_annual_report_candidates(self, symbol: str) -> List[Dict[str, str]]:
         url = f"{FIN_BASE}/annQtrStmts.php"
@@ -934,7 +954,7 @@ def run_direct_psx_batch(args):
         symbols = psx.fetch_index_symbols("KSE100")
         scope_label = "kse100"
     else:
-        log("Pulling ALL PSX equity symbols directly from https://dps.psx.com.pk/symbols ...")
+        log("Pulling ALL PSX equity symbols from financials.psx.com.pk ...")
         symbols = psx.fetch_all_psx_equity_symbols()
         scope_label = "all"
 
