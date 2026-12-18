@@ -1,6 +1,28 @@
 {
-  "updated_at_utc": "2026-12-18T17:49:33.884179+00:00",
+  "updated_at_utc": "2026-12-18T17:54:42.843249+00:00",
   "insider_transactions": [
+    {
+      "date": "2026-12-18",
+      "symbol": "SHFA",
+      "insider_name": "Shifa International Hospitals Limited",
+      "role": "CEO / Executive",
+      "action": "DISCLOSED",
+      "shares": null,
+      "price": null,
+      "post_holding_pct": null,
+      "source_pdf_url": "https://dps.psx.com.pk/download/document/291313.pdf"
+    },
+    {
+      "date": "2026-12-18",
+      "symbol": "AWTX",
+      "insider_name": "Allawasaya Tex. & Finishing Mills Ltd",
+      "role": "CEO / Executive",
+      "action": "DISCLOSED",
+      "shares": null,
+      "price": null,
+      "post_holding_pct": null,
+      "source_pdf_url": null
+    },
     {
       "date": "2026-12-17",
       "symbol": "CSIL",
@@ -44,39 +66,6 @@
       "price": null,
       "post_holding_pct": null,
       "source_pdf_url": "https://dps.psx.com.pk/download/document/291169.pdf"
-    },
-    {
-      "date": "2026-12-16",
-      "symbol": "LSEVL",
-      "insider_name": "LSE Ventures Limited",
-      "role": "CEO / Executive",
-      "action": "DISCLOSED",
-      "shares": null,
-      "price": null,
-      "post_holding_pct": null,
-      "source_pdf_url": "https://dps.psx.com.pk/download/document/291112.pdf"
-    },
-    {
-      "date": "2026-12-16",
-      "symbol": "FATIMA",
-      "insider_name": "Fatima Fertilizer Company Limited",
-      "role": "CEO / Executive",
-      "action": "DISCLOSED",
-      "shares": null,
-      "price": null,
-      "post_holding_pct": null,
-      "source_pdf_url": null
-    },
-    {
-      "date": "2026-12-15",
-      "symbol": "QTECH",
-      "insider_name": "Quantum Data Technologies Limited",
-      "role": "CEO / Executive",
-      "action": "DISCLOSED",
-      "shares": null,
-      "price": null,
-      "post_holding_pct": null,
-      "source_pdf_url": null
     }
   ],
   "major_shareholding": {

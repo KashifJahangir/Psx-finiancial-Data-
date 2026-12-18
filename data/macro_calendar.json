@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-18T17:49:30.562612+00:00",
+  "updated_at_utc": "2026-12-18T17:54:42.843249+00:00",
   "macro_events": [
     {
       "date": "2026-12-14",
@@ -58,5 +58,96 @@
       "consensus": "TBD"
     }
   ],
-  "upcoming_board_meetings": []
+  "upcoming_board_meetings": [
+    {
+      "date": "2026-12-18",
+      "symbol": "SFAT",
+      "company": "Safa Textiles Limited",
+      "agenda": "BOARD MEETING"
+    },
+    {
+      "date": "2026-12-18",
+      "symbol": "FFL",
+      "company": "Fauji Foods Limited",
+      "agenda": "Board Meeting Other Than Financial Results"
+    },
+    {
+      "date": "2026-12-18",
+      "symbol": "UVIC",
+      "company": "The Universal Insurance Company Limited",
+      "agenda": "Board Meeting as on December 22, 2026"
+    },
+    {
+      "date": "2026-12-18",
+      "symbol": "UBL",
+      "company": "United Bank Limited",
+      "agenda": "BOARD MEETING OTHER THAN FINANCIAL RESULTS OF UNITED BANK LIMITED (UBL)"
+    },
+    {
+      "date": "2026-12-18",
+      "symbol": "DGKC",
+      "company": "D.G. Khan Cement Company Limited",
+      "agenda": "BOARD MEETING-RESCHEDULED - CHANGE IN TIME OF MEETING FROM 11:30 A.M. TO 2:30 P.M. SCHEDULED TO BE HELD ON DECEMBER 18, 2026"
+    },
+    {
+      "date": "2026-12-18",
+      "symbol": "PSEL",
+      "company": "Pakistan Services Limited",
+      "agenda": "Board Meeting other than Financial Results"
+    },
+    {
+      "date": "2026-12-17",
+      "symbol": "PSEL",
+      "company": "Pakistan Services Limited",
+      "agenda": "Board Meeting in Progress"
+    },
+    {
+      "date": "2026-12-17",
+      "symbol": "MIRKS",
+      "company": "Mirpurkhas Sugar Mills Limited",
+      "agenda": "Board Meeting in Progress"
+    },
+    {
+      "date": "2026-12-17",
+      "symbol": "HBL",
+      "company": "Habib Bank Limited",
+      "agenda": "Board Meeting for Agenda Other than Financial Results"
+    },
+    {
+      "date": "2026-12-17",
+      "symbol": "ALAC",
+      "company": "Askari Life Assurance Company Limited",
+      "agenda": "Board Meeting Other than Financial Results"
+    },
+    {
+      "date": "2026-12-17",
+      "symbol": "BAFS",
+      "company": "Baba Farid Sugar Mills Limited",
+      "agenda": "Board Meeting"
+    },
+    {
+      "date": "2026-12-17",
+      "symbol": "ALAC",
+      "company": "Askari Life Assurance Company Limited",
+      "agenda": "Change in time of Board Meeting Other than Financial Results"
+    },
+    {
+      "date": "2026-12-17",
+      "symbol": "TICL",
+      "company": "The Thal Industries Corporation Limited",
+      "agenda": "Board Meeting"
+    },
+    {
+      "date": "2026-12-17",
+      "symbol": "JSCL",
+      "company": "Jahangir Siddiqui & Co. Ltd.",
+      "agenda": "Board Meeting Other Than Financial Results"
+    },
+    {
+      "date": "2026-12-17",
+      "symbol": "JSGCL",
+      "company": "JS Global Capital Limited",
+      "agenda": "Board Meeting Other Than Financial Results"
+    }
+  ]
 }
