@@ -61,6 +61,7 @@ jobs:
 
       - name: Run PSX Corporate Graph Extractor
         env:
+          GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: "gemini-3.5-flash-lite"
         run: |
