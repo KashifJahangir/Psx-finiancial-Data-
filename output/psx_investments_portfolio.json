@@ -1,0 +1,728 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-12-20T16:55:17",
+  "summary": {
+    "total_stocks": 60,
+    "completed": 0,
+    "failed_or_pending": 60
+  },
+  "stocks": {
+    "AASM": {
+      "status": "extraction_error",
+      "message": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261158",
+        "period": "2025",
+        "posting_date": "2025-10-06",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T16:54:15",
+      "data": null
+    },
+    "AAL": {
+      "status": "no_investment_notes_found",
+      "message": "Skipped: no_investment_notes_found",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=119126",
+        "period": "2018",
+        "posting_date": "2018-10-03",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T16:54:15",
+      "data": null
+    },
+    "786": {
+      "status": "no_investment_notes_found",
+      "message": "Skipped: no_investment_notes_found",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=260586",
+        "period": "2025",
+        "posting_date": "2025-09-30",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T16:54:15",
+      "data": null
+    },
+    "AABS": {
+      "status": "no_investment_notes_found",
+      "message": "Skipped: no_investment_notes_found",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=268358",
+        "period": "2025",
+        "posting_date": "2026-01-06",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T16:54:15",
+      "data": null
+    },
+    "ABL": {
+      "status": "extraction_error",
+      "message": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=272255",
+        "period": "2025",
+        "posting_date": "2026-03-09",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T16:54:19",
+      "data": null
+    },
+    "AATM": {
+      "status": "no_investment_notes_found",
+      "message": "Skipped: no_investment_notes_found",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=262019",
+        "period": "2025",
+        "posting_date": "2025-10-10",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T16:54:19",
+      "data": null
+    },
+    "ABOT": {
+      "status": "extraction_error",
+      "message": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=273772",
+        "period": "2025",
+        "posting_date": "2026-04-08",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T16:54:19",
+      "data": null
+    },
+    "ACPL": {
+      "status": "extraction_error",
+      "message": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=259047",
+        "period": "2025",
+        "posting_date": "2025-09-09",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T16:54:20",
+      "data": null
+    },
+    "ADMM": {
+      "status": "no_investment_notes_found",
+      "message": "Skipped: no_investment_notes_found",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=260937",
+        "period": "2025",
+        "posting_date": "2025-10-03",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T16:54:23",
+      "data": null
+    },
+    "ADAMS": {
+      "status": "scanned_pdf",
+      "message": "Skipped: scanned_pdf",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=268318",
+        "period": "2025",
+        "posting_date": "2026-01-06",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T16:54:23",
+      "data": null
+    },
+    "ADOS": {
+      "status": "no_investment_notes_found",
+      "message": "Skipped: no_investment_notes_found",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=194628",
+        "period": "2022",
+        "posting_date": "2022-10-11",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T16:54:23",
+      "data": null
+    },
+    "AEL": {
+      "status": "no_investment_notes_found",
+      "message": "Skipped: no_investment_notes_found",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=216565",
+        "period": "2023",
+        "posting_date": "2023-10-04",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T16:54:23",
+      "data": null
+    },
+    "AGHA": {
+      "status": "extraction_error",
+      "message": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261077",
+        "period": "2025",
+        "posting_date": "2025-10-03",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T16:54:25",
+      "data": null
+    },
+    "AGIL": {
+      "status": "extraction_error",
+      "message": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=259686",
+        "period": "2025",
+        "posting_date": "2025-09-22",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T16:54:27",
+      "data": null
+    },
+    "AGIC": {
+      "status": "extraction_error",
+      "message": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=273662",
+        "period": "2025",
+        "posting_date": "2026-04-07",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T16:54:27",
+      "data": null
+    },
+    "AGL": {
+      "status": "no_investment_notes_found",
+      "message": "Skipped: no_investment_notes_found",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=270733",
+        "period": "2025",
+        "posting_date": "2026-02-20",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T16:54:27",
+      "data": null
+    },
+    "AGP": {
+      "status": "scanned_pdf",
+      "message": "Skipped: scanned_pdf",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=273215",
+        "period": "2025",
+        "posting_date": "2026-03-30",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T16:54:30",
+      "data": null
+    },
+    "AGSML": {
+      "status": "no_investment_notes_found",
+      "message": "Skipped: no_investment_notes_found",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=268366",
+        "period": "2025",
+        "posting_date": "2026-01-07",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T16:54:30",
+      "data": null
+    },
+    "AHCL": {
+      "status": "extraction_error",
+      "message": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261017",
+        "period": "2025",
+        "posting_date": "2025-10-03",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T16:54:33",
+      "data": null
+    },
+    "AGTL": {
+      "status": "extraction_error",
+      "message": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=273411",
+        "period": "2025",
+        "posting_date": "2026-04-02",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T16:54:32",
+      "data": null
+    },
+    "AHL": {
+      "status": "extraction_error",
+      "message": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=260582",
+        "period": "2025",
+        "posting_date": "2025-09-30",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T16:54:34",
+      "data": null
+    },
+    "AHTM": {
+      "status": "extraction_error",
+      "message": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261885",
+        "period": "2025",
+        "posting_date": "2025-10-09",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T16:54:36",
+      "data": null
+    },
+    "AKBL": {
+      "status": "extraction_error",
+      "message": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=270925",
+        "period": "2025",
+        "posting_date": "2026-02-24",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T16:54:38",
+      "data": null
+    },
+    "AICL": {
+      "status": "extraction_error",
+      "message": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=273742",
+        "period": "2025",
+        "posting_date": "2026-04-08",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T16:54:37",
+      "data": null
+    },
+    "AKDCL": {
+      "status": "extraction_error",
+      "message": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=153763",
+        "period": "2020",
+        "posting_date": "2020-10-05",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T16:54:39",
+      "data": null
+    },
+    "AIRLINK": {
+      "status": "extraction_error",
+      "message": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=260727",
+        "period": "2025",
+        "posting_date": "2025-10-01",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T16:54:38",
+      "data": null
+    },
+    "AKDSL": {
+      "status": "extraction_error",
+      "message": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261327",
+        "period": "2025",
+        "posting_date": "2025-10-06",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T16:54:42",
+      "data": null
+    },
+    "AKDHL": {
+      "status": "extraction_error",
+      "message": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261602",
+        "period": "2025",
+        "posting_date": "2025-10-07",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T16:54:41",
+      "data": null
+    },
+    "AKGL": {
+      "status": "scanned_pdf",
+      "message": "Skipped: scanned_pdf",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=262023",
+        "period": "2025",
+        "posting_date": "2025-10-10",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T16:54:43",
+      "data": null
+    },
+    "AKZO": {
+      "status": "extraction_error",
+      "message": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=145599",
+        "period": "2019",
+        "posting_date": "2020-04-09",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T16:54:44",
+      "data": null
+    },
+    "ALAC": {
+      "status": "scanned_pdf",
+      "message": "Skipped: scanned_pdf",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=273794",
+        "period": "2025",
+        "posting_date": "2026-04-08",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T16:54:46",
+      "data": null
+    },
+    "ALIFE": {
+      "status": "extraction_error",
+      "message": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=273566",
+        "period": "2025",
+        "posting_date": "2026-04-06",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T16:54:46",
+      "data": null
+    },
+    "ALNRS": {
+      "status": "extraction_error",
+      "message": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=268744",
+        "period": "2025",
+        "posting_date": "2026-01-15",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T16:54:47",
+      "data": null
+    },
+    "ALQT": {
+      "status": "scanned_pdf",
+      "message": "Skipped: scanned_pdf",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=ALQT_Q4_2015",
+        "period": "2015",
+        "posting_date": "2018-01-22",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T16:54:48",
+      "data": null
+    },
+    "ALTN": {
+      "status": "extraction_error",
+      "message": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=260926",
+        "period": "2025",
+        "posting_date": "2025-10-03",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T16:54:50",
+      "data": null
+    },
+    "AMBL": {
+      "status": "scanned_pdf",
+      "message": "Skipped: scanned_pdf",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=272063",
+        "period": "2025",
+        "posting_date": "2026-03-05",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T16:54:50",
+      "data": null
+    },
+    "AMTEX": {
+      "status": "extraction_error",
+      "message": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261814",
+        "period": "2025",
+        "posting_date": "2025-10-08",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T16:54:51",
+      "data": null
+    },
+    "ANL": {
+      "status": "no_investment_notes_found",
+      "message": "Skipped: no_investment_notes_found",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261160",
+        "period": "2025",
+        "posting_date": "2025-10-06",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T16:54:51",
+      "data": null
+    },
+    "ANSM": {
+      "status": "extraction_error",
+      "message": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=268467",
+        "period": "2025",
+        "posting_date": "2026-01-08",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T16:54:52",
+      "data": null
+    },
+    "ANTM": {
+      "status": "no_investment_notes_found",
+      "message": "Skipped: no_investment_notes_found",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261986",
+        "period": "2025",
+        "posting_date": "2025-10-10",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T16:54:53",
+      "data": null
+    },
+    "APOT": {
+      "status": "scanned_pdf",
+      "message": "Skipped: scanned_pdf",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=119951",
+        "period": "2018",
+        "posting_date": "2018-10-10",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T16:54:55",
+      "data": null
+    },
+    "APL": {
+      "status": "extraction_error",
+      "message": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=260891",
+        "period": "2025",
+        "posting_date": "2025-10-03",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T16:54:54",
+      "data": null
+    },
+    "ARCTM": {
+      "status": "scanned_pdf",
+      "message": "Skipped: scanned_pdf",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=260968",
+        "period": "2025",
+        "posting_date": "2025-10-03",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T16:54:56",
+      "data": null
+    },
+    "ARM": {
+      "status": "extraction_error",
+      "message": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=216526",
+        "period": "2023",
+        "posting_date": "2023-10-04",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T16:54:57",
+      "data": null
+    },
+    "ARMG": {
+      "status": "no_annual_pdf_found",
+      "message": "No Annual Report PDF URL found",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-20T16:54:59",
+      "data": null
+    },
+    "ARPAK": {
+      "status": "extraction_error",
+      "message": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261929",
+        "period": "2025",
+        "posting_date": "2025-10-09",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T16:54:59",
+      "data": null
+    },
+    "ARUJ": {
+      "status": "extraction_error",
+      "message": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=265641",
+        "period": "2025",
+        "posting_date": "2025-11-13",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T16:55:00",
+      "data": null
+    },
+    "ASC": {
+      "status": "extraction_error",
+      "message": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=139033",
+        "period": "2109",
+        "posting_date": "2019-11-07",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T16:55:02",
+      "data": null
+    },
+    "ARPL": {
+      "status": "extraction_error",
+      "message": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=266685",
+        "period": "2025",
+        "posting_date": "2025-12-02",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T16:55:00",
+      "data": null
+    },
+    "ASHT": {
+      "status": "scanned_pdf",
+      "message": "Skipped: scanned_pdf",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261320",
+        "period": "2025",
+        "posting_date": "2025-10-06",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T16:55:02",
+      "data": null
+    },
+    "ASIC": {
+      "status": "scanned_pdf",
+      "message": "Skipped: scanned_pdf",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=273487",
+        "period": "2025",
+        "posting_date": "2026-04-03",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T16:55:04",
+      "data": null
+    },
+    "ASL": {
+      "status": "extraction_error",
+      "message": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=260195",
+        "period": "2025",
+        "posting_date": "2025-09-26",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T16:55:05",
+      "data": null
+    },
+    "ASRL": {
+      "status": "scanned_pdf",
+      "message": "Skipped: scanned_pdf",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=ASRL_Q4_2015",
+        "period": "2015",
+        "posting_date": "2018-01-22",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T16:55:07",
+      "data": null
+    },
+    "ASLCPS": {
+      "status": "extraction_error",
+      "message": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=ASLCPS_Q4_2017",
+        "period": "2017",
+        "posting_date": "2018-01-22",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T16:55:07",
+      "data": null
+    },
+    "ASTL": {
+      "status": "scanned_pdf",
+      "message": "Skipped: scanned_pdf",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261704",
+        "period": "2025",
+        "posting_date": "2025-10-07",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T16:55:08",
+      "data": null
+    },
+    "ASTM": {
+      "status": "scanned_pdf",
+      "message": "Skipped: scanned_pdf",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261709",
+        "period": "2025",
+        "posting_date": "2025-10-07",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T16:55:09",
+      "data": null
+    },
+    "ATBA": {
+      "status": "extraction_error",
+      "message": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=258999",
+        "period": "2025",
+        "posting_date": "2025-09-08",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T16:55:10",
+      "data": null
+    },
+    "ATIL": {
+      "status": "extraction_error",
+      "message": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=273204",
+        "period": "2025",
+        "posting_date": "2026-03-30",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T16:55:11",
+      "data": null
+    },
+    "ATLH": {
+      "status": "extraction_error",
+      "message": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=254726",
+        "period": "2025",
+        "posting_date": "2025-06-03",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T16:55:12",
+      "data": null
+    },
+    "ATRL": {
+      "status": "extraction_error",
+      "message": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=260900",
+        "period": "2025",
+        "posting_date": "2025-10-03",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T16:55:13",
+      "data": null
+    }
+  }
+}
