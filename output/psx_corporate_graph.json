@@ -1,11 +1,11 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-20T09:15:12",
-  "last_scope": "all",
+  "updated_at": "2026-12-20T09:18:51",
+  "last_scope": "kmi30",
   "summary": {
-    "total_stocks": 57,
-    "completed": 25,
-    "failed_or_pending": 32
+    "total_stocks": 61,
+    "completed": 26,
+    "failed_or_pending": 35
   },
   "stocks": {
     "786": {
@@ -2962,6 +2962,275 @@
       },
       "updated_at": "2026-12-20T09:15:12",
       "data": null
+    },
+    "ATRL": {
+      "status": "extraction_error",
+      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 22h43m1.89778983s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '81781s'}]}}",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=260900",
+        "period": "2025",
+        "posting_date": "2025-10-03",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T09:17:18",
+      "data": null
+    },
+    "CNERGY": {
+      "status": "extraction_error",
+      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 22h42m4.945017358s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '81724s'}]}}",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=260795",
+        "period": "2025",
+        "posting_date": "2025-10-02",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T09:18:15",
+      "data": null
+    },
+    "EFERT": {
+      "status": "extraction_error",
+      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 22h41m28.203167404s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '81688s'}]}}",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=272025",
+        "period": "2025",
+        "posting_date": "2026-03-04",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T09:18:51",
+      "data": null
+    },
+    "ENGROH": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=273640",
+        "period": "2025",
+        "posting_date": "2026-04-07",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T09:17:38",
+      "data": {
+        "symbol": "ENGROH",
+        "company_name": "Engro Holdings Limited",
+        "period_label": "FY2025",
+        "sector": "Holding Company",
+        "parent_company": null,
+        "parent_ownership_pct": null,
+        "subsidiaries": [
+          {
+            "name": "Engro Corporation Limited",
+            "psx_symbol": "ENGRO",
+            "is_listed": true,
+            "ownership_pct": 100.0,
+            "business_activity": "Managng investments in subsidiaries and associates"
+          },
+          {
+            "name": "Engro Energy Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 100.0,
+            "business_activity": "Power sector investments and IPPs"
+          },
+          {
+            "name": "Engro Eximp Agriproducts (Private) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 100.0,
+            "business_activity": "Integrated rice processing and agricultural products"
+          },
+          {
+            "name": "Engro Eximp FZE",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 100.0,
+            "business_activity": "Trading and international operations"
+          },
+          {
+            "name": "Elengy Terminal Pakistan Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 56.0,
+            "business_activity": "LNG terminal and regasification services"
+          },
+          {
+            "name": "Engro Fertilizers Limited",
+            "psx_symbol": "EFERT",
+            "is_listed": true,
+            "ownership_pct": 56.27,
+            "business_activity": "Manufacturing, purchasing and marketing of fertilizers"
+          },
+          {
+            "name": "Engro Polymer and Chemicals Limited",
+            "psx_symbol": "EPCL",
+            "is_listed": true,
+            "ownership_pct": 56.19,
+            "business_activity": "Manufacturing and selling PVC and related chemicals"
+          },
+          {
+            "name": "Engro Connect (Private) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 100.0,
+            "business_activity": "Telecommunications infrastructure and tower services"
+          },
+          {
+            "name": "Engro Technical Solutions (Private) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 100.0,
+            "business_activity": "Technical services and engineering solutions"
+          },
+          {
+            "name": "Engro Powergen Qadirpur Limited",
+            "psx_symbol": "EPQL",
+            "is_listed": true,
+            "ownership_pct": 50.36,
+            "business_activity": "Power generation, distribution and transmission"
+          },
+          {
+            "name": "Engro Powergen Thar (Private) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 50.1,
+            "business_activity": "Mine-mouth power generation"
+          }
+        ],
+        "associates": [
+          {
+            "name": "Dawood Lawrencepur Limited",
+            "psx_symbol": "DLL",
+            "is_listed": true,
+            "ownership_pct": null,
+            "business_activity": "Renewable energy and textile business"
+          },
+          {
+            "name": "Engro Vopak Terminal Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 50.0,
+            "business_activity": "Handling and storage of chemicals and LPG"
+          },
+          {
+            "name": "FrieslandCampina Engro Pakistan Limited",
+            "psx_symbol": "FCEPL",
+            "is_listed": true,
+            "ownership_pct": 39.9,
+            "business_activity": "Manufacturing dairy products and beverages"
+          },
+          {
+            "name": "Sindh Engro Coal Mining Company Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 11.9,
+            "business_activity": "Coal mining in Thar Block-II"
+          },
+          {
+            "name": "Siddiqsons Energy Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 19.0,
+            "business_activity": "Power generation and energy projects"
+          },
+          {
+            "name": "Reon Energy Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": null,
+            "business_activity": "Solar and renewable energy solutions"
+          }
+        ],
+        "suppliers": [
+          {
+            "name": "Sui Northern Gas Pipelines Limited",
+            "psx_symbol": "SNGP",
+            "item_or_service": "Natural Gas supply",
+            "is_related_party": false
+          },
+          {
+            "name": "Mari Petroleum Company Limited",
+            "psx_symbol": "MARI",
+            "item_or_service": "Gas supply and pressure enhancement",
+            "is_related_party": false
+          },
+          {
+            "name": "China Machinery Engineering Corporation",
+            "psx_symbol": null,
+            "item_or_service": "Engineering and machinery services",
+            "is_related_party": true
+          },
+          {
+            "name": "Meezan Bank Limited",
+            "psx_symbol": "MEBL",
+            "item_or_service": "Supply chain financing and banking services",
+            "is_related_party": false
+          }
+        ],
+        "customers": [
+          {
+            "name": "Central Power Purchasing Agency (Guarantee) Limited",
+            "psx_symbol": null,
+            "item_or_service": "Electricity purchase from IPPs",
+            "is_related_party": false
+          },
+          {
+            "name": "National Transmission and Dispatch Company",
+            "psx_symbol": null,
+            "item_or_service": "Power transmission and offtake",
+            "is_related_party": false
+          },
+          {
+            "name": "Fauji Fertilizer Company Limited",
+            "psx_symbol": "FFC",
+            "item_or_service": "Fertilizer sector collaborative joint operations",
+            "is_related_party": false
+          },
+          {
+            "name": "Fatima Fertilizer Company Limited",
+            "psx_symbol": "FATIMA",
+            "item_or_service": "Fertilizer sector collaborative joint operations",
+            "is_related_party": false
+          }
+        ],
+        "competitors": [
+          {
+            "name": "Fauji Fertilizer Company Limited",
+            "psx_symbol": "FFC",
+            "source": "sector_peer",
+            "reason": "Direct fertilizer sector peer on PSX"
+          },
+          {
+            "name": "Lucky Cement Limited",
+            "psx_symbol": "LUCK",
+            "source": "sector_peer",
+            "reason": "Large diversified conglomerate peer on PSX"
+          },
+          {
+            "name": "Hub Power Company Limited",
+            "psx_symbol": "HUBC",
+            "source": "sector_peer",
+            "reason": "Major independent power producer peer on PSX"
+          },
+          {
+            "name": "Maple Leaf Cement Factory Limited",
+            "psx_symbol": "MLCF",
+            "source": "sector_peer",
+            "reason": "Large industrial sector peer on PSX"
+          }
+        ],
+        "source_pages": [
+          23,
+          30,
+          40,
+          83,
+          84,
+          97,
+          102,
+          122,
+          143,
+          163
+        ],
+        "extraction_notes": "Extracted corporate structure, subsidiaries, associates, related parties, supply chain contracts, and financial metrics from notes 1, 5, 7, 22, 32, 53, and general disclosures of the consolidated financial statements."
+      }
     }
   }
 }
