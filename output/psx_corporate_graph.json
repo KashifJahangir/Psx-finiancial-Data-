@@ -1,0 +1,2967 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-12-20T09:15:12",
+  "last_scope": "all",
+  "summary": {
+    "total_stocks": 57,
+    "completed": 25,
+    "failed_or_pending": 32
+  },
+  "stocks": {
+    "786": {
+      "status": "no_notes_found",
+      "message": "No ownership/related-party notes matched",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=260586",
+        "period": "2025",
+        "posting_date": "2025-09-30",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T09:06:44",
+      "data": null
+    },
+    "AABS": {
+      "status": "no_notes_found",
+      "message": "No ownership/related-party notes matched",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=268358",
+        "period": "2025",
+        "posting_date": "2026-01-06",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T09:07:01",
+      "data": null
+    },
+    "AAL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=119126",
+        "period": "2018",
+        "posting_date": "2018-10-03",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T09:06:51",
+      "data": {
+        "symbol": "AAL",
+        "company_name": "Agro Allianz Limited",
+        "period_label": "FY2018",
+        "sector": "Textile / Agriculture",
+        "parent_company": null,
+        "parent_ownership_pct": null,
+        "subsidiaries": [],
+        "associates": [
+          {
+            "name": "Unity Enterprises (Pvt.) Ltd.",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": null,
+            "business_activity": "Associated company under common directorship"
+          },
+          {
+            "name": "Unity Wilmar Food (Pvt.) Ltd.",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": null,
+            "business_activity": "Associated company under common directorship"
+          },
+          {
+            "name": "Unity Wilmar Packages (Pvt.) Ltd.",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": null,
+            "business_activity": "Associated company under common directorship"
+          },
+          {
+            "name": "Reliance Exim (Pvt.) Ltd.",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": null,
+            "business_activity": "Associated company under common directorship"
+          },
+          {
+            "name": "Ace International (Pvt.) Ltd.",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": null,
+            "business_activity": "Associated company under common directorship"
+          },
+          {
+            "name": "Karachi Steel Industries (Pvt.) Ltd.",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": null,
+            "business_activity": "Associated company under common directorship"
+          },
+          {
+            "name": "Unity Foods Limited",
+            "psx_symbol": "UNITY",
+            "is_listed": true,
+            "ownership_pct": null,
+            "business_activity": "Associated company under common directorship"
+          },
+          {
+            "name": "Unity Wilmar Agro (Pvt.) Ltd.",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": null,
+            "business_activity": "Associated company under common directorship"
+          },
+          {
+            "name": "Unity Feeds (Pvt.) Ltd. (Formerly: Ayesha Solvent Plant (Pvt.) Ltd.)",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": null,
+            "business_activity": "Associated company and financing transactions"
+          },
+          {
+            "name": "Northstar International (Pvt.) Ltd.",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": null,
+            "business_activity": "Associated company under common directorship"
+          },
+          {
+            "name": "Portstar Services (Pvt.) Ltd.",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": null,
+            "business_activity": "Associated company under common directorship"
+          }
+        ],
+        "suppliers": [],
+        "customers": [],
+        "competitors": [
+          {
+            "name": "Unity Foods Limited",
+            "psx_symbol": "UNITY",
+            "source": "sector_peer",
+            "reason": "Direct PSX listed food and agriculture sector peer"
+          },
+          {
+            "name": "Nishat Mills Limited",
+            "psx_symbol": "NML",
+            "source": "sector_peer",
+            "reason": "Leading textile sector peer in Pakistan"
+          },
+          {
+            "name": "Reliance Cotton Spinning Mills Limited",
+            "psx_symbol": "RCSM",
+            "source": "sector_peer",
+            "reason": "Direct textile and spinning sector peer"
+          }
+        ],
+        "source_pages": [
+          36,
+          37,
+          45,
+          46
+        ],
+        "extraction_notes": "Extracted associates, related parties, and common directorships from Note 19 (Related Party Transactions and Account Balances) of the Annual Report 2018."
+      }
+    },
+    "AASM": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261158",
+        "period": "2025",
+        "posting_date": "2025-10-06",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T09:06:42",
+      "data": {
+        "symbol": "AASM",
+        "company_name": "Al-Abid Silk Mills Limited",
+        "period_label": "FY2025",
+        "sector": "Textile",
+        "parent_company": null,
+        "parent_ownership_pct": null,
+        "subsidiaries": [],
+        "associates": [],
+        "suppliers": [],
+        "customers": [],
+        "competitors": [
+          {
+            "name": "Nishat Mills Limited",
+            "psx_symbol": "NML",
+            "source": "sector_peer",
+            "reason": "Direct textile sector peer in Pakistan"
+          },
+          {
+            "name": "Gul Ahmed Textile Mills Limited",
+            "psx_symbol": "GATI",
+            "source": "sector_peer",
+            "reason": "Direct textile and fabric processing peer"
+          },
+          {
+            "name": "Crescent Fibres Limited",
+            "psx_symbol": "CFL",
+            "source": "sector_peer",
+            "reason": "Notable PSX-listed textile spinning and weaving peer"
+          }
+        ],
+        "source_pages": [
+          15,
+          16,
+          26,
+          27,
+          45,
+          46
+        ],
+        "extraction_notes": "Extracted from Al-Abid Silk Mills Limited Annual Report 2025. The company currently has no subsidiaries or associates disclosed in the financial report, and manufacturing activities are curtailed."
+      }
+    },
+    "AATM": {
+      "status": "scanned_pdf",
+      "message": "Scanned PDF (no embedded text)",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=262019",
+        "period": "2025",
+        "posting_date": "2025-10-10",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T09:07:04",
+      "data": null
+    },
+    "ABL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=272255",
+        "period": "2025",
+        "posting_date": "2026-03-09",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T09:06:56",
+      "data": {
+        "symbol": "ABL",
+        "company_name": "Allied Bank Limited",
+        "period_label": "FY2025",
+        "sector": "Commercial Banks",
+        "parent_company": "Ibrahim Holdings (Private) Limited",
+        "parent_ownership_pct": 90.0,
+        "subsidiaries": [
+          {
+            "name": "ABL Asset Management Company Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 100.0,
+            "business_activity": "Asset management and investment advisory services"
+          },
+          {
+            "name": "ABL Exchange (Private) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 100.0,
+            "business_activity": "Exchange company and remittance services"
+          }
+        ],
+        "associates": [
+          {
+            "name": "ABL Income Fund",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": null,
+            "business_activity": "Open-ended income mutual fund"
+          },
+          {
+            "name": "ABL Stock Fund",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": null,
+            "business_activity": "Open-ended equity mutual fund"
+          },
+          {
+            "name": "ABL Cash Fund",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": null,
+            "business_activity": "Open-ended money market mutual fund"
+          }
+        ],
+        "suppliers": [
+          {
+            "name": "State Bank of Pakistan",
+            "psx_symbol": null,
+            "item_or_service": "Central banking services, statutory reserves, and rediscounting",
+            "is_related_party": false
+          },
+          {
+            "name": "National Bank of Pakistan",
+            "psx_symbol": "NBP",
+            "item_or_service": "Interbank clearing and operational cash accounts",
+            "is_related_party": false
+          },
+          {
+            "name": "Ibrahim Fibres Limited",
+            "psx_symbol": "IBFL",
+            "item_or_service": "Branch premises rental and associated services",
+            "is_related_party": true
+          }
+        ],
+        "customers": [
+          {
+            "name": "ABL Asset Management Company Limited",
+            "psx_symbol": null,
+            "item_or_service": "Data hosting services and banking facilities",
+            "is_related_party": true
+          },
+          {
+            "name": "National Management Foundation",
+            "psx_symbol": null,
+            "item_or_service": "Institutional banking and financial services",
+            "is_related_party": true
+          }
+        ],
+        "competitors": [
+          {
+            "name": "National Bank of Pakistan",
+            "psx_symbol": "NBP",
+            "source": "sector_peer",
+            "reason": "Direct commercial banking peer in Pakistan"
+          },
+          {
+            "name": "Habib Bank Limited",
+            "psx_symbol": "HBL",
+            "source": "sector_peer",
+            "reason": "Large-scale commercial banking sector peer"
+          },
+          {
+            "name": "United Bank Limited",
+            "psx_symbol": "UBL",
+            "source": "sector_peer",
+            "reason": "Leading commercial banking sector peer"
+          },
+          {
+            "name": "MCB Bank Limited",
+            "psx_symbol": "MCB",
+            "source": "sector_peer",
+            "reason": "Major domestic commercial banking peer"
+          }
+        ],
+        "source_pages": [
+          8,
+          9,
+          67,
+          68,
+          71,
+          72,
+          96,
+          97,
+          135,
+          136,
+          163,
+          164,
+          182,
+          186,
+          187,
+          220,
+          221
+        ],
+        "extraction_notes": "Extracted from Allied Bank Limited Annual Report 2025, covering Group Structure, Note 1 on Status and Nature of Business, Note 42 on Related Party Transactions, and Segment Information."
+      }
+    },
+    "ABOT": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=273772",
+        "period": "2025",
+        "posting_date": "2026-04-08",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T09:06:59",
+      "data": {
+        "symbol": "ABOT",
+        "company_name": "Abbott Laboratories (Pakistan) Limited",
+        "period_label": "FY2025",
+        "sector": "Pharmaceuticals",
+        "parent_company": "Abbott Asia Investments Limited, UK",
+        "parent_ownership_pct": 77.9,
+        "subsidiaries": [],
+        "associates": [],
+        "suppliers": [
+          {
+            "name": "Abbott GmbH",
+            "psx_symbol": null,
+            "item_or_service": "Pharmaceutical raw materials and finished goods",
+            "is_related_party": true
+          },
+          {
+            "name": "Abbott Diagnostics GmbH",
+            "psx_symbol": null,
+            "item_or_service": "Diagnostics equipment and materials",
+            "is_related_party": true
+          },
+          {
+            "name": "Abbott Logistics B.V.",
+            "psx_symbol": null,
+            "item_or_service": "Logistics and supply chain services",
+            "is_related_party": true
+          },
+          {
+            "name": "Abbott Products Operations AG",
+            "psx_symbol": null,
+            "item_or_service": "Pharmaceutical products and materials",
+            "is_related_party": true
+          },
+          {
+            "name": "Standard Chartered Bank (Pakistan) Limited",
+            "psx_symbol": "SCBPL",
+            "item_or_service": "Banking and financial services",
+            "is_related_party": true
+          }
+        ],
+        "customers": [
+          {
+            "name": "Abbott Laboratories SA Egypt",
+            "psx_symbol": null,
+            "item_or_service": "Finished pharmaceutical goods",
+            "is_related_party": true
+          },
+          {
+            "name": "Abbott Argentina S.A.",
+            "psx_symbol": null,
+            "item_or_service": "Finished pharmaceutical goods",
+            "is_related_party": true
+          },
+          {
+            "name": "Abbott Laboratories (Singapore) Private Limited",
+            "psx_symbol": null,
+            "item_or_service": "Pharmaceutical products",
+            "is_related_party": true
+          }
+        ],
+        "competitors": [
+          {
+            "name": "GlaxoSmithKline (Pakistan) Limited",
+            "psx_symbol": "GLXO",
+            "source": "sector_peer",
+            "reason": "Direct pharmaceutical sector peer in Pakistan"
+          },
+          {
+            "name": "The Searle Company Limited",
+            "psx_symbol": "SEARLE",
+            "source": "sector_peer",
+            "reason": "Direct pharmaceutical sector peer in Pakistan"
+          },
+          {
+            "name": "Ferozsons Laboratories Limited",
+            "psx_symbol": "FEROZ",
+            "source": "sector_peer",
+            "reason": "Direct pharmaceutical sector peer in Pakistan"
+          },
+          {
+            "name": "Highnoon Laboratories Limited",
+            "psx_symbol": "HINOON",
+            "source": "sector_peer",
+            "reason": "Direct pharmaceutical sector peer in Pakistan"
+          }
+        ],
+        "source_pages": [
+          9,
+          10,
+          147,
+          148
+        ],
+        "extraction_notes": "Extracted group structure, related parties, group companies for purchases/sales, and PSX pharmaceutical peers from the 2025 Annual Report."
+      }
+    },
+    "ACPL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=259047",
+        "period": "2025",
+        "posting_date": "2025-09-09",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T09:07:10",
+      "data": {
+        "symbol": "ACPL",
+        "company_name": "Attock Cement Pakistan Limited",
+        "period_label": "FY2025",
+        "sector": "Cement",
+        "parent_company": "Pharaon Investment Group Limited S.A.L., Lebanon (PIGL)",
+        "parent_ownership_pct": 84.06,
+        "subsidiaries": [],
+        "associates": [
+          {
+            "name": "Attock Information Technology Services (Private) Limited (AITSL)",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 10.0,
+            "business_activity": "Basic infrastructure, communication systems and computer installation"
+          }
+        ],
+        "suppliers": [
+          {
+            "name": "Attock Petroleum Limited",
+            "psx_symbol": "APL",
+            "item_or_service": "Petroleum/Fuel products",
+            "is_related_party": true
+          },
+          {
+            "name": "Attock Refinery Limited",
+            "psx_symbol": "ARL",
+            "item_or_service": "Refined petroleum and energy products",
+            "is_related_party": true
+          },
+          {
+            "name": "National Refinery Limited",
+            "psx_symbol": "NRL",
+            "item_or_service": "Refined products and raw materials",
+            "is_related_party": true
+          },
+          {
+            "name": "Pakistan Oilfields Limited",
+            "psx_symbol": "POL",
+            "item_or_service": "Oil and gas exploration",
+            "is_related_party": true
+          },
+          {
+            "name": "K-Electric Limited",
+            "psx_symbol": "KEL",
+            "item_or_service": "Electricity and power supply",
+            "is_related_party": false
+          }
+        ],
+        "customers": [],
+        "competitors": [
+          {
+            "name": "Lucky Cement Limited",
+            "psx_symbol": "LUCK",
+            "source": "sector_peer",
+            "reason": "Direct cement peer in Pakistan market"
+          },
+          {
+            "name": "D.G. Khan Cement Company Limited",
+            "psx_symbol": "DGKC",
+            "source": "sector_peer",
+            "reason": "Direct cement peer in Pakistan market"
+          },
+          {
+            "name": "Maple Leaf Cement Factory Limited",
+            "psx_symbol": "MLCF",
+            "source": "sector_peer",
+            "reason": "Direct cement peer in Pakistan market"
+          },
+          {
+            "name": "Bestway Cement Limited",
+            "psx_symbol": "BWCL",
+            "source": "sector_peer",
+            "reason": "Direct cement peer in Pakistan market"
+          }
+        ],
+        "source_pages": [
+          85,
+          86,
+          92,
+          93,
+          95,
+          96,
+          111,
+          112,
+          113,
+          114,
+          118,
+          119,
+          120
+        ],
+        "extraction_notes": "Extracted associates, holding company structure, related party vendors, and segment data from the notes to the financial statements for FY2025."
+      }
+    },
+    "ADAMS": {
+      "status": "scanned_pdf",
+      "message": "Scanned PDF (no embedded text)",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=268318",
+        "period": "2025",
+        "posting_date": "2026-01-06",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T09:07:12",
+      "data": null
+    },
+    "ADMM": {
+      "status": "no_notes_found",
+      "message": "No ownership/related-party notes matched",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=260937",
+        "period": "2025",
+        "posting_date": "2025-10-03",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T09:07:24",
+      "data": null
+    },
+    "ADOS": {
+      "status": "no_notes_found",
+      "message": "No ownership/related-party notes matched",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=194628",
+        "period": "2022",
+        "posting_date": "2022-10-11",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T09:07:16",
+      "data": null
+    },
+    "AEL": {
+      "status": "no_notes_found",
+      "message": "No ownership/related-party notes matched",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=216565",
+        "period": "2023",
+        "posting_date": "2023-10-04",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T09:07:20",
+      "data": null
+    },
+    "AGHA": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261077",
+        "period": "2025",
+        "posting_date": "2025-10-03",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T09:07:31",
+      "data": {
+        "symbol": "AGHA",
+        "company_name": "Agha Steel Industries Limited",
+        "period_label": "FY2025",
+        "sector": "Steel / Engineering",
+        "parent_company": null,
+        "parent_ownership_pct": null,
+        "subsidiaries": [],
+        "associates": [
+          {
+            "name": "Agha Steel Industries",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": null,
+            "business_activity": "Predecessor partnership firm and related party entity"
+          }
+        ],
+        "suppliers": [
+          {
+            "name": "M/s Daniele",
+            "psx_symbol": null,
+            "item_or_service": "Meltshop BMR and New Re-Rolling Mill Expansion Contracts",
+            "is_related_party": false
+          },
+          {
+            "name": "Nitro Chemical And Gases (Private) Limited",
+            "psx_symbol": null,
+            "item_or_service": "Industrial gases and chemicals",
+            "is_related_party": true
+          }
+        ],
+        "customers": [
+          {
+            "name": "Denim International (Private) Limited",
+            "psx_symbol": null,
+            "item_or_service": "Steel bars and billets",
+            "is_related_party": true
+          },
+          {
+            "name": "Nitro Chemical And Gases (Private) Limited",
+            "psx_symbol": null,
+            "item_or_service": "Steel bars and billets",
+            "is_related_party": true
+          },
+          {
+            "name": "Al Farooq Build Mart",
+            "psx_symbol": null,
+            "item_or_service": "Deformed bars and steel products",
+            "is_related_party": false
+          }
+        ],
+        "competitors": [
+          {
+            "name": "M/s Daniele equipped steel makers",
+            "psx_symbol": null,
+            "source": "pdf_report",
+            "reason": "Competitors with composite steel melting and re-rolling facilities under one roof"
+          },
+          {
+            "name": "Amreli Steels Limited",
+            "psx_symbol": "ASTL",
+            "source": "sector_peer",
+            "reason": "Direct long-steel and rebar manufacturing peer on PSX"
+          },
+          {
+            "name": "Mughal Iron & Steel Industries Limited",
+            "psx_symbol": "MUGHAL",
+            "source": "sector_peer",
+            "reason": "Direct steel and rebar manufacturing peer on PSX"
+          },
+          {
+            "name": "Ittefaq Iron Industries Limited",
+            "psx_symbol": "ITTEFAQ",
+            "source": "sector_peer",
+            "reason": "PSX listed steel sector peer"
+          }
+        ],
+        "source_pages": [
+          6,
+          7,
+          13,
+          14,
+          56,
+          63,
+          66,
+          84
+        ],
+        "extraction_notes": "Extracted from Agha Steel Industries Limited Annual Report 2025 including Legal Status, Note 5 (Related Parties), Note 10 (Receivables), and Note 45 (Transactions with Related Parties)."
+      }
+    },
+    "AGIC": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=273662",
+        "period": "2025",
+        "posting_date": "2026-04-07",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T09:07:37",
+      "data": {
+        "symbol": "AGIC",
+        "company_name": "Askari General Insurance Company Limited",
+        "period_label": "FY2025",
+        "sector": "Insurance",
+        "parent_company": "Army Welfare Trust",
+        "parent_ownership_pct": null,
+        "subsidiaries": [
+          {
+            "name": "AskTeck (Pvt.) Ltd.",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 100.0,
+            "business_activity": "Technology services and software support"
+          }
+        ],
+        "associates": [],
+        "suppliers": [
+          {
+            "name": "AskTeck (Pvt.) Ltd.",
+            "psx_symbol": null,
+            "item_or_service": "IT and technology services",
+            "is_related_party": true
+          },
+          {
+            "name": "Army Welfare Trust",
+            "psx_symbol": null,
+            "item_or_service": "Rental premises",
+            "is_related_party": true
+          }
+        ],
+        "customers": [
+          {
+            "name": "Army Welfare Sugar Mills",
+            "psx_symbol": null,
+            "item_or_service": "General insurance and takaful coverage",
+            "is_related_party": true
+          },
+          {
+            "name": "Askari Aviation (Private) Limited",
+            "psx_symbol": null,
+            "item_or_service": "General insurance coverage",
+            "is_related_party": true
+          },
+          {
+            "name": "Askari Development and Holdings (Private) Limited",
+            "psx_symbol": null,
+            "item_or_service": "General insurance and takaful coverage",
+            "is_related_party": true
+          },
+          {
+            "name": "Askari Enterprises (Private) Limited",
+            "psx_symbol": null,
+            "item_or_service": "General insurance coverage",
+            "is_related_party": true
+          },
+          {
+            "name": "Askari CNG and Fuels",
+            "psx_symbol": null,
+            "item_or_service": "General insurance coverage",
+            "is_related_party": true
+          },
+          {
+            "name": "Askari Guards (Private) Limited",
+            "psx_symbol": null,
+            "item_or_service": "General insurance and takaful coverage",
+            "is_related_party": true
+          },
+          {
+            "name": "Askari Lagoon Faisalabad",
+            "psx_symbol": null,
+            "item_or_service": "General insurance coverage",
+            "is_related_party": true
+          },
+          {
+            "name": "Fauji Security Services Limited",
+            "psx_symbol": null,
+            "item_or_service": "Takaful contribution",
+            "is_related_party": true
+          },
+          {
+            "name": "Mobil Askari Lubricants Pakistan Limited",
+            "psx_symbol": null,
+            "item_or_service": "Takaful contribution",
+            "is_related_party": true
+          },
+          {
+            "name": "Askari Life Assurance Co. Ltd.",
+            "psx_symbol": "ALAC",
+            "item_or_service": "Takaful contribution and coverage",
+            "is_related_party": true
+          },
+          {
+            "name": "AWT Investments Limited",
+            "psx_symbol": null,
+            "item_or_service": "Takaful contribution",
+            "is_related_party": true
+          }
+        ],
+        "competitors": [
+          {
+            "name": "Askari Life Assurance Co. Ltd.",
+            "psx_symbol": "ALAC",
+            "source": "sector_peer",
+            "reason": "Direct insurance sector peer on PSX"
+          },
+          {
+            "name": "Adamjee Insurance Company Limited",
+            "psx_symbol": "AICL",
+            "source": "sector_peer",
+            "reason": "Major non-life insurance sector peer on PSX"
+          },
+          {
+            "name": "EFU General Insurance Limited",
+            "psx_symbol": "EFUG",
+            "source": "sector_peer",
+            "reason": "Direct general insurance sector peer on PSX"
+          },
+          {
+            "name": "Century Insurance Company Limited",
+            "psx_symbol": "CNIC",
+            "source": "sector_peer",
+            "reason": "General insurance peer on PSX"
+          }
+        ],
+        "source_pages": [
+          28,
+          38,
+          86,
+          92,
+          129,
+          130,
+          164,
+          170,
+          207,
+          208,
+          244,
+          256,
+          263
+        ],
+        "extraction_notes": "Extracted corporate structure, subsidiary AskTeck, parent Army Welfare Trust, related party customers and suppliers from Note 1, Note 37, and Takaful notes."
+      }
+    },
+    "AGIL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=259686",
+        "period": "2025",
+        "posting_date": "2025-09-22",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T09:07:40",
+      "data": {
+        "symbol": "AGIL",
+        "company_name": "Agriauto Industries Limited",
+        "period_label": "FY2025",
+        "sector": "Automobile Parts & Accessories",
+        "parent_company": "Thal Limited",
+        "parent_ownership_pct": 7.35,
+        "subsidiaries": [
+          {
+            "name": "Agriauto Stamping Company (Private) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 100.0,
+            "business_activity": "Stamping of sheet metal parts and dies"
+          }
+        ],
+        "associates": [],
+        "suppliers": [
+          {
+            "name": "Shabbir Tiles and Ceramics Limited",
+            "psx_symbol": "STCL",
+            "item_or_service": "Purchase of goods",
+            "is_related_party": true
+          },
+          {
+            "name": "Habib Metropolitan Bank Limited",
+            "psx_symbol": "HMB",
+            "item_or_service": "Banking services and financing",
+            "is_related_party": true
+          },
+          {
+            "name": "Ride Control, LLC. USA",
+            "psx_symbol": null,
+            "item_or_service": "Technical assistance and advice",
+            "is_related_party": false
+          },
+          {
+            "name": "KYB Corporation, Japan",
+            "psx_symbol": null,
+            "item_or_service": "Technical assistance and advice",
+            "is_related_party": false
+          },
+          {
+            "name": "Aisin Seiki Co. Ltd, Japan",
+            "psx_symbol": null,
+            "item_or_service": "Technical assistance and advice",
+            "is_related_party": false
+          },
+          {
+            "name": "Shiroki Corporation, Japan",
+            "psx_symbol": null,
+            "item_or_service": "Technical assistance and advice",
+            "is_related_party": false
+          }
+        ],
+        "customers": [
+          {
+            "name": "Agriauto Stamping Company (Private) Limited",
+            "psx_symbol": null,
+            "item_or_service": "Sale of goods and dies",
+            "is_related_party": true
+          },
+          {
+            "name": "Thal Boshoku Pakistan (Private) Limited",
+            "psx_symbol": null,
+            "item_or_service": "Sale of automotive components",
+            "is_related_party": true
+          }
+        ],
+        "competitors": [
+          {
+            "name": "Auvitronics Limited",
+            "psx_symbol": null,
+            "source": "pdf_report",
+            "reason": "Automotive components and parts manufacturing peer"
+          },
+          {
+            "name": "Thal Limited",
+            "psx_symbol": "THALL",
+            "source": "sector_peer",
+            "reason": "Direct PSX-listed automotive parts sector peer"
+          },
+          {
+            "name": "Loads Limited",
+            "psx_symbol": "LOADS",
+            "source": "sector_peer",
+            "reason": "Direct PSX-listed automotive components peer"
+          },
+          {
+            "name": "General Tyre and Rubber Company of Pakistan Limited",
+            "psx_symbol": "GTYR",
+            "source": "sector_peer",
+            "reason": "Automotive vendor and parts peer in PSX"
+          }
+        ],
+        "source_pages": [
+          9,
+          10,
+          26,
+          27,
+          43,
+          44,
+          46,
+          47,
+          48,
+          58,
+          59,
+          62,
+          63,
+          69,
+          70,
+          90,
+          91
+        ],
+        "extraction_notes": "Extracted subsidiary structure, related party transactions, technical collaborators, and board details from the annual report."
+      }
+    },
+    "AGL": {
+      "status": "no_notes_found",
+      "message": "No ownership/related-party notes matched",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=270733",
+        "period": "2025",
+        "posting_date": "2026-02-20",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T09:07:42",
+      "data": null
+    },
+    "AGP": {
+      "status": "scanned_pdf",
+      "message": "Scanned PDF (no embedded text)",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=273215",
+        "period": "2025",
+        "posting_date": "2026-03-30",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T09:07:49",
+      "data": null
+    },
+    "AGSML": {
+      "status": "scanned_pdf",
+      "message": "Scanned PDF (no embedded text)",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=268366",
+        "period": "2025",
+        "posting_date": "2026-01-07",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T09:07:46",
+      "data": null
+    },
+    "AGTL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=273411",
+        "period": "2025",
+        "posting_date": "2026-04-02",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T09:08:00",
+      "data": {
+        "symbol": "AGTL",
+        "company_name": "Al-Ghazi Tractors Limited",
+        "period_label": "FY2025",
+        "sector": "Automobile Assembler",
+        "parent_company": "Al-Futtaim Industries Company LLC",
+        "parent_ownership_pct": 50.02,
+        "subsidiaries": [],
+        "associates": [
+          {
+            "name": "CNH Industrial N.V.",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 43.17,
+            "business_activity": "Global leader in agricultural and construction equipment"
+          },
+          {
+            "name": "Al-Futtaim Private Company LLC EIT",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 0.0,
+            "business_activity": "Trading and commerce investments"
+          },
+          {
+            "name": "Al-Futtaim Automotive",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 0.0,
+            "business_activity": "Automotive distribution and retail"
+          }
+        ],
+        "suppliers": [],
+        "customers": [
+          {
+            "name": "Zarai Taraqiati Bank Limited",
+            "psx_symbol": null,
+            "item_or_service": "Demand drafts / Financing for tractor purchases",
+            "is_related_party": false
+          },
+          {
+            "name": "Government of Punjab",
+            "psx_symbol": null,
+            "item_or_service": "Green Tractor Program and Wheat Incentive Program subsidies",
+            "is_related_party": false
+          }
+        ],
+        "competitors": [
+          {
+            "name": "Millat Tractors Limited",
+            "psx_symbol": "MTL",
+            "source": "sector_peer",
+            "reason": "Direct agricultural tractor assembly peer in Pakistan"
+          },
+          {
+            "name": "Honda Atlas Cars (Pakistan) Limited",
+            "psx_symbol": "HCAR",
+            "source": "sector_peer",
+            "reason": "Automobile sector peer in Pakistan"
+          },
+          {
+            "name": "Pak Suzuki Motor Company Limited",
+            "psx_symbol": "PSMC",
+            "source": "sector_peer",
+            "reason": "Automotive assembly peer on PSX"
+          },
+          {
+            "name": "Indus Motor Company Limited",
+            "psx_symbol": "INDU",
+            "source": "sector_peer",
+            "reason": "Automobile manufacturing peer on PSX"
+          }
+        ],
+        "source_pages": [
+          6,
+          14,
+          15,
+          24,
+          84,
+          125
+        ],
+        "extraction_notes": "Extracted group structure, related parties, parent company, associates, and customer segments directly from Note 35 and Directors/Company profile sections of the annual report."
+      }
+    },
+    "AHCL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261017",
+        "period": "2025",
+        "posting_date": "2025-10-03",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T09:08:04",
+      "data": {
+        "symbol": "AHCL",
+        "company_name": "Arif Habib Corporation Limited",
+        "period_label": "FY2025",
+        "sector": "Investment / Holding Company",
+        "parent_company": null,
+        "parent_ownership_pct": null,
+        "subsidiaries": [
+          {
+            "name": "Arif Habib Limited",
+            "psx_symbol": "AHL",
+            "is_listed": true,
+            "ownership_pct": 74.32,
+            "business_activity": "Brokerage house and financial services"
+          },
+          {
+            "name": "Sachal Energy Development (Private) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 85.83,
+            "business_activity": "Wind power generation company"
+          },
+          {
+            "name": "Black Gold Power Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 100.0,
+            "business_activity": "Coal power generation project"
+          }
+        ],
+        "associates": [
+          {
+            "name": "Fatima Fertilizer Company Limited",
+            "psx_symbol": "FATIMA",
+            "is_listed": true,
+            "ownership_pct": 15.19,
+            "business_activity": "Manufacturing and selling fertilizers"
+          },
+          {
+            "name": "Safe Mix Concrete Limited",
+            "psx_symbol": "SMCL",
+            "is_listed": true,
+            "ownership_pct": 27.63,
+            "business_activity": "Production and supply of ready mix concrete"
+          },
+          {
+            "name": "Power Cement Limited",
+            "psx_symbol": "PCL",
+            "is_listed": true,
+            "ownership_pct": 24.48,
+            "business_activity": "Manufacturing, selling and marketing of cement"
+          },
+          {
+            "name": "Javedan Corporation Limited",
+            "psx_symbol": "JVDC",
+            "is_listed": true,
+            "ownership_pct": 39.52,
+            "business_activity": "Real estate development and housing schemes"
+          }
+        ],
+        "suppliers": [
+          {
+            "name": "Rotocast Engineering Company (Private) Limited",
+            "psx_symbol": null,
+            "item_or_service": "Rent, utilities, insurance and maintenance",
+            "is_related_party": true
+          }
+        ],
+        "customers": [],
+        "competitors": [
+          {
+            "name": "Dawood Hercules Corporation Limited",
+            "psx_symbol": "DAWH",
+            "source": "sector_peer",
+            "reason": "Major investment and holding company peer"
+          },
+          {
+            "name": "Century Paper & Board Mills Limited",
+            "psx_symbol": "CEPB",
+            "source": "sector_peer",
+            "reason": "Diversified industrial and investment peer"
+          },
+          {
+            "name": "Jubilee Life Insurance Company Limited",
+            "psx_symbol": "JUBL",
+            "source": "sector_peer",
+            "reason": "Financial sector and investment peer"
+          }
+        ],
+        "source_pages": [
+          19,
+          22,
+          28,
+          29,
+          102,
+          114,
+          149,
+          150,
+          242,
+          243
+        ],
+        "extraction_notes": "Extracted group structure, subsidiaries, associates, and related party disclosures from Notes 1, 7, and 41 of the unconsolidated and consolidated financial statements, along with directors report."
+      }
+    },
+    "AHL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=260582",
+        "period": "2025",
+        "posting_date": "2025-09-30",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T09:07:56",
+      "data": {
+        "symbol": "AHL",
+        "company_name": "Arif Habib Limited",
+        "period_label": "FY2025",
+        "sector": "Commercial Banks / Investment Banking / Brokerage",
+        "parent_company": "Arif Habib Corporation Limited",
+        "parent_ownership_pct": 74.32,
+        "subsidiaries": [
+          {
+            "name": "Rayaan Commodities (Private) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 100.0,
+            "business_activity": "Effectively manage investment portfolios in commodities"
+          }
+        ],
+        "associates": [
+          {
+            "name": "Arif Habib Corporation Limited",
+            "psx_symbol": "AHCL",
+            "is_listed": true,
+            "ownership_pct": null,
+            "business_activity": "Parent holding and investment company"
+          },
+          {
+            "name": "Arif Habib Dolmen REIT Management Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": null,
+            "business_activity": "Management of REIT schemes and funds"
+          }
+        ],
+        "suppliers": [],
+        "customers": [
+          {
+            "name": "Arif Habib Corporation Limited",
+            "psx_symbol": "AHCL",
+            "item_or_service": "Brokerage commission and guarantee charges",
+            "is_related_party": true
+          }
+        ],
+        "competitors": [
+          {
+            "name": "AKD Securities Limited",
+            "psx_symbol": null,
+            "source": "sector_peer",
+            "reason": "Direct equity brokerage and investment banking peer"
+          },
+          {
+            "name": "Topline Securities Limited",
+            "psx_symbol": null,
+            "source": "sector_peer",
+            "reason": "Direct equity brokerage and research peer in PSX"
+          },
+          {
+            "name": "JS Global Capital Limited",
+            "psx_symbol": "JSGCL",
+            "source": "sector_peer",
+            "reason": "Direct brokerage and financial services peer"
+          },
+          {
+            "name": "Foundation Securities (Pvt) Limited",
+            "psx_symbol": null,
+            "source": "sector_peer",
+            "reason": "Major brokerage house and investment banking competitor"
+          }
+        ],
+        "source_pages": [
+          61,
+          62,
+          68,
+          69,
+          119,
+          120,
+          128,
+          129,
+          155,
+          156,
+          173,
+          174,
+          188,
+          189,
+          203,
+          204,
+          222,
+          223,
+          229,
+          230,
+          233,
+          234,
+          257,
+          258
+        ],
+        "extraction_notes": "Extracted subsidiary structure (Rayaan Commodities), parent company details (Arif Habib Corporation), related party disclosures, and relevant associate limits from Notes to the Unconsolidated and Consolidated Financial Statements and Notices of AGM."
+      }
+    },
+    "AHTM": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261885",
+        "period": "2025",
+        "posting_date": "2025-10-09",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T09:08:15",
+      "data": {
+        "symbol": "AHTM",
+        "company_name": "Ahmad Hassan Textile Mills Limited",
+        "period_label": "FY2025",
+        "sector": "Textile",
+        "parent_company": null,
+        "parent_ownership_pct": null,
+        "subsidiaries": [],
+        "associates": [],
+        "suppliers": [
+          {
+            "name": "WAPDA",
+            "psx_symbol": null,
+            "item_or_service": "Electricity",
+            "is_related_party": false
+          },
+          {
+            "name": "SNGPL",
+            "psx_symbol": "SNGP",
+            "item_or_service": "Natural Gas",
+            "is_related_party": false
+          }
+        ],
+        "customers": [],
+        "competitors": [
+          {
+            "name": "Nishat Mills Limited",
+            "psx_symbol": "NML",
+            "source": "sector_peer",
+            "reason": "Direct textile sector peer in Pakistan"
+          },
+          {
+            "name": "Kohinoor Textile Mills Limited",
+            "psx_symbol": "KTML",
+            "source": "sector_peer",
+            "reason": "Direct textile sector peer in Pakistan"
+          },
+          {
+            "name": "Feroze18m Mills Limited",
+            "psx_symbol": "FML",
+            "source": "sector_peer",
+            "reason": "Direct textile sector peer in Pakistan"
+          }
+        ],
+        "source_pages": [
+          11,
+          12,
+          18,
+          19,
+          22,
+          23,
+          65,
+          66
+        ],
+        "extraction_notes": "Extracted corporate info, financial institutions, suppliers, and sector peers from annual report pages."
+      }
+    },
+    "AICL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=273742",
+        "period": "2025",
+        "posting_date": "2026-04-08",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T09:08:13",
+      "data": {
+        "symbol": "AICL",
+        "company_name": "Adamjee Insurance Company Limited",
+        "period_label": "FY2025",
+        "sector": "Insurance",
+        "parent_company": null,
+        "parent_ownership_pct": null,
+        "subsidiaries": [
+          {
+            "name": "Adamjee Life Assurance Company Limited",
+            "psx_symbol": "ALIFE",
+            "is_listed": true,
+            "ownership_pct": 83.5,
+            "business_activity": "Life insurance and takaful services"
+          }
+        ],
+        "associates": [],
+        "suppliers": [
+          {
+            "name": "Lloyd\u2019s Register Quality Assurance",
+            "psx_symbol": null,
+            "item_or_service": "Quality assurance and certification audit services",
+            "is_related_party": false
+          },
+          {
+            "name": "The Pakistan Credit Rating Agency Limited",
+            "psx_symbol": null,
+            "item_or_service": "Credit rating services",
+            "is_related_party": false
+          }
+        ],
+        "customers": [
+          {
+            "name": "MCB Bank Limited",
+            "psx_symbol": "MCB",
+            "item_or_service": "Bancassurance, insurance policies, and banking services",
+            "is_related_party": true
+          },
+          {
+            "name": "Hyundai Nishat Motor (Private) Limited",
+            "psx_symbol": null,
+            "item_or_service": "General insurance policies",
+            "is_related_party": true
+          },
+          {
+            "name": "Nishat Mills Limited",
+            "psx_symbol": "NML",
+            "item_or_service": "General insurance policies",
+            "is_related_party": true
+          }
+        ],
+        "competitors": [
+          {
+            "name": "Security General Insurance Company Limited",
+            "psx_symbol": null,
+            "source": "pdf_report",
+            "reason": "Direct general insurance business competitor"
+          },
+          {
+            "name": "IGI Holdings Limited",
+            "psx_symbol": "IGIHL",
+            "source": "sector_peer",
+            "reason": "Direct general insurance sector peer on PSX"
+          },
+          {
+            "name": "EFU General Insurance Limited",
+            "psx_symbol": "EFUG",
+            "source": "sector_peer",
+            "reason": "Direct general insurance sector peer on PSX"
+          },
+          {
+            "name": "Habib Insurance Company Limited",
+            "psx_symbol": "HICL",
+            "source": "sector_peer",
+            "reason": "Direct general insurance sector peer on PSX"
+          },
+          {
+            "name": "United Insurance Company of Pakistan Limited",
+            "psx_symbol": "UNIC",
+            "source": "sector_peer",
+            "reason": "Direct general insurance sector peer on PSX"
+          }
+        ],
+        "source_pages": [
+          10,
+          66,
+          67,
+          112,
+          131,
+          271,
+          297,
+          298
+        ],
+        "extraction_notes": "Extracted group structure, subsidiaries, related parties, bancassurance partners, and competitors from the annual report."
+      }
+    },
+    "AIRLINK": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=260727",
+        "period": "2025",
+        "posting_date": "2025-10-01",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T09:08:07",
+      "data": {
+        "symbol": "AIRLINK",
+        "company_name": "Air Link Communication Limited",
+        "period_label": "FY2025",
+        "sector": "Technology",
+        "parent_company": null,
+        "parent_ownership_pct": null,
+        "subsidiaries": [
+          {
+            "name": "Select Technologies (Private) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 100.0,
+            "business_activity": "Assembly and production of smartphones and accessories"
+          }
+        ],
+        "associates": [],
+        "suppliers": [
+          {
+            "name": "Select Technologies (Private) Limited",
+            "psx_symbol": null,
+            "item_or_service": "Smart TVs and mobile phones",
+            "is_related_party": true
+          }
+        ],
+        "customers": [
+          {
+            "name": "Xiaomi Pakistan Private Limited",
+            "psx_symbol": null,
+            "item_or_service": "Smartphones and smart LED televisions",
+            "is_related_party": false
+          }
+        ],
+        "competitors": [
+          {
+            "name": "Xiaomi",
+            "psx_symbol": null,
+            "source": "pdf_report",
+            "reason": "Global technology and smartphone brand competitor"
+          },
+          {
+            "name": "Samsung",
+            "psx_symbol": null,
+            "source": "pdf_report",
+            "reason": "Global smartphone and electronics brand competitor"
+          },
+          {
+            "name": "Avanceon Limited",
+            "psx_symbol": "AVN",
+            "source": "sector_peer",
+            "reason": "Technology sector peer on PSX"
+          },
+          {
+            "name": "Systems Limited",
+            "psx_symbol": "SYS",
+            "source": "sector_peer",
+            "reason": "Technology sector peer on PSX"
+          },
+          {
+            "name": "TRG Pakistan Limited",
+            "psx_symbol": "TRG",
+            "source": "sector_peer",
+            "reason": "Technology sector peer on PSX"
+          }
+        ],
+        "source_pages": [
+          10,
+          71,
+          112,
+          127,
+          128,
+          161,
+          193,
+          210,
+          211
+        ],
+        "extraction_notes": "Extracted subsidiary details, related party transaction notes with Select Technologies, global brand partners, and PSX technology peers."
+      }
+    },
+    "AKBL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=270925",
+        "period": "2025",
+        "posting_date": "2026-02-24",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T09:08:20",
+      "data": {
+        "symbol": "AKBL",
+        "company_name": "Askari Bank Limited",
+        "period_label": "FY2025",
+        "sector": "Commercial Banks",
+        "parent_company": "Fauji Foundation",
+        "parent_ownership_pct": 71.91,
+        "subsidiaries": [
+          {
+            "name": "Foundation Securities (Private) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 51.0,
+            "business_activity": "Share brokerage and investment advisory"
+          },
+          {
+            "name": "Askari Currency Exchange (Private) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 100.0,
+            "business_activity": "Currency exchange services"
+          }
+        ],
+        "associates": [],
+        "suppliers": [],
+        "customers": [],
+        "competitors": [
+          {
+            "name": "United Bank Limited",
+            "psx_symbol": "UBL",
+            "source": "sector_peer",
+            "reason": "Direct commercial banking sector peer"
+          },
+          {
+            "name": "MCB Bank Limited",
+            "psx_symbol": "MCB",
+            "source": "sector_peer",
+            "reason": "Direct commercial banking sector peer"
+          },
+          {
+            "name": "Habib Bank Limited",
+            "psx_symbol": "HBL",
+            "source": "sector_peer",
+            "reason": "Direct commercial banking sector peer"
+          },
+          {
+            "name": "Allied Bank Limited",
+            "psx_symbol": "ABL",
+            "source": "sector_peer",
+            "reason": "Direct commercial banking sector peer"
+          }
+        ],
+        "source_pages": [
+          12,
+          13,
+          15,
+          16,
+          61,
+          62,
+          76,
+          88,
+          89,
+          98,
+          99,
+          145,
+          146,
+          153,
+          154,
+          204,
+          205,
+          215,
+          216,
+          261,
+          262,
+          269,
+          270
+        ],
+        "extraction_notes": "Data extracted from Askari Bank Limited Annual Report 2025 including Group Structure, Directors' Report, and Related Party Transactions notes."
+      }
+    },
+    "AKDCL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=153763",
+        "period": "2020",
+        "posting_date": "2020-10-05",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T09:08:28",
+      "data": {
+        "symbol": "AKDCL",
+        "company_name": "AKD Capital Limited",
+        "period_label": "FY2020",
+        "sector": "Investment and Miscellaneous",
+        "parent_company": null,
+        "parent_ownership_pct": null,
+        "subsidiaries": [],
+        "associates": [
+          {
+            "name": "AKD REIT Management Company Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 0.1,
+            "business_activity": "REIT management and real estate development"
+          },
+          {
+            "name": "Creek Developers (Private) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 0.01,
+            "business_activity": "Building real estate towers"
+          },
+          {
+            "name": "Javedan Corporation Limited",
+            "psx_symbol": "JCL",
+            "is_listed": true,
+            "ownership_pct": 0.3,
+            "business_activity": "Real estate development and construction"
+          }
+        ],
+        "suppliers": [
+          {
+            "name": "Pakistan Telecommunication Company Limited",
+            "psx_symbol": "PTCL",
+            "item_or_service": "Telecommunication and internet services",
+            "is_related_party": false
+          }
+        ],
+        "customers": [
+          {
+            "name": "R.A. Enterprises",
+            "psx_symbol": null,
+            "item_or_service": "Consultancy services",
+            "is_related_party": true
+          }
+        ],
+        "competitors": [
+          {
+            "name": "Javedan Corporation Limited",
+            "psx_symbol": "JCL",
+            "source": "pdf_report",
+            "reason": "Listed equity investment peer"
+          },
+          {
+            "name": " Arif Habib Corporation Limited",
+            "psx_symbol": "AHCL",
+            "source": "sector_peer",
+            "reason": "Direct investment and holding company peer on PSX"
+          },
+          {
+            "name": "Jahangir Siddiqui & Co. Limited",
+            "psx_symbol": "JSCL",
+            "source": "sector_peer",
+            "reason": "Direct investment and financial services peer on PSX"
+          },
+          {
+            "name": "Century Paper & Board Mills Limited",
+            "psx_symbol": "CEPB",
+            "source": "sector_peer",
+            "reason": "Diversified investment and industrial peer on PSX"
+          }
+        ],
+        "source_pages": [
+          7,
+          8,
+          10,
+          11,
+          16,
+          17,
+          22,
+          23,
+          37,
+          38,
+          42,
+          43,
+          44,
+          45,
+          46
+        ],
+        "extraction_notes": "Data extracted from AKD Capital Limited annual report for the year ended June 30, 2020, covering financial statements, long-term investments, related party transactions, and notes to the accounts."
+      }
+    },
+    "AKDHL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261602",
+        "period": "2025",
+        "posting_date": "2025-10-07",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T09:08:23",
+      "data": {
+        "symbol": "AKDHL",
+        "company_name": "AKD Hospitality Limited",
+        "period_label": "FY2025",
+        "sector": "Tourism & Hospitality",
+        "parent_company": null,
+        "parent_ownership_pct": null,
+        "subsidiaries": [],
+        "associates": [],
+        "suppliers": [],
+        "customers": [],
+        "competitors": [
+          {
+            "name": "Hashoo Group",
+            "psx_symbol": null,
+            "source": "pdf_report",
+            "reason": "Hospitality and tourism industry peer"
+          },
+          {
+            "name": "Pearl Continental Hotels",
+            "psx_symbol": null,
+            "source": "sector_peer",
+            "reason": "Direct hotel and hospitality sector peer"
+          },
+          {
+            "name": "Serena Hotels",
+            "psx_symbol": null,
+            "source": "sector_peer",
+            "reason": "Direct hospitality and tourism sector peer"
+          }
+        ],
+        "source_pages": [
+          21,
+          22,
+          52,
+          53,
+          62,
+          63,
+          74,
+          75
+        ],
+        "extraction_notes": "Extracted from directors report and corporate governance sections. No specific subsidiaries, associates, major suppliers, or specific corporate customers were explicitly disclosed in the reviewed pages."
+      }
+    },
+    "AKDSL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261327",
+        "period": "2025",
+        "posting_date": "2025-10-06",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T09:08:33",
+      "data": {
+        "symbol": "AKDSL",
+        "company_name": "AKD Securities Limited",
+        "period_label": "FY2025",
+        "sector": "Financial Services",
+        "parent_company": "AKD Group Holdings (Private) Limited",
+        "parent_ownership_pct": 95.87,
+        "subsidiaries": [
+          {
+            "name": "Structured Venture (Private) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 100.0,
+            "business_activity": "Investment and holding company"
+          }
+        ],
+        "associates": [
+          {
+            "name": "New Horizon Exploration and Production Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": null,
+            "business_activity": "Oil and gas exploration"
+          },
+          {
+            "name": "Al Jomaih Power Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 1.55,
+            "business_activity": "Power generation"
+          }
+        ],
+        "suppliers": [
+          {
+            "name": "Allied Bank Limited",
+            "psx_symbol": "ABL",
+            "item_or_service": "Banking and financial services",
+            "is_related_party": false
+          },
+          {
+            "name": "Askari Bank Limited",
+            "psx_symbol": "AKBL",
+            "item_or_service": "Banking and financial services",
+            "is_related_party": false
+          },
+          {
+            "name": "Meezan Bank Limited",
+            "psx_symbol": "MEBL",
+            "item_or_service": "Islamic banking services",
+            "is_related_party": false
+          },
+          {
+            "name": "United Bank Limited",
+            "psx_symbol": "UBL",
+            "item_or_service": "Banking and financial services",
+            "is_related_party": false
+          },
+          {
+            "name": "MCB Bank Limited",
+            "psx_symbol": "MCB",
+            "item_or_service": "Banking and financial services",
+            "is_related_party": false
+          }
+        ],
+        "customers": [
+          {
+            "name": "AKD Group Holdings (Private) Limited",
+            "psx_symbol": null,
+            "item_or_service": "Brokerage and financial advisory",
+            "is_related_party": true
+          },
+          {
+            "name": "Creek Developers (Private) Limited",
+            "psx_symbol": null,
+            "item_or_service": "Financial services and lending",
+            "is_related_party": true
+          }
+        ],
+        "competitors": [
+          {
+            "name": "Arif Habib Limited",
+            "psx_symbol": "AHL",
+            "source": "sector_peer",
+            "reason": "Direct brokerage and financial services peer on PSX"
+          },
+          {
+            "name": "Topline Securities Limited",
+            "psx_symbol": "TSPL",
+            "source": "sector_peer",
+            "reason": "Direct brokerage and institutional equity peer"
+          },
+          {
+            "name": "JS Global Capital Limited",
+            "psx_symbol": "JSGCL",
+            "source": "sector_peer",
+            "reason": "Full-service brokerage and advisory peer"
+          }
+        ],
+        "source_pages": [
+          6,
+          7,
+          22,
+          23,
+          27,
+          28,
+          46,
+          47,
+          50,
+          51,
+          53,
+          54,
+          57,
+          58,
+          62,
+          63,
+          71,
+          72,
+          73,
+          74,
+          77,
+          78,
+          84,
+          85
+        ],
+        "extraction_notes": "Extracted corporate structure, related parties, subsidiaries, and banking partners from the annual report notes 1, 10, 17, 22, 23, and 36."
+      }
+    },
+    "AKGL": {
+      "status": "scanned_pdf",
+      "message": "Scanned PDF (no embedded text)",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=262023",
+        "period": "2025",
+        "posting_date": "2025-10-10",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T09:08:33",
+      "data": null
+    },
+    "AKZO": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=145599",
+        "period": "2019",
+        "posting_date": "2020-04-09",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T09:08:40",
+      "data": {
+        "symbol": "AKZO",
+        "company_name": "Akzo Nobel Pakistan Limited",
+        "period_label": "FY2019",
+        "sector": "Chemical / Paints",
+        "parent_company": "ICI Omicron B.V.",
+        "parent_ownership_pct": 75.81,
+        "subsidiaries": [],
+        "associates": [],
+        "suppliers": [
+          {
+            "name": "Akzo Nobel N.V.",
+            "psx_symbol": null,
+            "item_or_service": "Raw materials, goods and services",
+            "is_related_party": true
+          },
+          {
+            "name": "Akzo Nobel Coatings International B.V.",
+            "psx_symbol": null,
+            "item_or_service": "Materials and services",
+            "is_related_party": true
+          },
+          {
+            "name": "Akzo Nobel India Limited",
+            "psx_symbol": null,
+            "item_or_service": "Paints and coatings",
+            "is_related_party": true
+          }
+        ],
+        "customers": [],
+        "competitors": [
+          {
+            "name": "Akzo Nobel India Limited",
+            "psx_symbol": null,
+            "source": "pdf_report",
+            "reason": "Global and regional peer in paints and coatings"
+          },
+          {
+            "name": "Berger Paints Pakistan Limited",
+            "psx_symbol": "BERGER",
+            "source": "sector_peer",
+            "reason": "Direct paints and coatings sector peer on PSX"
+          },
+          {
+            "name": "Buxly Paints Limited",
+            "psx_symbol": "BUXL",
+            "source": "sector_peer",
+            "reason": "Listed paint manufacturer peer on PSX"
+          }
+        ],
+        "source_pages": [
+          8,
+          9,
+          18,
+          19,
+          37,
+          52,
+          53,
+          61,
+          62,
+          63,
+          64,
+          68,
+          69,
+          84,
+          85
+        ],
+        "extraction_notes": "Extracted group structure, related party notes, and financial statement disclosures from the 2019 annual report."
+      }
+    },
+    "ALAC": {
+      "status": "scanned_pdf",
+      "message": "Scanned PDF (no embedded text)",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=273794",
+        "period": "2025",
+        "posting_date": "2026-04-08",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T09:08:52",
+      "data": null
+    },
+    "ALIFE": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=273566",
+        "period": "2025",
+        "posting_date": "2026-04-06",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T09:08:59",
+      "data": {
+        "symbol": "ALIFE",
+        "company_name": "Adamjee Life Assurance Company Limited",
+        "period_label": "FY2025",
+        "sector": "Life Insurance",
+        "parent_company": "Adamjee Insurance Company Limited",
+        "parent_ownership_pct": null,
+        "subsidiaries": [],
+        "associates": [
+          {
+            "name": "Nishat Power Limited",
+            "psx_symbol": "NPL",
+            "is_listed": true,
+            "ownership_pct": null,
+            "business_activity": "Power Generation and Distribution"
+          }
+        ],
+        "suppliers": [
+          {
+            "name": "MCB Funds",
+            "psx_symbol": null,
+            "item_or_service": "Fund and Investment Management Services",
+            "is_related_party": true
+          },
+          {
+            "name": "Adamjee Insurance Company Limited",
+            "psx_symbol": "AICL",
+            "item_or_service": "Insurance and Rental Services",
+            "is_related_party": true
+          }
+        ],
+        "customers": [
+          {
+            "name": "Nishat Hospitality (Private) Limited",
+            "psx_symbol": null,
+            "item_or_service": "Life Insurance and Takaful Policies",
+            "is_related_party": true
+          },
+          {
+            "name": "Nishat Power Limited",
+            "psx_symbol": "NPL",
+            "item_or_service": "Group Life and Health Insurance Policies",
+            "is_related_party": true
+          }
+        ],
+        "competitors": [
+          {
+            "name": "Jubilee Life Insurance Company Limited",
+            "psx_symbol": "JUBL",
+            "source": "sector_peer",
+            "reason": "Direct life insurance sector peer on PSX"
+          },
+          {
+            "name": "IGI Life Insurance Limited",
+            "psx_symbol": "IGIL",
+            "source": "sector_peer",
+            "reason": "Direct life insurance sector peer on PSX"
+          },
+          {
+            "name": "State Life Insurance Corporation",
+            "psx_symbol": null,
+            "source": "pdf_report",
+            "reason": "Major life insurance market competitor"
+          }
+        ],
+        "source_pages": [
+          31,
+          32,
+          35,
+          36,
+          46,
+          55,
+          56,
+          81,
+          82,
+          129,
+          130,
+          145,
+          146,
+          147,
+          148,
+          195,
+          196,
+          224,
+          225
+        ],
+        "extraction_notes": "Extracted from Notes to Financial Statements, Group Structure, and Related Party Transactions notes for FY2025."
+      }
+    },
+    "ALNRS": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=268744",
+        "period": "2025",
+        "posting_date": "2026-01-15",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T09:08:48",
+      "data": {
+        "symbol": "ALNRS",
+        "company_name": "Al-Noor Sugar Mills Limited",
+        "period_label": "FY2025",
+        "sector": "Sugar & Allied Industries",
+        "parent_company": null,
+        "parent_ownership_pct": null,
+        "subsidiaries": [],
+        "associates": [
+          {
+            "name": "Shahmurad Sugar Mills Limited",
+            "psx_symbol": "SSML",
+            "is_listed": true,
+            "ownership_pct": 15.625,
+            "business_activity": "Sugar and Ethanol manufacturing"
+          },
+          {
+            "name": "Al-Noor Modaraba Management (Pvt.) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 14.285,
+            "business_activity": "Float and manage Modaraba"
+          }
+        ],
+        "suppliers": [
+          {
+            "name": "Shahmurad Sugar Mills Limited",
+            "psx_symbol": "SSML",
+            "item_or_service": "Purchase of goods",
+            "is_related_party": true
+          },
+          {
+            "name": "Reliance Insurance Company Limited",
+            "psx_symbol": "RICL",
+            "item_or_service": "Insurance services",
+            "is_related_party": true
+          }
+        ],
+        "customers": [
+          {
+            "name": "Shahmurad Sugar Mills Limited",
+            "psx_symbol": "SSML",
+            "item_or_service": "Sale of goods",
+            "is_related_party": true
+          }
+        ],
+        "competitors": [
+          {
+            "name": "Shahmurad Sugar Mills Limited",
+            "psx_symbol": "SSML",
+            "source": "pdf_report",
+            "reason": "Direct sugar and allied sector peer"
+          },
+          {
+            "name": "Mehran Sugar Mills Limited",
+            "psx_symbol": "MRNS",
+            "source": "sector_peer",
+            "reason": "Listed sugar sector peer in Sindh"
+          },
+          {
+            "name": "Mirpurkhas Sugar Mills Limited",
+            "psx_symbol": "MIRKS",
+            "source": "sector_peer",
+            "reason": "Direct sugar manufacturing listed peer"
+          },
+          {
+            "name": "Faran Sugar Mills Limited",
+            "psx_symbol": "FRNS",
+            "source": "sector_peer",
+            "reason": "Listed sugar manufacturing company"
+          }
+        ],
+        "source_pages": [
+          6,
+          7,
+          9,
+          10,
+          16,
+          17,
+          25,
+          26,
+          39,
+          40,
+          45,
+          46,
+          63,
+          64
+        ],
+        "extraction_notes": "Extracted associates, related party transactions, and financial data from Notes 7 and 36 of the Annual Report."
+      }
+    },
+    "ALQT": {
+      "status": "scanned_pdf",
+      "message": "Scanned PDF (no embedded text)",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=ALQT_Q4_2015",
+        "period": "2015",
+        "posting_date": "2018-01-22",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T09:08:48",
+      "data": null
+    },
+    "ALTN": {
+      "status": "extraction_error",
+      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 22h50m31.448243485s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '82231s'}]}}",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=260926",
+        "period": "2025",
+        "posting_date": "2025-10-03",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T09:09:48",
+      "data": null
+    },
+    "AMBL": {
+      "status": "scanned_pdf",
+      "message": "Scanned PDF (no embedded text)",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=272063",
+        "period": "2025",
+        "posting_date": "2026-03-05",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T09:09:01",
+      "data": null
+    },
+    "AMTEX": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261814",
+        "period": "2025",
+        "posting_date": "2025-10-08",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T09:09:07",
+      "data": {
+        "symbol": "AMTEX",
+        "company_name": "Amtex Limited",
+        "period_label": "FY2025",
+        "sector": "Textile",
+        "parent_company": null,
+        "parent_ownership_pct": null,
+        "subsidiaries": [],
+        "associates": [
+          {
+            "name": "I.A Textiles - AOP",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": null,
+            "business_activity": "Associated textile undertaking entity"
+          },
+          {
+            "name": "Shama Exports (Pvt.) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": null,
+            "business_activity": "Associated textile exporting entity"
+          },
+          {
+            "name": "Amfort (Pvt.) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": null,
+            "business_activity": "Associated undertaking entity"
+          },
+          {
+            "name": "Musaif (Pvt.) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": null,
+            "business_activity": "Associated undertaking entity"
+          },
+          {
+            "name": "Cotton Passion (Pvt.) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": null,
+            "business_activity": "Associated undertaking entity"
+          },
+          {
+            "name": "Abwa Knowledge Village (Pvt.) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": null,
+            "business_activity": "Educational and related services"
+          }
+        ],
+        "suppliers": [
+          {
+            "name": "Meezan Bank Limited",
+            "psx_symbol": "MEBL",
+            "item_or_service": "Banking and Shariah Compliant Deposits",
+            "is_related_party": false
+          },
+          {
+            "name": "NBP Islamic Bank",
+            "psx_symbol": null,
+            "item_or_service": "Long term financing and short term borrowings",
+            "is_related_party": false
+          },
+          {
+            "name": "BankIslami Pakistan Limited",
+            "psx_symbol": null,
+            "item_or_service": "Long term financing and bank balances",
+            "is_related_party": false
+          }
+        ],
+        "customers": [
+          {
+            "name": "I.A Textiles - AOP",
+            "psx_symbol": null,
+            "item_or_service": "Sale of goods and rental income",
+            "is_related_party": true
+          }
+        ],
+        "competitors": [
+          {
+            "name": "Nishat Mills Limited",
+            "psx_symbol": "NML",
+            "source": "sector_peer",
+            "reason": "Direct textile sector peer in Pakistan"
+          },
+          {
+            "name": "Kohinoor Textile Mills Limited",
+            "psx_symbol": "KTML",
+            "source": "sector_peer",
+            "reason": "Leading composite textile sector peer"
+          },
+          {
+            "name": "Gul Ahmed Textile Mills Limited",
+            "psx_symbol": "GATM",
+            "source": "sector_peer",
+            "reason": "Major integrated textile manufacturing peer"
+          },
+          {
+            "name": "Service Fabrics Limited",
+            "psx_symbol": "SEFL",
+            "source": "sector_peer",
+            "reason": "Textile weaving and manufacturing peer"
+          }
+        ],
+        "source_pages": [
+          11,
+          12,
+          45,
+          46,
+          52,
+          53,
+          76,
+          77
+        ],
+        "extraction_notes": "Extracted related parties, associates, banks, and disclosures from Notes 43 and financial reports."
+      }
+    },
+    "ANL": {
+      "status": "no_notes_found",
+      "message": "No ownership/related-party notes matched",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261160",
+        "period": "2025",
+        "posting_date": "2025-10-06",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T09:09:09",
+      "data": null
+    },
+    "ANSM": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=268467",
+        "period": "2025",
+        "posting_date": "2026-01-08",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T09:10:34",
+      "data": {
+        "symbol": "ANSM",
+        "company_name": "Ansari Sugar Mills Limited",
+        "period_label": "FY2025",
+        "sector": "Sugar & Allied Industries",
+        "parent_company": null,
+        "parent_ownership_pct": null,
+        "subsidiaries": [],
+        "associates": [
+          {
+            "name": "Omni Polymer Packages (Pvt.) Ltd.",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": null,
+            "business_activity": "Manufacture and supply of packaging materials"
+          },
+          {
+            "name": "Pak Ethanol (Pvt.) Ltd.",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": null,
+            "business_activity": "Manufacture and sale of ethanol products"
+          }
+        ],
+        "suppliers": [],
+        "customers": [],
+        "competitors": [
+          {
+            "name": "Mehran Sugar Mills Limited",
+            "psx_symbol": "MEHR",
+            "source": "sector_peer",
+            "reason": "Direct sugar sector peer in Sindh"
+          },
+          {
+            "name": "Al-Noor Sugar Mills Limited",
+            "psx_symbol": "ALNSR",
+            "source": "sector_peer",
+            "reason": "Direct sugar sector peer in Sindh"
+          },
+          {
+            "name": "Mirpurkhas Sugar Mills Limited",
+            "psx_symbol": "MIRKS",
+            "source": "sector_peer",
+            "reason": "Direct sugar sector peer in Sindh"
+          }
+        ],
+        "source_pages": [
+          46,
+          80
+        ],
+        "extraction_notes": "Extracted from Note 1 (Status and nature of business) and Note 35 (Transactions with related parties) of Ansari Sugar Mills Limited Annual Report 2025."
+      }
+    },
+    "ANTM": {
+      "status": "extraction_error",
+      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 22h49m51.771385419s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '82191s'}]}}",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261986",
+        "period": "2025",
+        "posting_date": "2025-10-10",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T09:10:28",
+      "data": null
+    },
+    "APL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=260891",
+        "period": "2025",
+        "posting_date": "2025-10-03",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T09:09:52",
+      "data": {
+        "symbol": "APL",
+        "company_name": "Attock Petroleum Limited",
+        "period_label": "FY2025",
+        "sector": "Oil and Gas Marketing",
+        "parent_company": "Pharaon Investment Group Limited Holding s.a.l",
+        "parent_ownership_pct": 34.38,
+        "subsidiaries": [],
+        "associates": [
+          {
+            "name": "National Refinery Limited",
+            "psx_symbol": "NRL",
+            "is_listed": true,
+            "ownership_pct": 1.0,
+            "business_activity": "Manufacturing production and sale of petroleum products"
+          },
+          {
+            "name": "Attock Refinery Limited",
+            "psx_symbol": "ARL",
+            "is_listed": true,
+            "ownership_pct": 1.68,
+            "business_activity": "Manufacturing production and sale of petroleum products"
+          },
+          {
+            "name": "Attock Information Technology Services (Private) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 10.0,
+            "business_activity": "Building basic infrastructure communication and computer installation"
+          }
+        ],
+        "suppliers": [
+          {
+            "name": "Attock Refinery Limited",
+            "psx_symbol": "ARL",
+            "item_or_service": "Petroleum products",
+            "is_related_party": true
+          },
+          {
+            "name": "National Refinery Limited",
+            "psx_symbol": "NRL",
+            "item_or_service": "Petroleum products",
+            "is_related_party": true
+          },
+          {
+            "name": "The Attock Oil Company Limited",
+            "psx_symbol": null,
+            "item_or_service": "Petroleum products and services",
+            "is_related_party": true
+          },
+          {
+            "name": "Pak-Arab Pipeline Company Limited",
+            "psx_symbol": null,
+            "item_or_service": "Pipeline infrastructure and product storage",
+            "is_related_party": false
+          },
+          {
+            "name": "Pak Arab Refinery Limited",
+            "psx_symbol": null,
+            "item_or_service": "Refining and pipeline stock holding",
+            "is_related_party": false
+          }
+        ],
+        "customers": [
+          {
+            "name": "Attock Gen Limited",
+            "psx_symbol": null,
+            "item_or_service": "Petroleum products",
+            "is_related_party": true
+          },
+          {
+            "name": "Pakistan Oilfields Limited",
+            "psx_symbol": "POL",
+            "item_or_service": "Petroleum products",
+            "is_related_party": true
+          },
+          {
+            "name": "Attock Cement Pakistan Limited",
+            "psx_symbol": "ACPL",
+            "item_or_service": "Petroleum products",
+            "is_related_party": true
+          },
+          {
+            "name": "National Refinery Limited",
+            "psx_symbol": "NRL",
+            "item_or_service": "Petroleum products",
+            "is_related_party": true
+          }
+        ],
+        "competitors": [
+          {
+            "name": "Pakistan State Oil Company Limited",
+            "psx_symbol": "PSO",
+            "source": "sector_peer",
+            "reason": "Direct oil marketing sector peer in Pakistan"
+          },
+          {
+            "name": "Hascol Petroleum Limited",
+            "psx_symbol": "HASCOL",
+            "source": "sector_peer",
+            "reason": "Direct oil marketing sector peer in Pakistan"
+          },
+          {
+            "name": "Shell Pakistan Limited",
+            "psx_symbol": "SHEL",
+            "source": "sector_peer",
+            "reason": "Direct oil marketing sector peer in Pakistan"
+          },
+          {
+            "name": "Cnergyico PK Limited",
+            "psx_symbol": "CNERGY",
+            "source": "sector_peer",
+            "reason": "Direct downstream petroleum sector peer"
+          }
+        ],
+        "source_pages": [
+          18,
+          19,
+          44,
+          55,
+          56,
+          182,
+          207,
+          211,
+          234,
+          235
+        ],
+        "extraction_notes": "Extracted group structure, associates, related party transactions, and pipeline stock details from the annual report financial statements and notes."
+      }
+    },
+    "APOT": {
+      "status": "scanned_pdf",
+      "message": "Scanned PDF (no embedded text)",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=119951",
+        "period": "2018",
+        "posting_date": "2018-10-10",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T09:10:28",
+      "data": null
+    },
+    "ARCTM": {
+      "status": "scanned_pdf",
+      "message": "Scanned PDF (no embedded text)",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=260968",
+        "period": "2025",
+        "posting_date": "2025-10-03",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T09:11:11",
+      "data": null
+    },
+    "ARM": {
+      "status": "extraction_error",
+      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 22h49m8.098501062s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '82148s'}]}}",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=216526",
+        "period": "2023",
+        "posting_date": "2023-10-04",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T09:11:11",
+      "data": null
+    },
+    "ARMG": {
+      "status": "no_annual_pdf_found",
+      "message": "No Annual Report on financials.psx.com.pk",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-20T09:10:34",
+      "data": null
+    },
+    "ARPAK": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261929",
+        "period": "2025",
+        "posting_date": "2025-10-09",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T09:11:18",
+      "data": {
+        "symbol": "ARPAK",
+        "company_name": "Arpak International Investments Limited",
+        "period_label": "FY2025",
+        "sector": "Investment",
+        "parent_company": null,
+        "parent_ownership_pct": null,
+        "subsidiaries": [],
+        "associates": [
+          {
+            "name": "The Premier Sugar Mills and Distillery Company Ltd.",
+            "psx_symbol": "PSM",
+            "is_listed": true,
+            "ownership_pct": 10.67,
+            "business_activity": "Manufacturing and sale of white sugar and spirit"
+          },
+          {
+            "name": "Premier Board Mills Ltd.",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 10.63,
+            "business_activity": "Manufacturing and related board products"
+          },
+          {
+            "name": "Premier Grain Ethanol Ltd.",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": null,
+            "business_activity": "Manufacturing, production and sale of ethanol"
+          },
+          {
+            "name": "Chashma Sugar Mills Ltd.",
+            "psx_symbol": "CHAS",
+            "is_listed": true,
+            "ownership_pct": null,
+            "business_activity": "Sugar manufacturing and allied products"
+          }
+        ],
+        "suppliers": [
+          {
+            "name": "MCB Bank Limited",
+            "psx_symbol": "MCB",
+            "item_or_service": "Banking Services",
+            "is_related_party": false
+          },
+          {
+            "name": "Bank Al-Habib Limited",
+            "psx_symbol": "BAHL",
+            "item_or_service": "Banking Services",
+            "is_related_party": false
+          }
+        ],
+        "customers": [],
+        "competitors": [
+          {
+            "name": " Jahangir Siddiqui & Co. Limited",
+            "psx_symbol": "JSCL",
+            "source": "sector_peer",
+            "reason": "Direct investment sector peer on PSX"
+          },
+          {
+            "name": "Century Paper & Board Mills Limited",
+            "psx_symbol": "CEPB",
+            "source": "sector_peer",
+            "reason": "Prominent diversified industrial and investment peer"
+          },
+          {
+            "name": "Dawood Hercules Corporation Limited",
+            "psx_symbol": "DAWH",
+            "source": "sector_peer",
+            "reason": "Major investment holding company peer"
+          }
+        ],
+        "source_pages": [
+          2,
+          3,
+          15,
+          16,
+          50,
+          51,
+          53
+        ],
+        "extraction_notes": "Extracted from Company Profile, Directors Report, Long Term Investments note, and related financial note details."
+      }
+    },
+    "ARPL": {
+      "status": "extraction_error",
+      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 22h47m11.450769842s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '82031s'}]}}",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=266685",
+        "period": "2025",
+        "posting_date": "2025-12-02",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T09:13:08",
+      "data": null
+    },
+    "ARUJ": {
+      "status": "extraction_error",
+      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 22h47m48.68602426s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '82068s'}]}}",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=265641",
+        "period": "2025",
+        "posting_date": "2025-11-13",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T09:12:31",
+      "data": null
+    },
+    "ASC": {
+      "status": "extraction_error",
+      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 22h48m24.411297957s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '82104s'}]}}",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=139033",
+        "period": "2109",
+        "posting_date": "2019-11-07",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T09:11:55",
+      "data": null
+    },
+    "ASHT": {
+      "status": "scanned_pdf",
+      "message": "Scanned PDF (no embedded text)",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261320",
+        "period": "2025",
+        "posting_date": "2025-10-06",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T09:13:08",
+      "data": null
+    },
+    "ASIC": {
+      "status": "scanned_pdf",
+      "message": "Scanned PDF (no embedded text)",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=273487",
+        "period": "2025",
+        "posting_date": "2026-04-03",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T09:13:48",
+      "data": null
+    },
+    "ASL": {
+      "status": "extraction_error",
+      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 22h45m51.359529098s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '81951s'}]}}",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=260195",
+        "period": "2025",
+        "posting_date": "2025-09-26",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T09:14:28",
+      "data": null
+    },
+    "ASLCPS": {
+      "status": "extraction_error",
+      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 22h46m31.721635162s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '81991s'}]}}",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=ASLCPS_Q4_2017",
+        "period": "2017",
+        "posting_date": "2018-01-22",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T09:13:48",
+      "data": null
+    },
+    "ASRL": {
+      "status": "scanned_pdf",
+      "message": "Scanned PDF (no embedded text)",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=ASRL_Q4_2015",
+        "period": "2015",
+        "posting_date": "2018-01-22",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T09:14:28",
+      "data": null
+    },
+    "ASTL": {
+      "status": "scanned_pdf",
+      "message": "Scanned PDF (no embedded text)",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261704",
+        "period": "2025",
+        "posting_date": "2025-10-07",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T09:14:32",
+      "data": null
+    },
+    "ASTM": {
+      "status": "scanned_pdf",
+      "message": "Scanned PDF (no embedded text)",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261709",
+        "period": "2025",
+        "posting_date": "2025-10-07",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T09:15:12",
+      "data": null
+    },
+    "ATBA": {
+      "status": "extraction_error",
+      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 22h45m7.269863258s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '81907s'}]}}",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=258999",
+        "period": "2025",
+        "posting_date": "2025-09-08",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T09:15:12",
+      "data": null
+    }
+  }
+}
