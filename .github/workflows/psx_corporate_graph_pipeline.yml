@@ -77,6 +77,10 @@ jobs:
           fi
           python psx_corporate_graph_extractor.py $ARGS
 
+      - name: Clean and validate all PSX tickers in JSON
+        if: always()
+        run: python clean_corporate_graph.py
+
       - name: Upload backup artifact
         if: always()
         uses: actions/upload-artifact@v4
