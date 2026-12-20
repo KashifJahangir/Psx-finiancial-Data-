@@ -1,13 +1,12 @@
 #!/usr/bin/env python3
 """
-PSX Corporate Graph Cleaner & Ticker Validator (v2.0)
-- Builds official {SYMBOL: Full Legal Name} directory from BOTH:
-    1) https://financials.psx.com.pk/ company dropdown (authoritative full names)
-    2) output/psx_corporate_graph.json itself (467+ extracted official names)
-- Strictly validates every psx_symbol across subsidiaries, associates, suppliers,
-  customers, and competitors (blocks cross-links & private/foreign entity false tags)
-- Strips garbled PDF font entries (PUA Unicode), routine bank/financing suppliers,
-  mutual/employee funds in associates, and placeholder/rating-agency competitors
+PSX Corporate Graph Cleaner & Ticker Validator (v2.1)
+- Uses official {SYMBOL: Full Legal Name} directory from financials.psx.com.pk + JSON
+- Uses Jaccard similarity (>= 0.60) on full non-legal-suffix tokens:
+    * Keeps valid tickers like NRL, PRL, PPL, SYS, NATF, ISL, PCAL, JSBL, JSGCL, JSIL
+    * Blocks cross-links (Tariq Glass != TRG, Atlas Insurance != AICL)
+    * Blocks unlisted group entities (Maple Leaf Power != MLCF, Arif Habib Dolmen REIT != AHCL)
+- Only checks competitor NAME (never reason) for placeholder patterns
 - Zero Gemini API calls required.
 """
 
@@ -28,23 +27,10 @@ HTTP_HEADERS = {
     )
 }
 
-STOPWORDS = {
-    "limited", "ltd", "private", "pvt", "company", "co", "pakistan", "pak",
-    "the", "and", "of", "for", "in", "group", "holdings", "holding",
-    "industries", "industry", "mills", "corporation", "corp", "services",
-    "enterprises", "international", "management", "guarantee", "inc", "llc",
-    "national", "united", "first", "allied", "premier", "standard", "global",
-    # Sector words that must never be enough to match two different companies
-    "insurance", "general", "life", "assurance", "cement", "bank", "banking",
-    "sugar", "textile", "textiles", "spinning", "weaving", "power", "energy",
-    "oil", "gas", "petroleum", "refinery", "fertilizer", "fertilizers",
-    "chemical", "chemicals", "pharmaceutical", "pharmaceuticals", "motors",
-    "motor", "automobiles", "automobile", "tyre", "rubber", "glass", "steel",
-    "steels", "packaging", "securities", "capital", "modaraba", "leasing",
-    "foods", "food", "products", "films", "paper", "board", "ceramics",
-    "cable", "cables", "engineering", "investment", "investments", "ventures",
-    "logistics", "communication", "technologies", "technology", "systems",
-    "trust", "fund", "reit", "paints", "paint", "battery", "batteries",
+# Only strip generic legal/country boilerplate—keep sector words for accurate Jaccard matching
+LEGAL_SUFFIXES = {
+    "limited", "ltd", "private", "pvt", "company", "co", "the", "and", "of",
+    "for", "in", "pakistan", "pak", "corp", "corporation", "inc", "llc",
 }
 
 # Private or foreign legal suffixes -> NEVER listed on PSX
@@ -56,8 +42,14 @@ PRIVATE_OR_FOREIGN_RE = re.compile(
     re.IGNORECASE,
 )
 
-# Exact known overrides: normalized lowercase substring -> (correct_symbol_or_None, is_listed)
-KNOWN_NAME_OVERRIDES = {
+# Exact normalized-name overrides (matched strictly on normalized full name, NOT loose substring)
+EXACT_NAME_OVERRIDES: Dict[str, Tuple[Optional[str], bool]] = {
+    "sngpl": ("SNGP", True),
+    "sui northern gas pipelines": ("SNGP", True),
+    "sui northern gas pipeline": ("SNGP", True),
+    "ssgc": ("SSGC", True),
+    "sui southern gas": ("SSGC", True),
+    "sui gas": ("SSGC", True),
     "pakistan international airlines": (None, False),
     "united brands": ("UBDL", True),
     "agritech": ("AGL", True),
@@ -66,145 +58,164 @@ KNOWN_NAME_OVERRIDES = {
     "nishat packaging": (None, False),
     "attock gen": (None, False),
     "attock refinery": ("ATRL", True),
-    "oil & gas development": ("OGDC", True),
-    "oil and gas development": ("OGDC", True),
-    "the searle company": ("SEARL", True),
-    "searle company": ("SEARL", True),
-    "gul ahmed textile": ("GATM", True),
+    "attock oil": ("ATRL", True),
+    "national refinery": ("NRL", True),
+    "pakistan refinery": ("PRL", True),
+    "pakistan petroleum": ("PPL", True),
+    "oil gas development": ("OGDC", True),
+    "searle": ("SEARL", True),
+    "gul ahmed textile mills": ("GATM", True),
     "gatron industries": ("GATI", True),
     "lal pir power": ("LPL", True),
     "lalpir power": ("LPL", True),
-    "gadoon textile": ("GADT", True),
-    "javedan corporation": ("JVDC", True),
+    "gadoon textile mills": ("GADT", True),
+    "javedan": ("JVDC", True),
     "pakistan telecommunication": ("PTC", True),
     "jubilee life insurance": ("JLICL", True),
     "jubilee general insurance": ("JGICL", True),
     "century insurance": ("CENI", True),
-    "al-noor sugar": ("ALNRS", True),
-    "al-abbas sugar": ("AABS", True),
-    "mehran sugar": ("MRNS", True),
-    "shahmurad sugar": ("SHSML", True),
-    "shahtaj sugar": ("SHJS", True),
-    "faran sugar": ("FRSM", True),
-    "premier sugar": ("PMRS", True),
-    "mirpurkhas sugar": ("MIRKS", True),
-    "engro corporation": (None, False),
+    "al noor sugar mills": ("ALNRS", True),
+    "al abbas sugar mills": ("AABS", True),
+    "mehran sugar mills": ("MRNS", True),
+    "shahmurad sugar mills": ("SHSML", True),
+    "shahtaj sugar mills": ("SHJS", True),
+    "faran sugar mills": ("FRSM", True),
+    "premier sugar mills distillery": ("PMRS", True),
+    "mirpurkhas sugar mills": ("MIRKS", True),
+    "engro": (None, False),
     "dawood hercules": ("ENGROH", True),
     "engro holdings": ("ENGROH", True),
     "dawood lawrencepur": ("DLL", True),
+    "dawood lawrencepur mills": ("DLL", True),
     "fauji fertilizer bin qasim": ("FFC", True),
     "atlas insurance": ("ATIL", True),
     "atlas battery": ("ATBA", True),
     "adamjee insurance": ("AICL", True),
-    "adamjee life": ("ALIFE", True),
+    "adamjee life assurance": ("ALIFE", True),
     "ghandhara automobiles": ("GAL", True),
     "ghandhara industries": ("GHNI", True),
-    "ghandhara tyre": ("GTYR", True),
-    "general tyre and rubber": ("GTYR", True),
+    "ghandhara tyre rubber": ("GTYR", True),
+    "general tyre rubber": ("GTYR", True),
     "universal insurance": ("UVIC", True),
-    "janana de malucho": ("JDMT", True),
-    "gammon pakistan limited": ("GAMON", True),
-    "gammon pakistan ltd": ("GAMON", True),
+    "janana de malucho textile mills": ("JDMT", True),
+    "gammon": ("GAMON", True),
     "lucky cement": ("LUCK", True),
     "cherat packaging": ("CPPL", True),
-    "century paper": ("CEPB", True),
-    "colgate-palmolive": ("COLG", True),
+    "century paper board mills": ("CEPB", True),
     "colgate palmolive": ("COLG", True),
     "citi pharma": ("CPHL", True),
-    "glaxosmithkline (pakistan)": ("GLAXO", True),
-    "glaxosmithkline pakistan": ("GLAXO", True),
+    "glaxosmithkline": ("GLAXO", True),
     "baluchistan glass": ("BGL", True),
     "balochistan glass": ("BGL", True),
+    "tariq glass industries": ("TGL", True),
     "tariq glass": ("TGL", True),
     "ghani glass": ("GHGL", True),
     "ghani global holdings": ("GGL", True),
     "ghani value glass": ("GVGL", True),
-    "sanofi-aventis": ("HPL", True),
-    "hoechst pakistan": ("HPL", True),
+    "ghani chemworld": ("GCWL", True),
+    "ghani chem world": ("GCWL", True),
+    "ghani chemical industries": ("GCIL", True),
+    "ghani global glass": ("GGGL", True),
+    "sanofi aventis": ("HPL", True),
+    "hoechst": ("HPL", True),
     "frieslandcampina engro": ("FCEPL", True),
     "engro foods": ("FCEPL", True),
     "shezan international": ("SHEZ", True),
-    "at-tahur": ("PREMA", True),
+    "at tahur": ("PREMA", True),
     "power cement": ("POWER", True),
-    "tri-pack films": ("TRIPF", True),
+    "tri pack films": ("TRIPF", True),
     "blessed textiles": ("BTL", True),
-    "bhanero textile": ("BHAT", True),
-    "faisal spinning": ("FASM", True),
-    "nishat (chunian) limited": ("NCL", True),
-    "nishat chunian limited": ("NCL", True),
+    "bhanero textile mills": ("BHAT", True),
+    "bhanero textiles": ("BHAT", True),
+    "bhanero textiles mills": ("BHAT", True),
+    "faisal spinning mills": ("FASM", True),
+    "nishat chunian": ("NCL", True),
     "nishat chunian power": ("NCPL", True),
     "pakistan oxygen": ("PAKOXY", True),
-    "ecopack limited": ("ECOP", True),
+    "ecopack": ("ECOP", True),
     "amreli steels": ("ASTL", True),
-    "aisha steel": ("ASL", True),
-    "fazal cloth": ("FZCM", True),
-    "crescent jute": ("CJPL", True),
+    "aisha steel mills": ("ASL", True),
+    "fazal cloth mills": ("FZCM", True),
+    "crescent jute products": ("CJPL", True),
     "premier insurance": ("PINL", True),
     "merit packaging": ("MERIT", True),
     "gharibwal cement": ("GWLC", True),
-    "nagina cotton": ("NAGC", True),
-    "ellcot spinning": ("ELSM", True),
-    "prosperity weaving": ("PRWM", True),
-    "shabbir tiles": ("STCL", True),
-    "shabbir tile": ("STCL", True),
-    "united bank limited": ("UBL", True),
-    "national bank of pakistan": ("NBP", True),
-    "habib bank limited": ("HBL", True),
-    "mcb bank limited": ("MCB", True),
-    "allied bank limited": ("ABL", True),
-    "meezan bank limited": ("MEBL", True),
-    "bank alfalah limited": ("BAFL", True),
+    "nagina cotton mills": ("NAGC", True),
+    "ellcot spinning mills": ("ELSM", True),
+    "prosperity weaving mills": ("PRWM", True),
+    "shabbir tiles ceramics": ("STCL", True),
+    "shabbir tile ceramics": ("STCL", True),
+    "systems": ("SYS", True),
+    "national foods": ("NATF", True),
+    "international steels": ("ISL", True),
+    "international steel": ("ISL", True),
+    "international industries": ("INIL", True),
+    "pakistan cables": ("PCAL", True),
+    "united bank": ("UBL", True),
+    "national bank": ("NBP", True),
+    "habib bank": ("HBL", True),
+    "habib bank hbl": ("HBL", True),
+    "mcb bank": ("MCB", True),
+    "allied bank": ("ABL", True),
+    "meezan bank": ("MEBL", True),
+    "bank alfalah": ("BAFL", True),
     "bank al habib": ("BAHL", True),
-    "bank al-habib": ("BAHL", True),
-    "bankislami pakistan": ("BIPL", True),
-    "bank islami pakistan": ("BIPL", True),
+    "bankislami": ("BIPL", True),
+    "bank islami": ("BIPL", True),
+    "js bank": ("JSBL", True),
+    "js global capital": ("JSGCL", True),
+    "js investments": ("JSIL", True),
+    "jahangir siddiqui": ("JSCL", True),
+    "united insurance": ("UNIC", True),
+    "askari life assurance": ("ALAC", True),
     "al baraka bank": (None, False),
     "taurus securities": (None, False),
     "fuchs": (None, False),
-    "ahmed fine textile": (None, False),
-    "sitara chemical": ("SITC", True),
+    "ahmed fine textile mills": (None, False),
+    "sitara chemical industries": ("SITC", True),
     "ittehad chemicals": ("ICL", True),
     "berger paints": ("BERG", True),
-    "ici pakistan": ("LCI", True),
-    "supernet limited": ("GEMSPNL", True),
-    "nets international": ("GEMNETS", True),
+    "ici": ("LCI", True),
+    "supernet": ("GEMSPNL", True),
+    "nets international communication": ("GEMNETS", True),
     "treet battery": ("TBL", True),
     "bolan castings": ("BCL", True),
     "first habib modaraba": ("FHAM", True),
     "first punjab modaraba": ("FPJM", True),
     "first prudential modaraba": ("FPRM", True),
-    "modaraba al-mali": ("MODAM", True),
     "modaraba al mali": ("MODAM", True),
-    "b.f. modaraba": ("BFMOD", True),
-    "brr guardian": ("BRRG", True),
+    "b f modaraba": ("BFMOD", True),
+    "bf modaraba": ("BFMOD", True),
+    "brr guardian modaraba": ("BRRG", True),
     "first paramount modaraba": ("FPM", True),
     "efu life assurance": ("EFUL", True),
     "efu general insurance": ("EFUG", True),
     "igi holdings": ("IGIHL", True),
     "igi life insurance": ("IGIL", True),
-    "shakarganj limited": ("SML", True),
-    "al meezan investment": (None, False),
-    "central depository company": (None, False),
-    "pakistan credit rating": (None, False),
-    "dic pakistan": (None, False),
-    "salfi textile": ("SALT", True),
-    "tata textile": ("TATM", True),
-    "sunrays textile": ("SUTM", True),
-    "shams textile": ("STM", True),
-    "shahzad textile": ("SZTM", True),
-    "suraj cotton": ("SURC", True),
-    "reliance weaving": ("REWM", True),
+    "shakarganj": ("SML", True),
+    "al meezan investment management": (None, False),
+    "central depository": (None, False),
+    "pakistan credit rating agency": (None, False),
+    "dic": (None, False),
+    "salfi textile mills": ("SALT", True),
+    "tata textile mills": ("TATM", True),
+    "sunrays textile mills": ("SUTM", True),
+    "shams textile mills": ("STM", True),
+    "shahzad textile mills": ("SZTM", True),
+    "suraj cotton mills": ("SURC", True),
+    "reliance weaving mills": ("REWM", True),
     "lse capital": ("LSECL", True),
     "lse ventures": ("LSEVL", True),
     "lse financial services": ("LSEFSL", True),
-    "ghani chemworld": ("GCWL", True),
-    "ghani chem world": ("GCWL", True),
-    "ghani chemical": ("GCIL", True),
-    "ghani global glass": ("GGGL", True),
     "mughal energy": ("GEMMEL", True),
     "tpl trakker": ("TPLT", True),
     "topline securities": (None, False),
     "akd securities": ("AKDSL", True),
+    "agriautos industries": ("AGIL", True),
+    "agriauto industries": ("AGIL", True),
+    "safe mix concrete": ("SMCPL", True),
+    "safemix concrete": ("SMCPL", True),
+    "tri star power": ("TSPL", True),
 }
 
 NAME_TYPO_FIXES = {
@@ -242,10 +253,12 @@ EMPLOYEE_FUND_PATTERNS = [
     r"empowerment\s+trust",
 ]
 
-PLACEHOLDER_COMPETITOR_PATTERNS = [
+# Checked ONLY against competitor NAME (never reason!)
+PLACEHOLDER_COMPETITOR_NAME_PATTERNS = [
     r"sector\s+peers?$",
     r"\blimited\s+peer$",
     r"credit\s+rating",
+    r"competitors\s+in\b",
 ]
 
 
@@ -253,22 +266,32 @@ def has_garbled_unicode(text: str) -> bool:
     return any(0xE000 <= ord(ch) <= 0xF8FF for ch in (text or ""))
 
 
-def tokenize(name: str) -> set:
+def core_tokens(name: str) -> set:
     words = re.findall(r"[a-z0-9]+", (name or "").lower())
-    return {w for w in words if len(w) >= 3 and w not in STOPWORDS}
+    return {w for w in words if len(w) >= 2 and w not in LEGAL_SUFFIXES}
+
+
+def normalized_key(name: str) -> str:
+    words = re.findall(r"[a-z0-9]+", (name or "").lower())
+    filtered = [w for w in words if w not in LEGAL_SUFFIXES]
+    return " ".join(filtered)
+
+
+def jaccard(a: set, b: set) -> float:
+    if not a or not b:
+        return 0.0
+    return len(a & b) / len(a | b)
 
 
 def build_official_psx_directory(stocks: Dict[str, dict]) -> Dict[str, str]:
     """Combines full legal names from financials.psx.com.pk dropdown + existing JSON."""
     directory: Dict[str, str] = {}
 
-    # 1. Seed from existing JSON (already has 467+ real company_name entries)
     for sym, entry in stocks.items():
         d = entry.get("data")
         if isinstance(d, dict) and d.get("company_name"):
             directory[sym.upper()] = d["company_name"].strip()
 
-    # 2. Enrich from financials.psx.com.pk dropdown (<option value="SYM">Full Name</option>)
     try:
         resp = requests.get(f"{FIN_BASE}/", headers=HTTP_HEADERS, timeout=(10, 25))
         resp.raise_for_status()
@@ -279,7 +302,6 @@ def build_official_psx_directory(stocks: Dict[str, dict]) -> Dict[str, str]:
             val = (opt.get("value") or "").strip().upper()
             label = opt.get_text(" ", strip=True)
             if sym_re.match(val) and label and label.upper() != val:
-                # Strip trailing "(SYMBOL)" or leading "SYMBOL -" if present
                 clean_label = re.sub(rf"\s*\({re.escape(val)}\)\s*$", "", label, flags=re.I)
                 clean_label = re.sub(rf"^{re.escape(val)}\s*[-–—:]\s*", "", clean_label, flags=re.I).strip()
                 if clean_label:
@@ -296,41 +318,41 @@ def validate_symbol(
     name: str,
     raw_symbol: Optional[str],
     official_dir: Dict[str, str],
+    dir_tokens: Dict[str, set],
 ) -> Tuple[Optional[str], bool]:
-    """Strictly validates PSX ticker; never assigns a PSX ticker to private/foreign entities."""
+    """Strictly validates PSX ticker via exact override + Jaccard similarity (>= 0.60)."""
     clean_name = (name or "").strip()
-    lower = clean_name.lower()
 
-    # Private / foreign entities are never listed on PSX
+    # 1. Private / foreign entities are NEVER listed on PSX
     if PRIVATE_OR_FOREIGN_RE.search(clean_name):
         return None, False
 
-    # Exact curated overrides first
-    for key_sub, (ov_sym, ov_listed) in KNOWN_NAME_OVERRIDES.items():
-        if key_sub in lower:
-            return ov_sym, ov_listed
+    # 2. Exact normalized override (no loose substring collisions)
+    norm = normalized_key(clean_name)
+    if norm in EXACT_NAME_OVERRIDES:
+        return EXACT_NAME_OVERRIDES[norm]
 
+    # 3. Direct symbol match (when entity name itself is a ticker like "NML", "GATM", "BOK")
     sym = (raw_symbol or "").strip().upper() or None
+    if clean_name.upper() in official_dir:
+        return clean_name.upper(), True
 
-    # Validate candidate symbol strictly against official legal name
+    name_toks = core_tokens(clean_name)
+
+    # 4. Validate candidate symbol strictly via Jaccard >= 0.60
     if sym and sym in official_dir:
-        off_name = official_dir[sym]
-        if lower == sym.lower():
-            return sym, True
-        name_toks = tokenize(clean_name)
-        off_toks = tokenize(off_name)
-        if name_toks and off_toks and (name_toks & off_toks):
+        off_toks = dir_tokens.get(sym, set())
+        if jaccard(name_toks, off_toks) >= 0.60:
             return sym, True
 
-    # Attempt high-confidence lookup by distinctive name tokens (>= 2 shared non-sector words)
-    name_toks = tokenize(clean_name)
-    if len(name_toks) >= 2:
+    # 5. High-confidence lookup across official directory (Jaccard >= 0.70)
+    if name_toks:
         best_sym = None
-        best_overlap = 0
-        for cand_sym, off_name in official_dir.items():
-            overlap = len(name_toks & tokenize(off_name))
-            if overlap >= 2 and overlap > best_overlap:
-                best_overlap = overlap
+        best_score = 0.0
+        for cand_sym, off_toks in dir_tokens.items():
+            score = jaccard(name_toks, off_toks)
+            if score >= 0.70 and score > best_score:
+                best_score = score
                 best_sym = cand_sym
         if best_sym:
             return best_sym, True
@@ -361,14 +383,21 @@ def is_mutual_fund_associate(name: str, activity: str, sector: str) -> bool:
     sec_low = (sector or "").lower()
     if any(k in sec_low for k in ("bank", "asset management", "investment", "financial")):
         low = f"{name} {activity}".lower()
-        if any(k in low for k in ("mutual fund", "income fund", "equity fund", "cash fund", "money market fund",
-                                  "islamic fund", "gold fund", "allocation fund", "index fund", "exchange traded",
-                                  "unit trust", "collective investment", "securities fund", "motion picture fund")):
+        if any(k in low for k in (
+            "mutual fund", "income fund", "equity fund", "cash fund", "money market fund",
+            "islamic fund", "gold fund", "allocation fund", "index fund", "exchange traded",
+            "unit trust", "collective investment", "securities fund", "motion picture fund",
+        )):
             return True
     return False
 
 
-def clean_company_data(data: dict, official_dir: Dict[str, str], stats: dict) -> dict:
+def clean_company_data(
+    data: dict,
+    official_dir: Dict[str, str],
+    dir_tokens: Dict[str, set],
+    stats: dict,
+) -> dict:
     if not isinstance(data, dict):
         return data
 
@@ -399,7 +428,7 @@ def clean_company_data(data: dict, official_dir: Dict[str, str], stats: dict) ->
         seen.add(name.lower())
         sub["name"] = name
         old_sym = sub.get("psx_symbol")
-        sym, listed = validate_symbol(name, old_sym, official_dir)
+        sym, listed = validate_symbol(name, old_sym, official_dir, dir_tokens)
         if sym == own_sym:
             sym, listed = None, False
         track_sym_change(old_sym, sym)
@@ -426,7 +455,7 @@ def clean_company_data(data: dict, official_dir: Dict[str, str], stats: dict) ->
         seen.add(low)
         assoc["name"] = name
         old_sym = assoc.get("psx_symbol")
-        sym, listed = validate_symbol(name, old_sym, official_dir)
+        sym, listed = validate_symbol(name, old_sym, official_dir, dir_tokens)
         if sym == own_sym:
             sym, listed = None, False
         track_sym_change(old_sym, sym)
@@ -449,7 +478,7 @@ def clean_company_data(data: dict, official_dir: Dict[str, str], stats: dict) ->
         seen.add(name.lower())
         sup["name"] = name
         old_sym = sup.get("psx_symbol")
-        sym, _ = validate_symbol(name, old_sym, official_dir)
+        sym, _ = validate_symbol(name, old_sym, official_dir, dir_tokens)
         if sym == own_sym:
             sym = None
         track_sym_change(old_sym, sym)
@@ -469,7 +498,7 @@ def clean_company_data(data: dict, official_dir: Dict[str, str], stats: dict) ->
         seen.add(name.lower())
         cust["name"] = name
         old_sym = cust.get("psx_symbol")
-        sym, _ = validate_symbol(name, old_sym, official_dir)
+        sym, _ = validate_symbol(name, old_sym, official_dir, dir_tokens)
         if sym == own_sym:
             sym = None
         track_sym_change(old_sym, sym)
@@ -477,7 +506,7 @@ def clean_company_data(data: dict, official_dir: Dict[str, str], stats: dict) ->
         clean_cust.append(cust)
     data["customers"] = clean_cust
 
-    # 5. Competitors
+    # 5. Competitors (check ONLY competitor NAME for placeholders, never reason!)
     seen = set()
     clean_comp = []
     for comp in data.get("competitors") or []:
@@ -486,12 +515,11 @@ def clean_company_data(data: dict, official_dir: Dict[str, str], stats: dict) ->
         low = fixed_name.lower()
         if not fixed_name or has_garbled_unicode(fixed_name) or low in seen:
             continue
-        reason_low = (comp.get("reason") or "").lower()
-        if any(re.search(p, low) or re.search(p, reason_low) for p in PLACEHOLDER_COMPETITOR_PATTERNS):
+        if any(re.search(p, low) for p in PLACEHOLDER_COMPETITOR_NAME_PATTERNS):
             stats["competitors_removed"] += 1
             continue
         old_sym = comp.get("psx_symbol")
-        sym, _ = validate_symbol(fixed_name, old_sym, official_dir)
+        sym, _ = validate_symbol(fixed_name, old_sym, official_dir, dir_tokens)
         if sym == own_sym:
             stats["competitors_removed"] += 1
             continue
@@ -515,6 +543,7 @@ def main():
     wrapper = json.loads(db_path.read_text(encoding="utf-8"))
     stocks = wrapper.get("stocks", {})
     official_dir = build_official_psx_directory(stocks)
+    dir_tokens = {sym: core_tokens(name) for sym, name in official_dir.items()}
 
     stats = {
         "companies_cleaned": 0,
@@ -527,7 +556,7 @@ def main():
 
     for sym, entry in stocks.items():
         if entry.get("status") == "completed" and entry.get("data"):
-            entry["data"] = clean_company_data(entry["data"], official_dir, stats)
+            entry["data"] = clean_company_data(entry["data"], official_dir, dir_tokens, stats)
             stats["companies_cleaned"] += 1
 
     db_path.write_text(json.dumps(wrapper, indent=2), encoding="utf-8")
@@ -559,7 +588,7 @@ def main():
                 "updated_at": entry.get("updated_at", ""),
             })
 
-    print("\n=== CLEAN REPORT ===")
+    print("\n=== CLEAN REPORT (v2.1) ===")
     for k, v in stats.items():
         print(f"  {k}: {v}")
     print(f"Saved cleaned DB -> {db_path}")
