@@ -1,11 +1,10 @@
 #!/usr/bin/env python3
 """
-PSX Long-Term & Short-Term Investments Extractor
+PSX Long-Term & Short-Term Investments Extractor (v1.2)
 - Reads latest Annual Report PDFs from financials.psx.com.pk (or cached URLs in psx_corporate_graph.json)
 - Targets ONLY Long-Term Investments & Short-Term Investments note pages
-- Extracts investee name, PSX symbol, shares/units, cost, carrying/market value, ownership %, and as-of date
-- Uses gemini-3.5-flash-lite
-- Resumable: skips already-completed symbols unless --force is passed
+- Uses gemini-3.5-flash-lite with rate-limit pacing + exponential backoff retries
+- Resumable: skips completed, scanned_pdf, no_annual_pdf_found, and no_investment_notes_found
 """
 
 import argparse
@@ -13,12 +12,14 @@ import csv
 import json
 import os
 import re
+import threading
+import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime
 from pathlib import Path
 from typing import Dict, List, Optional, Tuple
 
-import fitz  # PyMuPDF
+import pymupdf
 import requests
 from bs4 import BeautifulSoup
 from google import genai
@@ -36,7 +37,11 @@ OUTPUT_JSON = Path("output/psx_investments_portfolio.json")
 OUTPUT_CSV = Path("output/investments_summary.csv")
 CORP_GRAPH_JSON = Path("output/psx_corporate_graph.json")
 
-# Keywords to locate Investment Notes inside Annual Report PDFs
+# Global pace-limiter for Gemini API calls (avoids 429 RPM/TPM bursts)
+GEMINI_LOCK = threading.Lock()
+LAST_GEMINI_CALL = 0.0
+MIN_SECONDS_BETWEEN_CALLS = 4.5
+
 INVESTMENT_KEYWORDS = [
     ("long term investments", 8),
     ("long-term investments", 8),
@@ -69,7 +74,7 @@ LEGAL_SUFFIXES = {
 }
 
 PRIVATE_OR_FOREIGN_RE = re.compile(
-    r"(?:\(\s*(?:private|pvt\.?)\s*\)|\bpvt\.?\s+ltd|\bprivate\s+limited\b|"
+    r"(?:\(\s*(?:private\vert{}pvt\.?)\s*\)|\bpvt\.?\s+ltd|\bprivate\s+limited\b|"
     r"\bllc\b|\bfze\b|\bfzco\b|\bdmcc\b|\bb\.v\.?\b|\bgmbh\b|\bpte\.?\b|\binc\.?\b)",
     re.IGNORECASE,
 )
@@ -87,7 +92,6 @@ def jaccard(a: set, b: set) -> float:
 
 
 def fetch_official_psx_directory() -> Dict[str, List[str]]:
-    """Fetches official PSX symbols and company names from financials.psx.com.pk."""
     directory: Dict[str, List[str]] = {}
 
     def add_alias(sym: str, label: str):
@@ -162,7 +166,6 @@ def validate_psx_symbol(
 
 
 def get_cached_pdf_metas() -> Dict[str, dict]:
-    """Reuses already-discovered Annual Report PDF URLs from psx_corporate_graph.json."""
     metas: Dict[str, dict] = {}
     if CORP_GRAPH_JSON.exists():
         try:
@@ -177,7 +180,6 @@ def get_cached_pdf_metas() -> Dict[str, dict]:
 
 
 def fetch_latest_annual_pdf_meta(symbol: str) -> Optional[dict]:
-    """Fallback lookup on financials.psx.com.pk if not in cache."""
     try:
         page = requests.get(
             f"{FIN_BASE}/?symbol={symbol}", headers=HTTP_HEADERS, timeout=(10, 20)
@@ -202,12 +204,8 @@ def fetch_latest_annual_pdf_meta(symbol: str) -> Optional[dict]:
     return None
 
 
-def extract_investment_pages(pdf_bytes: bytes, max_pages: int = 16) -> Tuple[str, List[int], str]:
-    """
-    Scores every page of the PDF for Long-Term / Short-Term Investment notes
-    and returns concatenated text of the top pages + page numbers.
-    """
-    doc = fitz.open(stream=pdf_bytes, filetype="pdf")
+def extract_investment_pages(pdf_bytes: bytes, max_pages: int = 12) -> Tuple[str, List[int], str]:
+    doc = pymupdf.open(stream=pdf_bytes, filetype="pdf")
     total_text_len = 0
     scored_pages: List[Tuple[int, int, str]] = []
 
@@ -237,7 +235,7 @@ def extract_investment_pages(pdf_bytes: bytes, max_pages: int = 16) -> Tuple[str
 
     page_nums = [p[1] for p in top]
     combined = "\n\n".join(f"--- PAGE {p[1]} ---\n{p[2]}" for p in top)
-    return combined[:75000], page_nums, "ok"
+    return combined[:55000], page_nums, "ok"
 
 
 EXTRACTION_PROMPT = """You are a senior Pakistan Stock Exchange (PSX) financial analyst.
@@ -288,17 +286,47 @@ ANNUAL REPORT EXCERPT:
 """
 
 
+def parse_json_safe(raw_text: str) -> dict:
+    txt = (raw_text or "").strip()
+    if txt.startswith("```"):
+        txt = re.sub(r"^```(?:json)?\s*", "", txt)
+        txt = re.sub(r"\s*```$", "", txt)
+    return json.loads(txt)
+
+
 def call_gemini_extract(client: genai.Client, symbol: str, excerpt: str) -> dict:
+    global LAST_GEMINI_CALL
     prompt = EXTRACTION_PROMPT.format(symbol=symbol, excerpt=excerpt)
-    resp = client.models.generate_content(
-        model="gemini-3.5-flash-lite",
-        contents=prompt,
-        config=types.GenerateContentConfig(
-            response_mime_type="application/json",
-            temperature=0.0,
-        ),
-    )
-    return json.loads(resp.text)
+    last_err = None
+
+    for attempt in range(1, 5):
+        with GEMINI_LOCK:
+            wait = MIN_SECONDS_BETWEEN_CALLS - (time.time() - LAST_GEMINI_CALL)
+            if wait > 0:
+                time.sleep(wait)
+            LAST_GEMINI_CALL = time.time()
+
+        try:
+            resp = client.models.generate_content(
+                model="gemini-3.5-flash-lite",
+                contents=prompt,
+                config=types.GenerateContentConfig(
+                    response_mime_type="application/json",
+                    temperature=0.0,
+                ),
+            )
+            return parse_json_safe(resp.text)
+        except Exception as e:
+            last_err = e
+            msg = str(e)
+            if any(code in msg for code in ("429", "RESOURCE_EXHAUSTED", "503", "UNAVAILABLE", "DEADLINE_EXCEEDED")):
+                backoff = 10 * attempt
+                print(f"  [RETRY {attempt}/4] {symbol} rate-limited/transient error, sleeping {backoff}s...")
+                time.sleep(backoff)
+                continue
+            raise
+
+    raise last_err
 
 
 def process_symbol(
@@ -421,7 +449,7 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--symbols", type=str, default="", help="Comma-separated PSX symbols (e.g., BWCL,LUCK,UBL)")
     parser.add_argument("--limit", type=int, default=50, help="Max pending stocks to process in this run")
-    parser.add_argument("--workers", type=int, default=4, help="Parallel worker threads")
+    parser.add_argument("--workers", type=int, default=3, help="Parallel worker threads for PDF downloads")
     parser.add_argument("--force", action="store_true", help="Re-process already completed symbols")
     args = parser.parse_args()
 
@@ -444,6 +472,7 @@ def main():
 
     stocks = db.setdefault("stocks", {})
 
+    skip_statuses = ("completed", "scanned_pdf", "no_annual_pdf_found", "no_investment_notes_found")
     if args.symbols.strip():
         target_symbols = [s.strip().upper() for s in args.symbols.split(",") if s.strip()]
     else:
@@ -453,7 +482,7 @@ def main():
         else:
             target_symbols = [
                 s for s in all_syms
-                if stocks.get(s, {}).get("status") not in ("completed", "scanned_pdf", "no_annual_pdf_found")
+                if stocks.get(s, {}).get("status") not in skip_statuses
             ][: args.limit]
 
     print(f"Processing {len(target_symbols)} symbols (workers={args.workers})...")
@@ -471,7 +500,8 @@ def main():
             d = result.get("data") or {}
             lt = len(d.get("long_term_investments") or [])
             st = len(d.get("short_term_investments") or [])
-            print(f"[{done_count}/{len(target_symbols)}] {sym}: {result['status']} (LT={lt}, ST={st})")
+            extra = f" | {result['message']}" if result["status"] == "extraction_error" else ""
+            print(f"[{done_count}/{len(target_symbols)}] {sym}: {result['status']} (LT={lt}, ST={st}){extra}")
             if done_count % 10 == 0:
                 save_outputs(db)
 
