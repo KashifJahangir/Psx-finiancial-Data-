@@ -1,11 +1,11 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-20T09:18:51",
+  "updated_at": "2026-12-20T09:33:04",
   "last_scope": "kmi30",
   "summary": {
-    "total_stocks": 61,
+    "total_stocks": 70,
     "completed": 26,
-    "failed_or_pending": 35
+    "failed_or_pending": 44
   },
   "stocks": {
     "786": {
@@ -2965,38 +2965,50 @@
     },
     "ATRL": {
       "status": "extraction_error",
-      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 22h43m1.89778983s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '81781s'}]}}",
+      "message": "400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'API_KEY_INVALID', 'domain': 'googleapis.com', 'metadata': {'service': 'generativelanguage.googleapis.com'}}, {'@type': 'type.googleapis.com/google.rpc.LocalizedMessage', 'locale': 'en-US', 'message': 'API key not valid. Please pass a valid API key.'}]}}",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=260900",
         "period": "2025",
         "posting_date": "2025-10-03",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-20T09:17:18",
+      "updated_at": "2026-12-20T09:32:20",
       "data": null
     },
     "CNERGY": {
       "status": "extraction_error",
-      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 22h42m4.945017358s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '81724s'}]}}",
+      "message": "400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'API_KEY_INVALID', 'domain': 'googleapis.com', 'metadata': {'service': 'generativelanguage.googleapis.com'}}, {'@type': 'type.googleapis.com/google.rpc.LocalizedMessage', 'locale': 'en-US', 'message': 'API key not valid. Please pass a valid API key.'}]}}",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=260795",
         "period": "2025",
         "posting_date": "2025-10-02",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-20T09:18:15",
+      "updated_at": "2026-12-20T09:32:28",
+      "data": null
+    },
+    "DGKC": {
+      "status": "extraction_error",
+      "message": "400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'API_KEY_INVALID', 'domain': 'googleapis.com', 'metadata': {'service': 'generativelanguage.googleapis.com'}}, {'@type': 'type.googleapis.com/google.rpc.LocalizedMessage', 'locale': 'en-US', 'message': 'API key not valid. Please pass a valid API key.'}]}}",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=260947",
+        "period": "2025",
+        "posting_date": "2025-10-03",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T09:32:24",
       "data": null
     },
     "EFERT": {
       "status": "extraction_error",
-      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 22h41m28.203167404s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '81688s'}]}}",
+      "message": "400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'API_KEY_INVALID', 'domain': 'googleapis.com', 'metadata': {'service': 'generativelanguage.googleapis.com'}}, {'@type': 'type.googleapis.com/google.rpc.LocalizedMessage', 'locale': 'en-US', 'message': 'API key not valid. Please pass a valid API key.'}]}}",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=272025",
         "period": "2025",
         "posting_date": "2026-03-04",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-20T09:18:51",
+      "updated_at": "2026-12-20T09:32:33",
       "data": null
     },
     "ENGROH": {
@@ -3231,6 +3243,102 @@
         ],
         "extraction_notes": "Extracted corporate structure, subsidiaries, associates, related parties, supply chain contracts, and financial metrics from notes 1, 5, 7, 22, 32, 53, and general disclosures of the consolidated financial statements."
       }
+    },
+    "FATIMA": {
+      "status": "extraction_error",
+      "message": "400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'API_KEY_INVALID', 'domain': 'googleapis.com', 'metadata': {'service': 'generativelanguage.googleapis.com'}}, {'@type': 'type.googleapis.com/google.rpc.LocalizedMessage', 'locale': 'en-US', 'message': 'API key not valid. Please pass a valid API key.'}]}}",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=273129",
+        "period": "2025",
+        "posting_date": "2026-03-27",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T09:32:40",
+      "data": null
+    },
+    "FCCL": {
+      "status": "extraction_error",
+      "message": "400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'API_KEY_INVALID', 'domain': 'googleapis.com', 'metadata': {'service': 'generativelanguage.googleapis.com'}}, {'@type': 'type.googleapis.com/google.rpc.LocalizedMessage', 'locale': 'en-US', 'message': 'API key not valid. Please pass a valid API key.'}]}}",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=259049",
+        "period": "2025",
+        "posting_date": "2025-09-09",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T09:32:36",
+      "data": null
+    },
+    "FFC": {
+      "status": "extraction_error",
+      "message": "400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'API_KEY_INVALID', 'domain': 'googleapis.com', 'metadata': {'service': 'generativelanguage.googleapis.com'}}, {'@type': 'type.googleapis.com/google.rpc.LocalizedMessage', 'locale': 'en-US', 'message': 'API key not valid. Please pass a valid API key.'}]}}",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=270829",
+        "period": "2025",
+        "posting_date": "2026-02-23",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T09:32:44",
+      "data": null
+    },
+    "FFL": {
+      "status": "extraction_error",
+      "message": "400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'API_KEY_INVALID', 'domain': 'googleapis.com', 'metadata': {'service': 'generativelanguage.googleapis.com'}}, {'@type': 'type.googleapis.com/google.rpc.LocalizedMessage', 'locale': 'en-US', 'message': 'API key not valid. Please pass a valid API key.'}]}}",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=270678",
+        "period": "2025",
+        "posting_date": "2026-02-20",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T09:32:52",
+      "data": null
+    },
+    "GHNI": {
+      "status": "extraction_error",
+      "message": "400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'API_KEY_INVALID', 'domain': 'googleapis.com', 'metadata': {'service': 'generativelanguage.googleapis.com'}}, {'@type': 'type.googleapis.com/google.rpc.LocalizedMessage', 'locale': 'en-US', 'message': 'API key not valid. Please pass a valid API key.'}]}}",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=260994",
+        "period": "2025",
+        "posting_date": "2025-10-03",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T09:32:56",
+      "data": null
+    },
+    "HUBC": {
+      "status": "extraction_error",
+      "message": "400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'API_KEY_INVALID', 'domain': 'googleapis.com', 'metadata': {'service': 'generativelanguage.googleapis.com'}}, {'@type': 'type.googleapis.com/google.rpc.LocalizedMessage', 'locale': 'en-US', 'message': 'API key not valid. Please pass a valid API key.'}]}}",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=259628",
+        "period": "2025",
+        "posting_date": "2025-09-19",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T09:32:48",
+      "data": null
+    },
+    "MARI": {
+      "status": "extraction_error",
+      "message": "400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'API_KEY_INVALID', 'domain': 'googleapis.com', 'metadata': {'service': 'generativelanguage.googleapis.com'}}, {'@type': 'type.googleapis.com/google.rpc.LocalizedMessage', 'locale': 'en-US', 'message': 'API key not valid. Please pass a valid API key.'}]}}",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=258895",
+        "period": "2025",
+        "posting_date": "2025-09-05",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T09:33:04",
+      "data": null
+    },
+    "MEBL": {
+      "status": "extraction_error",
+      "message": "400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'API_KEY_INVALID', 'domain': 'googleapis.com', 'metadata': {'service': 'generativelanguage.googleapis.com'}}, {'@type': 'type.googleapis.com/google.rpc.LocalizedMessage', 'locale': 'en-US', 'message': 'API key not valid. Please pass a valid API key.'}]}}",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=272066",
+        "period": "2025",
+        "posting_date": "2026-03-05",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T09:33:01",
+      "data": null
     }
   }
 }
