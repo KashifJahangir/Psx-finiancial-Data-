@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """
-PSX Bloomberg-Style Corporate Graph & Supply Chain Extractor (v1.0)
+PSX Bloomberg-Style Corporate Graph & Supply Chain Extractor (v1.1 - Key Pool Rotation)
 - Extracts Subsidiaries, Associates, Suppliers, Customers, and Competitors from PSX Annual Reports
 - Supports KMI-30, KSE-100, All PSX equities, custom symbols, or local PDF folder
-- Stores ALL companies in ONE consolidated JSON file: output/psx_corporate_graph.json
+- Automatically rotates across comma-separated GEMINI_API_KEYS on 429 quota limits
+- Stops cleanly if all keys are exhausted and saves all completed stocks to output/psx_corporate_graph.json
 
 Usage:
   KMI-30:       python psx_corporate_graph_extractor.py --scope kmi30
@@ -523,7 +524,7 @@ def build_text_payload(pdf_path: str, page_indices: List[int]) -> str:
 
 
 # ---------------------------------------------------------------------------
-# 4. GEMINI STRUCTURED EXTRACTION
+# 4. GEMINI KEY POOL & STRUCTURED EXTRACTION
 # ---------------------------------------------------------------------------
 
 SYSTEM_PROMPT = """
@@ -531,58 +532,108 @@ You are a senior Pakistani equity research analyst building a Bloomberg-style Co
 
 STRICT RULES:
 1. SUBSIDIARIES & ASSOCIATES (STRICTLY FROM PDF):
-   - Extract all Subsidiaries and Associated Companies / Joint Ventures disclosed in Note 1 (Group Structure), Long-Term Investments Note, and Related Party Notes.
-   - Include exact `ownership_pct` whenever written in the PDF (do not guess ownership percentages).
-   - If a subsidiary or associate is listed on the Pakistan Stock Exchange (PSX), set `is_listed = true` and populate its exact `psx_symbol` (e.g., LUCK, EPCL, EFERT, FFC, HUBC, MARI, UBL, MEBL).
-   - Do NOT include the company itself as its own subsidiary or associate.
+  - Extract all Subsidiaries and Associated Companies / Joint Ventures disclosed in Note 1 (Group Structure), Long-Term Investments Note, and Related Party Notes.
+  - Include exact `ownership_pct` whenever written in the PDF (do not guess ownership percentages).
+  - If a subsidiary or associate is listed on the Pakistan Stock Exchange (PSX), set `is_listed = true` and populate its exact `psx_symbol` (e.g., LUCK, EPCL, EFERT, FFC, HUBC, MARI, UBL, MEBL).
+  - Do NOT include the company itself as its own subsidiary or associate.
 2. SUPPLIERS & CUSTOMERS (FROM PDF & RELATED PARTY NOTES):
-   - Extract real named suppliers/vendors (from Related Party purchases, Directors' Report, OEM agreements, gas/power/raw material suppliers like SNGP, SSGC, PSO, or named international OEMs like Xiaomi, Tecno, Samsung, etc.).
-   - Extract real named customers/buyers/distributors (from Related Party sales, CPPA-G for IPPs, OMCs, or named major buyers).
-   - Do NOT invent fake company names. If the PDF only mentions generic categories (e.g., "Local dealers", "Retail customers"), keep it concise or leave empty rather than fabricating names.
+  - Extract real named suppliers/vendors (from Related Party purchases, Directors' Report, OEM agreements, gas/power/raw material suppliers like SNGP, SSGC, PSO, or named international OEMs like Xiaomi, Tecno, Samsung, etc.).
+  - Extract real named customers/buyers/distributors (from Related Party sales, CPPA-G for IPPs, OMCs, or named major buyers).
+  - Do NOT invent fake company names. If the PDF only mentions generic categories (e.g., "Local dealers", "Retail customers"), keep it concise or leave empty rather than fabricating names.
 3. COMPETITORS (PSX PEERS):
-   - First extract any competitors explicitly mentioned in the PDF (`source = "pdf_report"`).
-   - Then add 3 to 5 direct, well-known PSX-listed sector peers (`source = "sector_peer"`) with their exact `psx_symbol` so the Bloomberg-style peer tree is always complete.
+  - First extract any competitors explicitly mentioned in the PDF (`source = "pdf_report"`).
+  - Then add 3 to 5 direct, well-known PSX-listed sector peers (`source = "sector_peer"`) with their exact `psx_symbol` so the Bloomberg-style peer tree is always complete.
 4. DEDUPLICATE:
-   - Never repeat the same company twice inside the same list.
+  - Never repeat the same company twice inside the same list.
 """
 
 
+class GeminiKeyPool:
+    def __init__(self):
+        raw = os.getenv("GEMINI_API_KEYS", "")
+        keys = [k.strip() for k in raw.split(",") if k.strip()]
+        if not keys and os.getenv("GEMINI_API_KEY"):
+            keys = [os.getenv("GEMINI_API_KEY").strip()]
+        if not keys:
+            raise RuntimeError("No GEMINI_API_KEYS or GEMINI_API_KEY environment variable set.")
+        self.keys = keys
+        self.index = 0
+        self.lock = threading.Lock()
+        log(f"[KEY POOL] Loaded {len(self.keys)} Gemini API key(s).")
+
+    def current_client(self) -> Tuple[int, genai.Client]:
+        with self.lock:
+            return self.index, genai.Client(api_key=self.keys[self.index])
+
+    def rotate(self, failed_index: int) -> bool:
+        with self.lock:
+            if self.index > failed_index:
+                return True
+            if self.index + 1 < len(self.keys):
+                self.index += 1
+                log(f"    [KEY POOL] Switched to API key #{self.index + 1}/{len(self.keys)}")
+                return True
+            return False
+
+
+KEY_POOL: Optional[GeminiKeyPool] = None
+
+
 def call_gemini_with_retry(
-    client: genai.Client,
     contents: list,
     primary_model: str,
     fallback_model: Optional[str] = None,
-    max_retries: int = 3,
+    max_retries: int = 2,
 ) -> CompanyCorporateGraph:
+    global KEY_POOL
+    if KEY_POOL is None:
+        KEY_POOL = GeminiKeyPool()
+
     models_to_try = [primary_model]
     if fallback_model and fallback_model != primary_model:
         models_to_try.append(fallback_model)
 
     last_error = None
     for model_name in models_to_try:
-        for attempt in range(1, max_retries + 1):
-            try:
-                response = client.models.generate_content(
-                    model=model_name,
-                    contents=contents,
-                    config=types.GenerateContentConfig(
-                        system_instruction=SYSTEM_PROMPT,
-                        response_mime_type="application/json",
-                        response_schema=CompanyCorporateGraph,
-                        temperature=0.0,
-                    ),
-                )
-                return CompanyCorporateGraph.model_validate_json(response.text)
-            except genai_errors.APIError as e:
-                last_error = e
-                retryable = getattr(e, "code", None) in (429, 500, 503, 504)
-                if not retryable:
-                    raise
-                wait_sec = 5 * (2 ** (attempt - 1))
-                log(
-                    f"    [API {e.code} on {model_name}] Attempt {attempt}/{max_retries} failed. Retrying in {wait_sec}s..."
-                )
-                time.sleep(wait_sec)
+        while True:
+            key_idx, client = KEY_POOL.current_client()
+            rotated = False
+
+            for attempt in range(1, max_retries + 1):
+                try:
+                    response = client.models.generate_content(
+                        model=model_name,
+                        contents=contents,
+                        config=types.GenerateContentConfig(
+                            system_instruction=SYSTEM_PROMPT,
+                            response_mime_type="application/json",
+                            response_schema=CompanyCorporateGraph,
+                            temperature=0.0,
+                        ),
+                    )
+                    return CompanyCorporateGraph.model_validate_json(response.text)
+                except genai_errors.APIError as e:
+                    last_error = e
+                    code = getattr(e, "code", None)
+
+                    if code == 429:
+                        log(f"    [API 429 on key #{key_idx + 1}] Quota hit.")
+                        if KEY_POOL.rotate(key_idx):
+                            rotated = True
+                            break
+                        raise RuntimeError("ALL_KEYS_EXHAUSTED") from e
+
+                    if code not in (500, 503, 504):
+                        raise
+                    wait_sec = 5 * (2 ** (attempt - 1))
+                    log(
+                        f"    [API {code} on {model_name}] Attempt {attempt}/{max_retries} failed. Retrying in {wait_sec}s..."
+                    )
+                    time.sleep(wait_sec)
+
+            if not rotated:
+                break
+
         if len(models_to_try) > 1 and model_name == primary_model:
             log(f"    Switching to fallback model: {fallback_model} ...")
 
@@ -596,13 +647,12 @@ def extract_graph_with_gemini(
     model_name: str,
     fallback_model: Optional[str],
 ) -> CompanyCorporateGraph:
-    client = genai.Client()
     user_instruction = (
         f"Extract the corporate ownership & supply chain graph for PSX symbol '{symbol}' from these Annual Report pages. "
         "Return Subsidiaries, Associates, Suppliers, Customers, and Competitors."
     )
     contents = [f"{user_instruction}\n\n{build_text_payload(pdf_path, page_indices)}"]
-    return call_gemini_with_retry(client, contents, model_name, fallback_model)
+    return call_gemini_with_retry(contents, model_name, fallback_model)
 
 
 # ---------------------------------------------------------------------------
@@ -821,6 +871,8 @@ def run_direct_psx_batch(args):
     executor = concurrent.futures.ThreadPoolExecutor(max_workers=args.workers)
 
     def submit_next():
+        if stop_event.is_set():
+            return False
         try:
             sym = next(sym_iter)
         except StopIteration:
@@ -843,7 +895,7 @@ def run_direct_psx_batch(args):
             if not submit_next():
                 break
 
-        while in_flight:
+        while in_flight and not stop_event.is_set():
             done, _ = concurrent.futures.wait(
                 in_flight.keys(),
                 timeout=1.0,
@@ -899,6 +951,21 @@ def run_direct_psx_batch(args):
                         counts["completed"] += 1
                     else:
                         counts["failed"] += 1
+                except RuntimeError as e:
+                    if "ALL_KEYS_EXHAUSTED" in str(e):
+                        log("\n[STOP] All Gemini API keys in GEMINI_API_KEYS have hit quota. Stopping cleanly to save progress...")
+                        stop_event.set()
+                        break
+                    log(f"[{sym}] Extraction error: {e}")
+                    if stocks.get(sym, {}).get("status") != "completed":
+                        stocks[sym] = {
+                            "status": "extraction_error",
+                            "message": str(e),
+                            "psx_report_meta": meta,
+                            "updated_at": datetime.now().isoformat(timespec="seconds"),
+                            "data": None,
+                        }
+                    counts["failed"] += 1
                 except Exception as e:
                     log(f"[{sym}] Extraction error: {e}")
                     if stocks.get(sym, {}).get("status") != "completed":
@@ -962,6 +1029,11 @@ def run_local_folder_batch(args):
                 psx_meta={"source": "local_folder", "file": pdf_file.name},
             )
             stocks[sym] = entry
+        except RuntimeError as e:
+            if "ALL_KEYS_EXHAUSTED" in str(e):
+                log("\n[STOP] All Gemini API keys exhausted. Saving progress and exiting.")
+                break
+            log(f"[{sym}] Extraction error: {e}")
         except Exception as e:
             log(f"[{sym}] Extraction error: {e}")
         save_master_db(stocks, db_path, "local_folder")
@@ -995,8 +1067,8 @@ def main():
     parser.add_argument("--force", action="store_true", help="Re-run even if already extracted for latest PSX report")
     args = parser.parse_args()
 
-    if not os.getenv("GEMINI_API_KEY"):
-        print("Error: GEMINI_API_KEY environment variable is not set.", file=sys.stderr)
+    if not os.getenv("GEMINI_API_KEYS") and not os.getenv("GEMINI_API_KEY"):
+        print("Error: GEMINI_API_KEYS or GEMINI_API_KEY environment variable is not set.", file=sys.stderr)
         sys.exit(1)
 
     if args.folder:
