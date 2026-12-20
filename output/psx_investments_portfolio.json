@@ -1,23 +1,41 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-20T16:55:17",
+  "updated_at": "2026-12-20T17:02:53",
   "summary": {
-    "total_stocks": 60,
-    "completed": 0,
-    "failed_or_pending": 60
+    "total_stocks": 74,
+    "completed": 12,
+    "failed_or_pending": 62
   },
   "stocks": {
     "AASM": {
-      "status": "extraction_error",
-      "message": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe",
+      "status": "completed",
+      "message": "OK",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261158",
         "period": "2025",
         "posting_date": "2025-10-06",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-20T16:54:15",
-      "data": null
+      "updated_at": "2026-12-20T17:01:31",
+      "data": {
+        "symbol": "AASM",
+        "company_name": "Al-Abid Silk Mills Limited",
+        "as_of_date": "2025-06-30",
+        "period_label": "FY2025",
+        "currency_unit": "Rupees",
+        "long_term_investments": [],
+        "short_term_investments": [],
+        "total_long_term_value": 0,
+        "total_short_term_value": 0,
+        "extraction_notes": "Reviewed the financial statements including notes on financial instruments (Note 34 and Note 35) and equity disclosures. The company does not hold any long-term or short-term investments in equity, mutual funds, or debt securities as of June 30, 2025.",
+        "source_pages": [
+          30,
+          33,
+          38,
+          41,
+          42
+        ]
+      }
     },
     "AAL": {
       "status": "no_investment_notes_found",
@@ -28,7 +46,7 @@
         "posting_date": "2018-10-03",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-20T16:54:15",
+      "updated_at": "2026-12-20T17:01:31",
       "data": null
     },
     "786": {
@@ -40,7 +58,7 @@
         "posting_date": "2025-09-30",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-20T16:54:15",
+      "updated_at": "2026-12-20T17:01:31",
       "data": null
     },
     "AABS": {
@@ -52,20 +70,170 @@
         "posting_date": "2026-01-06",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-20T16:54:15",
+      "updated_at": "2026-12-20T17:01:31",
       "data": null
     },
     "ABL": {
-      "status": "extraction_error",
-      "message": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe",
+      "status": "completed",
+      "message": "OK",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=272255",
         "period": "2025",
         "posting_date": "2026-03-09",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-20T16:54:19",
-      "data": null
+      "updated_at": "2026-12-20T17:01:35",
+      "data": {
+        "symbol": "ABL",
+        "company_name": "Allied Bank Limited",
+        "as_of_date": "2025-12-31",
+        "period_label": "FY2025",
+        "currency_unit": "Rupees in \u2018000",
+        "long_term_investments": [
+          {
+            "investee_name": "ABL Asset Management Company Limited",
+            "psx_symbol": null,
+            "category": "unlisted_equity",
+            "classification": "subsidiary",
+            "shares_or_units": null,
+            "cost_value": 500000,
+            "carrying_or_market_value": 500000,
+            "ownership_pct": 100.0
+          },
+          {
+            "investee_name": "ABL Exchange Company Private Limited",
+            "psx_symbol": null,
+            "category": "unlisted_equity",
+            "classification": "subsidiary",
+            "shares_or_units": null,
+            "cost_value": 1500000,
+            "carrying_or_market_value": 1500000,
+            "ownership_pct": 100.0
+          },
+          {
+            "investee_name": "Pakistan Mortgage Refinance Co. Limited",
+            "psx_symbol": null,
+            "category": "unlisted_equity",
+            "classification": "FVOCI",
+            "shares_or_units": null,
+            "cost_value": 200000,
+            "carrying_or_market_value": 324563,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "1 Link Private Limited",
+            "psx_symbol": null,
+            "category": "unlisted_equity",
+            "classification": "FVOCI",
+            "shares_or_units": null,
+            "cost_value": 50000,
+            "carrying_or_market_value": 2274934,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Central Depository Company of Pakistan Limited.",
+            "psx_symbol": null,
+            "category": "unlisted_equity",
+            "classification": "FVOCI",
+            "shares_or_units": null,
+            "cost_value": 40300,
+            "carrying_or_market_value": 62371,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "First Women Bank Limited",
+            "psx_symbol": null,
+            "category": "unlisted_equity",
+            "classification": "FVOCI",
+            "shares_or_units": null,
+            "cost_value": 21200,
+            "carrying_or_market_value": 21200,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "SME Bank Limited",
+            "psx_symbol": null,
+            "category": "unlisted_equity",
+            "classification": "FVOCI",
+            "shares_or_units": null,
+            "cost_value": 5250,
+            "carrying_or_market_value": null,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Arabian Sea Country Club Limited",
+            "psx_symbol": null,
+            "category": "unlisted_equity",
+            "classification": "FVOCI",
+            "shares_or_units": null,
+            "cost_value": 5000,
+            "carrying_or_market_value": null,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Eastern Capital Limited",
+            "psx_symbol": null,
+            "category": "unlisted_equity",
+            "classification": "FVOCI",
+            "shares_or_units": null,
+            "cost_value": 5000,
+            "carrying_or_market_value": null,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "NIFT",
+            "psx_symbol": null,
+            "category": "unlisted_equity",
+            "classification": "FVOCI",
+            "shares_or_units": null,
+            "cost_value": 1527,
+            "carrying_or_market_value": 53464,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "PASSCO",
+            "psx_symbol": null,
+            "category": "unlisted_equity",
+            "classification": "FVOCI",
+            "shares_or_units": null,
+            "cost_value": 1000,
+            "carrying_or_market_value": 1000,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "SWIFT",
+            "psx_symbol": null,
+            "category": "other",
+            "classification": "FVOCI",
+            "shares_or_units": null,
+            "cost_value": 1770,
+            "carrying_or_market_value": 1770,
+            "ownership_pct": null
+          }
+        ],
+        "short_term_investments": [],
+        "total_long_term_value": 3224305,
+        "total_short_term_value": 0,
+        "extraction_notes": "Extracted from Note 8 (Investments) and Note 8.5 of ABL's 2025 Annual Report unconsolidated and consolidated financial statements. Subsidiaries and unlisted equity holdings with carrying/fair values are included.",
+        "source_pages": [
+          133,
+          138,
+          139,
+          140,
+          149,
+          160,
+          169,
+          176,
+          191,
+          196,
+          198,
+          199,
+          209,
+          220,
+          229,
+          239
+        ]
+      }
     },
     "AATM": {
       "status": "no_investment_notes_found",
@@ -76,32 +244,92 @@
         "posting_date": "2025-10-10",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-20T16:54:19",
+      "updated_at": "2026-12-20T17:01:35",
       "data": null
     },
     "ABOT": {
-      "status": "extraction_error",
-      "message": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe",
+      "status": "completed",
+      "message": "OK",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=273772",
         "period": "2025",
         "posting_date": "2026-04-08",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-20T16:54:19",
-      "data": null
+      "updated_at": "2026-12-20T17:01:36",
+      "data": {
+        "symbol": "ABOT",
+        "company_name": "Abbott Laboratories (Pakistan) Limited",
+        "as_of_date": "2025-12-31",
+        "period_label": "FY2025",
+        "currency_unit": "PKR in thousands",
+        "long_term_investments": [],
+        "short_term_investments": [],
+        "total_long_term_value": 0,
+        "total_short_term_value": 0,
+        "extraction_notes": "No explicit long-term or short-term investment portfolio tables (other than cash and cash equivalents and general mentions of placing funds in short-term bank deposits) were disclosed in the provided annual report excerpt pages.",
+        "source_pages": [
+          65,
+          81,
+          86,
+          96,
+          114,
+          117,
+          121,
+          122,
+          144,
+          160,
+          161
+        ]
+      }
     },
     "ACPL": {
-      "status": "extraction_error",
-      "message": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe",
+      "status": "completed",
+      "message": "OK",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=259047",
         "period": "2025",
         "posting_date": "2025-09-09",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-20T16:54:20",
-      "data": null
+      "updated_at": "2026-12-20T17:01:36",
+      "data": {
+        "symbol": "ACPL",
+        "company_name": "Attock Cement Pakistan Limited",
+        "as_of_date": "2025-06-30",
+        "period_label": "FY2025",
+        "currency_unit": "PKR in thousands",
+        "long_term_investments": [
+          {
+            "investee_name": "Attock Information Technology Services (Private) Limited",
+            "psx_symbol": null,
+            "category": "unlisted_equity",
+            "classification": "associate",
+            "shares_or_units": 450000,
+            "cost_value": null,
+            "carrying_or_market_value": 86942,
+            "ownership_pct": 10.0
+          }
+        ],
+        "short_term_investments": [],
+        "total_long_term_value": 86942,
+        "total_short_term_value": 0,
+        "extraction_notes": "Extracted from Note 5 'Long-Term Investments' for the year ended June 30, 2025.",
+        "source_pages": [
+          89,
+          90,
+          95,
+          96,
+          100,
+          104,
+          106,
+          114,
+          117,
+          120,
+          123,
+          125
+        ]
+      }
     },
     "ADMM": {
       "status": "no_investment_notes_found",
@@ -112,7 +340,7 @@
         "posting_date": "2025-10-03",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-20T16:54:23",
+      "updated_at": "2026-12-20T17:01:39",
       "data": null
     },
     "ADAMS": {
@@ -136,7 +364,7 @@
         "posting_date": "2022-10-11",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-20T16:54:23",
+      "updated_at": "2026-12-20T17:01:40",
       "data": null
     },
     "AEL": {
@@ -148,43 +376,65 @@
         "posting_date": "2023-10-04",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-20T16:54:23",
+      "updated_at": "2026-12-20T17:01:41",
       "data": null
     },
     "AGHA": {
-      "status": "extraction_error",
-      "message": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe",
+      "status": "completed",
+      "message": "OK",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261077",
         "period": "2025",
         "posting_date": "2025-10-03",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-20T16:54:25",
-      "data": null
+      "updated_at": "2026-12-20T17:01:42",
+      "data": {
+        "symbol": "AGHA",
+        "company_name": "Agha Steel Industries Limited",
+        "as_of_date": "2025-06-30",
+        "period_label": "FY2025",
+        "currency_unit": "PKR in thousands",
+        "long_term_investments": [],
+        "short_term_investments": [],
+        "total_long_term_value": 0,
+        "total_short_term_value": 0,
+        "extraction_notes": "Reviewed all financial statement notes provided in the annual report excerpt. No long-term investments or short-term investments (such as equity securities, mutual funds, or term deposits) are reported on the statement of financial position or notes.",
+        "source_pages": [
+          46,
+          56,
+          59,
+          60,
+          64,
+          67,
+          68,
+          80,
+          83
+        ]
+      }
     },
     "AGIL": {
       "status": "extraction_error",
-      "message": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe",
+      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=259686",
         "period": "2025",
         "posting_date": "2025-09-22",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-20T16:54:27",
+      "updated_at": "2026-12-20T17:01:44",
       "data": null
     },
     "AGIC": {
       "status": "extraction_error",
-      "message": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe",
+      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=273662",
         "period": "2025",
         "posting_date": "2026-04-07",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-20T16:54:27",
+      "updated_at": "2026-12-20T17:01:42",
       "data": null
     },
     "AGL": {
@@ -196,7 +446,7 @@
         "posting_date": "2026-02-20",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-20T16:54:27",
+      "updated_at": "2026-12-20T17:01:44",
       "data": null
     },
     "AGP": {
@@ -220,127 +470,371 @@
         "posting_date": "2026-01-07",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-20T16:54:30",
+      "updated_at": "2026-12-20T17:01:47",
       "data": null
     },
     "AHCL": {
       "status": "extraction_error",
-      "message": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe",
+      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261017",
         "period": "2025",
         "posting_date": "2025-10-03",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-20T16:54:33",
+      "updated_at": "2026-12-20T17:01:50",
       "data": null
     },
     "AGTL": {
-      "status": "extraction_error",
-      "message": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe",
+      "status": "completed",
+      "message": "OK",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=273411",
         "period": "2025",
         "posting_date": "2026-04-02",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-20T16:54:32",
-      "data": null
+      "updated_at": "2026-12-20T17:01:48",
+      "data": {
+        "symbol": "AGTL",
+        "company_name": "Al-Ghazi Tractors Limited",
+        "as_of_date": "2025-12-31",
+        "period_label": "FY2025",
+        "currency_unit": "PKR in thousand",
+        "long_term_investments": [],
+        "short_term_investments": [],
+        "total_long_term_value": 0,
+        "total_short_term_value": 0,
+        "extraction_notes": "Reviewed the financial statements and notes up to December 31, 2025. No explicit Long-Term or Short-Term Investments schedule or balances (other than cash and cash equivalents and gratuity fund plan asset holdings) were reported in the financial statements.",
+        "source_pages": [
+          83,
+          84,
+          89,
+          91,
+          112,
+          113,
+          114,
+          115,
+          122,
+          123,
+          128
+        ]
+      }
     },
     "AHL": {
-      "status": "extraction_error",
-      "message": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe",
+      "status": "completed",
+      "message": "OK",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=260582",
         "period": "2025",
         "posting_date": "2025-09-30",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-20T16:54:34",
-      "data": null
+      "updated_at": "2026-12-20T17:01:53",
+      "data": {
+        "symbol": "AHL",
+        "company_name": "Arif Habib Limited",
+        "as_of_date": "2025-06-30",
+        "period_label": "FY2025",
+        "currency_unit": "PKR",
+        "long_term_investments": [
+          {
+            "investee_name": "Rayaan Commodities (Private) Limited",
+            "psx_symbol": null,
+            "category": "unlisted_equity",
+            "classification": "subsidiary",
+            "shares_or_units": 3800000,
+            "cost_value": 38000000,
+            "carrying_or_market_value": 38000000,
+            "ownership_pct": 100.0
+          },
+          {
+            "investee_name": "ISE Towers REIT Management Company Limited",
+            "psx_symbol": null,
+            "category": "unlisted_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 3034604,
+            "cost_value": 33380639,
+            "carrying_or_market_value": 31954370,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "LSE Capital Limited",
+            "psx_symbol": null,
+            "category": "unlisted_equity",
+            "classification": "FVTPL",
+            "shares_or_units": null,
+            "cost_value": null,
+            "carrying_or_market_value": 1471764,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "LSE Ventures Limited",
+            "psx_symbol": null,
+            "category": "unlisted_equity",
+            "classification": "FVTPL",
+            "shares_or_units": null,
+            "cost_value": null,
+            "carrying_or_market_value": 9692327,
+            "ownership_pct": null
+          }
+        ],
+        "short_term_investments": [
+          {
+            "investee_name": "Quoted Equity Securities",
+            "psx_symbol": null,
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": null,
+            "cost_value": 1028862227,
+            "carrying_or_market_value": 1016271093,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Quoted Debt Securities",
+            "psx_symbol": null,
+            "category": "sukuk_tfc",
+            "classification": "FVTPL",
+            "shares_or_units": null,
+            "cost_value": null,
+            "carrying_or_market_value": 59429642,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Investment in mutual funds",
+            "psx_symbol": null,
+            "category": "mutual_fund",
+            "classification": "FVTPL",
+            "shares_or_units": null,
+            "cost_value": null,
+            "carrying_or_market_value": 25882019,
+            "ownership_pct": null
+          }
+        ],
+        "total_long_term_value": 81118461,
+        "total_short_term_value": 1101582754,
+        "extraction_notes": "Extracted from Notes 7 and 11 of the unconsolidated and consolidated financial statements for the year ended June 30, 2025.",
+        "source_pages": [
+          86,
+          108,
+          114,
+          120,
+          128,
+          131,
+          139,
+          151,
+          154,
+          156,
+          174,
+          180,
+          199,
+          211,
+          214,
+          216
+        ]
+      }
     },
     "AHTM": {
-      "status": "extraction_error",
-      "message": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe",
+      "status": "completed",
+      "message": "OK",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261885",
         "period": "2025",
         "posting_date": "2025-10-09",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-20T16:54:36",
-      "data": null
+      "updated_at": "2026-12-20T17:01:53",
+      "data": {
+        "symbol": "AHTM",
+        "company_name": "Ahmad Hassan Textile Mills Limited",
+        "as_of_date": "2025-06-30",
+        "period_label": "FY2025",
+        "currency_unit": "Rupees",
+        "long_term_investments": [],
+        "short_term_investments": [],
+        "total_long_term_value": 0,
+        "total_short_term_value": 0,
+        "extraction_notes": "No explicit long-term or short-term investment schedules or specific asset holdings tables were found in the provided excerpts, although short-term investments and dividend income are mentioned in the cash flows.",
+        "source_pages": [
+          30,
+          36,
+          42,
+          43,
+          57
+        ]
+      }
     },
     "AKBL": {
       "status": "extraction_error",
-      "message": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe",
+      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=270925",
         "period": "2025",
         "posting_date": "2026-02-24",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-20T16:54:38",
+      "updated_at": "2026-12-20T17:01:59",
       "data": null
     },
     "AICL": {
       "status": "extraction_error",
-      "message": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe",
+      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=273742",
         "period": "2025",
         "posting_date": "2026-04-08",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-20T16:54:37",
+      "updated_at": "2026-12-20T17:01:54",
       "data": null
     },
     "AKDCL": {
       "status": "extraction_error",
-      "message": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe",
+      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=153763",
         "period": "2020",
         "posting_date": "2020-10-05",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-20T16:54:39",
+      "updated_at": "2026-12-20T17:01:59",
       "data": null
     },
     "AIRLINK": {
       "status": "extraction_error",
-      "message": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe",
+      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=260727",
         "period": "2025",
         "posting_date": "2025-10-01",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-20T16:54:38",
+      "updated_at": "2026-12-20T17:01:58",
       "data": null
     },
     "AKDSL": {
-      "status": "extraction_error",
-      "message": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe",
+      "status": "completed",
+      "message": "OK",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261327",
         "period": "2025",
         "posting_date": "2025-10-06",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-20T16:54:42",
-      "data": null
+      "updated_at": "2026-12-20T17:02:03",
+      "data": {
+        "symbol": "AKDSL",
+        "company_name": "AKD Securities Limited",
+        "as_of_date": "2025-06-30",
+        "period_label": "FY2025",
+        "currency_unit": "Rupees",
+        "long_term_investments": [
+          {
+            "investee_name": "Structured Venture (Private) Limited (SVPL)",
+            "psx_symbol": null,
+            "category": "unlisted_equity",
+            "classification": "subsidiary",
+            "shares_or_units": null,
+            "cost_value": 488581200,
+            "carrying_or_market_value": 0,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Pakistan Stock Exchange Limited",
+            "psx_symbol": "PSX",
+            "category": "listed_equity",
+            "classification": "FVOCI",
+            "shares_or_units": null,
+            "cost_value": null,
+            "carrying_or_market_value": null,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Al Jomaih Power Limited",
+            "psx_symbol": null,
+            "category": "unlisted_equity",
+            "classification": "FVOCI",
+            "shares_or_units": 3370,
+            "cost_value": 184190000,
+            "carrying_or_market_value": 440084943,
+            "ownership_pct": 1.55
+          },
+          {
+            "investee_name": "New Horizon Exploration and Production Limited",
+            "psx_symbol": null,
+            "category": "unlisted_equity",
+            "classification": "FVOCI",
+            "shares_or_units": null,
+            "cost_value": null,
+            "carrying_or_market_value": null,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Garden View Apartment REIT (formerly Park View Apartment REIT)",
+            "psx_symbol": null,
+            "category": "mutual_fund",
+            "classification": "FVTPL",
+            "shares_or_units": 25678000,
+            "cost_value": 256780000,
+            "carrying_or_market_value": 343004673,
+            "ownership_pct": 11.91
+          }
+        ],
+        "short_term_investments": [
+          {
+            "investee_name": "Quoted Equity Securities",
+            "psx_symbol": null,
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": null,
+            "cost_value": 3572043186,
+            "carrying_or_market_value": 5432003716,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Pace Pakistan Ltd. Term Finance Certificates",
+            "psx_symbol": null,
+            "category": "sukuk_tfc",
+            "classification": "FVTPL",
+            "shares_or_units": 4000,
+            "cost_value": 18147464,
+            "carrying_or_market_value": 0,
+            "ownership_pct": null
+          }
+        ],
+        "total_long_term_value": 1012121168,
+        "total_short_term_value": 5432003716,
+        "extraction_notes": "Extracted from Note 10 (Long Term Investments) and Note 14 (Short-Term Investments) of the unconsolidated and consolidated financial statements for the year ended June 30, 2025.",
+        "source_pages": [
+          42,
+          43,
+          45,
+          50,
+          52,
+          55,
+          61,
+          62,
+          70,
+          71,
+          73,
+          77,
+          78,
+          79,
+          82,
+          89
+        ]
+      }
     },
     "AKDHL": {
       "status": "extraction_error",
-      "message": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe",
+      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261602",
         "period": "2025",
         "posting_date": "2025-10-07",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-20T16:54:41",
+      "updated_at": "2026-12-20T17:02:01",
       "data": null
     },
     "AKGL": {
@@ -357,14 +851,14 @@
     },
     "AKZO": {
       "status": "extraction_error",
-      "message": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe",
+      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=145599",
         "period": "2019",
         "posting_date": "2020-04-09",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-20T16:54:44",
+      "updated_at": "2026-12-20T17:02:03",
       "data": null
     },
     "ALAC": {
@@ -381,26 +875,26 @@
     },
     "ALIFE": {
       "status": "extraction_error",
-      "message": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe",
+      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=273566",
         "period": "2025",
         "posting_date": "2026-04-06",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-20T16:54:46",
+      "updated_at": "2026-12-20T17:02:06",
       "data": null
     },
     "ALNRS": {
       "status": "extraction_error",
-      "message": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe",
+      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=268744",
         "period": "2025",
         "posting_date": "2026-01-15",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-20T16:54:47",
+      "updated_at": "2026-12-20T17:02:07",
       "data": null
     },
     "ALQT": {
@@ -417,14 +911,14 @@
     },
     "ALTN": {
       "status": "extraction_error",
-      "message": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe",
+      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=260926",
         "period": "2025",
         "posting_date": "2025-10-03",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-20T16:54:50",
+      "updated_at": "2026-12-20T17:02:09",
       "data": null
     },
     "AMBL": {
@@ -441,14 +935,14 @@
     },
     "AMTEX": {
       "status": "extraction_error",
-      "message": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe",
+      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261814",
         "period": "2025",
         "posting_date": "2025-10-08",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-20T16:54:51",
+      "updated_at": "2026-12-20T17:02:10",
       "data": null
     },
     "ANL": {
@@ -460,19 +954,19 @@
         "posting_date": "2025-10-06",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-20T16:54:51",
+      "updated_at": "2026-12-20T17:02:10",
       "data": null
     },
     "ANSM": {
       "status": "extraction_error",
-      "message": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe",
+      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=268467",
         "period": "2025",
         "posting_date": "2026-01-08",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-20T16:54:52",
+      "updated_at": "2026-12-20T17:02:12",
       "data": null
     },
     "ANTM": {
@@ -484,7 +978,7 @@
         "posting_date": "2025-10-10",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-20T16:54:53",
+      "updated_at": "2026-12-20T17:02:13",
       "data": null
     },
     "APOT": {
@@ -501,14 +995,14 @@
     },
     "APL": {
       "status": "extraction_error",
-      "message": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe",
+      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=260891",
         "period": "2025",
         "posting_date": "2025-10-03",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-20T16:54:54",
+      "updated_at": "2026-12-20T17:02:14",
       "data": null
     },
     "ARCTM": {
@@ -525,14 +1019,14 @@
     },
     "ARM": {
       "status": "extraction_error",
-      "message": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe",
+      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=216526",
         "period": "2023",
         "posting_date": "2023-10-04",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-20T16:54:57",
+      "updated_at": "2026-12-20T17:02:16",
       "data": null
     },
     "ARMG": {
@@ -546,50 +1040,50 @@
     },
     "ARPAK": {
       "status": "extraction_error",
-      "message": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe",
+      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261929",
         "period": "2025",
         "posting_date": "2025-10-09",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-20T16:54:59",
+      "updated_at": "2026-12-20T17:02:16",
       "data": null
     },
     "ARUJ": {
       "status": "extraction_error",
-      "message": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe",
+      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=265641",
         "period": "2025",
         "posting_date": "2025-11-13",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-20T16:55:00",
+      "updated_at": "2026-12-20T17:02:19",
       "data": null
     },
     "ASC": {
       "status": "extraction_error",
-      "message": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe",
+      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=139033",
         "period": "2109",
         "posting_date": "2019-11-07",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-20T16:55:02",
+      "updated_at": "2026-12-20T17:02:20",
       "data": null
     },
     "ARPL": {
       "status": "extraction_error",
-      "message": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe",
+      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=266685",
         "period": "2025",
         "posting_date": "2025-12-02",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-20T16:55:00",
+      "updated_at": "2026-12-20T17:02:19",
       "data": null
     },
     "ASHT": {
@@ -618,14 +1112,14 @@
     },
     "ASL": {
       "status": "extraction_error",
-      "message": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe",
+      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=260195",
         "period": "2025",
         "posting_date": "2025-09-26",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-20T16:55:05",
+      "updated_at": "2026-12-20T17:02:23",
       "data": null
     },
     "ASRL": {
@@ -642,14 +1136,14 @@
     },
     "ASLCPS": {
       "status": "extraction_error",
-      "message": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe",
+      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=ASLCPS_Q4_2017",
         "period": "2017",
         "posting_date": "2018-01-22",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-20T16:55:07",
+      "updated_at": "2026-12-20T17:02:23",
       "data": null
     },
     "ASTL": {
@@ -678,50 +1172,492 @@
     },
     "ATBA": {
       "status": "extraction_error",
-      "message": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe",
+      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=258999",
         "period": "2025",
         "posting_date": "2025-09-08",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-20T16:55:10",
+      "updated_at": "2026-12-20T17:02:25",
       "data": null
     },
     "ATIL": {
       "status": "extraction_error",
-      "message": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe",
+      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=273204",
         "period": "2025",
         "posting_date": "2026-03-30",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-20T16:55:11",
+      "updated_at": "2026-12-20T17:02:27",
       "data": null
     },
     "ATLH": {
-      "status": "extraction_error",
-      "message": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe",
+      "status": "completed",
+      "message": "OK",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=254726",
         "period": "2025",
         "posting_date": "2025-06-03",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-20T16:55:12",
-      "data": null
+      "updated_at": "2026-12-20T17:02:27",
+      "data": {
+        "symbol": "ATLH",
+        "company_name": "Atlas Honda Limited",
+        "as_of_date": "2025-03-31",
+        "period_label": "FY2025",
+        "currency_unit": "PKR in thousands",
+        "long_term_investments": [
+          {
+            "investee_name": "Atlas Hitec (Private) Limited",
+            "psx_symbol": null,
+            "category": "unlisted_equity",
+            "classification": "associate",
+            "shares_or_units": 19000000,
+            "cost_value": null,
+            "carrying_or_market_value": 400519,
+            "ownership_pct": 29.23
+          }
+        ],
+        "short_term_investments": [
+          {
+            "investee_name": "Atlas Money Market Fund",
+            "psx_symbol": null,
+            "category": "mutual_fund",
+            "classification": "FVTPL",
+            "shares_or_units": 16168484,
+            "cost_value": null,
+            "carrying_or_market_value": 356731,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Atlas Islamic Stock Fund",
+            "psx_symbol": null,
+            "category": "mutual_fund",
+            "classification": "FVTPL",
+            "shares_or_units": 9246368,
+            "cost_value": null,
+            "carrying_or_market_value": 453128,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Atlas Income Fund",
+            "psx_symbol": null,
+            "category": "mutual_fund",
+            "classification": "FVTPL",
+            "shares_or_units": 453128,
+            "cost_value": null,
+            "carrying_or_market_value": 7660530,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Atlas Liquid Fund",
+            "psx_symbol": null,
+            "category": "mutual_fund",
+            "classification": "FVTPL",
+            "shares_or_units": 14068405,
+            "cost_value": null,
+            "carrying_or_market_value": 7872523,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Lakson Money Market Fund",
+            "psx_symbol": null,
+            "category": "mutual_fund",
+            "classification": "FVTPL",
+            "shares_or_units": 4298952,
+            "cost_value": null,
+            "carrying_or_market_value": 494760,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Lakson Income Fund",
+            "psx_symbol": null,
+            "category": "mutual_fund",
+            "classification": "FVTPL",
+            "shares_or_units": 2850364,
+            "cost_value": null,
+            "carrying_or_market_value": 329885,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "UBL Money Market Fund",
+            "psx_symbol": null,
+            "category": "mutual_fund",
+            "classification": "FVTPL",
+            "shares_or_units": 9712447,
+            "cost_value": null,
+            "carrying_or_market_value": 1094945,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Market Treasury Bills",
+            "psx_symbol": null,
+            "category": "govt_securities",
+            "classification": "amortized_cost",
+            "shares_or_units": null,
+            "cost_value": null,
+            "carrying_or_market_value": 5999990,
+            "ownership_pct": null
+          }
+        ],
+        "total_long_term_value": 400519,
+        "total_short_term_value": 30048664,
+        "extraction_notes": "Extracted from Note 8 (Long term investments) and Note 17 (Short term investments) of the financial statements for the year ended March 31, 2025.",
+        "source_pages": [
+          159,
+          164,
+          166,
+          167,
+          168,
+          175,
+          177,
+          186,
+          204,
+          207,
+          208,
+          221,
+          223,
+          225,
+          226,
+          228
+        ]
+      }
     },
     "ATRL": {
       "status": "extraction_error",
-      "message": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe",
+      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=260900",
         "period": "2025",
         "posting_date": "2025-10-03",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-20T16:55:13",
+      "updated_at": "2026-12-20T17:02:29",
+      "data": null
+    },
+    "AVN": {
+      "status": "no_investment_notes_found",
+      "message": "Skipped: no_investment_notes_found",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=252809",
+        "period": "2024",
+        "posting_date": "2025-04-30",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T17:02:32",
+      "data": null
+    },
+    "AWTX": {
+      "status": "no_investment_notes_found",
+      "message": "Skipped: no_investment_notes_found",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261356",
+        "period": "2025",
+        "posting_date": "2025-10-06",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T17:02:33",
+      "data": null
+    },
+    "AWWAL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=195779",
+        "period": "2022",
+        "posting_date": "2022-10-25",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T17:02:34",
+      "data": {
+        "symbol": "AWWAL",
+        "company_name": "Awwal Modaraba",
+        "as_of_date": "2022-06-30",
+        "period_label": "FY2022",
+        "currency_unit": "Rupees",
+        "long_term_investments": [],
+        "short_term_investments": [],
+        "total_long_term_value": 0,
+        "total_short_term_value": 0,
+        "extraction_notes": "The provided pages discuss accounting policies and certificate capital, statutory reserves, and unrealized gain/loss on FVTOCI investments (Note 19 shows total market value of investments of Rs. 179,162,606 and cost of Rs. 173,000,000), but no detailed schedule of specific long-term or short-term investment holdings with investee names was present in the excerpt.",
+        "source_pages": [
+          32,
+          33,
+          44
+        ]
+      }
+    },
+    "AYTM": {
+      "status": "extraction_error",
+      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=136310",
+        "period": "2019",
+        "posting_date": "2019-10-07",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T17:02:36",
+      "data": null
+    },
+    "BAFL": {
+      "status": "extraction_error",
+      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=272034",
+        "period": "2025",
+        "posting_date": "2026-03-05",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T17:02:37",
+      "data": null
+    },
+    "BAPL": {
+      "status": "extraction_error",
+      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=266702",
+        "period": "2025",
+        "posting_date": "2025-12-03",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T17:02:39",
+      "data": null
+    },
+    "BBFL": {
+      "status": "no_annual_pdf_found",
+      "message": "No Annual Report PDF URL found",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-20T17:02:43",
+      "data": null
+    },
+    "BAHL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=272165",
+        "period": "2025",
+        "posting_date": "2026-03-06",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T17:02:38",
+      "data": {
+        "symbol": "BAHL",
+        "company_name": "Bank Al Habib Limited",
+        "as_of_date": "2025-12-31",
+        "period_label": "FY2025",
+        "currency_unit": "PKR in thousands",
+        "long_term_investments": [
+          {
+            "investee_name": "AL Habib Money Market Fund",
+            "psx_symbol": null,
+            "category": "mutual_fund",
+            "classification": "associate",
+            "shares_or_units": 6000000,
+            "cost_value": 526998,
+            "carrying_or_market_value": 526998,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "AL Habib Islamic Cash Fund",
+            "psx_symbol": null,
+            "category": "mutual_fund",
+            "classification": "associate",
+            "shares_or_units": 1000000,
+            "cost_value": 100000,
+            "carrying_or_market_value": 100000,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "AL Habib Islamic Savings Fund",
+            "psx_symbol": null,
+            "category": "mutual_fund",
+            "classification": "associate",
+            "shares_or_units": 1000000,
+            "cost_value": 100000,
+            "carrying_or_market_value": 100000,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "AL Habib Income Fund",
+            "psx_symbol": null,
+            "category": "mutual_fund",
+            "classification": "associate",
+            "shares_or_units": 3845202,
+            "cost_value": 400000,
+            "carrying_or_market_value": 400000,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "AL Habib Stock Fund",
+            "psx_symbol": null,
+            "category": "mutual_fund",
+            "classification": "associate",
+            "shares_or_units": 23499584,
+            "cost_value": 4000000,
+            "carrying_or_market_value": 4000000,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "AL Habib Cash Fund",
+            "psx_symbol": null,
+            "category": "mutual_fund",
+            "classification": "associate",
+            "shares_or_units": 33307275,
+            "cost_value": 3349997,
+            "carrying_or_market_value": 3349997,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "AL Habib Islamic Stock Fund",
+            "psx_symbol": null,
+            "category": "mutual_fund",
+            "classification": "associate",
+            "shares_or_units": 11151719,
+            "cost_value": 2000000,
+            "carrying_or_market_value": 2000000,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "AL Habib Islamic Income Fund",
+            "psx_symbol": null,
+            "category": "mutual_fund",
+            "classification": "associate",
+            "shares_or_units": 250421,
+            "cost_value": 24656,
+            "carrying_or_market_value": 24656,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "AL Habib Capital Markets (Private) Limited",
+            "psx_symbol": null,
+            "category": "unlisted_equity",
+            "classification": "subsidiary",
+            "shares_or_units": 20000000,
+            "cost_value": 200000,
+            "carrying_or_market_value": 200000,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "AL Habib Asset Management Limited",
+            "psx_symbol": null,
+            "category": "unlisted_equity",
+            "classification": "subsidiary",
+            "shares_or_units": 75000000,
+            "cost_value": 683250,
+            "carrying_or_market_value": 683250,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "AL Habib Exchange Company (Private) Limited",
+            "psx_symbol": null,
+            "category": "unlisted_equity",
+            "classification": "subsidiary",
+            "shares_or_units": 300000000,
+            "cost_value": 3000000,
+            "carrying_or_market_value": 3000000,
+            "ownership_pct": null
+          }
+        ],
+        "short_term_investments": [],
+        "total_long_term_value": 14384901,
+        "total_short_term_value": 0,
+        "extraction_notes": "Extracted from Note 8 (Investments) and associated subsections (8.6 Associates and 8.7 Subsidiaries) of BAHL Annual Report.",
+        "source_pages": [
+          57,
+          68,
+          69,
+          71,
+          73,
+          91,
+          111,
+          128,
+          145,
+          200,
+          203,
+          204,
+          224,
+          245,
+          262,
+          279
+        ]
+      }
+    },
+    "BATA": {
+      "status": "extraction_error",
+      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=276593",
+        "period": "2025",
+        "posting_date": "2026-05-04",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T17:02:42",
+      "data": null
+    },
+    "BCL": {
+      "status": "no_investment_notes_found",
+      "message": "Skipped: no_investment_notes_found",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=260436",
+        "period": "2025",
+        "posting_date": "2025-09-30",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T17:02:44",
+      "data": null
+    },
+    "BCML": {
+      "status": "scanned_pdf",
+      "message": "Skipped: scanned_pdf",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=173266",
+        "period": "2021",
+        "posting_date": "2021-10-04",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T17:02:46",
+      "data": null
+    },
+    "BECO": {
+      "status": "extraction_error",
+      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261855",
+        "period": "2025",
+        "posting_date": "2025-10-09",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T17:02:46",
+      "data": null
+    },
+    "BELA": {
+      "status": "scanned_pdf",
+      "message": "Skipped: scanned_pdf",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=203247",
+        "period": "2022",
+        "posting_date": "2023-02-28",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T17:02:47",
+      "data": null
+    },
+    "BAFS": {
+      "status": "extraction_error",
+      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=268261",
+        "period": "2025",
+        "posting_date": "2026-01-05",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T17:02:38",
       "data": null
     }
   }
