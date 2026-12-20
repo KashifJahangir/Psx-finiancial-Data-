@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-20T16:08:03",
+  "updated_at": "2026-12-20T16:15:33",
   "last_scope": "custom:1",
   "summary": {
     "total_stocks": 664,
@@ -452,7 +452,7 @@
           },
           {
             "name": "National Refinery Limited",
-            "psx_symbol": null,
+            "psx_symbol": "NRL",
             "item_or_service": "Refined products and raw materials",
             "is_related_party": true
           },
@@ -1196,8 +1196,8 @@
         "associates": [
           {
             "name": "Arif Habib Dolmen REIT Management Limited",
-            "psx_symbol": "AHCL",
-            "is_listed": true,
+            "psx_symbol": null,
+            "is_listed": false,
             "ownership_pct": null,
             "business_activity": "Management of REIT schemes and funds"
           }
@@ -1226,7 +1226,7 @@
           },
           {
             "name": "JS Global Capital Limited",
-            "psx_symbol": null,
+            "psx_symbol": "JSGCL",
             "source": "sector_peer",
             "reason": "Direct brokerage and financial services peer"
           },
@@ -1294,7 +1294,7 @@
           },
           {
             "name": "SNGPL",
-            "psx_symbol": null,
+            "psx_symbol": "SNGP",
             "item_or_service": "Natural Gas",
             "is_related_party": false
           }
@@ -1408,7 +1408,7 @@
           },
           {
             "name": "United Insurance Company of Pakistan Limited",
-            "psx_symbol": null,
+            "psx_symbol": "UNIC",
             "source": "sector_peer",
             "reason": "Direct general insurance sector peer on PSX"
           }
@@ -1490,7 +1490,7 @@
           },
           {
             "name": "Systems Limited",
-            "psx_symbol": null,
+            "psx_symbol": "SYS",
             "source": "sector_peer",
             "reason": "Technology sector peer on PSX"
           },
@@ -1797,7 +1797,7 @@
           },
           {
             "name": "JS Global Capital Limited",
-            "psx_symbol": null,
+            "psx_symbol": "JSGCL",
             "source": "sector_peer",
             "reason": "Full-service brokerage and advisory peer"
           }
@@ -2196,7 +2196,7 @@
           },
           {
             "name": "Siemens (Pakistan) Engineering Company Limited",
-            "psx_symbol": null,
+            "psx_symbol": "SIEM",
             "item_or_service": "Purchase of goods and maintenance services",
             "is_related_party": true
           }
@@ -2503,8 +2503,8 @@
         "associates": [
           {
             "name": "National Refinery Limited",
-            "psx_symbol": null,
-            "is_listed": false,
+            "psx_symbol": "NRL",
+            "is_listed": true,
             "ownership_pct": 1.0,
             "business_activity": "Manufacturing production and sale of petroleum products"
           },
@@ -2532,13 +2532,13 @@
           },
           {
             "name": "National Refinery Limited",
-            "psx_symbol": null,
+            "psx_symbol": "NRL",
             "item_or_service": "Petroleum products",
             "is_related_party": true
           },
           {
             "name": "The Attock Oil Company Limited",
-            "psx_symbol": null,
+            "psx_symbol": "ATRL",
             "item_or_service": "Petroleum products and services",
             "is_related_party": true
           },
@@ -2576,7 +2576,7 @@
           },
           {
             "name": "National Refinery Limited",
-            "psx_symbol": null,
+            "psx_symbol": "NRL",
             "item_or_service": "Petroleum products",
             "is_related_party": true
           }
@@ -3026,7 +3026,7 @@
         "competitors": [
           {
             "name": "Dynea Pakistan Limited",
-            "psx_symbol": null,
+            "psx_symbol": "DYNO",
             "source": "sector_peer",
             "reason": "Direct chemical sector peer in Pakistan"
           },
@@ -3161,7 +3161,7 @@
           },
           {
             "name": "National Foods Limited",
-            "psx_symbol": null,
+            "psx_symbol": "NATF",
             "source": "sector_peer",
             "reason": "Direct food products and processing peer on PSX"
           }
@@ -3294,7 +3294,7 @@
         "competitors": [
           {
             "name": "International Steels Limited",
-            "psx_symbol": null,
+            "psx_symbol": "ISL",
             "source": "pdf_report",
             "reason": "Direct flat steel producer peer in Pakistan"
           },
@@ -3815,8 +3815,8 @@
         "associates": [
           {
             "name": "National Refinery Limited",
-            "psx_symbol": null,
-            "is_listed": false,
+            "psx_symbol": "NRL",
+            "is_listed": true,
             "ownership_pct": 25.0,
             "business_activity": "Refining of crude oil and producing petroleum products."
           },
@@ -3897,19 +3897,19 @@
         "competitors": [
           {
             "name": "National Refinery Limited",
-            "psx_symbol": null,
+            "psx_symbol": "NRL",
             "source": "pdf_report",
             "reason": "Direct regional refinery competitor in Pakistan"
           },
           {
             "name": "Pakistan Refinery Limited",
-            "psx_symbol": null,
+            "psx_symbol": "PRL",
             "source": "sector_peer",
             "reason": "Direct refinery sector peer on PSX"
           },
           {
             "name": "Byco Petroleum Pakistan Limited (Cnergyico PK)",
-            "psx_symbol": "CNERGY",
+            "psx_symbol": null,
             "source": "sector_peer",
             "reason": "Direct oil refinery peer on PSX"
           }
@@ -4044,8 +4044,8 @@
         "associates": [
           {
             "name": "KASB Modaraba",
-            "psx_symbol": null,
-            "is_listed": false,
+            "psx_symbol": "KASBM",
+            "is_listed": true,
             "ownership_pct": null,
             "business_activity": "Modaraba company under common management"
           },
@@ -4058,8 +4058,8 @@
           },
           {
             "name": "First Pak Modaraba",
-            "psx_symbol": null,
-            "is_listed": false,
+            "psx_symbol": "PAKMI",
+            "is_listed": true,
             "ownership_pct": null,
             "business_activity": "Modaraba company under common management"
           }
@@ -4076,7 +4076,7 @@
         "competitors": [
           {
             "name": "KASB Modaraba",
-            "psx_symbol": null,
+            "psx_symbol": "KASBM",
             "source": "pdf_report",
             "reason": "Modaraba sector peer under common management"
           },
@@ -4088,7 +4088,7 @@
           },
           {
             "name": "First Pak Modaraba",
-            "psx_symbol": null,
+            "psx_symbol": "PAKMI",
             "source": "pdf_report",
             "reason": "Modaraba sector peer under common management"
           },
@@ -4540,7 +4540,7 @@
           },
           {
             "name": "Linde Pakistan Limited",
-            "psx_symbol": null,
+            "psx_symbol": "LINDE",
             "source": "sector_peer",
             "reason": "Direct industrial and medical gases competitor"
           }
@@ -4733,7 +4733,7 @@
         "competitors": [
           {
             "name": "Agha Steel Industries Limited",
-            "psx_symbol": "AGHA",
+            "psx_symbol": null,
             "source": "sector_peer",
             "reason": "Direct steel and billet manufacturing peer"
           }
@@ -5191,7 +5191,7 @@
           },
           {
             "name": "Karam Ceramics Limited",
-            "psx_symbol": null,
+            "psx_symbol": "KCL",
             "source": "sector_peer",
             "reason": "Direct glass and ceramics sector peer in Pakistan"
           }
@@ -5544,7 +5544,7 @@
           },
           {
             "name": "JS Global Capital Limited",
-            "psx_symbol": null,
+            "psx_symbol": "JSGCL",
             "source": "sector_peer",
             "reason": "Direct PSX-listed brokerage and equity house"
           }
@@ -5681,7 +5681,7 @@
           },
           {
             "name": "National Foods Limited",
-            "psx_symbol": null,
+            "psx_symbol": "NATF",
             "source": "sector_peer",
             "reason": "Peer in consumer food products segment"
           },
@@ -6091,7 +6091,7 @@
         "suppliers": [
           {
             "name": "Byco Petroleum Pakistan Limited",
-            "psx_symbol": null,
+            "psx_symbol": "BYCO",
             "item_or_service": "Liquefied Petroleum Gas (LPG) supply",
             "is_related_party": false
           }
@@ -6492,7 +6492,7 @@
           },
           {
             "name": "Agriautos Industries Limited",
-            "psx_symbol": null,
+            "psx_symbol": "AGIL",
             "source": "sector_peer",
             "reason": "Auto parts manufacturer peer on PSX"
           },
@@ -6598,13 +6598,13 @@
           },
           {
             "name": "National Refinery Limited",
-            "psx_symbol": null,
+            "psx_symbol": "NRL",
             "source": "sector_peer",
             "reason": "Direct petroleum refinery sector peer on PSX"
           },
           {
             "name": "Pakistan Refinery Limited",
-            "psx_symbol": null,
+            "psx_symbol": "PRL",
             "source": "sector_peer",
             "reason": "Direct petroleum refinery sector peer on PSX"
           }
@@ -6753,8 +6753,8 @@
           },
           {
             "name": "Jubilee Spinning and Weaving Mills Limited",
-            "psx_symbol": null,
-            "is_listed": false,
+            "psx_symbol": "JUBS",
+            "is_listed": true,
             "ownership_pct": 0.0,
             "business_activity": "Manufacturing and selling of yarn and raw cotton"
           }
@@ -7480,7 +7480,7 @@
           },
           {
             "name": "Pakistan Cables Limited",
-            "psx_symbol": null,
+            "psx_symbol": "PCAL",
             "item_or_service": "Goods",
             "is_related_party": true
           }
@@ -7606,7 +7606,7 @@
           },
           {
             "name": "Ellahi Crescent Textile Mills Limited",
-            "psx_symbol": null,
+            "psx_symbol": "CRTM",
             "source": "sector_peer",
             "reason": "Direct textile sector peer on PSX"
           }
@@ -7938,13 +7938,13 @@
           },
           {
             "name": "National Refinery Limited",
-            "psx_symbol": null,
+            "psx_symbol": "NRL",
             "source": "sector_peer",
             "reason": "Direct oil refinery peer on PSX"
           },
           {
             "name": "Pakistan Refinery Limited",
-            "psx_symbol": null,
+            "psx_symbol": "PRL",
             "source": "sector_peer",
             "reason": "Direct oil refinery peer on PSX"
           }
@@ -8011,7 +8011,7 @@
           },
           {
             "name": "National Foods Limited",
-            "psx_symbol": null,
+            "psx_symbol": "NATF",
             "source": "sector_peer",
             "reason": "Direct consumer goods and FMCG peer in Pakistan"
           }
@@ -8301,7 +8301,7 @@
           },
           {
             "name": "Pakistan Cables Limited",
-            "psx_symbol": null,
+            "psx_symbol": "PCAL",
             "item_or_service": "Fixed Assets",
             "is_related_party": true
           }
@@ -8327,7 +8327,7 @@
           },
           {
             "name": "National Foods Limited",
-            "psx_symbol": null,
+            "psx_symbol": "NATF",
             "item_or_service": "Packing Material",
             "is_related_party": true
           },
@@ -8419,8 +8419,8 @@
           },
           {
             "name": "Jubilee Spinning and Weaving Mills Limited",
-            "psx_symbol": null,
-            "is_listed": false,
+            "psx_symbol": "JUBS",
+            "is_listed": true,
             "ownership_pct": 0.56,
             "business_activity": "Textile spinning and weaving"
           },
@@ -8727,8 +8727,8 @@
         "associates": [
           {
             "name": "PICIC Insurance Limited",
-            "psx_symbol": null,
-            "is_listed": false,
+            "psx_symbol": "PIL",
+            "is_listed": true,
             "ownership_pct": null,
             "business_activity": "General insurance services"
           },
@@ -8846,8 +8846,8 @@
           },
           {
             "name": "DH Partners Limited",
-            "psx_symbol": null,
-            "is_listed": false,
+            "psx_symbol": "DHPL",
+            "is_listed": true,
             "ownership_pct": null,
             "business_activity": "Group investment and services provider"
           },
@@ -9808,7 +9808,7 @@
           },
           {
             "name": "SCL",
-            "psx_symbol": null,
+            "psx_symbol": "SCL",
             "source": "sector_peer",
             "reason": "Direct consumer products sector peer on PSX"
           }
@@ -9902,19 +9902,19 @@
         "competitors": [
           {
             "name": "Nishat Mills Limited",
-            "psx_symbol": null,
+            "psx_symbol": "NML",
             "source": "sector_peer",
             "reason": "Direct textile composite sector peer on PSX"
           },
           {
             "name": "Interloop Limited",
-            "psx_symbol": null,
+            "psx_symbol": "ILP",
             "source": "sector_peer",
             "reason": "Direct textile sector peer on PSX"
           },
           {
             "name": "Kohinoor Textile Mills Limited",
-            "psx_symbol": null,
+            "psx_symbol": "KTML",
             "source": "sector_peer",
             "reason": "Direct textile sector peer on PSX"
           },
@@ -10009,7 +10009,7 @@
         "competitors": [
           {
             "name": "Nishat Mills Limited",
-            "psx_symbol": null,
+            "psx_symbol": "NML",
             "source": "sector_peer",
             "reason": "Direct textile sector peer on PSX"
           },
@@ -10103,8 +10103,8 @@
           },
           {
             "name": "DH Partners Limited",
-            "psx_symbol": null,
-            "is_listed": false,
+            "psx_symbol": "DHPL",
+            "is_listed": true,
             "ownership_pct": 16.19,
             "business_activity": "Holding company and investment management"
           },
@@ -10321,13 +10321,13 @@
         "competitors": [
           {
             "name": "Nishat Mills Limited",
-            "psx_symbol": null,
+            "psx_symbol": "NML",
             "source": "sector_peer",
             "reason": "Direct textile sector peer in Pakistan"
           },
           {
             "name": "Kohinoor Textile Mills Limited",
-            "psx_symbol": null,
+            "psx_symbol": "KTML",
             "source": "sector_peer",
             "reason": "Direct textile sector peer in Pakistan"
           },
@@ -10608,8 +10608,8 @@
         "associates": [
           {
             "name": "Pervez Ahmed Consultancy Services Limited",
-            "psx_symbol": "PASL",
-            "is_listed": true,
+            "psx_symbol": null,
+            "is_listed": false,
             "ownership_pct": 0.03,
             "business_activity": "Consultants and advisors to various entities"
           },
@@ -10729,7 +10729,7 @@
         "suppliers": [
           {
             "name": "Dewan Mushtaq Trade Ltd.",
-            "psx_symbol": "DMTM",
+            "psx_symbol": null,
             "item_or_service": "Trade and supplies",
             "is_related_party": true
           }
@@ -10978,7 +10978,7 @@
           },
           {
             "name": "Mari Energies Limited",
-            "psx_symbol": "MARI",
+            "psx_symbol": null,
             "item_or_service": "Natural Gas",
             "is_related_party": false
           },
@@ -11060,7 +11060,7 @@
         "competitors": [
           {
             "name": "Intermarket Securities Limited",
-            "psx_symbol": null,
+            "psx_symbol": "IMS",
             "source": "pdf_report",
             "reason": "Proposed merger target and brokerage peer"
           },
@@ -11145,8 +11145,8 @@
           },
           {
             "name": "Engro Fertilizer Limited",
-            "psx_symbol": "EFERT",
-            "is_listed": true,
+            "psx_symbol": null,
+            "is_listed": false,
             "ownership_pct": null,
             "business_activity": "Manufacture and sale of fertilizers"
           },
@@ -11290,15 +11290,15 @@
           },
           {
             "name": "JS Bank Limited",
-            "psx_symbol": null,
-            "is_listed": false,
+            "psx_symbol": "JSBL",
+            "is_listed": true,
             "ownership_pct": 0.0,
             "business_activity": "Commercial banking and related services"
           },
           {
             "name": "JS Global Capital Limited",
-            "psx_symbol": null,
-            "is_listed": false,
+            "psx_symbol": "JSGCL",
+            "is_listed": true,
             "ownership_pct": 0.0,
             "business_activity": "Stock brokerage and financial advisory services"
           },
@@ -11327,7 +11327,7 @@
         "suppliers": [
           {
             "name": "Pakistan Reinsurance Company Limited",
-            "psx_symbol": null,
+            "psx_symbol": "PAKRI",
             "item_or_service": "Reinsurance services",
             "is_related_party": false
           }
@@ -11658,7 +11658,7 @@
           },
           {
             "name": "Agriautos Industries Limited",
-            "psx_symbol": null,
+            "psx_symbol": "AGIL",
             "source": "sector_peer",
             "reason": "Automotive and engineering components manufacturer"
           }
@@ -11812,7 +11812,7 @@
           },
           {
             "name": "National Foods Limited",
-            "psx_symbol": null,
+            "psx_symbol": "NATF",
             "item_or_service": "Agricultural Products (Chili Value Chain)",
             "is_related_party": false
           }
@@ -11832,7 +11832,7 @@
           },
           {
             "name": "Systems Limited",
-            "psx_symbol": null,
+            "psx_symbol": "SYS",
             "source": "sector_peer",
             "reason": "Major PSX-listed diversified corporate peer"
           }
@@ -12428,7 +12428,7 @@
           },
           {
             "name": "First Dawood Investment Bank Limited",
-            "psx_symbol": null,
+            "psx_symbol": "FDIBL",
             "source": "sector_peer",
             "reason": "Direct NBFC and investment finance services peer"
           }
@@ -13044,7 +13044,7 @@
         "suppliers": [
           {
             "name": "Mari Gas Field",
-            "psx_symbol": "MARI",
+            "psx_symbol": null,
             "item_or_service": "Natural Gas Supplier",
             "is_related_party": false
           },
@@ -13291,7 +13291,7 @@
           },
           {
             "name": "National Foods Limited",
-            "psx_symbol": null,
+            "psx_symbol": "NATF",
             "source": "sector_peer",
             "reason": "Packaged food and consumer goods peer"
           }
@@ -13620,8 +13620,8 @@
         "subsidiaries": [
           {
             "name": "BF Biosciences Limited",
-            "psx_symbol": null,
-            "is_listed": false,
+            "psx_symbol": "BFBIO",
+            "is_listed": true,
             "ownership_pct": 57.36,
             "business_activity": "Biopharmaceutical plant manufacturing specialized injectables"
           },
@@ -13678,7 +13678,7 @@
         "customers": [
           {
             "name": "BF Biosciences Limited",
-            "psx_symbol": null,
+            "psx_symbol": "BFBIO",
             "item_or_service": "Medicines and pharmaceutical products",
             "is_related_party": true
           },
@@ -14325,15 +14325,15 @@
         "associates": [
           {
             "name": "Habib Metropolitan Financial Services Limited",
-            "psx_symbol": "HMB",
-            "is_listed": true,
+            "psx_symbol": null,
+            "is_listed": false,
             "ownership_pct": null,
             "business_activity": "Financial services"
           },
           {
             "name": "Habib Metro Exchange Services Limited",
-            "psx_symbol": "HMM",
-            "is_listed": true,
+            "psx_symbol": null,
+            "is_listed": false,
             "ownership_pct": null,
             "business_activity": "Exchange services"
           }
@@ -14571,7 +14571,7 @@
         "suppliers": [
           {
             "name": "IGI Insurance Limited",
-            "psx_symbol": "IGIHL",
+            "psx_symbol": "IGIIL",
             "item_or_service": "Insurance Services",
             "is_related_party": false
           }
@@ -14767,7 +14767,7 @@
           },
           {
             "name": "JS Global Capital Limited",
-            "psx_symbol": null,
+            "psx_symbol": "JSGCL",
             "source": "sector_peer",
             "reason": "Direct equity brokerage and portfolio peer"
           }
@@ -15124,7 +15124,7 @@
         "customers": [
           {
             "name": "Treet Corporation Limited",
-            "psx_symbol": null,
+            "psx_symbol": "TREET",
             "item_or_service": "Corrugated boxes",
             "is_related_party": true
           },
@@ -16600,7 +16600,7 @@
           },
           {
             "name": "Systems Limited",
-            "psx_symbol": null,
+            "psx_symbol": "SYS",
             "source": "sector_peer",
             "reason": "Direct technology and IT sector peer on PSX"
           },
@@ -16871,8 +16871,8 @@
         "associates": [
           {
             "name": "G3 Technologies Ltd.",
-            "psx_symbol": null,
-            "is_listed": false,
+            "psx_symbol": "GTECH",
+            "is_listed": true,
             "ownership_pct": 4.0,
             "business_activity": "Trading and marketing of chemicals and investments"
           }
@@ -17526,7 +17526,7 @@
         "customers": [
           {
             "name": "Haleon Pakistan Limited",
-            "psx_symbol": "HALEON",
+            "psx_symbol": null,
             "item_or_service": "Over-the-counter (OTC) pharmaceutical products",
             "is_related_party": false
           }
@@ -17710,8 +17710,8 @@
         "associates": [
           {
             "name": "Grays Leasing Limited",
-            "psx_symbol": null,
-            "is_listed": false,
+            "psx_symbol": "GRYL",
+            "is_listed": true,
             "ownership_pct": 37.21,
             "business_activity": "Leasing and financial services business"
           }
@@ -18285,7 +18285,7 @@
           },
           {
             "name": "Waves Corporation Limited",
-            "psx_symbol": "WAVES",
+            "psx_symbol": null,
             "source": "sector_peer",
             "reason": "Engineering and manufacturing sector peer on PSX"
           }
@@ -18826,7 +18826,7 @@
           },
           {
             "name": "Zephyr Textiles Limited",
-            "psx_symbol": null,
+            "psx_symbol": "ZTL",
             "source": "sector_peer",
             "reason": "Direct textile sector peer on PSX"
           }
@@ -18896,8 +18896,8 @@
           },
           {
             "name": "GlaxoSmithKline Limited",
-            "psx_symbol": null,
-            "is_listed": false,
+            "psx_symbol": "GLAXO",
+            "is_listed": true,
             "ownership_pct": null,
             "business_activity": "Pharmaceutical and healthcare products"
           },
@@ -19360,7 +19360,7 @@
         "customers": [
           {
             "name": "Honda Atlas authorized dealers",
-            "psx_symbol": "ATLH",
+            "psx_symbol": null,
             "item_or_service": "Honda vehicles and spare parts",
             "is_related_party": false
           }
@@ -19484,7 +19484,7 @@
           },
           {
             "name": "Systems Limited",
-            "psx_symbol": null,
+            "psx_symbol": "SYS",
             "source": "sector_peer",
             "reason": "Major IT and software services peer"
           },
@@ -19712,7 +19712,7 @@
         "suppliers": [
           {
             "name": "Systems Limited",
-            "psx_symbol": null,
+            "psx_symbol": "SYS",
             "item_or_service": "ERP software licenses and implementation",
             "is_related_party": false
           }
@@ -19971,7 +19971,7 @@
           },
           {
             "name": "First Constellation Modaraba",
-            "psx_symbol": null,
+            "psx_symbol": "FCONM",
             "source": "sector_peer",
             "reason": "Modaraba sector peer on PSX"
           },
@@ -20054,7 +20054,7 @@
           },
           {
             "name": "Pakistan Petroleum Limited",
-            "psx_symbol": null,
+            "psx_symbol": "PPL",
             "item_or_service": "Energy and gas supplies",
             "is_related_party": true
           }
@@ -20262,7 +20262,7 @@
           },
           {
             "name": "Agha Steel Industries Limited",
-            "psx_symbol": "AGHA",
+            "psx_symbol": null,
             "source": "sector_peer",
             "reason": "Direct steel and pipe manufacturing peer on PSX"
           }
@@ -20902,7 +20902,7 @@
           },
           {
             "name": "Siddiqsons Tinplate Limited",
-            "psx_symbol": "STPL",
+            "psx_symbol": null,
             "source": "sector_peer",
             "reason": "Direct industrial manufacturing peer"
           }
@@ -20974,8 +20974,8 @@
         "subsidiaries": [
           {
             "name": "ICI Pakistan PowerGen Limited",
-            "psx_symbol": "LCI",
-            "is_listed": true,
+            "psx_symbol": null,
+            "is_listed": false,
             "ownership_pct": 100.0,
             "business_activity": "Generating and supplying electricity"
           },
@@ -21124,7 +21124,7 @@
           },
           {
             "name": "JSIL",
-            "psx_symbol": null,
+            "psx_symbol": "JSIL",
             "source": "sector_peer",
             "reason": "Investment and financial services peer"
           }
@@ -21463,7 +21463,7 @@
         "suppliers": [
           {
             "name": "IGI Insurance Limited",
-            "psx_symbol": null,
+            "psx_symbol": "IGIIL",
             "item_or_service": "Insurance services",
             "is_related_party": true
           }
@@ -22291,7 +22291,7 @@
           },
           {
             "name": "Tri Star Power Limited",
-            "psx_symbol": "FTSM",
+            "psx_symbol": "TSPL",
             "is_listed": true,
             "ownership_pct": null,
             "business_activity": "Power generation and distribution"
@@ -22383,7 +22383,7 @@
         "competitors": [
           {
             "name": "Waves Corporation Limited",
-            "psx_symbol": "WAVES",
+            "psx_symbol": null,
             "source": "sector_peer",
             "reason": "Direct miscellaneous sector peer on PSX"
           },
@@ -22614,7 +22614,7 @@
           },
           {
             "name": "Pak Suzuki Motor Company Limited",
-            "psx_symbol": null,
+            "psx_symbol": "PSMC",
             "source": "sector_peer",
             "reason": "Direct automotive assembler peer in Pakistan"
           },
@@ -22760,8 +22760,8 @@
           },
           {
             "name": "Pakistan Synthetics Limited",
-            "psx_symbol": null,
-            "is_listed": false,
+            "psx_symbol": "PSYL",
+            "is_listed": true,
             "ownership_pct": null,
             "business_activity": "Associated company by common directorship"
           }
@@ -22802,7 +22802,7 @@
         "competitors": [
           {
             "name": "Pakistan Synthetics Limited",
-            "psx_symbol": null,
+            "psx_symbol": "PSYL",
             "source": "sector_peer",
             "reason": "Direct PSX-listed flexible packaging and polymer peer"
           },
@@ -22910,7 +22910,7 @@
         "competitors": [
           {
             "name": "Mitchels Fruit Farms Limited",
-            "psx_symbol": "MFFL",
+            "psx_symbol": null,
             "source": "sector_peer",
             "reason": "Direct food and confectionery peer"
           }
@@ -22964,8 +22964,8 @@
           },
           {
             "name": "Pakistan Cables Limited",
-            "psx_symbol": null,
-            "is_listed": false,
+            "psx_symbol": "PCAL",
+            "is_listed": true,
             "ownership_pct": null,
             "business_activity": "Manufacturing of copper and aluminium wires"
           },
@@ -22994,7 +22994,7 @@
         "suppliers": [
           {
             "name": "International Industries Limited",
-            "psx_symbol": null,
+            "psx_symbol": "INIL",
             "item_or_service": "Raw Materials / Steel Products",
             "is_related_party": true
           }
@@ -23008,7 +23008,7 @@
           },
           {
             "name": "International Industries Limited",
-            "psx_symbol": null,
+            "psx_symbol": "INIL",
             "item_or_service": "Cold rolled, galvanized and colour coated steel",
             "is_related_party": true
           }
@@ -23076,7 +23076,7 @@
         "competitors": [
           {
             "name": "Systems Limited",
-            "psx_symbol": null,
+            "psx_symbol": "SYS",
             "source": "sector_peer",
             "reason": "Direct IT sector peer in Pakistan"
           },
@@ -23749,15 +23749,15 @@
         "subsidiaries": [
           {
             "name": "JS Global Capital Limited",
-            "psx_symbol": null,
-            "is_listed": false,
+            "psx_symbol": "JSGCL",
+            "is_listed": true,
             "ownership_pct": 92.9,
             "business_activity": "Share brokerage and financial advisory services"
           },
           {
             "name": "JS Investments Limited",
-            "psx_symbol": null,
-            "is_listed": false,
+            "psx_symbol": "JSIL",
+            "is_listed": true,
             "ownership_pct": 84.73,
             "business_activity": "Asset management and pension fund management"
           },
@@ -23863,8 +23863,8 @@
         "subsidiaries": [
           {
             "name": "JS Bank Limited",
-            "psx_symbol": null,
-            "is_listed": false,
+            "psx_symbol": "JSBL",
+            "is_listed": true,
             "ownership_pct": 71.21,
             "business_activity": "Commercial banking and related services"
           },
@@ -23877,15 +23877,15 @@
           },
           {
             "name": "JS Investments Limited",
-            "psx_symbol": null,
-            "is_listed": false,
+            "psx_symbol": "JSIL",
+            "is_listed": true,
             "ownership_pct": 60.34,
             "business_activity": "Asset management and investment advisory"
           },
           {
             "name": "JS Global Capital Limited",
-            "psx_symbol": null,
-            "is_listed": false,
+            "psx_symbol": "JSGCL",
+            "is_listed": true,
             "ownership_pct": 66.15,
             "business_activity": "Equity brokerage and financial services"
           },
@@ -23972,7 +23972,7 @@
         "suppliers": [
           {
             "name": "JS Global Capital Limited",
-            "psx_symbol": null,
+            "psx_symbol": "JSGCL",
             "item_or_service": "Brokerage and commission services",
             "is_related_party": true
           }
@@ -23980,7 +23980,7 @@
         "customers": [
           {
             "name": "JS Investments Limited",
-            "psx_symbol": null,
+            "psx_symbol": "JSIL",
             "item_or_service": "Asset management and fund services",
             "is_related_party": true
           }
@@ -24113,7 +24113,7 @@
         "customers": [
           {
             "name": "JS Bank Limited",
-            "psx_symbol": null,
+            "psx_symbol": "JSBL",
             "item_or_service": "Brokerage and financial advisory services",
             "is_related_party": true
           },
@@ -24194,7 +24194,7 @@
         "suppliers": [
           {
             "name": "JS Global Capital Limited",
-            "psx_symbol": null,
+            "psx_symbol": "JSGCL",
             "item_or_service": "Brokerage and office rental services",
             "is_related_party": true
           },
@@ -24208,7 +24208,7 @@
         "customers": [
           {
             "name": "JS Bank Limited",
-            "psx_symbol": null,
+            "psx_symbol": "JSBL",
             "item_or_service": "Mutual fund distribution and management fee sharing",
             "is_related_party": true
           },
@@ -24583,7 +24583,7 @@
           },
           {
             "name": "Fatima Fertilizer",
-            "psx_symbol": null,
+            "psx_symbol": "FATIMA",
             "source": "pdf_report",
             "reason": "Mentioned in related party investment limits"
           },
@@ -24825,8 +24825,8 @@
         "associates": [
           {
             "name": "Awwal Modaraba",
-            "psx_symbol": null,
-            "is_listed": false,
+            "psx_symbol": "AWWAL",
+            "is_listed": true,
             "ownership_pct": null,
             "business_activity": "Multipurpose perpetual modaraba"
           },
@@ -24839,8 +24839,8 @@
           },
           {
             "name": "First Pak Modaraba",
-            "psx_symbol": null,
-            "is_listed": false,
+            "psx_symbol": "PAKMI",
+            "is_listed": true,
             "ownership_pct": null,
             "business_activity": "Multipurpose perpetual modaraba"
           }
@@ -24869,13 +24869,13 @@
           },
           {
             "name": "Awwal Modaraba",
-            "psx_symbol": null,
+            "psx_symbol": "AWWAL",
             "source": "pdf_report",
             "reason": "Modaraba under common management"
           },
           {
             "name": "First Pak Modaraba",
-            "psx_symbol": null,
+            "psx_symbol": "PAKMI",
             "source": "pdf_report",
             "reason": "Modaraba under common management"
           },
@@ -25185,7 +25185,7 @@
           },
           {
             "name": "Next",
-            "psx_symbol": null,
+            "psx_symbol": "NEXT",
             "item_or_service": "Apparel and textile fabrics",
             "is_related_party": false
           },
@@ -26067,15 +26067,15 @@
           },
           {
             "name": "Maple Leaf Capital Limited",
-            "psx_symbol": "MLCF",
-            "is_listed": true,
+            "psx_symbol": null,
+            "is_listed": false,
             "ownership_pct": 82.92,
             "business_activity": "Investing in financial instruments and commodities"
           },
           {
             "name": "Maple Leaf Power Limited",
-            "psx_symbol": "MLCF",
-            "is_listed": true,
+            "psx_symbol": null,
+            "is_listed": false,
             "ownership_pct": 57.9,
             "business_activity": "Generation and supply of electricity"
           },
@@ -26462,7 +26462,7 @@
         "competitors": [
           {
             "name": "Agriautos Industries Limited",
-            "psx_symbol": null,
+            "psx_symbol": "AGIL",
             "source": "sector_peer",
             "reason": "Direct automotive parts manufacturing peer in Pakistan"
           }
@@ -26914,7 +26914,7 @@
           },
           {
             "name": "The Pakistan Credit Rating Agency",
-            "psx_symbol": null,
+            "psx_symbol": "GEMPACRA",
             "item_or_service": "GEM Board Listing and Advisory",
             "is_related_party": false
           }
@@ -27136,8 +27136,8 @@
           },
           {
             "name": "Pakistan Credit Rating Agency",
-            "psx_symbol": null,
-            "is_listed": false,
+            "psx_symbol": "GEMPACRA",
+            "is_listed": true,
             "ownership_pct": null,
             "business_activity": "Credit rating services"
           }
@@ -27534,8 +27534,8 @@
           },
           {
             "name": "Pakistan Petroleum Limited",
-            "psx_symbol": null,
-            "is_listed": false,
+            "psx_symbol": "PPL",
+            "is_listed": true,
             "ownership_pct": null,
             "business_activity": "Oil and gas exploration and production"
           }
@@ -27581,7 +27581,7 @@
           },
           {
             "name": "Pakistan Refinery Limited",
-            "psx_symbol": null,
+            "psx_symbol": "PRL",
             "item_or_service": "Crude oil and condensate refining",
             "is_related_party": true
           },
@@ -27607,7 +27607,7 @@
           },
           {
             "name": "Pakistan Petroleum Limited",
-            "psx_symbol": null,
+            "psx_symbol": "PPL",
             "source": "sector_peer",
             "reason": "Direct upstream E&P sector peer in Pakistan"
           },
@@ -27676,8 +27676,8 @@
           },
           {
             "name": "MCB Investment Management Limited",
-            "psx_symbol": null,
-            "is_listed": false,
+            "psx_symbol": "MCBIM",
+            "is_listed": true,
             "ownership_pct": 81.42,
             "business_activity": "Asset management and investment advisory services"
           },
@@ -28103,7 +28103,7 @@
         "competitors": [
           {
             "name": "National Foods Limited",
-            "psx_symbol": null,
+            "psx_symbol": "NATF",
             "source": "sector_peer",
             "reason": "Direct packaged food and condiments peer"
           },
@@ -28227,7 +28227,7 @@
           },
           {
             "name": "National Foods Limited",
-            "psx_symbol": null,
+            "psx_symbol": "NATF",
             "source": "sector_peer",
             "reason": "Direct branded food and spice segment peer"
           }
@@ -28810,7 +28810,7 @@
           },
           {
             "name": "Agha Steel Industries Limited",
-            "psx_symbol": "AGHA",
+            "psx_symbol": null,
             "source": "sector_peer",
             "reason": "Direct steel manufacturing sector peer in Pakistan"
           }
@@ -29163,7 +29163,7 @@
           },
           {
             "name": "Agha Steel Industries Limited",
-            "psx_symbol": "AGHA",
+            "psx_symbol": null,
             "source": "sector_peer",
             "reason": "Direct long steel and billet manufacturing peer"
           },
@@ -29220,7 +29220,7 @@
         "competitors": [
           {
             "name": "Agha Steel Industries Limited",
-            "psx_symbol": "AGHA",
+            "psx_symbol": null,
             "source": "sector_peer",
             "reason": "Direct steel re-bars and billets peer"
           },
@@ -29571,8 +29571,8 @@
           },
           {
             "name": "Pakistan Cables Limited",
-            "psx_symbol": null,
-            "is_listed": false,
+            "psx_symbol": "PCAL",
+            "is_listed": true,
             "ownership_pct": null,
             "business_activity": "Manufacturing of electrical cables"
           },
@@ -29633,7 +29633,7 @@
           },
           {
             "name": "Mitchell's Fruit Farms Limited",
-            "psx_symbol": "MFFL",
+            "psx_symbol": null,
             "source": "sector_peer",
             "reason": "Direct food and condiments manufacturing peer"
           },
@@ -29803,7 +29803,7 @@
         "suppliers": [
           {
             "name": "SNGPL",
-            "psx_symbol": null,
+            "psx_symbol": "SNGP",
             "item_or_service": "Natural Gas",
             "is_related_party": false
           },
@@ -30259,7 +30259,7 @@
         "competitors": [
           {
             "name": "Systems Limited",
-            "psx_symbol": null,
+            "psx_symbol": "SYS",
             "source": "sector_peer",
             "reason": "Direct technology and software peer on PSX"
           },
@@ -30565,7 +30565,7 @@
         "suppliers": [
           {
             "name": "SNGPL",
-            "psx_symbol": null,
+            "psx_symbol": "SNGP",
             "item_or_service": "Natural Gas",
             "is_related_party": false
           },
@@ -31896,8 +31896,8 @@
           },
           {
             "name": "Mari Energies Limited",
-            "psx_symbol": "MARI",
-            "is_listed": true,
+            "psx_symbol": null,
+            "is_listed": false,
             "ownership_pct": 20.0,
             "business_activity": "Exploration and production of hydrocarbons"
           }
@@ -31911,7 +31911,7 @@
           },
           {
             "name": "Pakistan Petroleum Limited",
-            "psx_symbol": null,
+            "psx_symbol": "PPL",
             "item_or_service": "Joint operations exploration and production",
             "is_related_party": true
           }
@@ -31945,13 +31945,13 @@
         "competitors": [
           {
             "name": "Pakistan Petroleum Limited",
-            "psx_symbol": null,
+            "psx_symbol": "PPL",
             "source": "sector_peer",
             "reason": "Direct E&P sector peer on PSX"
           },
           {
             "name": "Mari Energies Limited",
-            "psx_symbol": "MARI",
+            "psx_symbol": null,
             "source": "sector_peer",
             "reason": "Direct E&P sector peer on PSX"
           },
@@ -32506,15 +32506,15 @@
         "associates": [
           {
             "name": "Awwal Modaraba",
-            "psx_symbol": null,
-            "is_listed": false,
+            "psx_symbol": "AWWAL",
+            "is_listed": true,
             "ownership_pct": null,
             "business_activity": "Modaraba under common management"
           },
           {
             "name": "KASB Modaraba",
-            "psx_symbol": null,
-            "is_listed": false,
+            "psx_symbol": "KASBM",
+            "is_listed": true,
             "ownership_pct": null,
             "business_activity": "Modaraba under common management"
           },
@@ -32544,13 +32544,13 @@
           },
           {
             "name": "Awwal Modaraba",
-            "psx_symbol": null,
+            "psx_symbol": "AWWAL",
             "source": "pdf_report",
             "reason": "Modaraba under common management"
           },
           {
             "name": "KASB Modaraba",
-            "psx_symbol": null,
+            "psx_symbol": "KASBM",
             "source": "pdf_report",
             "reason": "Modaraba under common management"
           }
@@ -32601,8 +32601,8 @@
         "associates": [
           {
             "name": "Pak-Qatar General Takaful Ltd",
-            "psx_symbol": null,
-            "is_listed": false,
+            "psx_symbol": "PQGTL",
+            "is_listed": true,
             "ownership_pct": null,
             "business_activity": "General takaful and non-life insurance provider"
           },
@@ -32907,13 +32907,13 @@
         "competitors": [
           {
             "name": "Dawood Family Takaful Limited",
-            "psx_symbol": "PAKQATAR",
+            "psx_symbol": null,
             "source": "pdf_report",
             "reason": "Unquoted equity investment peer in financial sector"
           },
           {
             "name": "Summit Bank Limited",
-            "psx_symbol": null,
+            "psx_symbol": "SMBL",
             "source": "pdf_report",
             "reason": "Financial sector counterpart and creditor"
           }
@@ -32986,15 +32986,15 @@
           },
           {
             "name": "International Industries Limited",
-            "psx_symbol": null,
-            "is_listed": false,
+            "psx_symbol": "INIL",
+            "is_listed": true,
             "ownership_pct": null,
             "business_activity": "Manufacture of steel and polymer pipes"
           },
           {
             "name": "International Steels Limited",
-            "psx_symbol": null,
-            "is_listed": false,
+            "psx_symbol": "ISL",
+            "is_listed": true,
             "ownership_pct": null,
             "business_activity": "Manufacture of cold rolled and galvanized steel"
           },
@@ -33015,19 +33015,19 @@
           },
           {
             "name": "Agha Steel Industries",
-            "psx_symbol": "AGHA",
+            "psx_symbol": null,
             "item_or_service": "Raw materials and steel",
             "is_related_party": true
           },
           {
             "name": "International Industries Limited",
-            "psx_symbol": null,
+            "psx_symbol": "INIL",
             "item_or_service": "Raw materials and steel goods",
             "is_related_party": true
           },
           {
             "name": "International Steels Limited",
-            "psx_symbol": null,
+            "psx_symbol": "ISL",
             "item_or_service": "Steel materials",
             "is_related_party": true
           },
@@ -33073,7 +33073,7 @@
         "competitors": [
           {
             "name": "Fast Cables Limited",
-            "psx_symbol": null,
+            "psx_symbol": "FCL",
             "source": "sector_peer",
             "reason": "Direct cable manufacturing peer in Pakistan"
           },
@@ -33308,7 +33308,7 @@
         "competitors": [
           {
             "name": "Siemens Pakistan",
-            "psx_symbol": "SIEM",
+            "psx_symbol": null,
             "source": "pdf_report",
             "reason": "Former major competitor in transformer business"
           },
@@ -33593,8 +33593,8 @@
         "subsidiaries": [
           {
             "name": "Pakistan International Airlines Corporation Limited",
-            "psx_symbol": null,
-            "is_listed": false,
+            "psx_symbol": "PIAA",
+            "is_listed": true,
             "ownership_pct": 100.0,
             "business_activity": "Commercial air transportation and engineering services"
           },
@@ -34525,7 +34525,7 @@
         "suppliers": [
           {
             "name": "SNGPL",
-            "psx_symbol": null,
+            "psx_symbol": "SNGP",
             "item_or_service": "Gas",
             "is_related_party": false
           },
@@ -34722,8 +34722,8 @@
         "subsidiaries": [
           {
             "name": "Chashma Sugar Mills Ltd.",
-            "psx_symbol": null,
-            "is_listed": false,
+            "psx_symbol": "CHAS",
+            "is_listed": true,
             "ownership_pct": 47.93,
             "business_activity": "Manufacturing and sale of sugar"
           },
@@ -34745,8 +34745,8 @@
         "associates": [
           {
             "name": "Arpak International Investments Ltd.",
-            "psx_symbol": null,
-            "is_listed": false,
+            "psx_symbol": "ARPAK",
+            "is_listed": true,
             "ownership_pct": 5.75,
             "business_activity": "Investment business of various forms"
           },
@@ -34775,7 +34775,7 @@
         "suppliers": [
           {
             "name": "Chashma Sugar Mills Limited",
-            "psx_symbol": null,
+            "psx_symbol": "CHAS",
             "item_or_service": "Stores and spares, raw material, finished goods",
             "is_related_party": true
           },
@@ -35023,7 +35023,7 @@
           },
           {
             "name": "Pakistan Petroleum Limited",
-            "psx_symbol": null,
+            "psx_symbol": "PPL",
             "item_or_service": "Cargo transportation",
             "is_related_party": true
           },
@@ -35037,7 +35037,7 @@
         "competitors": [
           {
             "name": "Pakistan International Airlines",
-            "psx_symbol": null,
+            "psx_symbol": "PIAA",
             "source": "pdf_report",
             "reason": "State-owned transport and logistics sector entity"
           }
@@ -35093,8 +35093,8 @@
         "associates": [
           {
             "name": "National Refinery Limited",
-            "psx_symbol": null,
-            "is_listed": false,
+            "psx_symbol": "NRL",
+            "is_listed": true,
             "ownership_pct": 25.0,
             "business_activity": "Manufacturing and refining of petroleum products"
           },
@@ -35116,13 +35116,13 @@
         "suppliers": [
           {
             "name": "The Attock Oil Company Limited",
-            "psx_symbol": null,
+            "psx_symbol": "ATRL",
             "item_or_service": "Purchase of LPG",
             "is_related_party": true
           },
           {
             "name": "National Refinery Limited",
-            "psx_symbol": null,
+            "psx_symbol": "NRL",
             "item_or_service": "Purchase of LPG",
             "is_related_party": true
           },
@@ -35174,13 +35174,13 @@
           },
           {
             "name": "Pakistan Petroleum Limited",
-            "psx_symbol": null,
+            "psx_symbol": "PPL",
             "source": "sector_peer",
             "reason": "Direct upstream E&P sector peer in Pakistan"
           },
           {
             "name": "Mari Energies Limited",
-            "psx_symbol": "MARI",
+            "psx_symbol": null,
             "source": "sector_peer",
             "reason": "Direct upstream E&P sector peer in Pakistan"
           }
@@ -35254,8 +35254,8 @@
           },
           {
             "name": "Safemix Concrete Limited",
-            "psx_symbol": null,
-            "is_listed": false,
+            "psx_symbol": "SMCPL",
+            "is_listed": true,
             "ownership_pct": null,
             "business_activity": "Production and supply of ready-mix concrete"
           }
@@ -35411,7 +35411,7 @@
           },
           {
             "name": "Pakistan International Airlines Corporation Limited",
-            "psx_symbol": null,
+            "psx_symbol": "PIAA",
             "item_or_service": "Chartered flights",
             "is_related_party": true
           },
@@ -35806,7 +35806,7 @@
           },
           {
             "name": "Wafi Energy Limited",
-            "psx_symbol": null,
+            "psx_symbol": "WAFI",
             "item_or_service": "Petroleum products",
             "is_related_party": false
           }
@@ -36226,8 +36226,8 @@
         "subsidiaries": [
           {
             "name": "Pakistan Refinery Limited",
-            "psx_symbol": null,
-            "is_listed": false,
+            "psx_symbol": "PRL",
+            "is_listed": true,
             "ownership_pct": 63.56,
             "business_activity": "Production and sale of petroleum products"
           },
@@ -36285,7 +36285,7 @@
           },
           {
             "name": "Pakistan Refinery Limited",
-            "psx_symbol": null,
+            "psx_symbol": "PRL",
             "item_or_service": "Refined petroleum products",
             "is_related_party": true
           },
@@ -36297,7 +36297,7 @@
           },
           {
             "name": "Pakistan Petroleum Limited",
-            "psx_symbol": null,
+            "psx_symbol": "PPL",
             "item_or_service": "Crude oil and gas",
             "is_related_party": true
           }
@@ -36311,7 +36311,7 @@
           },
           {
             "name": "Pakistan International Airlines Corporation Limited",
-            "psx_symbol": null,
+            "psx_symbol": "PIAA",
             "item_or_service": "Aviation fuel (Jet Fuel)",
             "is_related_party": true
           },
@@ -36505,7 +36505,7 @@
           },
           {
             "name": "International Steel Limited",
-            "psx_symbol": null,
+            "psx_symbol": "ISL",
             "item_or_service": "Listing and facilities services",
             "is_related_party": true
           },
@@ -36883,7 +36883,7 @@
         "suppliers": [
           {
             "name": "Telecard Limited",
-            "psx_symbol": null,
+            "psx_symbol": "TELE",
             "item_or_service": "Telecom goods and services",
             "is_related_party": true
           }
@@ -36910,7 +36910,7 @@
           },
           {
             "name": "Telecard Limited",
-            "psx_symbol": null,
+            "psx_symbol": "TELE",
             "source": "sector_peer",
             "reason": "Direct telecom sector peer in Pakistan"
           }
@@ -37169,13 +37169,13 @@
         "competitors": [
           {
             "name": "Nishat Mills Limited",
-            "psx_symbol": null,
+            "psx_symbol": "NML",
             "source": "sector_peer",
             "reason": "Direct textile sector peer in Pakistan"
           },
           {
             "name": "Kohinoor Textile Mills Limited",
-            "psx_symbol": null,
+            "psx_symbol": "KTML",
             "source": "sector_peer",
             "reason": "Direct textile sector peer in Pakistan"
           },
@@ -37244,15 +37244,15 @@
           },
           {
             "name": "Sapphire Textile Mills Limited",
-            "psx_symbol": null,
-            "is_listed": false,
+            "psx_symbol": "SAPT",
+            "is_listed": true,
             "ownership_pct": 0.462,
             "business_activity": "Spinning, weaving, and textile manufacturing"
           },
           {
             "name": "SFL Limited",
-            "psx_symbol": null,
-            "is_listed": false,
+            "psx_symbol": "SFLL",
+            "is_listed": true,
             "ownership_pct": 42.83,
             "business_activity": "Holding and investment operations"
           },
@@ -37310,7 +37310,7 @@
           },
           {
             "name": "Sapphire Textile Mills Limited",
-            "psx_symbol": null,
+            "psx_symbol": "SAPT",
             "source": "sector_peer",
             "reason": "Direct textile sector peer on PSX"
           },
@@ -37384,7 +37384,7 @@
           },
           {
             "name": "SNGPL",
-            "psx_symbol": null,
+            "psx_symbol": "SNGP",
             "item_or_service": "Natural gas supply",
             "is_related_party": false
           }
@@ -37610,8 +37610,8 @@
           },
           {
             "name": "Al-Noor Modaraba",
-            "psx_symbol": null,
-            "is_listed": false,
+            "psx_symbol": "FANM",
+            "is_listed": true,
             "ownership_pct": null,
             "business_activity": "Modaraba and Islamic financial services"
           },
@@ -37934,8 +37934,8 @@
         "associates": [
           {
             "name": "Kohat Textile Mills Ltd.",
-            "psx_symbol": null,
-            "is_listed": false,
+            "psx_symbol": "KOHTM",
+            "is_listed": true,
             "ownership_pct": null,
             "business_activity": "Manufacturing and sale of yarn"
           },
@@ -38035,8 +38035,8 @@
         "associates": [
           {
             "name": "Island Textile Mills Limited",
-            "psx_symbol": null,
-            "is_listed": false,
+            "psx_symbol": "ILTM",
+            "is_listed": true,
             "ownership_pct": null,
             "business_activity": "Spinning unit manufacturing cotton yarns"
           },
@@ -38074,7 +38074,7 @@
         "competitors": [
           {
             "name": "Island Textile Mills Limited",
-            "psx_symbol": null,
+            "psx_symbol": "ILTM",
             "source": "pdf_report",
             "reason": "Premier textile spinning company in Tata Group"
           },
@@ -38264,7 +38264,7 @@
         "suppliers": [
           {
             "name": "Sanofi-Aventis Groupe France",
-            "psx_symbol": "HPL",
+            "psx_symbol": null,
             "item_or_service": "Pharmaceutical raw materials and finished goods",
             "is_related_party": true
           },
@@ -39592,7 +39592,7 @@
         "suppliers": [
           {
             "name": "SNGPL",
-            "psx_symbol": null,
+            "psx_symbol": "SNGP",
             "item_or_service": "Gas",
             "is_related_party": false
           },
@@ -39620,7 +39620,7 @@
         "competitors": [
           {
             "name": "Sapphire Textile Mills Limited",
-            "psx_symbol": null,
+            "psx_symbol": "SAPT",
             "source": "sector_peer",
             "reason": "Direct textile sector peer on PSX"
           },
@@ -39750,8 +39750,8 @@
           },
           {
             "name": "Sapphire Textile Mills Limited",
-            "psx_symbol": null,
-            "is_listed": false,
+            "psx_symbol": "SAPT",
+            "is_listed": true,
             "ownership_pct": null,
             "business_activity": "Textile spinning and weaving"
           },
@@ -39892,7 +39892,7 @@
           },
           {
             "name": "Service Industries Limited",
-            "psx_symbol": null,
+            "psx_symbol": "SRVI",
             "item_or_service": "Footwear raw materials and finished goods",
             "is_related_party": true
           },
@@ -39912,7 +39912,7 @@
         "customers": [
           {
             "name": "Service Industries Limited",
-            "psx_symbol": null,
+            "psx_symbol": "SRVI",
             "item_or_service": "Footwear and allied products",
             "is_related_party": true
           },
@@ -39932,7 +39932,7 @@
         "competitors": [
           {
             "name": "Service Industries Limited",
-            "psx_symbol": null,
+            "psx_symbol": "SRVI",
             "source": "sector_peer",
             "reason": "Direct footwear and leather sector peer in Pakistan"
           },
@@ -39944,7 +39944,7 @@
           },
           {
             "name": "Leather Up Pakistan",
-            "psx_symbol": null,
+            "psx_symbol": "LEUL",
             "source": "sector_peer",
             "reason": "Leather and footwear manufacturing peer"
           }
@@ -40023,8 +40023,8 @@
         "associates": [
           {
             "name": "Diamond Industries Limited",
-            "psx_symbol": null,
-            "is_listed": false,
+            "psx_symbol": "DIIL",
+            "is_listed": true,
             "ownership_pct": 15.805,
             "business_activity": "Manufacture and sale of plastic products"
           }
@@ -40041,7 +40041,7 @@
         "competitors": [
           {
             "name": "Diamond Industries Limited",
-            "psx_symbol": null,
+            "psx_symbol": "DIIL",
             "source": "pdf_report",
             "reason": "Associated company and cross-holding entity"
           },
@@ -40229,7 +40229,7 @@
           },
           {
             "name": "Attock Petroleum Limited",
-            "psx_symbol": "ATRL",
+            "psx_symbol": "APL",
             "source": "sector_peer",
             "reason": "Direct oil marketing and retail peer in Pakistan"
           },
@@ -40319,13 +40319,13 @@
           },
           {
             "name": "National Foods Limited",
-            "psx_symbol": null,
+            "psx_symbol": "NATF",
             "source": "sector_peer",
             "reason": "Direct FMCG and food processing peer in Pakistan"
           },
           {
             "name": "Mitchell's Fruit Farms Limited",
-            "psx_symbol": "MFFL",
+            "psx_symbol": null,
             "source": "sector_peer",
             "reason": "Direct food and fruit juices processing peer"
           }
@@ -40641,8 +40641,8 @@
           },
           {
             "name": "Al Noor Sugar Mills Limited",
-            "psx_symbol": null,
-            "is_listed": false,
+            "psx_symbol": "ALNRS",
+            "is_listed": true,
             "ownership_pct": null,
             "business_activity": "Manufacturing and sale of sugar"
           },
@@ -40657,7 +40657,7 @@
         "suppliers": [
           {
             "name": "Al Noor Sugar Mills Limited",
-            "psx_symbol": null,
+            "psx_symbol": "ALNRS",
             "item_or_service": "Purchase of goods and raw materials",
             "is_related_party": true
           },
@@ -40671,7 +40671,7 @@
         "customers": [
           {
             "name": "Al Noor Sugar Mills Limited",
-            "psx_symbol": null,
+            "psx_symbol": "ALNRS",
             "item_or_service": "Sales of goods",
             "is_related_party": true
           }
@@ -40679,7 +40679,7 @@
         "competitors": [
           {
             "name": "Al Noor Sugar Mills Limited",
-            "psx_symbol": null,
+            "psx_symbol": "ALNRS",
             "source": "pdf_report",
             "reason": "Group company and peer in sugar production"
           },
@@ -41653,7 +41653,7 @@
         "competitors": [
           {
             "name": "JDW Sugar Mills Limited",
-            "psx_symbol": null,
+            "psx_symbol": "JDWS",
             "source": "sector_peer",
             "reason": "Direct sugar sector peer in Pakistan"
           },
@@ -41780,7 +41780,7 @@
         "competitors": [
           {
             "name": "Island Textile Mills Limited",
-            "psx_symbol": null,
+            "psx_symbol": "ILTM",
             "source": "sector_peer",
             "reason": "Direct textile sector peer in Pakistan"
           },
@@ -41921,13 +41921,13 @@
           },
           {
             "name": "Pakistan Petroleum Limited",
-            "psx_symbol": null,
+            "psx_symbol": "PPL",
             "item_or_service": "Purchase of gas, regasification and transportation",
             "is_related_party": true
           },
           {
             "name": "Mari Energies Limited",
-            "psx_symbol": "MARI",
+            "psx_symbol": null,
             "item_or_service": "Purchase of gas, regasification and transportation",
             "is_related_party": true
           },
@@ -42015,13 +42015,13 @@
           },
           {
             "name": "Mari Energies Limited",
-            "psx_symbol": "MARI",
+            "psx_symbol": null,
             "source": "sector_peer",
             "reason": "Major sector peer in oil and gas exploration"
           },
           {
             "name": "Pakistan Petroleum Limited",
-            "psx_symbol": null,
+            "psx_symbol": "PPL",
             "source": "sector_peer",
             "reason": "Direct upstream energy sector peer in Pakistan"
           },
@@ -42128,7 +42128,7 @@
         "competitors": [
           {
             "name": "Agriautos Industries",
-            "psx_symbol": null,
+            "psx_symbol": "AGIL",
             "source": "sector_peer",
             "reason": "Direct auto parts and components manufacturing peer"
           },
@@ -42252,15 +42252,15 @@
         "associates": [
           {
             "name": "Saif Textile Mills Limited",
-            "psx_symbol": null,
-            "is_listed": false,
+            "psx_symbol": "SAIF",
+            "is_listed": true,
             "ownership_pct": 2.6e-05,
             "business_activity": "Textile manufacturing and spinning"
           },
           {
             "name": "Kohat Textile Mills Limited",
-            "psx_symbol": null,
-            "is_listed": false,
+            "psx_symbol": "KOHTM",
+            "is_listed": true,
             "ownership_pct": null,
             "business_activity": "Textile manufacturing"
           },
@@ -42357,8 +42357,8 @@
         "associates": [
           {
             "name": "Shadab Textile Mills Limited",
-            "psx_symbol": null,
-            "is_listed": false,
+            "psx_symbol": "SHDT",
+            "is_listed": true,
             "ownership_pct": null,
             "business_activity": "Textile spinning and manufacturing"
           }
@@ -42368,7 +42368,7 @@
         "competitors": [
           {
             "name": "Shadab Textile Mills Limited",
-            "psx_symbol": null,
+            "psx_symbol": "SHDT",
             "source": "pdf_report",
             "reason": "Associated textile company with common directorship"
           },
@@ -42596,8 +42596,8 @@
           },
           {
             "name": "Pakistan Refinery Limited",
-            "psx_symbol": null,
-            "is_listed": false,
+            "psx_symbol": "PRL",
+            "is_listed": true,
             "ownership_pct": 0.5,
             "business_activity": "Processing and refining of crude oil"
           }
@@ -42631,7 +42631,7 @@
           },
           {
             "name": "Pakistan Cables Ltd",
-            "psx_symbol": null,
+            "psx_symbol": "PCAL",
             "item_or_service": "Gas and allied charges",
             "is_related_party": true
           },
@@ -42651,7 +42651,7 @@
           },
           {
             "name": "Mari Energies Limited",
-            "psx_symbol": "MARI",
+            "psx_symbol": null,
             "source": "sector_peer",
             "reason": "Energy sector upstream peer in Pakistan"
           },
@@ -42663,7 +42663,7 @@
           },
           {
             "name": "Pakistan Petroleum Limited",
-            "psx_symbol": null,
+            "psx_symbol": "PPL",
             "source": "sector_peer",
             "reason": "State-owned energy sector upstream peer"
           }
@@ -43619,7 +43619,7 @@
         "competitors": [
           {
             "name": "Systems Limited",
-            "psx_symbol": null,
+            "psx_symbol": "SYS",
             "source": "sector_peer",
             "reason": "Direct technology and software peer in PSX"
           },
@@ -43949,7 +43949,7 @@
         "suppliers": [
           {
             "name": "SNGPL",
-            "psx_symbol": null,
+            "psx_symbol": "SNGP",
             "item_or_service": "Gas",
             "is_related_party": false
           },
@@ -44056,7 +44056,7 @@
           },
           {
             "name": "Agriautos Industries Limited",
-            "psx_symbol": null,
+            "psx_symbol": "AGIL",
             "source": "sector_peer",
             "reason": "Direct auto parts and components peer on PSX"
           },
@@ -44169,7 +44169,7 @@
           },
           {
             "name": "IGI Insurance Limited",
-            "psx_symbol": null,
+            "psx_symbol": "IGIIL",
             "item_or_service": "Insurance and professional services",
             "is_related_party": true
           },
@@ -45113,7 +45113,7 @@
           },
           {
             "name": "TPL Life Insurance Limited",
-            "psx_symbol": null,
+            "psx_symbol": "TPLL",
             "source": "pdf_report",
             "reason": "Common directorship and related party insurance provider"
           }
@@ -45200,7 +45200,7 @@
         "competitors": [
           {
             "name": "Arif Habib Dolmen REIT Management Limited",
-            "psx_symbol": "AHCL",
+            "psx_symbol": null,
             "source": "sector_peer",
             "reason": "Real estate investment and development peer"
           },
@@ -45284,8 +45284,8 @@
           },
           {
             "name": "TPL Insurance Limited",
-            "psx_symbol": null,
-            "is_listed": false,
+            "psx_symbol": "TPLI",
+            "is_listed": true,
             "ownership_pct": null,
             "business_activity": "Non-life general insurance and takaful"
           }
@@ -45427,7 +45427,7 @@
           },
           {
             "name": "TPL Life Insurance Limited",
-            "psx_symbol": null,
+            "psx_symbol": "TPLL",
             "item_or_service": "Insurance and related services",
             "is_related_party": true
           }
@@ -45435,7 +45435,7 @@
         "customers": [
           {
             "name": "TPL Insurance Limited",
-            "psx_symbol": null,
+            "psx_symbol": "TPLI",
             "item_or_service": "Tracking and IoT tracking solutions",
             "is_related_party": true
           },
@@ -45455,7 +45455,7 @@
           },
           {
             "name": "Systems Limited",
-            "psx_symbol": null,
+            "psx_symbol": "SYS",
             "source": "sector_peer",
             "reason": "Leading technology sector peer in Pakistan"
           }
@@ -45522,8 +45522,8 @@
           },
           {
             "name": "TPL Insurance Limited",
-            "psx_symbol": null,
-            "is_listed": false,
+            "psx_symbol": "TPLI",
+            "is_listed": true,
             "ownership_pct": null,
             "business_activity": "General insurance and takaful services"
           }
@@ -45715,7 +45715,7 @@
           },
           {
             "name": "Shell",
-            "psx_symbol": null,
+            "psx_symbol": "SHEL",
             "item_or_service": "Corrugated packaging solutions",
             "is_related_party": false
           },
@@ -45739,7 +45739,7 @@
           },
           {
             "name": "Nishat",
-            "psx_symbol": "NML",
+            "psx_symbol": null,
             "item_or_service": "Corrugated packaging solutions",
             "is_related_party": false
           },
@@ -46090,15 +46090,15 @@
           },
           {
             "name": "Tri-Star Power Limited",
-            "psx_symbol": "FTSM",
+            "psx_symbol": "TSPL",
             "is_listed": true,
             "ownership_pct": null,
             "business_activity": "Power generation and distribution"
           },
           {
             "name": "Tri-Star Investments Limited",
-            "psx_symbol": "FTSM",
-            "is_listed": true,
+            "psx_symbol": null,
+            "is_listed": false,
             "ownership_pct": null,
             "business_activity": "Investment adviser and asset management"
           }
@@ -46234,8 +46234,8 @@
           },
           {
             "name": "Tri-Star Energy Ltd.",
-            "psx_symbol": "FTSM",
-            "is_listed": true,
+            "psx_symbol": null,
+            "is_listed": false,
             "ownership_pct": 11.85,
             "business_activity": "Power generation and energy services"
           }
@@ -46572,7 +46572,7 @@
         "competitors": [
           {
             "name": "Gillette Pakistan Limited",
-            "psx_symbol": null,
+            "psx_symbol": "GLPL",
             "source": "sector_peer",
             "reason": "Direct personal care and consumer products peer"
           }
@@ -46740,7 +46740,7 @@
         "competitors": [
           {
             "name": "Pakistan Reinsurance Co Ltd",
-            "psx_symbol": null,
+            "psx_symbol": "PAKRI",
             "source": "pdf_report",
             "reason": "Insurance sector peer disclosed in equity investments"
           },
@@ -46912,7 +46912,7 @@
         "competitors": [
           {
             "name": "National Foods Limited",
-            "psx_symbol": null,
+            "psx_symbol": "NATF",
             "source": "sector_peer",
             "reason": "Major branded food and consumer products peer"
           },
@@ -47075,13 +47075,13 @@
         "competitors": [
           {
             "name": "National Foods Limited",
-            "psx_symbol": null,
+            "psx_symbol": "NATF",
             "source": "sector_peer",
             "reason": "Direct packaged food and culinary peer in Pakistan"
           },
           {
             "name": "Mitchell's Fruit Farms Limited",
-            "psx_symbol": "MFFL",
+            "psx_symbol": null,
             "source": "sector_peer",
             "reason": "Direct processed food and condiments peer in Pakistan"
           },
@@ -47672,7 +47672,7 @@
         "competitors": [
           {
             "name": "Systems Limited",
-            "psx_symbol": null,
+            "psx_symbol": "SYS",
             "source": "sector_peer",
             "reason": "Technology and e-commerce platform peer"
           },
