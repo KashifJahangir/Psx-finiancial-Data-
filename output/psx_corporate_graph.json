@@ -1,11 +1,11 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-20T09:41:44",
+  "updated_at": "2026-12-20T09:55:56",
   "last_scope": "kmi30",
   "summary": {
     "total_stocks": 86,
-    "completed": 26,
-    "failed_or_pending": 60
+    "completed": 48,
+    "failed_or_pending": 38
   },
   "stocks": {
     "786": {
@@ -2964,52 +2964,599 @@
       "data": null
     },
     "ATRL": {
-      "status": "extraction_error",
-      "message": "400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'API_KEY_INVALID', 'domain': 'googleapis.com', 'metadata': {'service': 'generativelanguage.googleapis.com'}}, {'@type': 'type.googleapis.com/google.rpc.LocalizedMessage', 'locale': 'en-US', 'message': 'API key not valid. Please pass a valid API key.'}]}}",
+      "status": "completed",
+      "message": "OK",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=260900",
         "period": "2025",
         "posting_date": "2025-10-03",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-20T09:39:59",
-      "data": null
+      "updated_at": "2026-12-20T09:51:15",
+      "data": {
+        "symbol": "ATRL",
+        "company_name": "Attock Refinery Limited",
+        "period_label": "FY2025",
+        "sector": "Refinery",
+        "parent_company": "The Attock Oil Company Limited",
+        "parent_ownership_pct": 61.06,
+        "subsidiaries": [
+          {
+            "name": "Attock Hospital (Private) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 100.0,
+            "business_activity": "Provides private healthcare and medical services."
+          }
+        ],
+        "associates": [
+          {
+            "name": "National Refinery Limited",
+            "psx_symbol": "NRL",
+            "is_listed": true,
+            "ownership_pct": 25.0,
+            "business_activity": "Refining of crude oil and producing petroleum products."
+          },
+          {
+            "name": "Attock Petroleum Limited",
+            "psx_symbol": "APL",
+            "is_listed": true,
+            "ownership_pct": 21.88,
+            "business_activity": "Marketing and distribution of petroleum products."
+          },
+          {
+            "name": "Attock Gen Limited",
+            "psx_symbol": "AGL",
+            "is_listed": false,
+            "ownership_pct": 30.0,
+            "business_activity": "Power generation and supply."
+          },
+          {
+            "name": "Attock Information Technology Services (Private) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 10.0,
+            "business_activity": "Information technology and related services."
+          }
+        ],
+        "suppliers": [
+          {
+            "name": "Pakistan Oilfields Limited",
+            "psx_symbol": "POL",
+            "item_or_service": "Crude oil and gas",
+            "is_related_party": true
+          },
+          {
+            "name": "The Attock Oil Company Limited",
+            "psx_symbol": null,
+            "item_or_service": "Crude oil",
+            "is_related_party": true
+          },
+          {
+            "name": "Attock Petroleum Limited",
+            "psx_symbol": "APL",
+            "item_or_service": "Lube oil",
+            "is_related_party": true
+          },
+          {
+            "name": "Attock Information Technology Services (Private) Limited",
+            "psx_symbol": null,
+            "item_or_service": "IT and support services",
+            "is_related_party": true
+          }
+        ],
+        "customers": [
+          {
+            "name": "Attock Petroleum Limited",
+            "psx_symbol": "APL",
+            "item_or_service": "Regulated and de-regulated petroleum products",
+            "is_related_party": true
+          },
+          {
+            "name": "Attock Gen Limited",
+            "psx_symbol": null,
+            "item_or_service": "Regulated petroleum products and goods",
+            "is_related_party": true
+          },
+          {
+            "name": "Pakistan Oilfields Limited",
+            "psx_symbol": "POL",
+            "item_or_service": "Regulated petroleum products and goods",
+            "is_related_party": true
+          },
+          {
+            "name": "Attock Hospital (Private) Limited",
+            "psx_symbol": null,
+            "item_or_service": "Goods and regulated petroleum products",
+            "is_related_party": true
+          }
+        ],
+        "competitors": [
+          {
+            "name": "National Refinery Limited",
+            "psx_symbol": "NRL",
+            "source": "pdf_report",
+            "reason": "Direct regional refinery competitor in Pakistan"
+          },
+          {
+            "name": "Pakistan Refinery Limited",
+            "psx_symbol": "PRL",
+            "source": "sector_peer",
+            "reason": "Direct refinery sector peer on PSX"
+          },
+          {
+            "name": "Byco Petroleum Pakistan Limited (Cnergyico PK)",
+            "psx_symbol": "CNERGY",
+            "source": "sector_peer",
+            "reason": "Direct oil refinery peer on PSX"
+          }
+        ],
+        "source_pages": [
+          4,
+          5,
+          73,
+          74,
+          90,
+          91,
+          93,
+          94,
+          107,
+          108,
+          140,
+          141,
+          142,
+          143,
+          166,
+          167,
+          187,
+          188,
+          202,
+          203,
+          204,
+          205,
+          231,
+          232,
+          271,
+          272
+        ],
+        "extraction_notes": "Extracted corporate structure, subsidiary, associates, and related party transaction note details from ATRL annual report pages."
+      }
     },
     "CNERGY": {
-      "status": "extraction_error",
-      "message": "400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'API_KEY_INVALID', 'domain': 'googleapis.com', 'metadata': {'service': 'generativelanguage.googleapis.com'}}, {'@type': 'type.googleapis.com/google.rpc.LocalizedMessage', 'locale': 'en-US', 'message': 'API key not valid. Please pass a valid API key.'}]}}",
+      "status": "completed",
+      "message": "OK",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=260795",
         "period": "2025",
         "posting_date": "2025-10-02",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-20T09:40:08",
-      "data": null
+      "updated_at": "2026-12-20T09:51:23",
+      "data": {
+        "symbol": "CNERGY",
+        "company_name": "Cnergyico Pk Limited",
+        "period_label": "FY2025",
+        "sector": "Oil & Gas Refinery",
+        "parent_company": "Bosicorco International Limited",
+        "parent_ownership_pct": 70.73,
+        "subsidiaries": [
+          {
+            "name": "Cnergyico Isomerate Pk (Private) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 100.0,
+            "business_activity": "Blending, refining and processing of petroleum naphtha"
+          },
+          {
+            "name": "Bosicorco OSB 1 (Private) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 91.05,
+            "business_activity": "Single Buoy Mooring liquid product offloading facility"
+          },
+          {
+            "name": "Bosicorco OSB 2 (Private) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 100.0,
+            "business_activity": "Refining of crude oil to produce petroleum products"
+          },
+          {
+            "name": "Bosicorco ORB 1 (Private) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 100.0,
+            "business_activity": "Refining of crude oil to produce petroleum products"
+          },
+          {
+            "name": "Bosicorco ORB 2 (Private) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 100.0,
+            "business_activity": "Refining of crude oil to produce petroleum products"
+          },
+          {
+            "name": "Bosicorco CPB 1 (Private) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 100.0,
+            "business_activity": "Refining, buying and selling basic drugs and chemicals"
+          },
+          {
+            "name": "Bosicorco OMB 1 (Private) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 100.0,
+            "business_activity": "Acquisition, distribution, import and export of petroleum"
+          },
+          {
+            "name": "Bosicorco Essential Service (Private) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 100.0,
+            "business_activity": "Material management, security and janitorial services"
+          },
+          {
+            "name": "Stunner Security Services (Private) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 100.0,
+            "business_activity": "Provide security services to commercial and industrial organizations"
+          }
+        ],
+        "associates": [
+          {
+            "name": "Premier Systems (Private) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": null,
+            "business_activity": null
+          },
+          {
+            "name": "Integrate Scope DMCC",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": null,
+            "business_activity": null
+          },
+          {
+            "name": "Cnergyico Acisal Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": null,
+            "business_activity": null
+          },
+          {
+            "name": "Asertco Asia Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": null,
+            "business_activity": null
+          },
+          {
+            "name": "Pakistan State Oil Company Limited",
+            "psx_symbol": "PSO",
+            "is_listed": true,
+            "ownership_pct": null,
+            "business_activity": "Oil marketing and petroleum products"
+          },
+          {
+            "name": "Castockco PK (Private) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 5.88,
+            "business_activity": null
+          },
+          {
+            "name": "Askari Bank Limited",
+            "psx_symbol": "AKBL",
+            "is_listed": true,
+            "ownership_pct": 0.14,
+            "business_activity": "Commercial banking"
+          }
+        ],
+        "suppliers": [
+          {
+            "name": "Pakistan State Oil Company Limited",
+            "psx_symbol": "PSO",
+            "item_or_service": "Petroleum products and crude oil",
+            "is_related_party": true
+          }
+        ],
+        "customers": [],
+        "competitors": [
+          {
+            "name": "Attock Refinery Limited",
+            "psx_symbol": "ATRL",
+            "source": "sector_peer",
+            "reason": "Direct oil refinery peer on PSX"
+          },
+          {
+            "name": "National Refinery Limited",
+            "psx_symbol": "NRL",
+            "source": "sector_peer",
+            "reason": "Direct oil refinery peer on PSX"
+          },
+          {
+            "name": "Pakistan Refinery Limited",
+            "psx_symbol": "PRL",
+            "source": "sector_peer",
+            "reason": "Direct oil refinery peer on PSX"
+          }
+        ],
+        "source_pages": [
+          6,
+          7,
+          18,
+          19,
+          44,
+          45,
+          49,
+          50,
+          54,
+          55,
+          63,
+          64,
+          72,
+          73,
+          74,
+          75,
+          79,
+          80,
+          87,
+          88
+        ],
+        "extraction_notes": "Extracted group structure, subsidiaries, associates, and related party disclosures from unconsolidated and consolidated financial statements notes 1 and 40."
+      }
     },
     "DGKC": {
-      "status": "extraction_error",
-      "message": "400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'API_KEY_INVALID', 'domain': 'googleapis.com', 'metadata': {'service': 'generativelanguage.googleapis.com'}}, {'@type': 'type.googleapis.com/google.rpc.LocalizedMessage', 'locale': 'en-US', 'message': 'API key not valid. Please pass a valid API key.'}]}}",
+      "status": "completed",
+      "message": "OK",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=260947",
         "period": "2025",
         "posting_date": "2025-10-03",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-20T09:39:56",
-      "data": null
+      "updated_at": "2026-12-20T09:51:27",
+      "data": {
+        "symbol": "DGKC",
+        "company_name": "D.G. Khan Cement Company Limited",
+        "period_label": "FY2025",
+        "sector": "Cement",
+        "parent_company": "Nishat Mills Limited",
+        "parent_ownership_pct": 31.4,
+        "subsidiaries": [
+          {
+            "name": "Nishat Packaging Limited",
+            "psx_symbol": "NCL",
+            "is_listed": true,
+            "ownership_pct": 55.0,
+            "business_activity": "Manufacture and supply of packaging materials"
+          },
+          {
+            "name": "Nishat Dairy (Private) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 55.1,
+            "business_activity": "Dairy farming and milk production"
+          },
+          {
+            "name": "D.G. Khan Cement Company (USA) LLC",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 100.0,
+            "business_activity": "International distribution and sales"
+          }
+        ],
+        "associates": [
+          {
+            "name": "Nishat Mills Limited",
+            "psx_symbol": "NML",
+            "is_listed": true,
+            "ownership_pct": 8.61,
+            "business_activity": "Textile manufacturing and spinning"
+          }
+        ],
+        "suppliers": [
+          {
+            "name": "Nishat Packaging Limited",
+            "psx_symbol": "NCL",
+            "item_or_service": "Packing material",
+            "is_related_party": true
+          },
+          {
+            "name": "State Bank of Pakistan",
+            "psx_symbol": null,
+            "item_or_service": "Refinance and financial facilities",
+            "is_related_party": false
+          },
+          {
+            "name": "National Bank of Pakistan",
+            "psx_symbol": "NBP",
+            "item_or_service": "Term finance loans",
+            "is_related_party": false
+          },
+          {
+            "name": "Faysal Bank Limited",
+            "psx_symbol": "FABL",
+            "item_or_service": "Islamic diminishing musharakah facilities",
+            "is_related_party": false
+          },
+          {
+            "name": "MCB Islamic Bank Limited",
+            "psx_symbol": null,
+            "item_or_service": "Credit and financing facilities",
+            "is_related_party": false
+          }
+        ],
+        "customers": [
+          {
+            "name": "Nishat Mills Limited",
+            "psx_symbol": "NML",
+            "item_or_service": "Goods and services",
+            "is_related_party": true
+          },
+          {
+            "name": "Nishat Dairy (Private) Limited",
+            "psx_symbol": null,
+            "item_or_service": "Goods and services",
+            "is_related_party": true
+          },
+          {
+            "name": "Hyundai Nishat Motor (Private) Limited",
+            "psx_symbol": null,
+            "item_or_service": "Goods and services",
+            "is_related_party": true
+          }
+        ],
+        "competitors": [
+          {
+            "name": "All Pakistan Cement Manufacturers Association members",
+            "psx_symbol": null,
+            "source": "pdf_report",
+            "reason": "Explicitly referenced industry competitors via APCMA forum"
+          },
+          {
+            "name": "Lucky Cement Limited",
+            "psx_symbol": "LUCK",
+            "source": "sector_peer",
+            "reason": "Direct large-scale cement sector peer in Pakistan"
+          },
+          {
+            "name": "Bestway Cement Limited",
+            "psx_symbol": "BWCL",
+            "source": "sector_peer",
+            "reason": "Direct cement peer with nationwide capacity"
+          },
+          {
+            "name": "Maple Leaf Cement Factory Limited",
+            "psx_symbol": "MLCF",
+            "source": "sector_peer",
+            "reason": "Direct cement manufacturer peer in North region"
+          },
+          {
+            "name": "Kohat Cement Company Limited",
+            "psx_symbol": "KOHC",
+            "source": "sector_peer",
+            "reason": "Direct northern region cement peer"
+          }
+        ],
+        "source_pages": [
+          28,
+          29,
+          31,
+          32,
+          68,
+          69,
+          71,
+          72,
+          174,
+          175,
+          196,
+          197,
+          201,
+          202,
+          204,
+          205,
+          213,
+          214,
+          215,
+          255,
+          256,
+          280,
+          281,
+          295,
+          296
+        ],
+        "extraction_notes": "Extracted group structure, subsidiaries, long-term investments, related party transaction notes, and sector details from consolidated and unconsolidated financial statements."
+      }
     },
     "EFERT": {
-      "status": "extraction_error",
-      "message": "400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'API_KEY_INVALID', 'domain': 'googleapis.com', 'metadata': {'service': 'generativelanguage.googleapis.com'}}, {'@type': 'type.googleapis.com/google.rpc.LocalizedMessage', 'locale': 'en-US', 'message': 'API key not valid. Please pass a valid API key.'}]}}",
+      "status": "completed",
+      "message": "OK",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=272025",
         "period": "2025",
         "posting_date": "2026-03-04",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-20T09:40:05",
-      "data": null
+      "updated_at": "2026-12-20T09:51:19",
+      "data": {
+        "symbol": "EFERT",
+        "company_name": "Engro Fertilizers Limited",
+        "period_label": "FY2025",
+        "sector": "Fertilizer",
+        "parent_company": "Engro Corporation Limited",
+        "parent_ownership_pct": 56.27,
+        "subsidiaries": [
+          {
+            "name": "EFERT Agritrade (Private) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 100.0,
+            "business_activity": "Trading and distribution of imported fertilizer"
+          }
+        ],
+        "associates": [],
+        "suppliers": [
+          {
+            "name": "Sui Northern Gas Pipelines Limited",
+            "psx_symbol": "SNGP",
+            "item_or_service": "Natural Gas",
+            "is_related_party": false
+          },
+          {
+            "name": "Mari Energies Limited",
+            "psx_symbol": "MARI",
+            "item_or_service": "Natural Gas",
+            "is_related_party": false
+          },
+          {
+            "name": "Oil and Gas Development Company Limited",
+            "psx_symbol": "OGDC",
+            "item_or_service": "Natural Gas",
+            "is_related_party": false
+          }
+        ],
+        "customers": [
+          {
+            "name": "Local dealers and farmers",
+            "psx_symbol": null,
+            "item_or_service": "Urea, Phosphates, and Specialty Fertilizers",
+            "is_related_party": false
+          }
+        ],
+        "competitors": [
+          {
+            "name": "Fauji Fertilizer Company Limited",
+            "psx_symbol": "FFC",
+            "source": "sector_peer",
+            "reason": "Direct fertilizer sector peer in Pakistan"
+          },
+          {
+            "name": "Fatima Fertilizer Company Limited",
+            "psx_symbol": "FATIMA",
+            "source": "sector_peer",
+            "reason": "Direct fertilizer sector peer in Pakistan"
+          },
+          {
+            "name": "Engro Polymer and Chemicals Limited",
+            "psx_symbol": "EPCL",
+            "source": "sector_peer",
+            "reason": "Related group petrochemical peer on PSX"
+          }
+        ],
+        "source_pages": [
+          11,
+          12,
+          37,
+          163,
+          174,
+          191
+        ],
+        "extraction_notes": "Extracted from Engro Fertilizers Limited Annual Report 2025 covering group structure (Note 1), related party transactions (Note 43), joint arrangements (Note 49), and competitive landscape notes."
+      }
     },
     "ENGROH": {
       "status": "completed",
@@ -3245,292 +3792,2767 @@
       }
     },
     "FATIMA": {
-      "status": "extraction_error",
-      "message": "400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'API_KEY_INVALID', 'domain': 'googleapis.com', 'metadata': {'service': 'generativelanguage.googleapis.com'}}, {'@type': 'type.googleapis.com/google.rpc.LocalizedMessage', 'locale': 'en-US', 'message': 'API key not valid. Please pass a valid API key.'}]}}",
+      "status": "completed",
+      "message": "OK",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=273129",
         "period": "2025",
         "posting_date": "2026-03-27",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-20T09:40:11",
-      "data": null
+      "updated_at": "2026-12-20T09:52:35",
+      "data": {
+        "symbol": "FATIMA",
+        "company_name": "Fatima Fertilizer Company Limited",
+        "period_label": "FY2025",
+        "sector": "Fertilizer",
+        "parent_company": null,
+        "parent_ownership_pct": null,
+        "subsidiaries": [
+          {
+            "name": "Fatimafert Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 100.0,
+            "business_activity": "Manufacturing and selling of urea"
+          },
+          {
+            "name": "Fatima Cement Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 100.0,
+            "business_activity": "Cement manufacturing and operations"
+          },
+          {
+            "name": "Pakarab Fertilizers Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 100.0,
+            "business_activity": "Manufacturing of mixed fertilizer products"
+          },
+          {
+            "name": "Fatima Packaging Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 100.0,
+            "business_activity": "Manufacturing polypropylene sacks and bags"
+          },
+          {
+            "name": "Fatima Capital Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 100.0,
+            "business_activity": "Investment in listed securities and assets"
+          },
+          {
+            "name": "Fatima Petroleum Company Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": null,
+            "business_activity": "Petroleum and energy related activities"
+          },
+          {
+            "name": "Fatima Mining Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": null,
+            "business_activity": "Mining and exploration activities"
+          },
+          {
+            "name": "Pan-Africa Fertilizers Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 100.0,
+            "business_activity": "Fertilizer business operations in Kenya"
+          }
+        ],
+        "associates": [
+          {
+            "name": "Fatima Agri Sales & Services (Private) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": null,
+            "business_activity": "Agricultural sales and advisory services"
+          },
+          {
+            "name": "Multan Real Estate Company (Private) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": null,
+            "business_activity": "Real estate development and property holding"
+          },
+          {
+            "name": "Fatima Electric Company Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": null,
+            "business_activity": "Power generation and electric supply"
+          },
+          {
+            "name": "Buraq Bank Pakistan Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": null,
+            "business_activity": "Banking and financial services"
+          },
+          {
+            "name": "Singfert PTE. Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": null,
+            "business_activity": "Fertilizer trading and investments"
+          },
+          {
+            "name": "National Resources (Private) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": null,
+            "business_activity": "Mineral exploration and natural resources"
+          },
+          {
+            "name": "Globacore Minerals Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": null,
+            "business_activity": "Mineral and resource development"
+          }
+        ],
+        "suppliers": [
+          {
+            "name": "Mari Gas Field",
+            "psx_symbol": "MARI",
+            "item_or_service": "Natural Gas Supplier",
+            "is_related_party": false
+          },
+          {
+            "name": "Fatima Packaging Limited",
+            "psx_symbol": null,
+            "item_or_service": "Packaging Material",
+            "is_related_party": true
+          }
+        ],
+        "customers": [
+          {
+            "name": "Fatima Trading Company (Private) Limited",
+            "psx_symbol": null,
+            "item_or_service": "Fertilizer distribution and sales",
+            "is_related_party": true
+          }
+        ],
+        "competitors": [
+          {
+            "name": "Fauji Fertilizer Company Limited",
+            "psx_symbol": "FFC",
+            "source": "sector_peer",
+            "reason": "Direct fertilizer sector peer in Pakistan"
+          },
+          {
+            "name": "Engro Fertilizers Limited",
+            "psx_symbol": "EFERT",
+            "source": "sector_peer",
+            "reason": "Major domestic fertilizer manufacturing peer"
+          },
+          {
+            "name": "Agritech Limited",
+            "psx_symbol": "AGL",
+            "source": "sector_peer",
+            "reason": "Direct urea manufacturer in PSX"
+          }
+        ],
+        "source_pages": [
+          10,
+          11,
+          12,
+          13,
+          15,
+          16,
+          81,
+          82,
+          202,
+          203,
+          207,
+          208,
+          219,
+          220,
+          248,
+          249,
+          276,
+          277,
+          282,
+          283,
+          309,
+          310,
+          322,
+          323,
+          339,
+          340
+        ],
+        "extraction_notes": "Extracted subsidiaries, associates, related parties, supply chain details, and PSX peers from Note 1, Long-Term Investments Note 22, Related Party Transactions Note 42, and Director Reports."
+      }
     },
     "FCCL": {
       "status": "extraction_error",
-      "message": "400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'API_KEY_INVALID', 'domain': 'googleapis.com', 'metadata': {'service': 'generativelanguage.googleapis.com'}}, {'@type': 'type.googleapis.com/google.rpc.LocalizedMessage', 'locale': 'en-US', 'message': 'API key not valid. Please pass a valid API key.'}]}}",
+      "message": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=259049",
         "period": "2025",
         "posting_date": "2025-09-09",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-20T09:40:16",
+      "updated_at": "2026-12-20T09:52:16",
       "data": null
     },
     "FFC": {
-      "status": "extraction_error",
-      "message": "400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'API_KEY_INVALID', 'domain': 'googleapis.com', 'metadata': {'service': 'generativelanguage.googleapis.com'}}, {'@type': 'type.googleapis.com/google.rpc.LocalizedMessage', 'locale': 'en-US', 'message': 'API key not valid. Please pass a valid API key.'}]}}",
+      "status": "completed",
+      "message": "OK",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=270829",
         "period": "2025",
         "posting_date": "2026-02-23",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-20T09:40:28",
-      "data": null
+      "updated_at": "2026-12-20T09:51:42",
+      "data": {
+        "symbol": "FFC",
+        "company_name": "Fauji Fertilizer Company Limited",
+        "period_label": "FY2025",
+        "sector": "Fertilizer",
+        "parent_company": "Fauji Foundation",
+        "parent_ownership_pct": 43.7,
+        "subsidiaries": [
+          {
+            "name": "FFC Energy Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 100.0,
+            "business_activity": "Wind power generation and supply"
+          },
+          {
+            "name": "Foundation Wind Energy - I Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 100.0,
+            "business_activity": "Wind power generation facility"
+          },
+          {
+            "name": "Foundation Wind Energy - II Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 80.0,
+            "business_activity": "Wind power generation facility"
+          },
+          {
+            "name": "FFBL Power Company Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 75.0,
+            "business_activity": "Coal-fired power generation project"
+          },
+          {
+            "name": "OLIVE Technical Services (Private) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 100.0,
+            "business_activity": "Specialized technical support and IT services"
+          },
+          {
+            "name": "Fauji Fresh n Freeze Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 100.0,
+            "business_activity": "Frozen fruits, vegetables, and french fries"
+          },
+          {
+            "name": "Fauji Foods Limited",
+            "psx_symbol": "FFL",
+            "is_listed": true,
+            "ownership_pct": 82.16,
+            "business_activity": "Production of quality dairy products"
+          }
+        ],
+        "associates": [
+          {
+            "name": "Fauji Cement Company Limited",
+            "psx_symbol": "FCCL",
+            "is_listed": true,
+            "ownership_pct": 4.29,
+            "business_activity": "Manufacture and sale of cement"
+          },
+          {
+            "name": "Askari Bank Limited",
+            "psx_symbol": "AKBL",
+            "is_listed": true,
+            "ownership_pct": 64.72,
+            "business_activity": "Commercial banking operations"
+          },
+          {
+            "name": "Agritech Limited",
+            "psx_symbol": "AGL",
+            "is_listed": true,
+            "ownership_pct": 37.36,
+            "business_activity": "Production and sale of urea and GSSP"
+          },
+          {
+            "name": "Thar Energy Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 30.0,
+            "business_activity": "Coal-based power project under CPEC"
+          },
+          {
+            "name": "Pakistan Maroc Phosphore S.A.",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 37.5,
+            "business_activity": "Production of industrial phosphoric acid"
+          }
+        ],
+        "suppliers": [
+          {
+            "name": "Mari Petroleum Company Limited",
+            "psx_symbol": "MARI",
+            "item_or_service": "Gas supply and HRL reservoir",
+            "is_related_party": false
+          },
+          {
+            "name": "Sui Northern Gas Pipelines Limited",
+            "psx_symbol": "SNGP",
+            "item_or_service": "Gas supply",
+            "is_related_party": false
+          },
+          {
+            "name": "Sui Southern Gas Company Limited",
+            "psx_symbol": "SSGC",
+            "item_or_service": "Gas supply",
+            "is_related_party": false
+          }
+        ],
+        "customers": [
+          {
+            "name": "National Transmission and Despatch Company",
+            "psx_symbol": null,
+            "item_or_service": "Electricity from wind power plants",
+            "is_related_party": false
+          },
+          {
+            "name": "K-Electric Limited",
+            "psx_symbol": "KEL",
+            "item_or_service": "Electricity supply",
+            "is_related_party": false
+          }
+        ],
+        "competitors": [
+          {
+            "name": "Engro Fertilizers Limited",
+            "psx_symbol": "EFERT",
+            "source": "sector_peer",
+            "reason": "Direct urea and fertilizer sector peer on PSX"
+          },
+          {
+            "name": "Fatima Fertilizer Company Limited",
+            "psx_symbol": "FATIMA",
+            "source": "sector_peer",
+            "reason": "Direct fertilizer manufacturing peer on PSX"
+          },
+          {
+            "name": "Agritech Limited",
+            "psx_symbol": "AGL",
+            "source": "pdf_report",
+            "reason": "Producer and seller of urea and GSSP fertilizers"
+          }
+        ],
+        "source_pages": [
+          13,
+          14,
+          22,
+          23,
+          26,
+          27,
+          41,
+          42,
+          75,
+          76,
+          325,
+          326,
+          345,
+          346,
+          378,
+          379,
+          381,
+          382,
+          391,
+          392,
+          407,
+          408,
+          442,
+          443,
+          521,
+          522
+        ],
+        "extraction_notes": "Extracted group structure, subsidiaries, long-term investments, related party disclosures, joint arrangements, and financial statement notes from the FFC Annual Integrated Report."
+      }
     },
     "FFL": {
       "status": "extraction_error",
-      "message": "400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'API_KEY_INVALID', 'domain': 'googleapis.com', 'metadata': {'service': 'generativelanguage.googleapis.com'}}, {'@type': 'type.googleapis.com/google.rpc.LocalizedMessage', 'locale': 'en-US', 'message': 'API key not valid. Please pass a valid API key.'}]}}",
+      "message": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=270678",
         "period": "2025",
         "posting_date": "2026-02-20",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-20T09:40:19",
+      "updated_at": "2026-12-20T09:53:20",
       "data": null
     },
     "GHNI": {
       "status": "extraction_error",
-      "message": "400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'API_KEY_INVALID', 'domain': 'googleapis.com', 'metadata': {'service': 'generativelanguage.googleapis.com'}}, {'@type': 'type.googleapis.com/google.rpc.LocalizedMessage', 'locale': 'en-US', 'message': 'API key not valid. Please pass a valid API key.'}]}}",
+      "message": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=260994",
         "period": "2025",
         "posting_date": "2025-10-03",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-20T09:40:24",
+      "updated_at": "2026-12-20T09:52:55",
       "data": null
     },
     "HUBC": {
-      "status": "extraction_error",
-      "message": "400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'API_KEY_INVALID', 'domain': 'googleapis.com', 'metadata': {'service': 'generativelanguage.googleapis.com'}}, {'@type': 'type.googleapis.com/google.rpc.LocalizedMessage', 'locale': 'en-US', 'message': 'API key not valid. Please pass a valid API key.'}]}}",
+      "status": "completed",
+      "message": "OK",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=259628",
         "period": "2025",
         "posting_date": "2025-09-19",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-20T09:40:36",
-      "data": null
+      "updated_at": "2026-12-20T09:53:00",
+      "data": {
+        "symbol": "HUBC",
+        "company_name": "The Hub Power Company Limited",
+        "period_label": "FY2025",
+        "sector": "Power Generation & Distribution",
+        "parent_company": null,
+        "parent_ownership_pct": null,
+        "subsidiaries": [
+          {
+            "name": "Laraib Energy Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 74.95,
+            "business_activity": "Owns and operates hydel power plant"
+          },
+          {
+            "name": "Hub Power Services Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 100.0,
+            "business_activity": "Manages operations and maintenance of plants"
+          },
+          {
+            "name": "Hub Power Holdings Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 100.0,
+            "business_activity": "Invests in new business opportunities"
+          },
+          {
+            "name": "Narowal Energy Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 100.0,
+            "business_activity": "Owns and operates oil-fired power station"
+          },
+          {
+            "name": "Thar Energy Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 60.0,
+            "business_activity": "Owns and operates coal-fired power plant"
+          },
+          {
+            "name": "Ark Metals (Private) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 51.45,
+            "business_activity": "Mineral exploration and development"
+          },
+          {
+            "name": "Hubco Green (Private) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 100.0,
+            "business_activity": "Renewable and green energy projects"
+          }
+        ],
+        "associates": [
+          {
+            "name": "China Power Hub Generation Company (Private) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 47.5,
+            "business_activity": "Owns and operates coal-fired power plant"
+          },
+          {
+            "name": "Mega Motor Company (Private) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 50.0,
+            "business_activity": "Assembles and markets BYD electric vehicles"
+          }
+        ],
+        "suppliers": [
+          {
+            "name": "Pakistan State Oil",
+            "psx_symbol": "PSO",
+            "item_or_service": "Furnace oil and fuel",
+            "is_related_party": false
+          },
+          {
+            "name": "Sindh Engro Coal Mining Company Limited",
+            "psx_symbol": null,
+            "item_or_service": "Coal supply",
+            "is_related_party": true
+          }
+        ],
+        "customers": [
+          {
+            "name": "Central Power Purchasing Agency (Guarantee) Limited",
+            "psx_symbol": null,
+            "item_or_service": "Electricity generation and capacity purchase",
+            "is_related_party": false
+          },
+          {
+            "name": "K-Electric Limited",
+            "psx_symbol": "KEL",
+            "item_or_service": "Power supply",
+            "is_related_party": false
+          }
+        ],
+        "competitors": [
+          {
+            "name": "Kot Addu Power Company Limited",
+            "psx_symbol": "KAPCO",
+            "source": "sector_peer",
+            "reason": "Direct independent power producer peer on PSX"
+          },
+          {
+            "name": " Lal Pir Power Limited",
+            "psx_symbol": "LALPK",
+            "source": "sector_peer",
+            "reason": "Direct independent power producer peer on PSX"
+          },
+          {
+            "name": "Pakgen Power Limited",
+            "psx_symbol": "PKGP",
+            "source": "sector_peer",
+            "reason": "Direct independent power producer peer on PSX"
+          },
+          {
+            "name": "Nishat Power Limited",
+            "psx_symbol": "NPL",
+            "source": "sector_peer",
+            "reason": "Direct independent power producer peer on PSX"
+          }
+        ],
+        "source_pages": [
+          24,
+          25,
+          30,
+          31,
+          45,
+          46,
+          76,
+          77,
+          224,
+          225,
+          256,
+          257,
+          280,
+          281,
+          282,
+          283,
+          288,
+          289,
+          301,
+          302,
+          307,
+          308,
+          310,
+          311,
+          358,
+          359
+        ],
+        "extraction_notes": "Extracted group structure, subsidiaries, associates, related party disclosures, and financial statements from HUBCO Integrated Annual Report 2025."
+      }
     },
     "LUCK": {
-      "status": "extraction_error",
-      "message": "400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'API_KEY_INVALID', 'domain': 'googleapis.com', 'metadata': {'service': 'generativelanguage.googleapis.com'}}, {'@type': 'type.googleapis.com/google.rpc.LocalizedMessage', 'locale': 'en-US', 'message': 'API key not valid. Please pass a valid API key.'}]}}",
+      "status": "completed",
+      "message": "OK",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=258917",
         "period": "2025",
         "posting_date": "2025-09-05",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-20T09:40:31",
-      "data": null
+      "updated_at": "2026-12-20T09:53:32",
+      "data": {
+        "symbol": "LUCK",
+        "company_name": "Lucky Cement Limited",
+        "period_label": "FY2025",
+        "sector": "Cement",
+        "parent_company": "Yunus Brothers Group (YBG)",
+        "parent_ownership_pct": null,
+        "subsidiaries": [
+          {
+            "name": "LCL Investment Holdings Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 100.0,
+            "business_activity": "Investment holding company"
+          },
+          {
+            "name": "Lucky Holdings Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 75.0,
+            "business_activity": "Investment income and holding"
+          },
+          {
+            "name": "Lucky Electric Power Company Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 100.0,
+            "business_activity": "Coal-fired power generation project"
+          },
+          {
+            "name": "Lucky Core Industries Limited",
+            "psx_symbol": "LCI",
+            "is_listed": true,
+            "ownership_pct": 55.0,
+            "business_activity": "Chemicals, pharmaceuticals, and polyester manufacturing"
+          },
+          {
+            "name": "Lucky Motor Corporation Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 71.14,
+            "business_activity": "Vehicle assembly and mobile manufacturing"
+          }
+        ],
+        "associates": [
+          {
+            "name": "Lucky Al-Shumookh Holdings Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 50.0,
+            "business_activity": "Cement grinding unit in Iraq"
+          },
+          {
+            "name": "Al-Shumookh Lucky Investments Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 50.0,
+            "business_activity": "Integrated cement manufacturing in Iraq"
+          },
+          {
+            "name": "Lucky Rawji Holdings Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 50.0,
+            "business_activity": "Integrated cement plant in Congo"
+          },
+          {
+            "name": "LR International General Trading FZCO",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 50.0,
+            "business_activity": "General trading company in UAE"
+          },
+          {
+            "name": "National Resources (Private) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": null,
+            "business_activity": "Exploration and mining of metals"
+          }
+        ],
+        "suppliers": [
+          {
+            "name": "Lucky Commodities (Private) Limited",
+            "psx_symbol": null,
+            "item_or_service": "Coal and raw materials",
+            "is_related_party": true
+          }
+        ],
+        "customers": [
+          {
+            "name": "Lucky Textile Mills Limited",
+            "psx_symbol": null,
+            "item_or_service": "Cement sales",
+            "is_related_party": true
+          },
+          {
+            "name": "Yunus Textile Mills Limited",
+            "psx_symbol": null,
+            "item_or_service": "Cement sales",
+            "is_related_party": true
+          },
+          {
+            "name": "Gadoon Textile Mills Limited",
+            "psx_symbol": "GADL",
+            "item_or_service": "Cement sales",
+            "is_related_party": true
+          },
+          {
+            "name": "Lucky Core Industries Limited",
+            "psx_symbol": "LCI",
+            "item_or_service": "Cement and material sales",
+            "is_related_party": true
+          }
+        ],
+        "competitors": [
+          {
+            "name": "Dany Pak Cement Limited",
+            "psx_symbol": "DGKC",
+            "source": "sector_peer",
+            "reason": "Direct cement peer in Pakistan market"
+          },
+          {
+            "name": "Bestway Cement Limited",
+            "psx_symbol": "BWCL",
+            "source": "sector_peer",
+            "reason": "Direct cement peer in Pakistan market"
+          },
+          {
+            "name": "Maple Leaf Cement Factory Limited",
+            "psx_symbol": "MLCF",
+            "source": "sector_peer",
+            "reason": "Direct cement peer in Pakistan market"
+          },
+          {
+            "name": "Fauji Cement Company Limited",
+            "psx_symbol": "FCCL",
+            "source": "sector_peer",
+            "reason": "Direct cement peer in Pakistan market"
+          }
+        ],
+        "source_pages": [
+          32,
+          33,
+          296,
+          297,
+          387,
+          388
+        ],
+        "extraction_notes": "Extracted from company profile, group structure notes, and related party disclosures in the annual report."
+      }
     },
     "MARI": {
       "status": "extraction_error",
-      "message": "400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'API_KEY_INVALID', 'domain': 'googleapis.com', 'metadata': {'service': 'generativelanguage.googleapis.com'}}, {'@type': 'type.googleapis.com/google.rpc.LocalizedMessage', 'locale': 'en-US', 'message': 'API key not valid. Please pass a valid API key.'}]}}",
+      "message": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=258895",
         "period": "2025",
         "posting_date": "2025-09-05",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-20T09:40:40",
+      "updated_at": "2026-12-20T09:53:55",
       "data": null
     },
     "MEBL": {
-      "status": "extraction_error",
-      "message": "400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'API_KEY_INVALID', 'domain': 'googleapis.com', 'metadata': {'service': 'generativelanguage.googleapis.com'}}, {'@type': 'type.googleapis.com/google.rpc.LocalizedMessage', 'locale': 'en-US', 'message': 'API key not valid. Please pass a valid API key.'}]}}",
+      "status": "completed",
+      "message": "OK",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=272066",
         "period": "2025",
         "posting_date": "2026-03-05",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-20T09:40:45",
-      "data": null
+      "updated_at": "2026-12-20T09:53:36",
+      "data": {
+        "symbol": "MEBL",
+        "company_name": "Meezan Bank Limited",
+        "period_label": "FY2025",
+        "sector": "Commercial Banks",
+        "parent_company": null,
+        "parent_ownership_pct": null,
+        "subsidiaries": [
+          {
+            "name": "Al Meezan Investment Management Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 65.0,
+            "business_activity": "Asset management and investment advisory services"
+          },
+          {
+            "name": "Meezan Exchange Company (Private) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 100.0,
+            "business_activity": "Foreign exchange and currency exchange services"
+          }
+        ],
+        "associates": [
+          {
+            "name": "Meezan Islamic Fund",
+            "psx_symbol": null,
+            "is_listed": true,
+            "ownership_pct": 9.71,
+            "business_activity": "Open-ended Islamic collective investment scheme"
+          },
+          {
+            "name": "Al Meezan Mutual Fund",
+            "psx_symbol": null,
+            "is_listed": true,
+            "ownership_pct": 6.41,
+            "business_activity": "Open-ended mutual fund scheme"
+          },
+          {
+            "name": "KSE Meezan Index Fund",
+            "psx_symbol": null,
+            "is_listed": true,
+            "ownership_pct": 10.39,
+            "business_activity": "Index tracker mutual fund"
+          },
+          {
+            "name": "Meezan Gold Fund",
+            "psx_symbol": null,
+            "is_listed": true,
+            "ownership_pct": 43.43,
+            "business_activity": "Commodity based mutual fund"
+          },
+          {
+            "name": "Meezan Asset Allocation Fund",
+            "psx_symbol": null,
+            "is_listed": true,
+            "ownership_pct": 26.27,
+            "business_activity": "Asset allocation investment fund"
+          }
+        ],
+        "suppliers": [],
+        "customers": [],
+        "competitors": [
+          {
+            "name": "Bank Alfalah Limited",
+            "psx_symbol": "BAFL",
+            "source": "sector_peer",
+            "reason": "Direct commercial banking sector peer"
+          },
+          {
+            "name": "Habib Bank Limited",
+            "psx_symbol": "HBL",
+            "source": "sector_peer",
+            "reason": "Direct commercial banking sector peer"
+          },
+          {
+            "name": "United Bank Limited",
+            "psx_symbol": "UBL",
+            "source": "sector_peer",
+            "reason": "Direct commercial banking sector peer"
+          },
+          {
+            "name": "MCB Bank Limited",
+            "psx_symbol": "MCB",
+            "source": "sector_peer",
+            "reason": "Direct commercial banking sector peer"
+          }
+        ],
+        "source_pages": [
+          8,
+          9,
+          17,
+          18,
+          47,
+          48,
+          182,
+          183,
+          187,
+          188,
+          235,
+          236,
+          270,
+          271,
+          281,
+          282,
+          285,
+          286,
+          287,
+          288,
+          297,
+          298,
+          299,
+          340,
+          341
+        ],
+        "extraction_notes": "Data extracted from Meezan Bank Limited Annual Report 2025 including Note 1 (Legal Status and Group Structure), Note 10/11 (Investments and Financing), and Note 47/48 (Related Party Transactions)."
+      }
     },
     "MLCF": {
-      "status": "extraction_error",
-      "message": "400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'API_KEY_INVALID', 'domain': 'googleapis.com', 'metadata': {'service': 'generativelanguage.googleapis.com'}}, {'@type': 'type.googleapis.com/google.rpc.LocalizedMessage', 'locale': 'en-US', 'message': 'API key not valid. Please pass a valid API key.'}]}}",
+      "status": "completed",
+      "message": "OK",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=260032",
         "period": "2025",
         "posting_date": "2025-09-25",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-20T09:40:47",
-      "data": null
+      "updated_at": "2026-12-20T09:54:06",
+      "data": {
+        "symbol": "MLCF",
+        "company_name": "Maple Leaf Cement Factory Limited",
+        "period_label": "FY2025",
+        "sector": "Cement",
+        "parent_company": "Kohinoor Textile Mills Limited",
+        "parent_ownership_pct": 57.89,
+        "subsidiaries": [
+          {
+            "name": "Maple Leaf Power Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": null,
+            "business_activity": "Electric power generation and supply"
+          },
+          {
+            "name": "Maple Leaf Industries Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": null,
+            "business_activity": "Cement and related manufacturing"
+          },
+          {
+            "name": "Novacare Hospitals (Private) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": null,
+            "business_activity": "Healthcare and hospital operations"
+          }
+        ],
+        "associates": [
+          {
+            "name": "Agritech Limited",
+            "psx_symbol": "AGTL",
+            "is_listed": true,
+            "ownership_pct": null,
+            "business_activity": "Manufacturing and sale of urea fertilizer"
+          },
+          {
+            "name": "Maple Leaf Capital Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": null,
+            "business_activity": "Investing in financial instruments and equities"
+          }
+        ],
+        "suppliers": [
+          {
+            "name": "Maple Leaf Power Limited",
+            "psx_symbol": null,
+            "item_or_service": "Electricity and steam",
+            "is_related_party": true
+          },
+          {
+            "name": "Mines and Mineral Department, Government of the Punjab",
+            "psx_symbol": null,
+            "item_or_service": "Raw material limestone through long term lease",
+            "is_related_party": false
+          }
+        ],
+        "customers": [
+          {
+            "name": "Maple Leaf Power Limited",
+            "psx_symbol": null,
+            "item_or_service": "Coal",
+            "is_related_party": true
+          },
+          {
+            "name": "Kohinoor Textile Mills Limited",
+            "psx_symbol": "KTML",
+            "item_or_service": "Goods and spares",
+            "is_related_party": true
+          },
+          {
+            "name": "Novacare Hospitals (Private) Limited",
+            "psx_symbol": null,
+            "item_or_service": "General sales",
+            "is_related_party": true
+          }
+        ],
+        "competitors": [
+          {
+            "name": "Lucky Cement Limited",
+            "psx_symbol": "LUCK",
+            "source": "sector_peer",
+            "reason": "Direct cement sector peer in Pakistan"
+          },
+          {
+            "name": "Bestway Cement Limited",
+            "psx_symbol": "BWCL",
+            "source": "sector_peer",
+            "reason": "Direct cement sector peer in North region"
+          },
+          {
+            "name": "D.G. Khan Cement Company Limited",
+            "psx_symbol": "DGKC",
+            "source": "sector_peer",
+            "reason": "Direct cement sector peer in Pakistan"
+          },
+          {
+            "name": "Fauji Cement Company Limited",
+            "psx_symbol": "FCCL",
+            "source": "sector_peer",
+            "reason": "Direct cement sector peer in Pakistan"
+          }
+        ],
+        "source_pages": [
+          12,
+          13,
+          31,
+          32,
+          63,
+          64,
+          65,
+          66,
+          69,
+          70,
+          71,
+          72,
+          110,
+          111,
+          167,
+          168,
+          207,
+          208,
+          225,
+          226,
+          269,
+          270,
+          303,
+          304,
+          362,
+          363
+        ],
+        "extraction_notes": "Extracted corporate structure, related party notes, subsidiaries, associates, and operational environment from the annual report."
+      }
     },
     "MTL": {
-      "status": "extraction_error",
-      "message": "400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'API_KEY_INVALID', 'domain': 'googleapis.com', 'metadata': {'service': 'generativelanguage.googleapis.com'}}, {'@type': 'type.googleapis.com/google.rpc.LocalizedMessage', 'locale': 'en-US', 'message': 'API key not valid. Please pass a valid API key.'}]}}",
+      "status": "completed",
+      "message": "OK",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=260894",
         "period": "2025",
         "posting_date": "2025-10-03",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-20T09:40:51",
-      "data": null
+      "updated_at": "2026-12-20T09:53:59",
+      "data": {
+        "symbol": "MTL",
+        "company_name": "Millat Tractors Limited",
+        "period_label": "FY2025",
+        "sector": "Automobile Assembler",
+        "parent_company": null,
+        "parent_ownership_pct": null,
+        "subsidiaries": [
+          {
+            "name": "Millat Industrial Products Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 64.09,
+            "business_activity": "Manufacturing of vehicular batteries and components"
+          },
+          {
+            "name": "TIPEG Intertrade DMCC",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 75.0,
+            "business_activity": "Trading of machinery and heavy equipment"
+          },
+          {
+            "name": "Bolan Castings Limited",
+            "psx_symbol": "BCL",
+            "is_listed": true,
+            "ownership_pct": 46.26,
+            "business_activity": "Manufacturing of castings for tractors"
+          }
+        ],
+        "associates": [
+          {
+            "name": "Arabian Sea Country Club Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 6.45,
+            "business_activity": "Recreational club and facility management"
+          },
+          {
+            "name": "Hyundai Nishat Motors (Private) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 15.86,
+            "business_activity": "Assembly and sales of Hyundai vehicles"
+          }
+        ],
+        "suppliers": [
+          {
+            "name": "Bolan Castings Limited",
+            "psx_symbol": "BCL",
+            "item_or_service": "Tractor castings and components",
+            "is_related_party": true
+          },
+          {
+            "name": "Millat Industrial Products Limited",
+            "psx_symbol": null,
+            "item_or_service": "Tractor batteries and components",
+            "is_related_party": true
+          },
+          {
+            "name": "TIPEG Intertrade DMCC",
+            "psx_symbol": null,
+            "item_or_service": "Imported components and raw materials",
+            "is_related_party": true
+          }
+        ],
+        "customers": [
+          {
+            "name": "TIPEG Intertrade DMCC",
+            "psx_symbol": null,
+            "item_or_service": "Tractors and components for export",
+            "is_related_party": true
+          },
+          {
+            "name": "Bolan Castings Limited",
+            "psx_symbol": "BCL",
+            "item_or_service": "Scrap and swarf",
+            "is_related_party": true
+          }
+        ],
+        "competitors": [
+          {
+            "name": "Baluchistan Wheels Limited",
+            "psx_symbol": "BWHL",
+            "source": "sector_peer",
+            "reason": "Automotive wheels manufacturing sector peer"
+          },
+          {
+            "name": "Al-Ghazi Tractors Limited",
+            "psx_symbol": "AGTL",
+            "source": "sector_peer",
+            "reason": "Direct tractor manufacturing peer in Pakistan"
+          },
+          {
+            "name": "Honda Atlas Cars (Pakistan) Limited",
+            "psx_symbol": "HCAR",
+            "source": "sector_peer",
+            "reason": "Automotive assembly sector peer"
+          },
+          {
+            "name": "Indus Motor Company Limited",
+            "psx_symbol": "INDU",
+            "source": "sector_peer",
+            "reason": "Automotive assembly sector peer"
+          }
+        ],
+        "source_pages": [
+          4,
+          5,
+          39,
+          40,
+          41,
+          55,
+          90,
+          91,
+          92,
+          93,
+          95,
+          135,
+          136,
+          166,
+          167,
+          174,
+          175,
+          199,
+          200,
+          224,
+          225,
+          248,
+          249
+        ],
+        "extraction_notes": "Extracted from Consolidated and Unconsolidated Financial Statements, Notes to Financial Statements (Group Structure, Related Party Transactions, Investments), and Directors Report."
+      }
     },
     "NCPL": {
-      "status": "extraction_error",
-      "message": "400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'API_KEY_INVALID', 'domain': 'googleapis.com', 'metadata': {'service': 'generativelanguage.googleapis.com'}}, {'@type': 'type.googleapis.com/google.rpc.LocalizedMessage', 'locale': 'en-US', 'message': 'API key not valid. Please pass a valid API key.'}]}}",
+      "status": "completed",
+      "message": "OK",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261110",
         "period": "2025",
         "posting_date": "2025-10-06",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-20T09:40:55",
-      "data": null
+      "updated_at": "2026-12-20T09:54:54",
+      "data": {
+        "symbol": "NCPL",
+        "company_name": "Nishat Chunian Power Limited",
+        "period_label": "FY2025",
+        "sector": "Power Generation and Distribution",
+        "parent_company": "Nishat Mills Limited",
+        "parent_ownership_pct": null,
+        "subsidiaries": [],
+        "associates": [
+          {
+            "name": "NexGen Auto (Private) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": null,
+            "business_activity": "Automotive related manufacturing and sales"
+          }
+        ],
+        "suppliers": [
+          {
+            "name": "Pakgen Power Limited",
+            "psx_symbol": "PKGP",
+            "item_or_service": "Goods and supplies",
+            "is_related_party": true
+          },
+          {
+            "name": "Lalpir Power Limited",
+            "psx_symbol": "LPL",
+            "item_or_service": "Goods and supplies",
+            "is_related_party": true
+          },
+          {
+            "name": "Security General Insurance Company Limited",
+            "psx_symbol": null,
+            "item_or_service": "Insurance services",
+            "is_related_party": true
+          },
+          {
+            "name": "Pakistan Aviators and Aviation (Private) Limited",
+            "psx_symbol": null,
+            "item_or_service": "Flying services",
+            "is_related_party": true
+          },
+          {
+            "name": "Hyundai Nishat Motor (Private) Limited",
+            "psx_symbol": null,
+            "item_or_service": "Vehicle repair charges",
+            "is_related_party": true
+          },
+          {
+            "name": "Adamjee Insurance Company Limited",
+            "psx_symbol": "AICL",
+            "item_or_service": "Insurance services",
+            "is_related_party": true
+          },
+          {
+            "name": "Nishat Hotels and Properties Limited",
+            "psx_symbol": null,
+            "item_or_service": "Boarding and lodging",
+            "is_related_party": true
+          }
+        ],
+        "customers": [
+          {
+            "name": "Central Power Purchasing Agency Guarantee Limited",
+            "psx_symbol": null,
+            "item_or_service": "Electricity power purchaser",
+            "is_related_party": false
+          }
+        ],
+        "competitors": [
+          {
+            "name": "Pakgen Power Limited",
+            "psx_symbol": "PKGP",
+            "source": "sector_peer",
+            "reason": "Independent Power Producer peer in Pakistan"
+          },
+          {
+            "name": "Lalpir Power Limited",
+            "psx_symbol": "LPL",
+            "source": "sector_peer",
+            "reason": "Independent Power Producer peer in Pakistan"
+          },
+          {
+            "name": "Hub Power Company Limited",
+            "psx_symbol": "HUBC",
+            "source": "sector_peer",
+            "reason": "Direct thermal power sector peer on PSX"
+          },
+          {
+            "name": "Kot Addu Power Company Limited",
+            "psx_symbol": "KAPCO",
+            "source": "sector_peer",
+            "reason": "Direct thermal power sector peer on PSX"
+          },
+          {
+            "name": "North Western Power Company",
+            "psx_symbol": null,
+            "source": "sector_peer",
+            "reason": "Power generation sector peer"
+          }
+        ],
+        "source_pages": [
+          11,
+          12,
+          30,
+          31,
+          47,
+          48,
+          58,
+          59,
+          78,
+          79
+        ],
+        "extraction_notes": "Extracted from NCPL annual report for FY2025 covering group structure disclosures, shareholding notes, related party transactions, and notes to the financial statements."
+      }
     },
     "NML": {
       "status": "extraction_error",
-      "message": "400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'API_KEY_INVALID', 'domain': 'googleapis.com', 'metadata': {'service': 'generativelanguage.googleapis.com'}}, {'@type': 'type.googleapis.com/google.rpc.LocalizedMessage', 'locale': 'en-US', 'message': 'API key not valid. Please pass a valid API key.'}]}}",
+      "message": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261424",
         "period": "2025",
         "posting_date": "2025-10-06",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-20T09:41:03",
+      "updated_at": "2026-12-20T09:54:49",
       "data": null
     },
     "NRL": {
-      "status": "extraction_error",
-      "message": "400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'API_KEY_INVALID', 'domain': 'googleapis.com', 'metadata': {'service': 'generativelanguage.googleapis.com'}}, {'@type': 'type.googleapis.com/google.rpc.LocalizedMessage', 'locale': 'en-US', 'message': 'API key not valid. Please pass a valid API key.'}]}}",
+      "status": "completed",
+      "message": "OK",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=258966",
         "period": "2025",
         "posting_date": "2025-09-08",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-20T09:41:00",
-      "data": null
+      "updated_at": "2026-12-20T09:54:28",
+      "data": {
+        "symbol": "NRL",
+        "company_name": "National Refinery Limited",
+        "period_label": "FY2025",
+        "sector": "Refinery",
+        "parent_company": "The Attock Oil Company Limited",
+        "parent_ownership_pct": null,
+        "subsidiaries": [],
+        "associates": [
+          {
+            "name": "Pakistan Oilfields Limited",
+            "psx_symbol": "POL",
+            "is_listed": true,
+            "ownership_pct": null,
+            "business_activity": "Oil and gas exploration and production"
+          },
+          {
+            "name": "Attock Refinery Limited",
+            "psx_symbol": "ARL",
+            "is_listed": true,
+            "ownership_pct": null,
+            "business_activity": "Refining and sale of petroleum products"
+          },
+          {
+            "name": "Attock Petroleum Limited",
+            "psx_symbol": "APL",
+            "is_listed": true,
+            "ownership_pct": null,
+            "business_activity": "Marketing and distribution of petroleum products"
+          },
+          {
+            "name": "Attock Cement Pakistan Limited",
+            "psx_symbol": "ACPL",
+            "is_listed": true,
+            "ownership_pct": null,
+            "business_activity": "Manufacturing and sale of cement"
+          },
+          {
+            "name": "The Attock Oil Company Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": null,
+            "business_activity": "Holding company with diversified oil interests"
+          }
+        ],
+        "suppliers": [
+          {
+            "name": "Attock Refinery Limited",
+            "psx_symbol": "ARL",
+            "item_or_service": "Stores and operational reimbursements",
+            "is_related_party": true
+          },
+          {
+            "name": "Pakistan Oilfields Limited",
+            "psx_symbol": "POL",
+            "item_or_service": "Crude oil and operational expenses",
+            "is_related_party": true
+          },
+          {
+            "name": "Attock Cement Pakistan Limited",
+            "psx_symbol": "ACPL",
+            "item_or_service": "Stores and shared expenses",
+            "is_related_party": true
+          }
+        ],
+        "customers": [
+          {
+            "name": "Attock Petroleum Limited",
+            "psx_symbol": "APL",
+            "item_or_service": "Petroleum products",
+            "is_related_party": true
+          },
+          {
+            "name": "Pakistan Oilfields Limited",
+            "psx_symbol": "POL",
+            "item_or_service": "Petroleum products",
+            "is_related_party": true
+          },
+          {
+            "name": "Attock Cement Pakistan Limited",
+            "psx_symbol": "ACPL",
+            "item_or_service": "Refined products",
+            "is_related_party": true
+          }
+        ],
+        "competitors": [
+          {
+            "name": "Attock Refinery Limited",
+            "psx_symbol": "ARL",
+            "source": "sector_peer",
+            "reason": "Direct PSX-listed oil refining sector peer"
+          },
+          {
+            "name": "Pakistan Refinery Limited",
+            "psx_symbol": "PRL",
+            "source": "sector_peer",
+            "reason": "Direct PSX-listed oil refining sector peer"
+          },
+          {
+            "name": "Cnergyico PK Limited",
+            "psx_symbol": "CNERGY",
+            "source": "sector_peer",
+            "reason": "Direct PSX-listed oil refining sector peer"
+          }
+        ],
+        "source_pages": [
+          17,
+          18,
+          24,
+          25,
+          30,
+          31,
+          50,
+          51,
+          75,
+          76,
+          135,
+          136
+        ],
+        "extraction_notes": "Extracted group structure, related party transactions (Note 46), directors profiles, and operating notes from the Annual Report 2025."
+      }
     },
     "OGDC": {
       "status": "extraction_error",
-      "message": "400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'API_KEY_INVALID', 'domain': 'googleapis.com', 'metadata': {'service': 'generativelanguage.googleapis.com'}}, {'@type': 'type.googleapis.com/google.rpc.LocalizedMessage', 'locale': 'en-US', 'message': 'API key not valid. Please pass a valid API key.'}]}}",
+      "message": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261312",
         "period": "2025",
         "posting_date": "2025-10-06",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-20T09:41:16",
+      "updated_at": "2026-12-20T09:54:25",
       "data": null
     },
     "PAEL": {
-      "status": "extraction_error",
-      "message": "400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'API_KEY_INVALID', 'domain': 'googleapis.com', 'metadata': {'service': 'generativelanguage.googleapis.com'}}, {'@type': 'type.googleapis.com/google.rpc.LocalizedMessage', 'locale': 'en-US', 'message': 'API key not valid. Please pass a valid API key.'}]}}",
+      "status": "completed",
+      "message": "OK",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=273697",
         "period": "2025",
         "posting_date": "2026-04-07",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-20T09:41:12",
-      "data": null
+      "updated_at": "2026-12-20T09:55:12",
+      "data": {
+        "symbol": "PAEL",
+        "company_name": "Pak Elektron Limited",
+        "period_label": "FY2025",
+        "sector": "Electrical",
+        "parent_company": "Saigol Group",
+        "parent_ownership_pct": null,
+        "subsidiaries": [],
+        "associates": [
+          {
+            "name": "Kohinoor Power Company Limited",
+            "psx_symbol": "KPCL",
+            "is_listed": true,
+            "ownership_pct": 23.1,
+            "business_activity": "Leasing out machinery and buildings"
+          }
+        ],
+        "suppliers": [
+          {
+            "name": "Zemura FZE",
+            "psx_symbol": null,
+            "item_or_service": "Services and supplies",
+            "is_related_party": true
+          }
+        ],
+        "customers": [],
+        "competitors": [
+          {
+            "name": "Kohinoor Energy Limited",
+            "psx_symbol": "KEL",
+            "source": "pdf_report",
+            "reason": "Common directorship and energy sector peer"
+          },
+          {
+            "name": "waves singer pakistan limited",
+            "psx_symbol": "WAVES",
+            "source": "sector_peer",
+            "reason": "Direct appliances and electrical sector peer"
+          },
+          {
+            "name": "Dawlance",
+            "psx_symbol": null,
+            "source": "sector_peer",
+            "reason": "Direct home appliances market competitor"
+          }
+        ],
+        "source_pages": [
+          9,
+          10,
+          12,
+          13,
+          18,
+          19,
+          41,
+          42,
+          47,
+          48,
+          52,
+          53,
+          59,
+          60,
+          66,
+          67,
+          68,
+          69,
+          81,
+          82,
+          85,
+          86,
+          89,
+          90
+        ],
+        "extraction_notes": "Extracted group structure, related parties, financial statements and notes from the annual report."
+      }
     },
     "PIBTL": {
-      "status": "extraction_error",
-      "message": "400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'API_KEY_INVALID', 'domain': 'googleapis.com', 'metadata': {'service': 'generativelanguage.googleapis.com'}}, {'@type': 'type.googleapis.com/google.rpc.LocalizedMessage', 'locale': 'en-US', 'message': 'API key not valid. Please pass a valid API key.'}]}}",
+      "status": "completed",
+      "message": "OK",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=260753",
         "period": "2025",
         "posting_date": "2025-10-01",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-20T09:41:07",
-      "data": null
+      "updated_at": "2026-12-20T09:55:08",
+      "data": {
+        "symbol": "PIBTL",
+        "company_name": "Pakistan International Bulk Terminal Limited",
+        "period_label": "FY2025",
+        "sector": "Transport",
+        "parent_company": "Marine Group of Companies",
+        "parent_ownership_pct": null,
+        "subsidiaries": [],
+        "associates": [
+          {
+            "name": "Premier Mercantile Services (Private) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 43.3,
+            "business_activity": "Marine services and logistics"
+          }
+        ],
+        "suppliers": [
+          {
+            "name": "Premier Mercantile Services (Private) Limited",
+            "psx_symbol": null,
+            "item_or_service": "Office premises rent",
+            "is_related_party": true
+          },
+          {
+            "name": "Portlink International Services (Private) Limited",
+            "psx_symbol": null,
+            "item_or_service": "Consultancy and office rent",
+            "is_related_party": true
+          },
+          {
+            "name": "Premier Software (Private) Limited",
+            "psx_symbol": null,
+            "item_or_service": "IT support services",
+            "is_related_party": true
+          },
+          {
+            "name": "Port Qasim Authority",
+            "psx_symbol": null,
+            "item_or_service": "Port operations and royalty",
+            "is_related_party": false
+          }
+        ],
+        "customers": [
+          {
+            "name": "Power Plants and IPPs",
+            "psx_symbol": null,
+            "item_or_service": "Coal handling services",
+            "is_related_party": false
+          },
+          {
+            "name": "Cement Manufacturers",
+            "psx_symbol": null,
+            "item_or_service": "Coal import and clinker export handling",
+            "is_related_party": false
+          },
+          {
+            "name": "Steel Industrial Consumers",
+            "psx_symbol": null,
+            "item_or_service": "Coal handling services",
+            "is_related_party": false
+          },
+          {
+            "name": "Reko Diq Mining Company (Private) Limited",
+            "psx_symbol": null,
+            "item_or_service": "Copper and gold export handling",
+            "is_related_party": false
+          }
+        ],
+        "competitors": [
+          {
+            "name": " Fauji Fertilizer Bin Qasim Limited",
+            "psx_symbol": "FFBL",
+            "source": "sector_peer",
+            "reason": "Direct Port Qasim industrial peer"
+          },
+          {
+            "name": "Engro Corporation Limited",
+            "psx_symbol": "ENGRO",
+            "source": "sector_peer",
+            "reason": "Major industrial and handling sector peer"
+          },
+          {
+            "name": "Pakistan State Oil Company Limited",
+            "psx_symbol": "PSO",
+            "source": "sector_peer",
+            "reason": "Major bulk product handling infrastructure peer"
+          }
+        ],
+        "source_pages": [
+          4,
+          5,
+          7,
+          8,
+          21,
+          22,
+          23,
+          24,
+          36,
+          37,
+          57,
+          58
+        ],
+        "extraction_notes": "Extracted corporate structure, related parties from note 30, and supply chain details from the Directors' Report and company profile."
+      }
     },
     "PPL": {
-      "status": "extraction_error",
-      "message": "400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'API_KEY_INVALID', 'domain': 'googleapis.com', 'metadata': {'service': 'generativelanguage.googleapis.com'}}, {'@type': 'type.googleapis.com/google.rpc.LocalizedMessage', 'locale': 'en-US', 'message': 'API key not valid. Please pass a valid API key.'}]}}",
+      "status": "completed",
+      "message": "OK",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261187",
         "period": "2025",
         "posting_date": "2025-10-06",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-20T09:41:20",
-      "data": null
+      "updated_at": "2026-12-20T09:55:18",
+      "data": {
+        "symbol": "PPL",
+        "company_name": "Pakistan Petroleum Limited",
+        "period_label": "FY2025",
+        "sector": "Oil and Gas Exploration",
+        "parent_company": "Pakistan Sovereign Wealth Fund",
+        "parent_ownership_pct": null,
+        "subsidiaries": [
+          {
+            "name": "PPL Europe E&P Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 100.0,
+            "business_activity": "Exploration and production of oil and gas"
+          },
+          {
+            "name": "PPL Asia E&P B.V.",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 100.0,
+            "business_activity": "Exploration and production of oil and natural gas"
+          },
+          {
+            "name": "The Pakistan Petroleum Provident Fund Trust Company (Private) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 100.0,
+            "business_activity": "Administrating employee benefit trusts"
+          }
+        ],
+        "associates": [
+          {
+            "name": "Pakistan International Oil Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": null,
+            "business_activity": "International oil and gas exploration"
+          },
+          {
+            "name": "Pakistan Minerals (Private) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": null,
+            "business_activity": "Mineral exploration and development"
+          },
+          {
+            "name": "Reko Diq Mining Company (Pvt) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 8.33,
+            "business_activity": "Copper and gold mining project"
+          }
+        ],
+        "suppliers": [
+          {
+            "name": "Pakistan State Oil Company Limited",
+            "psx_symbol": "PSO",
+            "item_or_service": "Fuel",
+            "is_related_party": true
+          },
+          {
+            "name": "Pakistan International Airlines Corporation Limited",
+            "psx_symbol": null,
+            "item_or_service": "Chartered flights",
+            "is_related_party": true
+          },
+          {
+            "name": "National Insurance Company Limited",
+            "psx_symbol": null,
+            "item_or_service": "Insurance services",
+            "is_related_party": true
+          },
+          {
+            "name": "ENAR Petrotech Services (Private) Limited",
+            "psx_symbol": null,
+            "item_or_service": "Engineering services",
+            "is_related_party": true
+          }
+        ],
+        "customers": [
+          {
+            "name": "Sui Southern Gas Company Limited",
+            "psx_symbol": "SSGC",
+            "item_or_service": "Natural gas sales",
+            "is_related_party": true
+          },
+          {
+            "name": "Sui Northern Gas Pipelines Limited",
+            "psx_symbol": "SNGP",
+            "item_or_service": "Natural gas sales",
+            "is_related_party": true
+          },
+          {
+            "name": "Attock Refinery Limited",
+            "psx_symbol": "ATRL",
+            "item_or_service": "Crude oil and condensate",
+            "is_related_party": true
+          },
+          {
+            "name": " Pak-Arab Refinery Limited",
+            "psx_symbol": null,
+            "item_or_service": "Crude oil and condensate",
+            "is_related_party": true
+          }
+        ],
+        "competitors": [
+          {
+            "name": "Oil & Gas Development Company Limited",
+            "psx_symbol": "OGDCL",
+            "source": "sector_peer",
+            "reason": "Direct E&P sector peer in Pakistan"
+          },
+          {
+            "name": "Mari Energies Limited",
+            "psx_symbol": "MARI",
+            "source": "sector_peer",
+            "reason": "Direct upstream E&P sector peer"
+          },
+          {
+            "name": "Pakistan Oilfields Limited",
+            "psx_symbol": "POL",
+            "source": "sector_peer",
+            "reason": "Direct oil and gas exploration peer"
+          }
+        ],
+        "source_pages": [
+          11,
+          31,
+          32,
+          44,
+          45,
+          52,
+          53,
+          54,
+          81,
+          96,
+          97,
+          115,
+          116,
+          141,
+          142,
+          150,
+          151,
+          157,
+          158,
+          174,
+          175,
+          182,
+          183
+        ],
+        "extraction_notes": "Extracted corporate structure, subsidiaries, associates, related party transactions, and supply chain details from Notes 1, 3, 41, 42 and Directors Report pages."
+      }
     },
     "PRL": {
-      "status": "extraction_error",
-      "message": "400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'API_KEY_INVALID', 'domain': 'googleapis.com', 'metadata': {'service': 'generativelanguage.googleapis.com'}}, {'@type': 'type.googleapis.com/google.rpc.LocalizedMessage', 'locale': 'en-US', 'message': 'API key not valid. Please pass a valid API key.'}]}}",
+      "status": "completed",
+      "message": "OK",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=258964",
         "period": "2025",
         "posting_date": "2025-09-08",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-20T09:41:27",
-      "data": null
+      "updated_at": "2026-12-20T09:55:05",
+      "data": {
+        "symbol": "PRL",
+        "company_name": "Pakistan Refinery Limited",
+        "period_label": "FY2025",
+        "sector": "Refinery",
+        "parent_company": "Pakistan State Oil Company Limited",
+        "parent_ownership_pct": 63.56,
+        "subsidiaries": [],
+        "associates": [
+          {
+            "name": "Pak Grease Manufacturing Company (Private) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 27.26,
+            "business_activity": "Manufacture and sale of greases"
+          }
+        ],
+        "suppliers": [
+          {
+            "name": "ARAMCO",
+            "psx_symbol": null,
+            "item_or_service": "Crude Oil",
+            "is_related_party": false
+          },
+          {
+            "name": "Abu Dhabi National Oil Company (ADNOC)",
+            "psx_symbol": null,
+            "item_or_service": "Crude Oil",
+            "is_related_party": false
+          },
+          {
+            "name": "Pakistan State Oil Company Limited",
+            "psx_symbol": "PSO",
+            "item_or_service": "Crude oil and petroleum goods",
+            "is_related_party": true
+          }
+        ],
+        "customers": [
+          {
+            "name": "Pakistan State Oil Company Limited",
+            "psx_symbol": "PSO",
+            "item_or_service": "Petroleum products and fuels",
+            "is_related_party": true
+          },
+          {
+            "name": "Wafi Energy Limited",
+            "psx_symbol": null,
+            "item_or_service": "Petroleum products",
+            "is_related_party": false
+          }
+        ],
+        "competitors": [
+          {
+            "name": "Pak-Arab Refinery Limited",
+            "psx_symbol": null,
+            "source": "pdf_report",
+            "reason": "Refining sector peer in Pakistan"
+          },
+          {
+            "name": "National Refinery Limited",
+            "psx_symbol": "NRL",
+            "source": "sector_peer",
+            "reason": "Direct PSX-listed refinery sector peer"
+          },
+          {
+            "name": "Attock Refinery Limited",
+            "psx_symbol": "ATRL",
+            "source": "sector_peer",
+            "reason": "Direct PSX-listed refinery sector peer"
+          },
+          {
+            "name": "Cnergyico PK Limited",
+            "psx_symbol": "CNERGY",
+            "source": "sector_peer",
+            "reason": "Direct PSX-listed refinery sector peer"
+          }
+        ],
+        "source_pages": [
+          3,
+          4,
+          9,
+          10,
+          13,
+          14,
+          16,
+          17,
+          29,
+          30,
+          61,
+          62,
+          67,
+          68,
+          72,
+          73
+        ],
+        "extraction_notes": "Extracted corporate structure, related parties, subsidiaries, associates, major suppliers and customers from PRL Annual Report 2025 financial notes and directors' reports."
+      }
     },
     "PSO": {
-      "status": "extraction_error",
-      "message": "400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'API_KEY_INVALID', 'domain': 'googleapis.com', 'metadata': {'service': 'generativelanguage.googleapis.com'}}, {'@type': 'type.googleapis.com/google.rpc.LocalizedMessage', 'locale': 'en-US', 'message': 'API key not valid. Please pass a valid API key.'}]}}",
+      "status": "completed",
+      "message": "OK",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=260771",
         "period": "2025",
         "posting_date": "2025-10-02",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-20T09:41:24",
-      "data": null
+      "updated_at": "2026-12-20T09:55:51",
+      "data": {
+        "symbol": "PSO",
+        "company_name": "Pakistan State Oil Company Limited",
+        "period_label": "FY2025",
+        "sector": "Oil & Gas Marketing Companies",
+        "parent_company": "Government of Pakistan",
+        "parent_ownership_pct": 22.47,
+        "subsidiaries": [
+          {
+            "name": "Pakistan Refinery Limited",
+            "psx_symbol": "PRL",
+            "is_listed": true,
+            "ownership_pct": 63.56,
+            "business_activity": "Production and sale of petroleum products"
+          },
+          {
+            "name": "Cerisma (Private) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 100.0,
+            "business_activity": "Electronic Money Institution services"
+          },
+          {
+            "name": "PSO Renewable Energy (Private) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 100.0,
+            "business_activity": "Renewable energy and solar projects"
+          },
+          {
+            "name": "PSO Venture Capital (Private) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 100.0,
+            "business_activity": "Private equity and venture capital fund management"
+          }
+        ],
+        "associates": [
+          {
+            "name": "Pak Grease Manufacturing Company (Private) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 49.26,
+            "business_activity": "Manufacturing and blending of greases"
+          },
+          {
+            "name": "Asia Petroleum Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 49.0,
+            "business_activity": "Pipeline infrastructure and operations"
+          },
+          {
+            "name": "Pak-Arab Pipeline Company Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 12.5,
+            "business_activity": "Crude oil and petroleum pipeline transport"
+          }
+        ],
+        "suppliers": [
+          {
+            "name": "Pak-Arab Refinery Company Limited",
+            "psx_symbol": null,
+            "item_or_service": "Petroleum products and crude oil",
+            "is_related_party": true
+          },
+          {
+            "name": "Pakistan Refinery Limited",
+            "psx_symbol": "PRL",
+            "item_or_service": "Refined petroleum products",
+            "is_related_party": true
+          },
+          {
+            "name": "Oil and Gas Development Company Limited",
+            "psx_symbol": "OGDC",
+            "item_or_service": "Crude oil and petroleum products",
+            "is_related_party": true
+          },
+          {
+            "name": "Pakistan Petroleum Limited",
+            "psx_symbol": "PPL",
+            "item_or_service": "Crude oil and gas",
+            "is_related_party": true
+          }
+        ],
+        "customers": [
+          {
+            "name": "Sui Northern Gas Pipelines Limited",
+            "psx_symbol": "SNGP",
+            "item_or_service": "Natural gas and petroleum products",
+            "is_related_party": true
+          },
+          {
+            "name": "Pakistan International Airlines Corporation Limited",
+            "psx_symbol": "PIOC",
+            "item_or_service": "Aviation fuel (Jet Fuel)",
+            "is_related_party": true
+          },
+          {
+            "name": "Pakistan Railways",
+            "psx_symbol": null,
+            "item_or_service": "POL products and furnace oil",
+            "is_related_party": true
+          },
+          {
+            "name": "K-Electric Limited",
+            "psx_symbol": "KEL",
+            "item_or_service": "Furnace oil and power sector supplies",
+            "is_related_party": true
+          }
+        ],
+        "competitors": [
+          {
+            "name": "Attock Petroleum Limited",
+            "psx_symbol": "APL",
+            "source": "sector_peer",
+            "reason": "Direct oil marketing company peer on PSX"
+          },
+          {
+            "name": "Hascol Petroleum Limited",
+            "psx_symbol": "HASCOL",
+            "source": "sector_peer",
+            "reason": "Direct oil marketing company peer on PSX"
+          },
+          {
+            "name": "Shell Pakistan Limited",
+            "psx_symbol": "SHEL",
+            "source": "sector_peer",
+            "reason": "Direct oil marketing company peer on PSX"
+          },
+          {
+            "name": "Gas & Oil Pakistan Limited",
+            "psx_symbol": null,
+            "source": "pdf_report",
+            "reason": "Downstream petroleum sector competitor mentioned in report"
+          }
+        ],
+        "source_pages": [
+          5,
+          6,
+          15,
+          16,
+          90,
+          91,
+          158,
+          159,
+          162,
+          163,
+          187,
+          188,
+          215,
+          216,
+          241,
+          242,
+          271,
+          272,
+          285,
+          286,
+          287,
+          288,
+          303,
+          304,
+          359,
+          360
+        ],
+        "extraction_notes": "Extracted subsidiaries, associates, related party suppliers and customers, and sector peers from Note 1, Note 45, Note 47, and directors reports."
+      }
     },
     "SAZEW": {
-      "status": "extraction_error",
-      "message": "400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'API_KEY_INVALID', 'domain': 'googleapis.com', 'metadata': {'service': 'generativelanguage.googleapis.com'}}, {'@type': 'type.googleapis.com/google.rpc.LocalizedMessage', 'locale': 'en-US', 'message': 'API key not valid. Please pass a valid API key.'}]}}",
+      "status": "completed",
+      "message": "OK",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=258831",
         "period": "2025",
         "posting_date": "2025-09-04",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-20T09:41:36",
-      "data": null
+      "updated_at": "2026-12-20T09:55:42",
+      "data": {
+        "symbol": "SAZEW",
+        "company_name": "Sazgar Engineering Works Limited",
+        "period_label": "FY2025",
+        "sector": "Automobile Assembler",
+        "parent_company": null,
+        "parent_ownership_pct": null,
+        "subsidiaries": [],
+        "associates": [
+          {
+            "name": "Pak Tractor Manufacturing Company (Private) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": null,
+            "business_activity": "Tractor parts and related manufacturing"
+          },
+          {
+            "name": "Power Vision Systems (Private) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": null,
+            "business_activity": "Technology and power systems services"
+          }
+        ],
+        "suppliers": [
+          {
+            "name": "Crowe Hussain Chaudhury & Co Chartered Accountants",
+            "psx_symbol": null,
+            "item_or_service": "External audit services",
+            "is_related_party": false
+          }
+        ],
+        "customers": [],
+        "competitors": [
+          {
+            "name": "Pak Tractor Manufacturing Company (Private) Limited",
+            "psx_symbol": null,
+            "source": "pdf_report",
+            "reason": "Associated entity and sector overlap"
+          },
+          {
+            "name": "Indus Motor Company Limited",
+            "psx_symbol": "INDU",
+            "source": "sector_peer",
+            "reason": "Direct four-wheeler and auto sector peer on PSX"
+          },
+          {
+            "name": "Honda Atlas Cars (Pakistan) Limited",
+            "psx_symbol": "HCAR",
+            "source": "sector_peer",
+            "reason": "Direct passenger car assembler peer on PSX"
+          },
+          {
+            "name": "Pak Suzuki Motor Company Limited",
+            "psx_symbol": "PSMC",
+            "source": "sector_peer",
+            "reason": "Direct automotive assembler peer on PSX"
+          },
+          {
+            "name": "Millat Tractors Limited",
+            "psx_symbol": "MTL",
+            "source": "sector_peer",
+            "reason": "Tractor and agricultural vehicle manufacturing peer"
+          }
+        ],
+        "source_pages": [
+          34,
+          61,
+          62,
+          80,
+          81,
+          126,
+          128,
+          129,
+          246,
+          247
+        ],
+        "extraction_notes": "Extracted from Note 37 (Related Party Transactions), Director Report, and Corporate Snapshot. Company operates as a single entity with no subsidiaries as confirmed on page 126."
+      }
     },
     "SEARL": {
-      "status": "extraction_error",
-      "message": "400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'API_KEY_INVALID', 'domain': 'googleapis.com', 'metadata': {'service': 'generativelanguage.googleapis.com'}}, {'@type': 'type.googleapis.com/google.rpc.LocalizedMessage', 'locale': 'en-US', 'message': 'API key not valid. Please pass a valid API key.'}]}}",
+      "status": "completed",
+      "message": "OK",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261651",
         "period": "2025",
         "posting_date": "2025-10-07",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-20T09:41:39",
-      "data": null
+      "updated_at": "2026-12-20T09:55:47",
+      "data": {
+        "symbol": "SEARL",
+        "company_name": "The Searle Company Limited",
+        "period_label": "FY2025",
+        "sector": "Pharmaceuticals",
+        "parent_company": "International Brands (Private) Limited",
+        "parent_ownership_pct": 50.25,
+        "subsidiaries": [
+          {
+            "name": "IBL HealthCare Limited",
+            "psx_symbol": "IBLHL",
+            "is_listed": true,
+            "ownership_pct": 74.19,
+            "business_activity": "Marketing, selling and distribution of health care products."
+          },
+          {
+            "name": "Searle Pakistan (Private) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 90.61,
+            "business_activity": "Import, manufacture and sale of pharmaceutical products."
+          },
+          {
+            "name": "Searle Pharmaceuticals (Private) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 100.0,
+            "business_activity": "Facilitation of manufacturing of pharmaceutical products."
+          },
+          {
+            "name": "Searle Laboratories (Private) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 100.0,
+            "business_activity": "Marketing, selling and distribution of pharmaceutical products."
+          },
+          {
+            "name": "Searle Biosciences (Private) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 100.0,
+            "business_activity": "Marketing, selling and distribution of pharmaceutical products."
+          },
+          {
+            "name": "IBL Future Technologies (Private) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 100.0,
+            "business_activity": "Marketing, selling and distribution of electronic goods."
+          },
+          {
+            "name": "Searle IV Solutions (Private) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 100.0,
+            "business_activity": "Manufacture and sale of intravenous solutions."
+          },
+          {
+            "name": "Stellar Ventures (Private) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 100.0,
+            "business_activity": "Holding company to coordinate administration and finances."
+          },
+          {
+            "name": "Mycart (Private) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 50.0,
+            "business_activity": "Online marketing, selling and distribution of grocery."
+          },
+          {
+            "name": "IBL Frontier Markets (Private) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 100.0,
+            "business_activity": "Facilitation in interior designing and furniture products."
+          },
+          {
+            "name": "Prime Health (Private) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 100.0,
+            "business_activity": "Manufacture, formulation and trade of pharmaceuticals."
+          },
+          {
+            "name": "Nextar Pharma (Private) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 87.2,
+            "business_activity": "Manufacturing and selling of pharmaceutical products."
+          }
+        ],
+        "associates": [],
+        "suppliers": [
+          {
+            "name": "Searle IV Solutions (Private) Limited",
+            "psx_symbol": null,
+            "item_or_service": "Pharmaceutical products",
+            "is_related_party": true
+          },
+          {
+            "name": "Searle Pakistan (Private) Limited",
+            "psx_symbol": null,
+            "item_or_service": "Pharmaceutical goods and chemicals",
+            "is_related_party": true
+          },
+          {
+            "name": "IBL HealthCare Limited",
+            "psx_symbol": "IBLHL",
+            "item_or_service": "Healthcare products and distribution",
+            "is_related_party": true
+          },
+          {
+            "name": "Nextar Pharma (Private) Limited",
+            "psx_symbol": null,
+            "item_or_service": "Pharmaceutical goods",
+            "is_related_party": true
+          },
+          {
+            "name": "IBL Logistics (Private) Limited",
+            "psx_symbol": null,
+            "item_or_service": "Carriage and duties services",
+            "is_related_party": true
+          },
+          {
+            "name": "IBL Unisys (Private) Limited",
+            "psx_symbol": null,
+            "item_or_service": "IT services",
+            "is_related_party": true
+          }
+        ],
+        "customers": [
+          {
+            "name": "IBL Operations (Private) Limited",
+            "psx_symbol": null,
+            "item_or_service": "Pharmaceutical and consumer products",
+            "is_related_party": true
+          },
+          {
+            "name": "IBL HealthCare Limited",
+            "psx_symbol": "IBLHL",
+            "item_or_service": "Healthcare and pharmaceutical revenue",
+            "is_related_party": true
+          },
+          {
+            "name": "Searle Pakistan (Private) Limited",
+            "psx_symbol": null,
+            "item_or_service": "Pharmaceutical revenue",
+            "is_related_party": true
+          },
+          {
+            "name": "United Brands Limited",
+            "psx_symbol": "UBL",
+            "item_or_service": "Commercial and distribution products",
+            "is_related_party": true
+          }
+        ],
+        "competitors": [
+          {
+            "name": "Abbott Laboratories (Pakistan) Limited",
+            "psx_symbol": "ABOT",
+            "source": "sector_peer",
+            "reason": "Direct pharmaceutical sector peer on PSX"
+          },
+          {
+            "name": "AGP Limited",
+            "psx_symbol": "AGP",
+            "source": "sector_peer",
+            "reason": "Direct pharmaceutical sector peer on PSX"
+          },
+          {
+            "name": "Ferozsons Laboratories Limited",
+            "psx_symbol": "FEROZ",
+            "source": "sector_peer",
+            "reason": "Direct pharmaceutical sector peer on PSX"
+          },
+          {
+            "name": "Highnoon Laboratories Limited",
+            "psx_symbol": "HINOON",
+            "source": "sector_peer",
+            "reason": "Direct pharmaceutical sector peer on PSX"
+          }
+        ],
+        "source_pages": [
+          17,
+          18,
+          51,
+          52,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          63,
+          64,
+          65,
+          66,
+          67,
+          126,
+          127,
+          191,
+          223,
+          224,
+          225,
+          226
+        ],
+        "extraction_notes": "Extracted corporate structure, holding company details, subsidiaries list with ownership percentages, related party suppliers and customers, and PSX-listed peers from the annual report financial notes and disclosures."
+      }
     },
     "SNGP": {
-      "status": "extraction_error",
-      "message": "400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'API_KEY_INVALID', 'domain': 'googleapis.com', 'metadata': {'service': 'generativelanguage.googleapis.com'}}, {'@type': 'type.googleapis.com/google.rpc.LocalizedMessage', 'locale': 'en-US', 'message': 'API key not valid. Please pass a valid API key.'}]}}",
+      "status": "completed",
+      "message": "OK",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=265117",
         "period": "2025",
         "posting_date": "2025-11-06",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-20T09:41:31",
-      "data": null
+      "updated_at": "2026-12-20T09:55:31",
+      "data": {
+        "symbol": "SNGP",
+        "company_name": "Sui Northern Gas Pipelines Limited",
+        "period_label": "FY2025",
+        "sector": "Oil and Gas",
+        "parent_company": "Government of Pakistan",
+        "parent_ownership_pct": null,
+        "subsidiaries": [],
+        "associates": [],
+        "suppliers": [
+          {
+            "name": "Pakistan State Oil Company Limited",
+            "psx_symbol": "PSO",
+            "item_or_service": "Purchase of gas, regasification and transportation",
+            "is_related_party": true
+          },
+          {
+            "name": "Oil and Gas Development Company Limited",
+            "psx_symbol": "OGDC",
+            "item_or_service": "Purchase of gas, regasification and transportation",
+            "is_related_party": true
+          },
+          {
+            "name": "Pakistan Petroleum Limited",
+            "psx_symbol": "PPL",
+            "item_or_service": "Purchase of gas, regasification and transportation",
+            "is_related_party": true
+          },
+          {
+            "name": "Mari Energies Limited",
+            "psx_symbol": "MARI",
+            "item_or_service": "Purchase of gas, regasification and transportation",
+            "is_related_party": true
+          },
+          {
+            "name": "Sui Southern Gas Company Limited",
+            "psx_symbol": "SSGC",
+            "item_or_service": "Purchase of gas, regasification and transportation",
+            "is_related_party": true
+          },
+          {
+            "name": "Government Holdings (Private) Limited",
+            "psx_symbol": null,
+            "item_or_service": "Purchase of gas, regasification and transportation",
+            "is_related_party": true
+          },
+          {
+            "name": "Pakistan LNG Limited",
+            "psx_symbol": null,
+            "item_or_service": "Purchase of gas, regasification and transportation",
+            "is_related_party": true
+          },
+          {
+            "name": "Saif Energy Limited",
+            "psx_symbol": null,
+            "item_or_service": "Purchase of gas, regasification and transportation",
+            "is_related_party": true
+          }
+        ],
+        "customers": [
+          {
+            "name": "National Power Parks Management Company (Private) Limited",
+            "psx_symbol": null,
+            "item_or_service": "Gas sales",
+            "is_related_party": true
+          },
+          {
+            "name": "Quaid-e-Azam Thermal Power (Private) Limited",
+            "psx_symbol": null,
+            "item_or_service": "Gas sales",
+            "is_related_party": true
+          },
+          {
+            "name": "Sui Southern Gas Company Limited",
+            "psx_symbol": "SSGC",
+            "item_or_service": "Gas sales",
+            "is_related_party": true
+          },
+          {
+            "name": "Pakistan LNG Limited",
+            "psx_symbol": null,
+            "item_or_service": "Gas sales",
+            "is_related_party": true
+          },
+          {
+            "name": "Saif Power Limited",
+            "psx_symbol": "SPWL",
+            "item_or_service": "Gas sales",
+            "is_related_party": true
+          },
+          {
+            "name": "Interloop Limited",
+            "psx_symbol": "ILP",
+            "item_or_service": "Gas sales",
+            "is_related_party": true
+          },
+          {
+            "name": "Pak-Arab Refinery Company Limited (PARCO)",
+            "psx_symbol": null,
+            "item_or_service": "Gas sales",
+            "is_related_party": true
+          },
+          {
+            "name": "Northern Power Generation Company Limited",
+            "psx_symbol": null,
+            "item_or_service": "Gas sales",
+            "is_related_party": true
+          }
+        ],
+        "competitors": [
+          {
+            "name": "Sui Southern Gas Company Limited",
+            "psx_symbol": "SSGC",
+            "source": "pdf_report",
+            "reason": "State-owned gas utility peer operating in Pakistan"
+          },
+          {
+            "name": "Mari Energies Limited",
+            "psx_symbol": "MARI",
+            "source": "sector_peer",
+            "reason": "Major sector peer in oil and gas exploration"
+          },
+          {
+            "name": "Pakistan Petroleum Limited",
+            "psx_symbol": "PPL",
+            "source": "sector_peer",
+            "reason": "Direct upstream energy sector peer in Pakistan"
+          },
+          {
+            "name": "Oil and Gas Development Company Limited",
+            "psx_symbol": "OGDC",
+            "source": "sector_peer",
+            "reason": "Largest exploration and production peer on PSX"
+          },
+          {
+            "name": "Pakistan State Oil Company Limited",
+            "psx_symbol": "PSO",
+            "source": "sector_peer",
+            "reason": "State-owned energy and petroleum infrastructure peer"
+          }
+        ],
+        "source_pages": [
+          18,
+          19,
+          22,
+          26,
+          27,
+          48,
+          81,
+          82,
+          117,
+          118,
+          157,
+          158,
+          188,
+          189,
+          191,
+          192,
+          195,
+          196
+        ],
+        "extraction_notes": "Extracted corporate board details, related party transaction disclosures (Note 49 for gas sales and gas purchases), shareholding pattern, and related commitments from SNGP Annual Report 2025."
+      }
     },
     "SYS": {
-      "status": "extraction_error",
-      "message": "400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'API_KEY_INVALID', 'domain': 'googleapis.com', 'metadata': {'service': 'generativelanguage.googleapis.com'}}, {'@type': 'type.googleapis.com/google.rpc.LocalizedMessage', 'locale': 'en-US', 'message': 'API key not valid. Please pass a valid API key.'}]}}",
+      "status": "completed",
+      "message": "OK",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=274532",
         "period": "2025",
         "posting_date": "2026-04-20",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-20T09:41:44",
-      "data": null
+      "updated_at": "2026-12-20T09:55:56",
+      "data": {
+        "symbol": "SYS",
+        "company_name": "Systems Limited",
+        "period_label": "FY2025",
+        "sector": "Technology",
+        "parent_company": null,
+        "parent_ownership_pct": null,
+        "subsidiaries": [
+          {
+            "name": "Systems Ventures (Private) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 100.0,
+            "business_activity": "Investment in new ventures and start-ups"
+          },
+          {
+            "name": "National Data Consultant (Private) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 100.0,
+            "business_activity": "Core and digital banking implementation services"
+          },
+          {
+            "name": "SUS JV (Private) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 94.99,
+            "business_activity": "Balochistan Land Revenue Management Information System project"
+          },
+          {
+            "name": "Systems Holdings (Private) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 100.0,
+            "business_activity": "Data processing and software development centers"
+          },
+          {
+            "name": "Techvista Information Technology W.L.L.",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 100.0,
+            "business_activity": "IT services and consultancy in Qatar"
+          },
+          {
+            "name": "British American Tobacco SAA Services (Private) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 100.0,
+            "business_activity": "Centralized support functions and enterprise transformation"
+          }
+        ],
+        "associates": [
+          {
+            "name": "E-Processing Systems B.V.",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 34.3,
+            "business_activity": "Holding company for OneLoad payment platform"
+          },
+          {
+            "name": "UUS Joint Venture (Private) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 49.99,
+            "business_activity": "Special purpose vehicle for Civil Aviation Authority project"
+          }
+        ],
+        "suppliers": [
+          {
+            "name": "Beijing UniStrong Science & Technology Co.",
+            "psx_symbol": null,
+            "item_or_service": "Technology and consortium partner for PCAA project",
+            "is_related_party": false
+          },
+          {
+            "name": "Accenture",
+            "psx_symbol": null,
+            "item_or_service": "Global Business Services collaboration partner",
+            "is_related_party": false
+          }
+        ],
+        "customers": [
+          {
+            "name": "Pakistan Civil Aviation Authority",
+            "psx_symbol": null,
+            "item_or_service": "Land revenue and airport information management systems",
+            "is_related_party": false
+          },
+          {
+            "name": "Visionet Systems Incorporation - USA",
+            "psx_symbol": null,
+            "item_or_service": "Software development and IT services",
+            "is_related_party": true
+          },
+          {
+            "name": "Salesflo (Private) Limited",
+            "psx_symbol": null,
+            "item_or_service": "Software and technology services",
+            "is_related_party": true
+          }
+        ],
+        "competitors": [
+          {
+            "name": "Confiz",
+            "psx_symbol": null,
+            "source": "pdf_report",
+            "reason": "Strategic enterprise acquisition and technology peer"
+          },
+          {
+            "name": "NetSol Technologies Limited",
+            "psx_symbol": "NETSOL",
+            "source": "sector_peer",
+            "reason": "Direct IT and software development peer on PSX"
+          },
+          {
+            "name": "Avanceon Limited",
+            "psx_symbol": "AVN",
+            "source": "sector_peer",
+            "reason": "Technology and automation sector peer on PSX"
+          },
+          {
+            "name": "TRG Pakistan Limited",
+            "psx_symbol": "TRG",
+            "source": "sector_peer",
+            "reason": "Technology and BPO sector peer on PSX"
+          }
+        ],
+        "source_pages": [
+          22,
+          23,
+          72,
+          73,
+          113,
+          119,
+          120,
+          121,
+          122,
+          143,
+          157,
+          158,
+          203,
+          204,
+          257,
+          258
+        ],
+        "extraction_notes": "Extracted subsidiaries, associates, related party customers, and strategic acquisitions from Note 1, Note 8, AGM notices, and related party disclosures in the annual report."
+      }
     }
   }
 }
