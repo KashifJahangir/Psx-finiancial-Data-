@@ -1,11 +1,11 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-20T09:55:56",
-  "last_scope": "kmi30",
+  "updated_at": "2026-12-20T10:07:00",
+  "last_scope": "kse100",
   "summary": {
-    "total_stocks": 86,
-    "completed": 48,
-    "failed_or_pending": 38
+    "total_stocks": 107,
+    "completed": 64,
+    "failed_or_pending": 43
   },
   "stocks": {
     "786": {
@@ -1021,7 +1021,7 @@
         "posting_date": "2026-03-30",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-20T09:07:49",
+      "updated_at": "2026-12-20T10:04:27",
       "data": null
     },
     "AGSML": {
@@ -2963,6 +2963,125 @@
       "updated_at": "2026-12-20T09:15:12",
       "data": null
     },
+    "ATLH": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=254726",
+        "period": "2025",
+        "posting_date": "2025-06-03",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T10:04:50",
+      "data": {
+        "symbol": "ATLH",
+        "company_name": "Atlas Honda Limited",
+        "period_label": "FY2025",
+        "sector": "Automobile Assembler",
+        "parent_company": "Shirazi Investments (Private) Limited",
+        "parent_ownership_pct": 52.43,
+        "subsidiaries": [],
+        "associates": [
+          {
+            "name": "Atlas GCI (Private) Ltd",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": null,
+            "business_activity": "Associated company engaged in manufacturing components"
+          },
+          {
+            "name": "Atlas Hitec (Private) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 29.23,
+            "business_activity": "Manufacturing automotive parts and components"
+          }
+        ],
+        "suppliers": [
+          {
+            "name": "Atlas Group Companies",
+            "psx_symbol": null,
+            "item_or_service": "Goods and services, parts and components",
+            "is_related_party": true
+          },
+          {
+            "name": "Atlas Insurance Limited",
+            "psx_symbol": "AICL",
+            "item_or_service": "General insurance and takaful services",
+            "is_related_party": true
+          },
+          {
+            "name": "Honda Motor Company Limited",
+            "psx_symbol": null,
+            "item_or_service": "Technical assistance, royalties and imported parts",
+            "is_related_party": true
+          }
+        ],
+        "customers": [
+          {
+            "name": "Dealers Network",
+            "psx_symbol": null,
+            "item_or_service": "Motorcycles, spare parts, and engine oil",
+            "is_related_party": false
+          },
+          {
+            "name": "Institutions",
+            "psx_symbol": null,
+            "item_or_service": "Motorcycles and related products",
+            "is_related_party": false
+          }
+        ],
+        "competitors": [
+          {
+            "name": "Pak Suzuki Motor Company Limited",
+            "psx_symbol": "PSMC",
+            "source": "sector_peer",
+            "reason": "Direct two-wheeler and vehicle sector peer in Pakistan"
+          },
+          {
+            "name": "Millat Tractors Limited",
+            "psx_symbol": "MTL",
+            "source": "sector_peer",
+            "reason": "Automotive sector peer in Pakistan"
+          },
+          {
+            "name": "Agricomplex / Other Motorcycle Assemblers",
+            "psx_symbol": null,
+            "source": "pdf_report",
+            "reason": "Competitors offering lower price models in 70cc and 125cc segments"
+          }
+        ],
+        "source_pages": [
+          8,
+          9,
+          19,
+          20,
+          44,
+          45,
+          46,
+          47,
+          85,
+          86,
+          89,
+          90,
+          115,
+          116,
+          166,
+          167,
+          190,
+          191,
+          198,
+          199,
+          221,
+          222,
+          238,
+          239,
+          240,
+          241
+        ],
+        "extraction_notes": "Extracted legal status, group shareholding, related party transactions, and market positioning from the Atlas Honda Limited Integrated Annual Report 2025."
+      }
+    },
     "ATRL": {
       "status": "completed",
       "message": "OK",
@@ -3120,6 +3239,691 @@
           272
         ],
         "extraction_notes": "Extracted corporate structure, subsidiary, associates, and related party transaction note details from ATRL annual report pages."
+      }
+    },
+    "BAFL": {
+      "status": "extraction_error",
+      "message": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=272034",
+        "period": "2025",
+        "posting_date": "2026-03-05",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T10:05:19",
+      "data": null
+    },
+    "BAHL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=272165",
+        "period": "2025",
+        "posting_date": "2026-03-06",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T10:04:44",
+      "data": {
+        "symbol": "BAHL",
+        "company_name": "Bank AL Habib Limited",
+        "period_label": "FY2025",
+        "sector": "Commercial Banks",
+        "parent_company": null,
+        "parent_ownership_pct": null,
+        "subsidiaries": [
+          {
+            "name": "AL Habib Capital Markets (Private) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 66.67,
+            "business_activity": "Brokerage and corporate financial advisory services"
+          },
+          {
+            "name": "AL Habib Asset Management Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 100.0,
+            "business_activity": "Asset management and investment advisory services"
+          },
+          {
+            "name": "AL Habib Exchange Company (Private) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": null,
+            "business_activity": "Foreign exchange and currency exchange services"
+          }
+        ],
+        "associates": [],
+        "suppliers": [
+          {
+            "name": "Pakistan Telecommunication Company Limited",
+            "psx_symbol": "PTC",
+            "item_or_service": "Communication and network charges",
+            "is_related_party": false
+          }
+        ],
+        "customers": [],
+        "competitors": [
+          {
+            "name": "Habib Bank Limited",
+            "psx_symbol": "HBL",
+            "source": "sector_peer",
+            "reason": "Direct commercial banking sector peer in Pakistan"
+          },
+          {
+            "name": "United Bank Limited",
+            "psx_symbol": "UBL",
+            "source": "sector_peer",
+            "reason": "Direct commercial banking sector peer in Pakistan"
+          },
+          {
+            "name": "MCB Bank Limited",
+            "psx_symbol": "MCB",
+            "source": "sector_peer",
+            "reason": "Direct commercial banking sector peer in Pakistan"
+          },
+          {
+            "name": "Allied Bank Limited",
+            "psx_symbol": "ABL",
+            "source": "sector_peer",
+            "reason": "Direct commercial banking sector peer in Pakistan"
+          }
+        ],
+        "source_pages": [
+          50,
+          51,
+          57,
+          58,
+          62,
+          63,
+          97,
+          98,
+          113,
+          117,
+          118,
+          119,
+          120,
+          156,
+          157,
+          166,
+          167,
+          177,
+          178,
+          182,
+          186,
+          187,
+          189,
+          190,
+          194,
+          195
+        ],
+        "extraction_notes": "Extracted subsidiaries, mutual fund associates managed by AHAML, and sector peers from consolidated/unconsolidated financial statements and notes of Bank AL Habib Limited for FY2025."
+      }
+    },
+    "BML": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=272052",
+        "period": "2025",
+        "posting_date": "2026-03-05",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T10:04:53",
+      "data": {
+        "symbol": "BML",
+        "company_name": "Bank Makramah Limited",
+        "period_label": "FY2025",
+        "sector": "Commercial Banks",
+        "parent_company": null,
+        "parent_ownership_pct": null,
+        "subsidiaries": [
+          {
+            "name": "Summit Capital Private Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 100.0,
+            "business_activity": "Equity brokerage, money market brokerage, and commodity brokerage"
+          }
+        ],
+        "associates": [],
+        "suppliers": [],
+        "customers": [],
+        "competitors": [
+          {
+            "name": "VIS Credit Rating Company Limited",
+            "psx_symbol": null,
+            "source": "pdf_report",
+            "reason": "Credit rating agency mentioned in report"
+          },
+          {
+            "name": "Habib Bank Limited",
+            "psx_symbol": "HBL",
+            "source": "sector_peer",
+            "reason": "Direct commercial banking sector peer on PSX"
+          },
+          {
+            "name": "National Bank of Pakistan",
+            "psx_symbol": "NBP",
+            "source": "sector_peer",
+            "reason": "Direct commercial banking sector peer on PSX"
+          },
+          {
+            "name": "United Bank Limited",
+            "psx_symbol": "UBL",
+            "source": "sector_peer",
+            "reason": "Direct commercial banking sector peer on PSX"
+          }
+        ],
+        "source_pages": [
+          75,
+          76,
+          99,
+          100,
+          153,
+          154,
+          159,
+          160,
+          211,
+          212,
+          215,
+          216,
+          271,
+          272,
+          280,
+          281
+        ],
+        "extraction_notes": "Extracted from BML Annual Report 2025 notes on Status and Nature of Business, Subsidiaries, Related Party Transactions, and Financial Instruments."
+      }
+    },
+    "BNWM": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=260121",
+        "period": "2025",
+        "posting_date": "2025-09-26",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T10:04:59",
+      "data": {
+        "symbol": "BNWM",
+        "company_name": "Bannu Woollen Mills Limited",
+        "period_label": "FY2025",
+        "sector": "Textile",
+        "parent_company": null,
+        "parent_ownership_pct": null,
+        "subsidiaries": [],
+        "associates": [
+          {
+            "name": "Janana De Malucho Textile Mills Ltd.",
+            "psx_symbol": "JDM",
+            "is_listed": true,
+            "ownership_pct": 25.24,
+            "business_activity": "Manufacture and sale of yarn"
+          },
+          {
+            "name": "Rahman Cotton Mills Ltd.",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": null,
+            "business_activity": "Manufacture and sale of textile products"
+          },
+          {
+            "name": "Gammon Pakistan Ltd.",
+            "psx_symbol": "GAMMON",
+            "is_listed": true,
+            "ownership_pct": null,
+            "business_activity": "Construction and engineering"
+          },
+          {
+            "name": "Bibojee Services (Pvt.) Ltd.",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": null,
+            "business_activity": "Investment and holding company"
+          },
+          {
+            "name": "The Universal Insurance Company Ltd.",
+            "psx_symbol": "UIC",
+            "is_listed": true,
+            "ownership_pct": null,
+            "business_activity": "Insurance business"
+          },
+          {
+            "name": "The Ghandhara Tyre and Rubber Company of Pakistan Ltd.",
+            "psx_symbol": "GTR",
+            "is_listed": true,
+            "ownership_pct": null,
+            "business_activity": "Manufacture and sale of tyres and tubes"
+          },
+          {
+            "name": "Ghandhara Automobiles Ltd.",
+            "psx_symbol": "GHANDHARA",
+            "is_listed": true,
+            "ownership_pct": null,
+            "business_activity": "Assembly and sale of commercial vehicles"
+          },
+          {
+            "name": "Ghandhara Industries Ltd.",
+            "psx_symbol": "GHNI",
+            "is_listed": true,
+            "ownership_pct": null,
+            "business_activity": "Assembly and manufacture of heavy vehicles"
+          }
+        ],
+        "suppliers": [
+          {
+            "name": "Utility Store Corporation",
+            "psx_symbol": null,
+            "item_or_service": "On-site store for employees and local community",
+            "is_related_party": false
+          }
+        ],
+        "customers": [],
+        "competitors": [
+          {
+            "name": "Janana De Malucho Textile Mills Ltd.",
+            "psx_symbol": "JDM",
+            "source": "pdf_report",
+            "reason": "Associated textile company in the woollen and yarn sector"
+          },
+          {
+            "name": "Rahman Cotton Mills Ltd.",
+            "psx_symbol": null,
+            "source": "pdf_report",
+            "reason": "Associated textile company operating in Pakistan"
+          },
+          {
+            "name": "Nishat Mills Limited",
+            "psx_symbol": "NML",
+            "source": "sector_peer",
+            "reason": "Leading textile composite sector peer on PSX"
+          },
+          {
+            "name": "Crescent Textile Mills Limited",
+            "psx_symbol": "CRTM",
+            "source": "sector_peer",
+            "reason": "Direct textile sector peer listed on PSX"
+          },
+          {
+            "name": "Independence Textile Mills Limited",
+            "psx_symbol": null,
+            "source": "sector_peer",
+            "reason": "Textile spinning and weaving sector peer"
+          }
+        ],
+        "source_pages": [
+          9,
+          10,
+          24,
+          25,
+          26,
+          27,
+          45,
+          46,
+          47,
+          48,
+          51,
+          52,
+          55,
+          56,
+          58,
+          59,
+          60,
+          61,
+          67,
+          68,
+          85,
+          86
+        ],
+        "extraction_notes": "Extracted associates, related parties, financial information, and company background from the annual report notes (specifically Note 1, Note 7, Note 36, and directors' reports)."
+      }
+    },
+    "BOP": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=272102",
+        "period": "2025",
+        "posting_date": "2026-03-05",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T10:05:25",
+      "data": {
+        "symbol": "BOP",
+        "company_name": "The Bank of Punjab",
+        "period_label": "FY2025",
+        "sector": "Commercial Banks",
+        "parent_company": "Government of the Punjab",
+        "parent_ownership_pct": 57.47,
+        "subsidiaries": [
+          {
+            "name": "Punjab Modaraba Services (Private) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 100.0,
+            "business_activity": "Modaraba management company"
+          },
+          {
+            "name": "First Punjab Modaraba",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 39.16,
+            "business_activity": "Modaraba company managed by PMSL"
+          },
+          {
+            "name": "BOP Capital Securities (Private) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 100.0,
+            "business_activity": "Brokerage, portfolio management and consultancy"
+          },
+          {
+            "name": "BOP Exchange (Private) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 100.0,
+            "business_activity": "Currency exchange business"
+          }
+        ],
+        "associates": [
+          {
+            "name": "Punjab Life Insurance Company Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 9.5,
+            "business_activity": "Life insurance business"
+          }
+        ],
+        "suppliers": [],
+        "customers": [],
+        "competitors": [
+          {
+            "name": "National Bank of Pakistan",
+            "psx_symbol": "NBP",
+            "source": "sector_peer",
+            "reason": "Direct commercial banking peer in Pakistan"
+          },
+          {
+            "name": "Habib Bank Limited",
+            "psx_symbol": "HBL",
+            "source": "sector_peer",
+            "reason": "Direct commercial banking peer in Pakistan"
+          },
+          {
+            "name": "United Bank Limited",
+            "psx_symbol": "UBL",
+            "source": "sector_peer",
+            "reason": "Direct commercial banking peer in Pakistan"
+          },
+          {
+            "name": "MCB Bank Limited",
+            "psx_symbol": "MCB",
+            "source": "sector_peer",
+            "reason": "Direct commercial banking peer in Pakistan"
+          }
+        ],
+        "source_pages": [
+          6,
+          7,
+          21,
+          22,
+          23,
+          24,
+          79,
+          80,
+          167,
+          203,
+          204,
+          205,
+          206,
+          214,
+          215,
+          254,
+          255,
+          313,
+          314,
+          315,
+          316,
+          326,
+          327,
+          375,
+          376
+        ],
+        "extraction_notes": "Extracted parent company, subsidiaries, and associates from Note 1 and Note 9.1.3 along with related party disclosures and financial overview."
+      }
+    },
+    "BWCL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=257729",
+        "period": "2025",
+        "posting_date": "2025-08-13",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T10:05:34",
+      "data": {
+        "symbol": "BWCL",
+        "company_name": "Bestway Cement Limited",
+        "period_label": "FY2025",
+        "sector": "Cement",
+        "parent_company": "Bestway International Holdings Limited",
+        "parent_ownership_pct": 56.43,
+        "subsidiaries": [],
+        "associates": [
+          {
+            "name": "United Bank Limited",
+            "psx_symbol": "UBL",
+            "is_listed": true,
+            "ownership_pct": 9.614,
+            "business_activity": "Commercial banking and financial services"
+          },
+          {
+            "name": "UBL Insurers Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": null,
+            "business_activity": "General insurance and underwriting services"
+          }
+        ],
+        "suppliers": [
+          {
+            "name": "Sui Northern Gas Pipeline Limited",
+            "psx_symbol": "SNGP",
+            "item_or_service": "Gas for industrial use",
+            "is_related_party": false
+          },
+          {
+            "name": "Bestway Renewable Technologies Limited",
+            "psx_symbol": null,
+            "item_or_service": "Solar equipment and renewable energy",
+            "is_related_party": true
+          },
+          {
+            "name": "Bestway Packaging Limited",
+            "psx_symbol": null,
+            "item_or_service": "Packing material",
+            "is_related_party": true
+          }
+        ],
+        "customers": [],
+        "competitors": [
+          {
+            "name": "Lucky Cement Limited",
+            "psx_symbol": "LUCK",
+            "source": "sector_peer",
+            "reason": "Direct cement peer in Pakistan market"
+          },
+          {
+            "name": "DG Khan Cement Company Limited",
+            "psx_symbol": "DGKC",
+            "source": "sector_peer",
+            "reason": "Direct cement peer in North/South zones"
+          },
+          {
+            "name": "Maple Leaf Cement Factory Limited",
+            "psx_symbol": "MLCF",
+            "source": "sector_peer",
+            "reason": "Direct cement peer in North Pakistan"
+          },
+          {
+            "name": "Fauji Cement Company Limited",
+            "psx_symbol": "FCCL",
+            "source": "sector_peer",
+            "reason": "Direct cement peer in North region"
+          }
+        ],
+        "source_pages": [
+          8,
+          9,
+          14,
+          15,
+          16,
+          17,
+          22,
+          23,
+          34,
+          35,
+          39,
+          40,
+          53,
+          54,
+          57,
+          58,
+          64,
+          65,
+          71,
+          75,
+          76
+        ],
+        "extraction_notes": "Extracted from Bestway Cement Limited Annual Report for FY2025. Parent company is Bestway International Holdings Limited (Guernsey). Associates include UBL and UBL Insurers. Key related parties and operational suppliers identified from notes 14, 17, 21, and 41."
+      }
+    },
+    "CHCC": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=259526",
+        "period": "2025",
+        "posting_date": "2025-09-18",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T10:05:30",
+      "data": {
+        "symbol": "CHCC",
+        "company_name": "Cherat Cement Company Limited",
+        "period_label": "FY2025",
+        "sector": "Cement",
+        "parent_company": "Faruque (Private) Limited",
+        "parent_ownership_pct": null,
+        "subsidiaries": [],
+        "associates": [
+          {
+            "name": "Cherat Packaging Limited",
+            "psx_symbol": "CPL",
+            "is_listed": true,
+            "ownership_pct": 7.35,
+            "business_activity": "Manufacturer of Polypropylene and Flexible Packaging"
+          },
+          {
+            "name": "Mirpurkhas Sugar Mills Limited",
+            "psx_symbol": "MSM",
+            "is_listed": true,
+            "ownership_pct": 5.4,
+            "business_activity": "Manufacturer and seller of sugar and paper"
+          },
+          {
+            "name": "UniEnergy Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 7.69,
+            "business_activity": "Joint venture for renewable wind energy"
+          }
+        ],
+        "suppliers": [
+          {
+            "name": "Sui Northern Gas Pipelines Limited",
+            "psx_symbol": "SNGP",
+            "item_or_service": "Natural Gas",
+            "is_related_party": false
+          },
+          {
+            "name": "Cherat Packaging Limited",
+            "psx_symbol": "CPL",
+            "item_or_service": "Packing Material",
+            "is_related_party": true
+          },
+          {
+            "name": "Greaves Airconditioning (Private) Limited",
+            "psx_symbol": null,
+            "item_or_service": "Goods and Fixed Assets",
+            "is_related_party": true
+          },
+          {
+            "name": "Greaves Pakistan (Private) Limited",
+            "psx_symbol": null,
+            "item_or_service": "Goods and Fixed Assets",
+            "is_related_party": true
+          },
+          {
+            "name": "Pakistan Cables Limited",
+            "psx_symbol": "PCAL",
+            "item_or_service": "Goods",
+            "is_related_party": true
+          }
+        ],
+        "customers": [],
+        "competitors": [
+          {
+            "name": "Lucky Cement Limited",
+            "psx_symbol": "LUCK",
+            "source": "sector_peer",
+            "reason": "Direct cement sector peer in Pakistan"
+          },
+          {
+            "name": "Bestway Cement Limited",
+            "psx_symbol": "BWCL",
+            "source": "sector_peer",
+            "reason": "Direct cement sector peer in Pakistan"
+          },
+          {
+            "name": "Maple Leaf Cement Factory Limited",
+            "psx_symbol": "MLCF",
+            "source": "sector_peer",
+            "reason": "Direct cement sector peer in Pakistan"
+          }
+        ],
+        "source_pages": [
+          16,
+          17,
+          19,
+          20,
+          28,
+          29,
+          67,
+          68,
+          70,
+          71,
+          75,
+          76,
+          86,
+          87,
+          93,
+          94,
+          126,
+          127,
+          128,
+          129,
+          140,
+          141,
+          143,
+          144,
+          151,
+          152
+        ],
+        "extraction_notes": "Extracted parent company, associates, related party suppliers, and general disclosures from the annual report."
       }
     },
     "CNERGY": {
@@ -3308,6 +4112,33 @@
         ],
         "extraction_notes": "Extracted group structure, subsidiaries, associates, and related party disclosures from unconsolidated and consolidated financial statements notes 1 and 40."
       }
+    },
+    "COLG": {
+      "status": "dps_lookup_failed",
+      "message": "PSX financials lookup failed for COLG: HTTP 502",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-20T10:05:34",
+      "data": null
+    },
+    "CPHL": {
+      "status": "dps_lookup_failed",
+      "message": "PSX financials lookup failed for CPHL: HTTP 502",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-20T10:05:39",
+      "data": null
+    },
+    "DCR": {
+      "status": "dps_lookup_failed",
+      "message": "PSX financials lookup failed for DCR: HTTP 502",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-20T10:05:44",
+      "data": null
     },
     "DGKC": {
       "status": "completed",
@@ -3791,6 +4622,15 @@
         "extraction_notes": "Extracted corporate structure, subsidiaries, associates, related parties, supply chain contracts, and financial metrics from notes 1, 5, 7, 22, 32, 53, and general disclosures of the consolidated financial statements."
       }
     },
+    "FABL": {
+      "status": "dps_lookup_failed",
+      "message": "PSX financials lookup failed for FABL: HTTP 502",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-20T10:05:57",
+      "data": null
+    },
     "FATIMA": {
       "status": "completed",
       "message": "OK",
@@ -3991,15 +4831,12 @@
       }
     },
     "FCCL": {
-      "status": "extraction_error",
-      "message": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+      "status": "dps_lookup_failed",
+      "message": "PSX financials lookup failed for FCCL: HTTP 502",
       "psx_report_meta": {
-        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=259049",
-        "period": "2025",
-        "posting_date": "2025-09-09",
-        "source": "financials.psx.com.pk"
+        "pdf_url": ""
       },
-      "updated_at": "2026-12-20T09:52:16",
+      "updated_at": "2026-12-20T10:06:05",
       "data": null
     },
     "FFC": {
@@ -4193,27 +5030,1249 @@
       }
     },
     "FFL": {
-      "status": "extraction_error",
-      "message": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+      "status": "dps_lookup_failed",
+      "message": "PSX financials lookup failed for FFL: HTTP 502",
       "psx_report_meta": {
-        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=270678",
-        "period": "2025",
-        "posting_date": "2026-02-20",
-        "source": "financials.psx.com.pk"
+        "pdf_url": ""
       },
-      "updated_at": "2026-12-20T09:53:20",
+      "updated_at": "2026-12-20T10:06:11",
       "data": null
     },
+    "FHAM": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=259313",
+        "period": "2025",
+        "posting_date": "2025-09-15",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T10:06:23",
+      "data": {
+        "symbol": "FHAM",
+        "company_name": "First Habib Modaraba",
+        "period_label": "FY2025",
+        "sector": "Modarabas",
+        "parent_company": null,
+        "parent_ownership_pct": null,
+        "subsidiaries": [
+          {
+            "name": "Habib Metropolitan Modaraba Management Company (Private) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 100.0,
+            "business_activity": "Modaraba management company"
+          }
+        ],
+        "associates": [
+          {
+            "name": "Habib Metropolitan Financial Services Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": null,
+            "business_activity": "Financial services"
+          },
+          {
+            "name": "Habib Metro Exchange Services Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": null,
+            "business_activity": "Exchange services"
+          },
+          {
+            "name": "First Habib Modaraba Employee Contributory Provident Fund",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": null,
+            "business_activity": "Employees provident fund"
+          },
+          {
+            "name": "First Habib Modaraba Staff Gratuity Fund",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": null,
+            "business_activity": "Staff gratuity fund"
+          }
+        ],
+        "suppliers": [],
+        "customers": [
+          {
+            "name": "Corporate and individual financing clients",
+            "psx_symbol": null,
+            "item_or_service": "Islamic financing and diminishing musharaka",
+            "is_related_party": false
+          }
+        ],
+        "competitors": [
+          {
+            "name": "Pak Gulf Leasing Company Limited",
+            "psx_symbol": "PGLC",
+            "source": "sector_peer",
+            "reason": "Modaraba and leasing sector peer on PSX"
+          },
+          {
+            "name": "Standard Chartered Modaraba",
+            "psx_symbol": "SCM",
+            "source": "sector_peer",
+            "reason": "Direct Islamic modaraba sector peer"
+          },
+          {
+            "name": "B.F. Modaraba",
+            "psx_symbol": "BFMOD",
+            "source": "sector_peer",
+            "reason": "Modaraba sector peer on PSX"
+          }
+        ],
+        "source_pages": [
+          6,
+          7,
+          43,
+          133,
+          134,
+          145,
+          146,
+          149,
+          150,
+          151,
+          152,
+          201,
+          215,
+          216,
+          248,
+          249,
+          267,
+          268
+        ],
+        "extraction_notes": "Extracted group structure, related parties, financial statements, and corporate governance disclosures from First Habib Modaraba Annual Report 2025."
+      }
+    },
+    "GADT": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=258839",
+        "period": "2025",
+        "posting_date": "2025-09-04",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T10:06:19",
+      "data": {
+        "symbol": "GADT",
+        "company_name": "Gadoon Textile Mills Limited",
+        "period_label": "FY2025",
+        "sector": "Textile",
+        "parent_company": "Y. B. Holdings (Private) Limited",
+        "parent_ownership_pct": 69.57,
+        "subsidiaries": [],
+        "associates": [
+          {
+            "name": "Lucky Core Industries Limited",
+            "psx_symbol": "LCI",
+            "is_listed": true,
+            "ownership_pct": 7.21,
+            "business_activity": "Manufactures and trades essential industrial products"
+          },
+          {
+            "name": "Lucky Holdings Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 1.0,
+            "business_activity": "Holding and investment company"
+          },
+          {
+            "name": "Yunus Energy Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 19.99,
+            "business_activity": "Develops and operates wind power projects"
+          }
+        ],
+        "suppliers": [
+          {
+            "name": "Lucky Core Industries Limited",
+            "psx_symbol": "LCI",
+            "item_or_service": "Polyester fiber, soda, and chemicals",
+            "is_related_party": true
+          },
+          {
+            "name": "Lucky Energy (Private) Limited",
+            "psx_symbol": null,
+            "item_or_service": "Electricity and steam",
+            "is_related_party": true
+          },
+          {
+            "name": "Lucky Cement Limited",
+            "psx_symbol": "LCL",
+            "item_or_service": "Cement and building materials",
+            "is_related_party": true
+          },
+          {
+            "name": "Lucky Knits (Private) Limited",
+            "psx_symbol": null,
+            "item_or_service": "Processing and manufacturing services",
+            "is_related_party": true
+          },
+          {
+            "name": "Yunus Textile Mills Limited",
+            "psx_symbol": null,
+            "item_or_service": "Raw material and machinery",
+            "is_related_party": true
+          },
+          {
+            "name": "Lucky Textile Mills Limited",
+            "psx_symbol": null,
+            "item_or_service": "CMT and processing services",
+            "is_related_party": true
+          }
+        ],
+        "customers": [
+          {
+            "name": "Lucky Knits (Private) Limited",
+            "psx_symbol": null,
+            "item_or_service": "Yarn and dyeing services",
+            "is_related_party": true
+          },
+          {
+            "name": "Yunus Textile Mills Limited",
+            "psx_symbol": null,
+            "item_or_service": "Yarn and comber noil",
+            "is_related_party": true
+          },
+          {
+            "name": "Lucky Textile Mills Limited",
+            "psx_symbol": null,
+            "item_or_service": "Yarn, fabric, and comber noil",
+            "is_related_party": true
+          }
+        ],
+        "competitors": [
+          {
+            "name": "Nishat Mills Limited",
+            "psx_symbol": "NML",
+            "source": "sector_peer",
+            "reason": "Direct integrated textile sector peer in Pakistan"
+          },
+          {
+            "name": "Kohinoor Textile Mills Limited",
+            "psx_symbol": "KTML",
+            "source": "sector_peer",
+            "reason": "Direct spinning and textile sector peer"
+          },
+          {
+            "name": "Interloop Limited",
+            "psx_symbol": "ILP",
+            "source": "sector_peer",
+            "reason": "Major textile and hosiery peer listed on PSX"
+          }
+        ],
+        "source_pages": [
+          9,
+          10,
+          11,
+          96,
+          103,
+          104,
+          113,
+          219
+        ],
+        "extraction_notes": "Extracted corporate profile, parent company, associates, related party transactions serving as operational suppliers/customers, and PSX sector competitors from annual report."
+      }
+    },
+    "GAL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261060",
+        "period": "2025",
+        "posting_date": "2025-10-03",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T10:06:27",
+      "data": {
+        "symbol": "GAL",
+        "company_name": "Ghandhara Automobiles Limited",
+        "period_label": "FY2025",
+        "sector": "Automobile Assembler",
+        "parent_company": "Bibojee Services (Private) Limited",
+        "parent_ownership_pct": 56.0,
+        "subsidiaries": [
+          {
+            "name": "Ghandhara DF (Private) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 99.99,
+            "business_activity": "Assembly and sale of Dongfeng vehicles"
+          }
+        ],
+        "associates": [
+          {
+            "name": "Ghandhara Industries Limited",
+            "psx_symbol": "GIL",
+            "is_listed": true,
+            "ownership_pct": 17.91,
+            "business_activity": "Assembly and sale of Isuzu trucks"
+          }
+        ],
+        "suppliers": [
+          {
+            "name": "Ghandhara Tyre and Rubber Company Limited",
+            "psx_symbol": "GTR",
+            "item_or_service": "Tyres, tubes and flaps",
+            "is_related_party": true
+          }
+        ],
+        "customers": [
+          {
+            "name": "Ghandhara Industries Limited",
+            "psx_symbol": "GIL",
+            "item_or_service": "Contract assembly and vehicle parts",
+            "is_related_party": true
+          },
+          {
+            "name": "Ghandhara DF (Private) Limited",
+            "psx_symbol": null,
+            "item_or_service": "Contract assembly charges and parts",
+            "is_related_party": true
+          }
+        ],
+        "competitors": [
+          {
+            "name": "Ghandhara Industries Limited",
+            "psx_symbol": "GIL",
+            "source": "pdf_report",
+            "reason": "Commercial vehicle assembler and associate company"
+          },
+          {
+            "name": "Indus Motor Company Limited",
+            "psx_symbol": "INDU",
+            "source": "sector_peer",
+            "reason": "Direct automobile assembler peer on PSX"
+          },
+          {
+            "name": "Pak Suzuki Motor Company Limited",
+            "psx_symbol": "PSMC",
+            "source": "sector_peer",
+            "reason": "Direct light commercial vehicle and car peer on PSX"
+          },
+          {
+            "name": "Millat Tractors Limited",
+            "psx_symbol": "MTL",
+            "source": "sector_peer",
+            "reason": "Automotive engineering and tractor sector peer"
+          }
+        ],
+        "source_pages": [
+          4,
+          5,
+          9,
+          10,
+          58,
+          59,
+          72,
+          73,
+          86,
+          87,
+          91,
+          92,
+          107,
+          108,
+          138,
+          139,
+          147,
+          148,
+          152,
+          153,
+          160,
+          161,
+          166,
+          167,
+          169,
+          170
+        ],
+        "extraction_notes": "Extracted parent company, subsidiary, associates, related party suppliers/customers, and PSX sector peers from annual report notes."
+      }
+    },
+    "GHGL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261669",
+        "period": "2025",
+        "posting_date": "2025-10-07",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T10:06:31",
+      "data": {
+        "symbol": "GHGL",
+        "company_name": "Ghani Glass Limited",
+        "period_label": "FY2025",
+        "sector": "Glass & Ceramics",
+        "parent_company": null,
+        "parent_ownership_pct": null,
+        "subsidiaries": [],
+        "associates": [
+          {
+            "name": "RAK Ghani Glass LLC",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 49.934,
+            "business_activity": "Glass manufacturing and sales"
+          }
+        ],
+        "suppliers": [
+          {
+            "name": "Sui Northern Gas Pipelines Limited",
+            "psx_symbol": "SNGP",
+            "item_or_service": "Gas supply and fuel",
+            "is_related_party": false
+          },
+          {
+            "name": "Ahmad brothers",
+            "psx_symbol": null,
+            "item_or_service": "Raw materials and supplies",
+            "is_related_party": true
+          },
+          {
+            "name": "Ghani Value Glass Limited",
+            "psx_symbol": "GVGL",
+            "item_or_service": "Glass materials and supplies",
+            "is_related_party": true
+          },
+          {
+            "name": "Ghani Ceramics Limited",
+            "psx_symbol": "GCEL",
+            "item_or_service": "Raw materials and industrial supplies",
+            "is_related_party": true
+          }
+        ],
+        "customers": [
+          {
+            "name": "Health Tek (Private) Limited",
+            "psx_symbol": null,
+            "item_or_service": "Pharmaceutical glass containers",
+            "is_related_party": true
+          },
+          {
+            "name": "Sami Pharmaceutical (Private) Limited",
+            "psx_symbol": null,
+            "item_or_service": "Pharmaceutical glass containers",
+            "is_related_party": true
+          },
+          {
+            "name": "Ghani Value Glass Limited",
+            "psx_symbol": "GVGL",
+            "item_or_service": "Glass products",
+            "is_related_party": true
+          },
+          {
+            "name": "Ghani Ceramics Limited",
+            "psx_symbol": "GCEL",
+            "item_or_service": "Glass products",
+            "is_related_party": true
+          }
+        ],
+        "competitors": [
+          {
+            "name": "Tariq Glass Industries Limited",
+            "psx_symbol": "TGL",
+            "source": "sector_peer",
+            "reason": "Direct glass manufacturing peer on PSX"
+          },
+          {
+            "name": "Baluchistan Glass Limited",
+            "psx_symbol": "BZG",
+            "source": "sector_peer",
+            "reason": "Direct glass container and tableware peer on PSX"
+          },
+          {
+            "name": "Ghani Value Glass Limited",
+            "psx_symbol": "GVGL",
+            "source": "sector_peer",
+            "reason": "Direct glass processing peer on PSX"
+          }
+        ],
+        "source_pages": [
+          7,
+          8,
+          24,
+          25,
+          39,
+          40,
+          49,
+          50,
+          53,
+          54,
+          57,
+          58,
+          69,
+          70,
+          74,
+          75
+        ],
+        "extraction_notes": "Extracted corporate information, related party disclosures under IAS 24 from Note 34, and financial statement notes of Ghani Glass Limited for FY2025."
+      }
+    },
     "GHNI": {
-      "status": "extraction_error",
-      "message": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+      "status": "completed",
+      "message": "OK",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=260994",
         "period": "2025",
         "posting_date": "2025-10-03",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-20T09:52:55",
+      "updated_at": "2026-12-20T10:06:45",
+      "data": {
+        "symbol": "GHNI",
+        "company_name": "Ghandhara Industries Limited",
+        "period_label": "FY2025",
+        "sector": "Automobile Assembler",
+        "parent_company": "Bibojee Services (Private) Limited",
+        "parent_ownership_pct": 39.0,
+        "subsidiaries": [],
+        "associates": [
+          {
+            "name": "Ghandhara Automobiles Limited",
+            "psx_symbol": "AGL",
+            "is_listed": true,
+            "ownership_pct": null,
+            "business_activity": "Assembly and sale of motor vehicles"
+          },
+          {
+            "name": "Ghandhara Tyre and Rubber Company Limited",
+            "psx_symbol": "GTR",
+            "is_listed": true,
+            "ownership_pct": null,
+            "business_activity": "Manufacturing of automotive tyres and tubes"
+          },
+          {
+            "name": "Bibojee Investments (Private) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": null,
+            "business_activity": "Investment and holding company"
+          },
+          {
+            "name": "Rehman Cotton Mills Limited",
+            "psx_symbol": "REHM",
+            "is_listed": true,
+            "ownership_pct": null,
+            "business_activity": "Manufacturing and sale of cotton yarn"
+          },
+          {
+            "name": "Gammon Pakistan Limited",
+            "psx_symbol": "GAMM",
+            "is_listed": true,
+            "ownership_pct": null,
+            "business_activity": "Construction and engineering works"
+          },
+          {
+            "name": "Ghandhara DF (Private) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": null,
+            "business_activity": "Commercial and business services"
+          },
+          {
+            "name": "Universal Insurance Company Limited",
+            "psx_symbol": "UNIC",
+            "is_listed": true,
+            "ownership_pct": null,
+            "business_activity": "General insurance business"
+          },
+          {
+            "name": "Janana De Malucho Textile Mills Limited",
+            "psx_symbol": "JDMT",
+            "is_listed": true,
+            "ownership_pct": null,
+            "business_activity": "Manufacturing and sale of yarn"
+          },
+          {
+            "name": "Business Vision (Private) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": null,
+            "business_activity": "Real estate and investment"
+          }
+        ],
+        "suppliers": [
+          {
+            "name": "Ghandhara Tyre and Rubber Company Limited",
+            "psx_symbol": "GTR",
+            "item_or_service": "Tyres",
+            "is_related_party": true
+          },
+          {
+            "name": "Ghandhara Automobiles Limited",
+            "psx_symbol": "AGL",
+            "item_or_service": "Vehicle assembly services and parts",
+            "is_related_party": true
+          },
+          {
+            "name": "Isuzu Motors Limited",
+            "psx_symbol": null,
+            "item_or_service": "Automotive principals and technology components",
+            "is_related_party": false
+          },
+          {
+            "name": "Isuzu Motors Company (Thailand) Limited",
+            "psx_symbol": null,
+            "item_or_service": "Automotive components and parts",
+            "is_related_party": false
+          },
+          {
+            "name": "Isuzu Motors International Operations (Thailand) Company Limited",
+            "psx_symbol": null,
+            "item_or_service": "Automotive components and parts",
+            "is_related_party": false
+          },
+          {
+            "name": "Marubeni Corporation",
+            "psx_symbol": null,
+            "item_or_service": "Raw materials and trading house supplies",
+            "is_related_party": false
+          }
+        ],
+        "customers": [
+          {
+            "name": "Ghandhara Automobiles Limited",
+            "psx_symbol": "AGL",
+            "item_or_service": "Parts and services",
+            "is_related_party": true
+          },
+          {
+            "name": "Bibojee Services (Private) Limited",
+            "psx_symbol": null,
+            "item_or_service": "Parts",
+            "is_related_party": true
+          }
+        ],
+        "competitors": [
+          {
+            "name": "Hinopak Motors Limited",
+            "psx_symbol": "HINO",
+            "source": "sector_peer",
+            "reason": "Direct commercial vehicle and truck manufacturer peer"
+          },
+          {
+            "name": "Master Motor Corporation",
+            "psx_symbol": null,
+            "source": "sector_peer",
+            "reason": "Major competitor in trucks and buses segment"
+          },
+          {
+            "name": "Millat Tractors Limited",
+            "psx_symbol": "MTL",
+            "source": "sector_peer",
+            "reason": "Major agricultural and commercial vehicle peer in Pakistan"
+          }
+        ],
+        "source_pages": [
+          22,
+          26,
+          138,
+          153,
+          154
+        ],
+        "extraction_notes": "Extracted holding company, associated undertakings, related party transactions from Note 18 and Note 41, and key suppliers and principals from directors' reports."
+      }
+    },
+    "GLAXO": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=273860",
+        "period": "2025",
+        "posting_date": "2026-04-09",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T10:06:36",
+      "data": {
+        "symbol": "GLAXO",
+        "company_name": "GlaxoSmithKline Pakistan Limited",
+        "period_label": "FY2025",
+        "sector": "Pharmaceuticals",
+        "parent_company": "GSK International Holding and Finance B.V.",
+        "parent_ownership_pct": 82.59,
+        "subsidiaries": [],
+        "associates": [
+          {
+            "name": "GlaxoSmithKline Trading Services Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": null,
+            "business_activity": "Associated company providing trading services"
+          },
+          {
+            "name": "GlaxoSmithKline Biologicals SA",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": null,
+            "business_activity": "Associated company for biologicals"
+          },
+          {
+            "name": "GlaxoSmithKline Intellectual Property Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": null,
+            "business_activity": "Associated company holding intellectual property"
+          },
+          {
+            "name": "GlaxoSmithKline Intellectual Property (No.2) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": null,
+            "business_activity": "Associated company holding intellectual property"
+          },
+          {
+            "name": "Glaxo Operations UK Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": null,
+            "business_activity": "Associated company for operations"
+          },
+          {
+            "name": "GlaxoSmithKline Export Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": null,
+            "business_activity": "Associated company for exports"
+          },
+          {
+            "name": "GSK Services Unlimited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": null,
+            "business_activity": "Associated company providing services"
+          },
+          {
+            "name": "Glaxo Saudi Arabia Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": null,
+            "business_activity": "Associated company for pharmaceutical manufacturing"
+          },
+          {
+            "name": "GlaxoSmithKline South Africa (Pty) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": null,
+            "business_activity": "Associated company for pharmaceuticals"
+          },
+          {
+            "name": "GlaxoSmithKline Research & Development Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": null,
+            "business_activity": "Associated company for R&D"
+          }
+        ],
+        "suppliers": [
+          {
+            "name": "Glaxo Operations UK Limited",
+            "psx_symbol": null,
+            "item_or_service": "Pharmaceutical raw materials and finished goods",
+            "is_related_party": true
+          },
+          {
+            "name": "GlaxoSmithKline Trading Services Limited",
+            "psx_symbol": null,
+            "item_or_service": "Trading goods and pharmaceutical products",
+            "is_related_party": true
+          },
+          {
+            "name": "GlaxoSmithKline Biologicals SA",
+            "psx_symbol": null,
+            "item_or_service": "Vaccines and biological products",
+            "is_related_party": true
+          }
+        ],
+        "customers": [
+          {
+            "name": "Haleon Pakistan Limited",
+            "psx_symbol": "HALEON",
+            "item_or_service": "Over-the-counter (OTC) pharmaceutical products",
+            "is_related_party": false
+          }
+        ],
+        "competitors": [
+          {
+            "name": "Sanofi-Aventis Pakistan Limited",
+            "psx_symbol": "SNIP",
+            "source": "sector_peer",
+            "reason": "Direct multinational pharmaceutical peer listed on PSX"
+          },
+          {
+            "name": "Abbott Laboratories (Pakistan) Limited",
+            "psx_symbol": "ABOT",
+            "source": "sector_peer",
+            "reason": "Direct multinational pharmaceutical peer listed on PSX"
+          },
+          {
+            "name": "The Searle Company Limited",
+            "psx_symbol": "SEARL",
+            "source": "sector_peer",
+            "reason": "Direct large-cap pharmaceutical peer listed on PSX"
+          },
+          {
+            "name": "Ferozsons Laboratories Limited",
+            "psx_symbol": "FEROZ",
+            "source": "sector_peer",
+            "reason": "Direct pharmaceutical sector peer listed on PSX"
+          }
+        ],
+        "source_pages": [
+          4,
+          14,
+          15,
+          33,
+          45,
+          53,
+          54,
+          64,
+          65,
+          73,
+          94,
+          115,
+          128,
+          129
+        ],
+        "extraction_notes": "Extracted from GSK Pakistan Annual Report 2025 including company information, operational overview notes, notes to financial statements, and related party transaction disclosures (Note 35.2)."
+      }
+    },
+    "HALEON": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=273664",
+        "period": "2025",
+        "posting_date": "2026-04-07",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T10:06:41",
+      "data": {
+        "symbol": "HALEON",
+        "company_name": "Haleon Pakistan Limited",
+        "period_label": "FY2025",
+        "sector": "Pharmaceuticals",
+        "parent_company": "Haleon Netherlands B.V.",
+        "parent_ownership_pct": 85.79,
+        "subsidiaries": [],
+        "associates": [
+          {
+            "name": "Haleon (UK) Trading Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": null,
+            "business_activity": "Trading of consumer healthcare products"
+          },
+          {
+            "name": "Haleon CH SARL",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": null,
+            "business_activity": "Holding and regional operations"
+          },
+          {
+            "name": "GlaxoSmithKline Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": null,
+            "business_activity": "Pharmaceutical and healthcare products"
+          },
+          {
+            "name": "Haleon South Africa (pty) Ltd.",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": null,
+            "business_activity": "Marketing consumer healthcare products"
+          },
+          {
+            "name": "Haleon UK Export Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": null,
+            "business_activity": "Export of consumer healthcare products"
+          },
+          {
+            "name": "Haleon US Holdings LLC",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": null,
+            "business_activity": "Holding company and investments"
+          },
+          {
+            "name": "Haleon UK Trading Services Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": null,
+            "business_activity": "Provision of trading services"
+          },
+          {
+            "name": "Haleon Arabia Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": null,
+            "business_activity": "Marketing of health products"
+          }
+        ],
+        "suppliers": [
+          {
+            "name": "Roomi Enterprises (Private) Limited",
+            "psx_symbol": null,
+            "item_or_service": "Third-party manufacturing materials",
+            "is_related_party": false
+          },
+          {
+            "name": "Pharmatec Pakistan (Private) Limited",
+            "psx_symbol": null,
+            "item_or_service": "Third-party manufacturing materials",
+            "is_related_party": false
+          },
+          {
+            "name": "Gorey International Limited",
+            "psx_symbol": null,
+            "item_or_service": "Third-party manufacturing materials",
+            "is_related_party": false
+          },
+          {
+            "name": "Emirates Supply Chain Services (Private) Limited",
+            "psx_symbol": null,
+            "item_or_service": "Warehouse and storage services",
+            "is_related_party": false
+          },
+          {
+            "name": "Connect Logistics (Private) Limited",
+            "psx_symbol": null,
+            "item_or_service": "Logistics and warehousing services",
+            "is_related_party": false
+          },
+          {
+            "name": "Glaciers (Private) Limited",
+            "psx_symbol": null,
+            "item_or_service": "Warehouse and storage services",
+            "is_related_party": false
+          },
+          {
+            "name": "Damco Pakistan (Private) Limited",
+            "psx_symbol": null,
+            "item_or_service": "Warehouse and storage services",
+            "is_related_party": false
+          },
+          {
+            "name": "GlaxoSmithKline Pakistan Limited",
+            "psx_symbol": "GSK",
+            "item_or_service": "Procurement, manufacturing and inventory management services",
+            "is_related_party": true
+          }
+        ],
+        "customers": [],
+        "competitors": [
+          {
+            "name": "GlaxoSmithKline Pakistan Limited",
+            "psx_symbol": "GSK",
+            "source": "sector_peer",
+            "reason": "Direct pharmaceutical and healthcare sector peer"
+          },
+          {
+            "name": "Abbott Laboratories (Pakistan) Limited",
+            "psx_symbol": "ABOT",
+            "source": "sector_peer",
+            "reason": "Direct pharmaceutical sector peer"
+          },
+          {
+            "name": "The Searle Company Limited",
+            "psx_symbol": "SEARL",
+            "source": "sector_peer",
+            "reason": "Direct pharmaceutical sector peer"
+          },
+          {
+            "name": "Ferozsons Laboratories Limited",
+            "psx_symbol": "FEROZ",
+            "source": "sector_peer",
+            "reason": "Direct pharmaceutical sector peer"
+          }
+        ],
+        "source_pages": [
+          25,
+          43,
+          50,
+          58,
+          59
+        ],
+        "extraction_notes": "Extracted parent company, associated companies from Note 37, third-party manufacturers and warehouses from Note 8, and related party transactions from financial statement notes."
+      }
+    },
+    "HBL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=183382",
+        "period": "2021",
+        "posting_date": "2022-03-08",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T10:06:49",
+      "data": {
+        "symbol": "HBL",
+        "company_name": "Habib Bank Limited",
+        "period_label": "FY2021",
+        "sector": "Commercial Banks",
+        "parent_company": "The Aga Khan Fund for Economic Development S.A. (AKFED)",
+        "parent_ownership_pct": null,
+        "subsidiaries": [
+          {
+            "name": "Habib Allied Holding Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 90.5,
+            "business_activity": "Holding company of HBL Bank UK Limited"
+          },
+          {
+            "name": "HBL Bank UK Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 90.5,
+            "business_activity": "Commercial banking services in UK"
+          },
+          {
+            "name": "HBL Currency Exchange (Private) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 100.0,
+            "business_activity": "Dealing in foreign exchange"
+          },
+          {
+            "name": "HBL Asset Management Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 100.0,
+            "business_activity": "Asset management and investment advisory services"
+          },
+          {
+            "name": "HBL Microfinance Bank Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 71.43,
+            "business_activity": "Microfinance banking services"
+          },
+          {
+            "name": "Habib Bank Financial Services (Private) Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 100.0,
+            "business_activity": "Modaraba Management Company"
+          }
+        ],
+        "associates": [
+          {
+            "name": "Diamond Trust Bank Kenya Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 16.15,
+            "business_activity": "Commercial banking services"
+          },
+          {
+            "name": "Himalayan Bank Limited",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 20.0,
+            "business_activity": "Commercial banking services"
+          },
+          {
+            "name": "Kyrgyz Investment and Credit Bank",
+            "psx_symbol": null,
+            "is_listed": false,
+            "ownership_pct": 18.0,
+            "business_activity": "Commercial banking services"
+          },
+          {
+            "name": "Jubilee General Insurance Company Limited",
+            "psx_symbol": "JGICL",
+            "is_listed": true,
+            "ownership_pct": 19.8,
+            "business_activity": "General insurance business"
+          },
+          {
+            "name": "Jubilee Life Insurance Company Limited",
+            "psx_symbol": "JLICL",
+            "is_listed": true,
+            "ownership_pct": 18.52,
+            "business_activity": "Life insurance business"
+          }
+        ],
+        "suppliers": [],
+        "customers": [],
+        "competitors": [
+          {
+            "name": "National Bank of Pakistan",
+            "psx_symbol": "NBP",
+            "source": "sector_peer",
+            "reason": "Direct commercial banking sector peer in Pakistan"
+          },
+          {
+            "name": "United Bank Limited",
+            "psx_symbol": "UBL",
+            "source": "sector_peer",
+            "reason": "Direct commercial banking sector peer in Pakistan"
+          },
+          {
+            "name": "MCB Bank Limited",
+            "psx_symbol": "MCB",
+            "source": "sector_peer",
+            "reason": "Direct commercial banking sector peer in Pakistan"
+          },
+          {
+            "name": "Allied Bank Limited",
+            "psx_symbol": "ABL",
+            "source": "sector_peer",
+            "reason": "Direct commercial banking sector peer in Pakistan"
+          }
+        ],
+        "source_pages": [
+          23,
+          24,
+          26,
+          27,
+          64,
+          65,
+          84,
+          85,
+          89,
+          90,
+          105,
+          106,
+          135,
+          136,
+          143,
+          144,
+          215,
+          216,
+          223,
+          224,
+          229,
+          230,
+          263,
+          264,
+          363,
+          364
+        ],
+        "extraction_notes": "Extracted subsidiaries, associates, and related disclosures from Note 1, Note 8, and Directors' Report of the 2021 Annual Report."
+      }
+    },
+    "HCAR": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=254685",
+        "period": "2025",
+        "posting_date": "2025-06-02",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-20T10:06:59",
+      "data": {
+        "symbol": "HCAR",
+        "company_name": "Honda Atlas Cars (Pakistan) Limited",
+        "period_label": "FY2025",
+        "sector": "Automobile Assembler",
+        "parent_company": "Honda Motor Co., Ltd., Japan",
+        "parent_ownership_pct": 51.0,
+        "subsidiaries": [],
+        "associates": [],
+        "suppliers": [
+          {
+            "name": "Atlas Battery Limited",
+            "psx_symbol": "ATBA",
+            "item_or_service": "Automotive batteries and parts",
+            "is_related_party": true
+          },
+          {
+            "name": "Atlas Engineering (Private) Limited",
+            "psx_symbol": null,
+            "item_or_service": "Engineering goods and auto parts",
+            "is_related_party": true
+          },
+          {
+            "name": "Atlas Hitec (Private) Limited",
+            "psx_symbol": null,
+            "item_or_service": "Auto parts and technological equipment",
+            "is_related_party": true
+          },
+          {
+            "name": "Honda Motor Co. Ltd Japan",
+            "psx_symbol": null,
+            "item_or_service": "CKD kits, components, and technical assistance",
+            "is_related_party": true
+          }
+        ],
+        "customers": [
+          {
+            "name": "Honda Atlas authorized dealers",
+            "psx_symbol": null,
+            "item_or_service": "Honda vehicles and spare parts",
+            "is_related_party": false
+          }
+        ],
+        "competitors": [
+          {
+            "name": "Atlas Honda Limited",
+            "psx_symbol": "ATLH",
+            "source": "sector_peer",
+            "reason": "Direct automotive sector peer in Pakistan"
+          },
+          {
+            "name": "Pak Suzuki Motor Company Limited",
+            "psx_symbol": "PSMC",
+            "source": "sector_peer",
+            "reason": "Direct passenger car assembly peer on PSX"
+          },
+          {
+            "name": "Indus Motor Company Limited",
+            "psx_symbol": "INDU",
+            "source": "sector_peer",
+            "reason": "Direct passenger car assembly peer on PSX"
+          },
+          {
+            "name": "Siddiqsons Tin Plate Limited",
+            "psx_symbol": "STPL",
+            "source": "sector_peer",
+            "reason": "Engineering and industrial sector peer"
+          }
+        ],
+        "source_pages": [
+          3,
+          4,
+          11,
+          12,
+          13,
+          14,
+          21,
+          22,
+          28,
+          29,
+          51,
+          52,
+          60,
+          61,
+          66,
+          67,
+          73,
+          74,
+          76,
+          77,
+          92,
+          93
+        ],
+        "extraction_notes": "Extracted from HCAR Annual Report 2025 including company profile, financial statement notes on related party transactions, and shareholding pattern."
+      }
+    },
+    "HGFA": {
+      "status": "no_annual_pdf_found",
+      "message": "No Annual Report on financials.psx.com.pk",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-20T10:06:49",
       "data": null
     },
     "HUBC": {
