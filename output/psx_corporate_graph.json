@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-20T16:15:33",
+  "updated_at": "2026-12-20T16:21:04",
   "last_scope": "custom:1",
   "summary": {
     "total_stocks": 664,
@@ -754,7 +754,7 @@
           },
           {
             "name": "Askari Life Assurance Co. Ltd.",
-            "psx_symbol": null,
+            "psx_symbol": "ALAC",
             "item_or_service": "Takaful contribution and coverage",
             "is_related_party": true
           },
@@ -768,7 +768,7 @@
         "competitors": [
           {
             "name": "Askari Life Assurance Co. Ltd.",
-            "psx_symbol": null,
+            "psx_symbol": "ALAC",
             "source": "sector_peer",
             "reason": "Direct insurance sector peer on PSX"
           },
@@ -2538,7 +2538,7 @@
           },
           {
             "name": "The Attock Oil Company Limited",
-            "psx_symbol": "ATRL",
+            "psx_symbol": null,
             "item_or_service": "Petroleum products and services",
             "is_related_party": true
           },
@@ -4067,7 +4067,7 @@
         "suppliers": [
           {
             "name": "Jubilee Life Insurance Co. Ltd.",
-            "psx_symbol": null,
+            "psx_symbol": "JLICL",
             "item_or_service": "Takaful premium and insurance services",
             "is_related_party": true
           }
@@ -4733,7 +4733,7 @@
         "competitors": [
           {
             "name": "Agha Steel Industries Limited",
-            "psx_symbol": null,
+            "psx_symbol": "AGHA",
             "source": "sector_peer",
             "reason": "Direct steel and billet manufacturing peer"
           }
@@ -9403,8 +9403,8 @@
         "associates": [
           {
             "name": "Dadabhoy Sack Limited",
-            "psx_symbol": null,
-            "is_listed": false,
+            "psx_symbol": "DDSL",
+            "is_listed": true,
             "ownership_pct": 6.9,
             "business_activity": "Manufacturing and sale of paper bags"
           },
@@ -9428,7 +9428,7 @@
         "competitors": [
           {
             "name": "Dadabhoy Sack Limited",
-            "psx_symbol": null,
+            "psx_symbol": "DDSL",
             "source": "pdf_report",
             "reason": "Associated company in building materials sector"
           },
@@ -9490,8 +9490,8 @@
         "associates": [
           {
             "name": "Dadabhoy Cement Industries Limited",
-            "psx_symbol": null,
-            "is_listed": false,
+            "psx_symbol": "DDCI",
+            "is_listed": true,
             "ownership_pct": null,
             "business_activity": "Manufacture and sale of cement"
           }
@@ -9501,7 +9501,7 @@
         "competitors": [
           {
             "name": "Dadabhoy Cement Industries Limited",
-            "psx_symbol": null,
+            "psx_symbol": "DDCI",
             "source": "pdf_report",
             "reason": "Associated group company in building materials"
           },
@@ -10608,8 +10608,8 @@
         "associates": [
           {
             "name": "Pervez Ahmed Consultancy Services Limited",
-            "psx_symbol": null,
-            "is_listed": false,
+            "psx_symbol": "PASL",
+            "is_listed": true,
             "ownership_pct": 0.03,
             "business_activity": "Consultants and advisors to various entities"
           },
@@ -10978,7 +10978,7 @@
           },
           {
             "name": "Mari Energies Limited",
-            "psx_symbol": null,
+            "psx_symbol": "MARI",
             "item_or_service": "Natural Gas",
             "is_related_party": false
           },
@@ -11145,8 +11145,8 @@
           },
           {
             "name": "Engro Fertilizer Limited",
-            "psx_symbol": null,
-            "is_listed": false,
+            "psx_symbol": "EFERT",
+            "is_listed": true,
             "ownership_pct": null,
             "business_activity": "Manufacture and sale of fertilizers"
           },
@@ -11390,8 +11390,8 @@
         "associates": [
           {
             "name": "Jahangir Siddiqui & Co. Ltd.",
-            "psx_symbol": null,
-            "is_listed": false,
+            "psx_symbol": "JSCL",
+            "is_listed": true,
             "ownership_pct": 19.33,
             "business_activity": "Investment and financial services holding company"
           }
@@ -13557,7 +13557,7 @@
         "competitors": [
           {
             "name": "Trust Modaraba",
-            "psx_symbol": null,
+            "psx_symbol": "TRSM",
             "source": "sector_peer",
             "reason": "Direct modaraba sector peer in Pakistan"
           },
@@ -17526,7 +17526,7 @@
         "customers": [
           {
             "name": "Haleon Pakistan Limited",
-            "psx_symbol": null,
+            "psx_symbol": "HALEON",
             "item_or_service": "Over-the-counter (OTC) pharmaceutical products",
             "is_related_party": false
           }
@@ -18285,7 +18285,7 @@
           },
           {
             "name": "Waves Corporation Limited",
-            "psx_symbol": null,
+            "psx_symbol": "WAVES",
             "source": "sector_peer",
             "reason": "Engineering and manufacturing sector peer on PSX"
           }
@@ -20262,7 +20262,7 @@
           },
           {
             "name": "Agha Steel Industries Limited",
-            "psx_symbol": null,
+            "psx_symbol": "AGHA",
             "source": "sector_peer",
             "reason": "Direct steel and pipe manufacturing peer on PSX"
           }
@@ -20902,7 +20902,7 @@
           },
           {
             "name": "Siddiqsons Tinplate Limited",
-            "psx_symbol": null,
+            "psx_symbol": "STPL",
             "source": "sector_peer",
             "reason": "Direct industrial manufacturing peer"
           }
@@ -22383,7 +22383,7 @@
         "competitors": [
           {
             "name": "Waves Corporation Limited",
-            "psx_symbol": null,
+            "psx_symbol": "WAVES",
             "source": "sector_peer",
             "reason": "Direct miscellaneous sector peer on PSX"
           },
@@ -22910,7 +22910,7 @@
         "competitors": [
           {
             "name": "Mitchels Fruit Farms Limited",
-            "psx_symbol": null,
+            "psx_symbol": "MFFL",
             "source": "sector_peer",
             "reason": "Direct food and confectionery peer"
           }
@@ -25185,7 +25185,7 @@
           },
           {
             "name": "Next",
-            "psx_symbol": "NEXT",
+            "psx_symbol": null,
             "item_or_service": "Apparel and textile fabrics",
             "is_related_party": false
           },
@@ -28193,7 +28193,7 @@
           },
           {
             "name": "Attock Oil",
-            "psx_symbol": "ATRL",
+            "psx_symbol": null,
             "item_or_service": "Fuel and petroleum products",
             "is_related_party": false
           }
@@ -28810,7 +28810,7 @@
           },
           {
             "name": "Agha Steel Industries Limited",
-            "psx_symbol": null,
+            "psx_symbol": "AGHA",
             "source": "sector_peer",
             "reason": "Direct steel manufacturing sector peer in Pakistan"
           }
@@ -29163,7 +29163,7 @@
           },
           {
             "name": "Agha Steel Industries Limited",
-            "psx_symbol": null,
+            "psx_symbol": "AGHA",
             "source": "sector_peer",
             "reason": "Direct long steel and billet manufacturing peer"
           },
@@ -29220,7 +29220,7 @@
         "competitors": [
           {
             "name": "Agha Steel Industries Limited",
-            "psx_symbol": null,
+            "psx_symbol": "AGHA",
             "source": "sector_peer",
             "reason": "Direct steel re-bars and billets peer"
           },
@@ -29633,7 +29633,7 @@
           },
           {
             "name": "Mitchell's Fruit Farms Limited",
-            "psx_symbol": null,
+            "psx_symbol": "MFFL",
             "source": "sector_peer",
             "reason": "Direct food and condiments manufacturing peer"
           },
@@ -31365,7 +31365,7 @@
         "competitors": [
           {
             "name": "BMA Empress Cash Fund",
-            "psx_symbol": null,
+            "psx_symbol": "OEFBMAECF",
             "source": "pdf_report",
             "reason": "Connected person / mutual fund peer"
           },
@@ -31896,8 +31896,8 @@
           },
           {
             "name": "Mari Energies Limited",
-            "psx_symbol": null,
-            "is_listed": false,
+            "psx_symbol": "MARI",
+            "is_listed": true,
             "ownership_pct": 20.0,
             "business_activity": "Exploration and production of hydrocarbons"
           }
@@ -31951,7 +31951,7 @@
           },
           {
             "name": "Mari Energies Limited",
-            "psx_symbol": null,
+            "psx_symbol": "MARI",
             "source": "sector_peer",
             "reason": "Direct E&P sector peer on PSX"
           },
@@ -32013,8 +32013,8 @@
           },
           {
             "name": "OLP Financial Services Pakistan Limited",
-            "psx_symbol": null,
-            "is_listed": false,
+            "psx_symbol": "OLPL",
+            "is_listed": true,
             "ownership_pct": 10.0,
             "business_activity": "Holding company and financial services"
           }
@@ -32198,7 +32198,7 @@
           },
           {
             "name": "Trust Modaraba",
-            "psx_symbol": null,
+            "psx_symbol": "TRSM",
             "source": "sector_peer",
             "reason": "Direct modaraba sector peer in Pakistan"
           }
@@ -32529,7 +32529,7 @@
         "suppliers": [
           {
             "name": "Jubilee Life Insurance Co. Ltd",
-            "psx_symbol": null,
+            "psx_symbol": "JLICL",
             "item_or_service": "Takaful premium",
             "is_related_party": true
           }
@@ -33015,7 +33015,7 @@
           },
           {
             "name": "Agha Steel Industries",
-            "psx_symbol": null,
+            "psx_symbol": "AGHA",
             "item_or_service": "Raw materials and steel",
             "is_related_party": true
           },
@@ -35116,7 +35116,7 @@
         "suppliers": [
           {
             "name": "The Attock Oil Company Limited",
-            "psx_symbol": "ATRL",
+            "psx_symbol": null,
             "item_or_service": "Purchase of LPG",
             "is_related_party": true
           },
@@ -35180,7 +35180,7 @@
           },
           {
             "name": "Mari Energies Limited",
-            "psx_symbol": null,
+            "psx_symbol": "MARI",
             "source": "sector_peer",
             "reason": "Direct upstream E&P sector peer in Pakistan"
           }
@@ -40325,7 +40325,7 @@
           },
           {
             "name": "Mitchell's Fruit Farms Limited",
-            "psx_symbol": null,
+            "psx_symbol": "MFFL",
             "source": "sector_peer",
             "reason": "Direct food and fruit juices processing peer"
           }
@@ -40841,7 +40841,7 @@
           },
           {
             "name": "Jahangir Siddiqui & Co. Ltd.",
-            "psx_symbol": null,
+            "psx_symbol": "JSCL",
             "source": "sector_peer",
             "reason": "Direct investment banking sector peer on PSX"
           },
@@ -41927,7 +41927,7 @@
           },
           {
             "name": "Mari Energies Limited",
-            "psx_symbol": null,
+            "psx_symbol": "MARI",
             "item_or_service": "Purchase of gas, regasification and transportation",
             "is_related_party": true
           },
@@ -42015,7 +42015,7 @@
           },
           {
             "name": "Mari Energies Limited",
-            "psx_symbol": null,
+            "psx_symbol": "MARI",
             "source": "sector_peer",
             "reason": "Major sector peer in oil and gas exploration"
           },
@@ -42421,8 +42421,8 @@
         "subsidiaries": [
           {
             "name": "Service Global Footwear Limited",
-            "psx_symbol": null,
-            "is_listed": false,
+            "psx_symbol": "SGF",
+            "is_listed": true,
             "ownership_pct": 75.01,
             "business_activity": "Manufacturing and export of footwear"
           },
@@ -42517,7 +42517,7 @@
         "competitors": [
           {
             "name": "Service Global Footwear Limited",
-            "psx_symbol": null,
+            "psx_symbol": "SGF",
             "source": "pdf_report",
             "reason": "Footwear export and manufacturing peer"
           }
@@ -42651,7 +42651,7 @@
           },
           {
             "name": "Mari Energies Limited",
-            "psx_symbol": null,
+            "psx_symbol": "MARI",
             "source": "sector_peer",
             "reason": "Energy sector upstream peer in Pakistan"
           },
@@ -47081,7 +47081,7 @@
           },
           {
             "name": "Mitchell's Fruit Farms Limited",
-            "psx_symbol": null,
+            "psx_symbol": "MFFL",
             "source": "sector_peer",
             "reason": "Direct processed food and condiments peer in Pakistan"
           },
@@ -47471,7 +47471,7 @@
           },
           {
             "name": "Waves Corporation Limited",
-            "psx_symbol": null,
+            "psx_symbol": "WAVES",
             "item_or_service": "Appliance products",
             "is_related_party": true
           },
