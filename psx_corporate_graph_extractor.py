@@ -1,17 +1,12 @@
 #!/usr/bin/env python3
 """
-PSX Bloomberg-Style Corporate Graph & Supply Chain Extractor (v1.1 - Key Pool Rotation)
+PSX Bloomberg-Style Corporate Graph & Supply Chain Extractor (v1.2)
 - Extracts Subsidiaries, Associates, Suppliers, Customers, and Competitors from PSX Annual Reports
+- Automatically validates all extracted PSX ticker symbols against dps.psx.com.pk/market-watch
+- Filters out non-operational noise (auditors, rating agencies, routine banks, bank mutual funds)
 - Supports KMI-30, KSE-100, All PSX equities, custom symbols, or local PDF folder
 - Automatically rotates across comma-separated GEMINI_API_KEYS on 429 quota limits
-- Stops cleanly if all keys are exhausted and saves all completed stocks to output/psx_corporate_graph.json
-
-Usage:
-  KMI-30:       python psx_corporate_graph_extractor.py --scope kmi30
-  KSE-100:      python psx_corporate_graph_extractor.py --scope kse100
-  All PSX:      python psx_corporate_graph_extractor.py --scope all
-  Custom list:  python psx_corporate_graph_extractor.py --symbols LUCK,AIRLINK,ENGROH
-  Local folder: python psx_corporate_graph_extractor.py --folder pdfs
+- Stores ALL companies in ONE consolidated JSON file: output/psx_corporate_graph.json
 """
 
 import argparse
@@ -104,7 +99,7 @@ class CompanyCorporateGraph(BaseModel):
     period_label: str = Field(description="e.g., FY2025, FY2026")
     sector: str = Field(description="PSX sector (e.g., Cement, Commercial Banks, Fertilizer, Technology)")
     parent_company: Optional[str] = Field(
-        default=None, description="Immediate or ultimate holding/parent company name if disclosed, else null"
+        default=None, description="Immediate or ultimate holding/parent company name (>20% control) if disclosed, else null"
     )
     parent_ownership_pct: Optional[float] = Field(default=None)
 
@@ -119,7 +114,202 @@ class CompanyCorporateGraph(BaseModel):
 
 
 # ---------------------------------------------------------------------------
-# 2. DIRECT PSX API CLIENT (KMI-30, KSE-100, ALL PSX + FINANCIALS.PSX.COM.PK)
+# 2. PSX SYMBOL VALIDATOR & POST-PROCESSOR
+# ---------------------------------------------------------------------------
+
+STOPWORDS = {
+    "limited", "ltd", "private", "pvt", "company", "co", "pakistan", "pak",
+    "the", "and", "of", "for", "in", "group", "holdings", "holding",
+    "industries", "industry", "mills", "corporation", "corp", "services",
+    "enterprises", "international", "management", "guarantee", "inc", "llc",
+}
+
+KNOWN_NAME_OVERRIDES = {
+    "pakistan international airlines": (None, False),
+    "united brands": ("UBDL", True),
+    "agritech": ("AGL", True),
+    "kohinoor energy": ("KOHE", True),
+    "nishat packaging": (None, False),
+    "attock gen": (None, False),
+    "attock refinery": ("ATRL", True),
+    "oil & gas development": ("OGDC", True),
+    "oil and gas development": ("OGDC", True),
+    "the searle company": ("SEARL", True),
+    "searle company": ("SEARL", True),
+    "gul ahmed textile": ("GATM", True),
+    "lal pir power": ("LPL", True),
+    "lalpir power": ("LPL", True),
+    "gadoon textile": ("GADT", True),
+    "javedan corporation": ("JVDC", True),
+    "pakistan telecommunication": ("PTC", True),
+    "jubilee life insurance": ("JLICL", True),
+    "century insurance": ("CENI", True),
+    "al-noor sugar": ("ALNRS", True),
+    "mehran sugar": ("MRNS", True),
+    "shahmurad sugar": ("SHSML", True),
+    "kohinoor power": ("KOHP", True),
+    "premier sugar": ("PMRS", True),
+    "engro corporation": (None, False),
+    "dawood hercules": ("ENGROH", True),
+    "fauji fertilizer bin qasim": ("FFC", True),
+}
+
+NON_OPERATIONAL_SUPPLIER_PATTERNS = [
+    r"chartered\s+accountant",
+    r"credit\s+rating\s+agency",
+    r"lloyd.?s\s+register",
+    r"state\s+bank\s+of\s+pakistan",
+    r"\b(?:audit|external\s+audit|rating)\s+services\b",
+]
+
+
+def _tokenize(name: str) -> set:
+    words = re.findall(r"[a-z0-9]+", (name or "").lower())
+    return {w for w in words if len(w) >= 3 and w not in STOPWORDS}
+
+
+def validate_psx_symbol(
+    name: str,
+    raw_symbol: Optional[str],
+    official_dir: Dict[str, str],
+) -> Tuple[Optional[str], bool]:
+    clean_name = (name or "").strip()
+    lower = clean_name.lower()
+
+    for key_sub, (ov_sym, ov_listed) in KNOWN_NAME_OVERRIDES.items():
+        if key_sub in lower:
+            return ov_sym, ov_listed
+
+    sym = (raw_symbol or "").strip().upper() or None
+    if not sym or not official_dir:
+        return sym, bool(sym)
+
+    if sym in official_dir:
+        off_name = official_dir[sym]
+        if off_name == sym:
+            return sym, True
+        name_toks = _tokenize(clean_name)
+        off_toks = _tokenize(off_name)
+        if not name_toks or not off_toks or (name_toks & off_toks):
+            return sym, True
+
+    name_toks = _tokenize(clean_name)
+    if len(name_toks) >= 2:
+        best_sym = None
+        best_overlap = 0
+        for cand_sym, off_name in official_dir.items():
+            overlap = len(name_toks & _tokenize(off_name))
+            if overlap >= 2 and overlap > best_overlap:
+                best_overlap = overlap
+                best_sym = cand_sym
+        if best_sym:
+            return best_sym, True
+
+    return None, False
+
+
+def _is_noise_supplier(name: str, item_or_service: str, sector: str) -> bool:
+    combined = f"{name} {item_or_service}".lower()
+    for pat in NON_OPERATIONAL_SUPPLIER_PATTERNS:
+        if re.search(pat, combined):
+            return True
+    if "bank" not in (sector or "").lower():
+        if "bank" in name.lower() and any(
+            kw in item_or_service.lower()
+            for kw in ("banking", "loan", "financing", "musharakah", "credit", "deposit", "borrowing")
+        ):
+            return True
+    return False
+
+
+def sanitize_graph_dict(data: dict, official_dir: Dict[str, str]) -> dict:
+    sector = (data.get("sector") or "").strip()
+    parent = (data.get("parent_company") or "").strip() or None
+    data["parent_company"] = parent
+
+    if data.get("parent_ownership_pct") is not None and data["parent_ownership_pct"] < 20.0:
+        data["parent_company"] = None
+        data["parent_ownership_pct"] = None
+        parent = None
+
+    own_sym = (data.get("symbol") or "").upper()
+
+    seen = set()
+    clean_subs = []
+    for sub in data.get("subsidiaries") or []:
+        sub["name"] = (sub.get("name") or "").strip()
+        if not sub["name"] or sub["name"].lower() in seen:
+            continue
+        seen.add(sub["name"].lower())
+        sym, listed = validate_psx_symbol(sub["name"], sub.get("psx_symbol"), official_dir)
+        sub["psx_symbol"] = sym
+        sub["is_listed"] = listed
+        clean_subs.append(sub)
+    data["subsidiaries"] = clean_subs
+
+    seen = set()
+    clean_assoc = []
+    is_bank = "bank" in sector.lower()
+    for assoc in data.get("associates") or []:
+        assoc["name"] = (assoc.get("name") or "").strip()
+        low = assoc["name"].lower()
+        if not assoc["name"] or low in seen:
+            continue
+        if parent and low == parent.lower():
+            continue
+        if is_bank and ("fund" in low or "mutual fund" in (assoc.get("business_activity") or "").lower()):
+            continue
+        seen.add(low)
+        sym, listed = validate_psx_symbol(assoc["name"], assoc.get("psx_symbol"), official_dir)
+        assoc["psx_symbol"] = sym
+        assoc["is_listed"] = listed
+        clean_assoc.append(assoc)
+    data["associates"] = clean_assoc
+
+    seen = set()
+    clean_sup = []
+    for sup in data.get("suppliers") or []:
+        sup["name"] = (sup.get("name") or "").strip()
+        item = (sup.get("item_or_service") or "").strip()
+        if not sup["name"] or sup["name"].lower() in seen or _is_noise_supplier(sup["name"], item, sector):
+            continue
+        seen.add(sup["name"].lower())
+        sym, _ = validate_psx_symbol(sup["name"], sup.get("psx_symbol"), official_dir)
+        sup["psx_symbol"] = sym
+        clean_sup.append(sup)
+    data["suppliers"] = clean_sup
+
+    seen = set()
+    clean_cust = []
+    for cust in data.get("customers") or []:
+        cust["name"] = (cust.get("name") or "").strip()
+        if not cust["name"] or cust["name"].lower() in seen:
+            continue
+        seen.add(cust["name"].lower())
+        sym, _ = validate_psx_symbol(cust["name"], cust.get("psx_symbol"), official_dir)
+        cust["psx_symbol"] = sym
+        clean_cust.append(cust)
+    data["customers"] = clean_cust
+
+    seen = set()
+    clean_comp = []
+    for comp in data.get("competitors") or []:
+        comp["name"] = (comp.get("name") or "").strip()
+        if not comp["name"] or comp["name"].lower() in seen:
+            continue
+        sym, _ = validate_psx_symbol(comp["name"], comp.get("psx_symbol"), official_dir)
+        if sym == own_sym:
+            continue
+        seen.add(comp["name"].lower())
+        comp["psx_symbol"] = sym
+        clean_comp.append(comp)
+    data["competitors"] = clean_comp
+
+    return data
+
+
+# ---------------------------------------------------------------------------
+# 3. DIRECT PSX API CLIENT (KMI-30, KSE-100, ALL PSX + FINANCIALS.PSX.COM.PK)
 # ---------------------------------------------------------------------------
 
 
@@ -143,6 +333,28 @@ class PSXDirectClient:
     def __init__(self):
         self.session = requests.Session()
         self.session.headers.update(HTTP_HEADERS)
+
+    def fetch_official_directory(self) -> Dict[str, str]:
+        """Fetches {SYMBOL: Official Company Name} from dps.psx.com.pk/market-watch."""
+        directory: Dict[str, str] = {}
+        try:
+            resp = self.session.get(f"{DPS_BASE}/market-watch", timeout=(10, 25))
+            resp.raise_for_status()
+            soup = BeautifulSoup(resp.text, "html.parser")
+            for tr in soup.select("table tbody tr"):
+                a = tr.select_one('a[href*="/company/"]')
+                if not a:
+                    continue
+                m = re.search(r"/company/([A-Za-z0-9]+)", a.get("href", ""))
+                if not m:
+                    continue
+                sym = m.group(1).upper()
+                title = (a.get("data-tippy") or a.get("title") or "").strip()
+                directory[sym] = title or sym
+            log(f"Loaded {len(directory)} official PSX symbols for ticker validation.")
+        except Exception as e:
+            log(f"[WARN] Could not load market-watch directory ({e}).")
+        return directory
 
     def fetch_index_symbols(self, index_code: Literal["KSE100", "KMI30"]) -> List[str]:
         url = f"{DPS_BASE}/indices/{index_code}"
@@ -419,7 +631,7 @@ class PSXDirectClient:
 
 
 # ---------------------------------------------------------------------------
-# 3. PDF PAGE FILTER FOR SUBSIDIARIES, ASSOCIATES & SUPPLY CHAIN
+# 4. PDF PAGE FILTER FOR SUBSIDIARIES, ASSOCIATES & SUPPLY CHAIN
 # ---------------------------------------------------------------------------
 
 SECTION_PATTERNS = {
@@ -524,27 +736,28 @@ def build_text_payload(pdf_path: str, page_indices: List[int]) -> str:
 
 
 # ---------------------------------------------------------------------------
-# 4. GEMINI KEY POOL & STRUCTURED EXTRACTION
+# 5. GEMINI KEY POOL & STRUCTURED EXTRACTION
 # ---------------------------------------------------------------------------
 
 SYSTEM_PROMPT = """
 You are a senior Pakistani equity research analyst building a Bloomberg-style Corporate Ownership & Supply Chain Graph for PSX companies.
 
 STRICT RULES:
-1. SUBSIDIARIES & ASSOCIATES (STRICTLY FROM PDF):
-  - Extract all Subsidiaries and Associated Companies / Joint Ventures disclosed in Note 1 (Group Structure), Long-Term Investments Note, and Related Party Notes.
-  - Include exact `ownership_pct` whenever written in the PDF (do not guess ownership percentages).
-  - If a subsidiary or associate is listed on the Pakistan Stock Exchange (PSX), set `is_listed = true` and populate its exact `psx_symbol` (e.g., LUCK, EPCL, EFERT, FFC, HUBC, MARI, UBL, MEBL).
-  - Do NOT include the company itself as its own subsidiary or associate.
-2. SUPPLIERS & CUSTOMERS (FROM PDF & RELATED PARTY NOTES):
-  - Extract real named suppliers/vendors (from Related Party purchases, Directors' Report, OEM agreements, gas/power/raw material suppliers like SNGP, SSGC, PSO, or named international OEMs like Xiaomi, Tecno, Samsung, etc.).
-  - Extract real named customers/buyers/distributors (from Related Party sales, CPPA-G for IPPs, OMCs, or named major buyers).
-  - Do NOT invent fake company names. If the PDF only mentions generic categories (e.g., "Local dealers", "Retail customers"), keep it concise or leave empty rather than fabricating names.
+1. PARENT, SUBSIDIARIES & ASSOCIATES (STRICTLY FROM PDF):
+  - Only set `parent_company` if an entity holds a controlling stake (>50% or explicitly called "Holding Company" / "Parent Company"). Do NOT repeat `parent_company` inside `associates`.
+  - Extract all Subsidiaries (>50% ownership or controlled) and Associated Companies / Joint Ventures (20%-50% or significant influence) from Note 1, Long-Term Investments Note, and Related Party Notes.
+  - For Commercial Banks, do NOT list open-ended mutual funds / collective investment schemes under `associates`.
+  - Include exact `ownership_pct` whenever written in the PDF (do not guess).
+  - Only set `psx_symbol` if you are 100% certain of the exact official PSX ticker (e.g., ATRL not ARL, OGDC not OGDCL, SEARL not SEARLE, GATM not GATI, UBDL not UBL for United Brands, AGL not AGTL for Agritech). If unsure or unlisted, set `psx_symbol = null`.
+  - Do NOT include the company itself in any list.
+2. SUPPLIERS & CUSTOMERS (OPERATIONAL ONLY):
+  - Extract real operational suppliers/vendors (raw materials, gas/power like SNGP/SSGC/PSO, OEMs, packaging, logistics).
+  - STRICTLY EXCLUDE external auditors, credit rating agencies, regulators (SBP/SECP), and routine commercial banks providing loans/accounts from `suppliers`.
+  - Extract real named customers/buyers/distributors (CPPA-G for IPPs, OMCs, major corporate buyers). Do NOT invent fake names.
 3. COMPETITORS (PSX PEERS):
-  - First extract any competitors explicitly mentioned in the PDF (`source = "pdf_report"`).
-  - Then add 3 to 5 direct, well-known PSX-listed sector peers (`source = "sector_peer"`) with their exact `psx_symbol` so the Bloomberg-style peer tree is always complete.
-4. DEDUPLICATE:
-  - Never repeat the same company twice inside the same list.
+  - Extract competitors mentioned in the PDF (`source = "pdf_report"`) plus 3-4 direct PSX-listed sector peers (`source = "sector_peer"`) with exact current PSX tickers (note: FFBL merged into FFC; DAWH is now ENGROH).
+4. DEDUPLICATE & TRIM:
+  - Never repeat the same company twice inside the same list. No leading or trailing spaces in names.
 """
 
 
@@ -656,7 +869,7 @@ def extract_graph_with_gemini(
 
 
 # ---------------------------------------------------------------------------
-# 5. SINGLE-FILE JSON STORE & CSV AUDIT SUMMARY
+# 6. SINGLE-FILE JSON STORE & CSV AUDIT SUMMARY
 # ---------------------------------------------------------------------------
 
 
@@ -692,18 +905,9 @@ def save_master_db(stocks: Dict[str, dict], db_path: Path, last_scope: str):
 
 def write_summary_csv(stocks: Dict[str, dict], csv_path: Path):
     fields = [
-        "symbol",
-        "status",
-        "period_label",
-        "sector",
-        "parent_company",
-        "subsidiaries_count",
-        "associates_count",
-        "suppliers_count",
-        "customers_count",
-        "competitors_count",
-        "pdf_url",
-        "updated_at",
+        "symbol", "status", "period_label", "sector", "parent_company",
+        "subsidiaries_count", "associates_count", "suppliers_count",
+        "customers_count", "competitors_count", "pdf_url", "updated_at",
     ]
     csv_path.parent.mkdir(parents=True, exist_ok=True)
     with open(csv_path, "w", newline="", encoding="utf-8") as f:
@@ -732,7 +936,7 @@ def write_summary_csv(stocks: Dict[str, dict], csv_path: Path):
 
 
 # ---------------------------------------------------------------------------
-# 6. EXTRACTION & PARALLEL BATCH RUNNER
+# 7. EXTRACTION & PARALLEL BATCH RUNNER
 # ---------------------------------------------------------------------------
 
 
@@ -741,6 +945,7 @@ def process_pdf(
     symbol: str,
     model_name: str,
     fallback_model: Optional[str],
+    official_dir: Dict[str, str],
     psx_meta: Optional[dict] = None,
 ) -> dict:
     log(f"[{symbol}] Scanning PDF for Group Structure, Investments & Related Parties ...")
@@ -769,10 +974,11 @@ def process_pdf(
     log(f"[{symbol}] Candidate pages (1-indexed): {[p + 1 for p in page_indices]}")
     log(f"[{symbol}] Extracting corporate graph via {model_name} ...")
     graph = extract_graph_with_gemini(symbol, pdf_path, page_indices, model_name, fallback_model)
+    cleaned = sanitize_graph_dict(graph.model_dump(), official_dir)
 
     log(
-        f"[{symbol}] Extracted -> Subsidiaries: {len(graph.subsidiaries)} | Associates: {len(graph.associates)} | "
-        f"Suppliers: {len(graph.suppliers)} | Customers: {len(graph.customers)} | Competitors: {len(graph.competitors)}"
+        f"[{symbol}] Extracted -> Subsidiaries: {len(cleaned['subsidiaries'])} | Associates: {len(cleaned['associates'])} | "
+        f"Suppliers: {len(cleaned['suppliers'])} | Customers: {len(cleaned['customers'])} | Competitors: {len(cleaned['competitors'])}"
     )
 
     return {
@@ -780,7 +986,7 @@ def process_pdf(
         "message": "OK",
         "psx_report_meta": psx_meta or {},
         "updated_at": datetime.now().isoformat(timespec="seconds"),
-        "data": graph.model_dump(),
+        "data": cleaned,
     }
 
 
@@ -838,6 +1044,8 @@ def run_direct_psx_batch(args):
     stocks = load_master_db(db_path)
 
     psx = PSXDirectClient()
+    official_dir = psx.fetch_official_directory()
+
     if args.symbols:
         symbols = [s.strip().upper() for s in args.symbols.split(",") if s.strip()]
         scope_label = f"custom:{len(symbols)}"
@@ -944,6 +1152,7 @@ def run_direct_psx_batch(args):
                         symbol=sym,
                         model_name=args.model,
                         fallback_model=args.fallback_model,
+                        official_dir=official_dir,
                         psx_meta=meta,
                     )
                     stocks[sym] = entry
@@ -953,7 +1162,7 @@ def run_direct_psx_batch(args):
                         counts["failed"] += 1
                 except RuntimeError as e:
                     if "ALL_KEYS_EXHAUSTED" in str(e):
-                        log("\n[STOP] All Gemini API keys in GEMINI_API_KEYS have hit quota. Stopping cleanly to save progress...")
+                        log("\n[STOP] All Gemini API keys exhausted. Stopping cleanly to save progress...")
                         stop_event.set()
                         break
                     log(f"[{sym}] Extraction error: {e}")
@@ -1013,6 +1222,7 @@ def run_local_folder_batch(args):
     db_path = Path(args.out_json)
     summary_csv = db_path.parent / "corporate_graph_summary.csv"
     stocks = load_master_db(db_path)
+    official_dir = PSXDirectClient().fetch_official_directory()
 
     for i, pdf_file in enumerate(pdfs, start=1):
         sym = re.sub(r"(_annual|_report|-\d{4})$", "", pdf_file.stem, flags=re.I).upper()
@@ -1026,6 +1236,7 @@ def run_local_folder_batch(args):
                 symbol=sym,
                 model_name=args.model,
                 fallback_model=args.fallback_model,
+                official_dir=official_dir,
                 psx_meta={"source": "local_folder", "file": pdf_file.name},
             )
             stocks[sym] = entry
