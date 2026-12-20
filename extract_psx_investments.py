@@ -4,6 +4,7 @@ PSX Long-Term & Short-Term Investments Extractor
 - Reads latest Annual Report PDFs from financials.psx.com.pk (or cached URLs in psx_corporate_graph.json)
 - Targets ONLY Long-Term Investments & Short-Term Investments note pages
 - Extracts investee name, PSX symbol, shares/units, cost, carrying/market value, ownership %, and as-of date
+- Uses gemini-3.5-flash-lite
 - Resumable: skips already-completed symbols unless --force is passed
 """
 
@@ -12,7 +13,6 @@ import csv
 import json
 import os
 import re
-import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime
 from pathlib import Path
@@ -179,13 +179,6 @@ def get_cached_pdf_metas() -> Dict[str, dict]:
 def fetch_latest_annual_pdf_meta(symbol: str) -> Optional[dict]:
     """Fallback lookup on financials.psx.com.pk if not in cache."""
     try:
-        resp = requests.post(
-            f"{FIN_BASE}/lib/DownloadPDF.php",
-            data={"symbol": symbol},
-            headers=HTTP_HEADERS,
-            timeout=(10, 20),
-        )
-        # Standard PSX portal table lookup
         page = requests.get(
             f"{FIN_BASE}/?symbol={symbol}", headers=HTTP_HEADERS, timeout=(10, 20)
         )
@@ -226,7 +219,6 @@ def extract_investment_pages(pdf_bytes: bytes, max_pages: int = 16) -> Tuple[str
         for kw, weight in INVESTMENT_KEYWORDS:
             if kw in low:
                 score += weight
-        # Bonus if page has numeric tables (shares / rupees)
         if score > 0 and len(re.findall(r"\b\d{1,3}(?:,\d{3})+\b", txt)) >= 4:
             score += 4
         if score >= 8:
@@ -240,13 +232,11 @@ def extract_investment_pages(pdf_bytes: bytes, max_pages: int = 16) -> Tuple[str
     if not scored_pages:
         return "", [], "no_investment_notes_found"
 
-    # Sort by score desc, take top pages, then re-sort by page order for coherent reading
     top = sorted(scored_pages, key=lambda x: (-x[0], x[1]))[:max_pages]
     top.sort(key=lambda x: x[1])
 
     page_nums = [p[1] for p in top]
     combined = "\n\n".join(f"--- PAGE {p[1]} ---\n{p[2]}" for p in top)
-    # Trim to safe token budget
     return combined[:75000], page_nums, "ok"
 
 
@@ -301,7 +291,7 @@ ANNUAL REPORT EXCERPT:
 def call_gemini_extract(client: genai.Client, symbol: str, excerpt: str) -> dict:
     prompt = EXTRACTION_PROMPT.format(symbol=symbol, excerpt=excerpt)
     resp = client.models.generate_content(
-        model="gemini-2.5-flash",
+        model="gemini-3.5-flash-lite",
         contents=prompt,
         config=types.GenerateContentConfig(
             response_mime_type="application/json",
@@ -355,7 +345,6 @@ def process_symbol(
         extracted = call_gemini_extract(client, symbol, excerpt)
         extracted["source_pages"] = pages
 
-        # Validate PSX symbols on both long-term and short-term holdings
         for key in ("long_term_investments", "short_term_investments"):
             cleaned = []
             for item in extracted.get(key) or []:
