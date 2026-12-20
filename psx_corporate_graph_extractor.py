@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """
-PSX Bloomberg-Style Corporate Graph & Supply Chain Extractor (v1.2)
+PSX Bloomberg-Style Corporate Graph & Supply Chain Extractor (v1.3)
 - Extracts Subsidiaries, Associates, Suppliers, Customers, and Competitors from PSX Annual Reports
 - Automatically validates all extracted PSX ticker symbols against dps.psx.com.pk/market-watch
-- Filters out non-operational noise (auditors, rating agencies, routine banks, bank mutual funds)
+- Excludes sector words from token matching to prevent cross-linking unrelated companies
+- Filters out non-operational noise (auditors, rating agencies, routine banks, employee/mutual funds)
 - Supports KMI-30, KSE-100, All PSX equities, custom symbols, or local PDF folder
 - Automatically rotates across comma-separated GEMINI_API_KEYS on 429 quota limits
 - Stores ALL companies in ONE consolidated JSON file: output/psx_corporate_graph.json
@@ -122,6 +123,12 @@ STOPWORDS = {
     "the", "and", "of", "for", "in", "group", "holdings", "holding",
     "industries", "industry", "mills", "corporation", "corp", "services",
     "enterprises", "international", "management", "guarantee", "inc", "llc",
+    "insurance", "general", "life", "assurance", "cement", "bank", "banking",
+    "sugar", "textile", "spinning", "weaving", "power", "energy", "oil", "gas",
+    "petroleum", "refinery", "fertilizer", "fertilizers", "chemical", "chemicals",
+    "pharmaceutical", "pharmaceuticals", "motors", "motor", "automobiles",
+    "automobile", "tyre", "rubber", "glass", "steel", "steels", "packaging",
+    "securities", "capital", "modaraba", "leasing", "foods", "food",
 }
 
 KNOWN_NAME_OVERRIDES = {
@@ -152,14 +159,41 @@ KNOWN_NAME_OVERRIDES = {
     "engro corporation": (None, False),
     "dawood hercules": ("ENGROH", True),
     "fauji fertilizer bin qasim": ("FFC", True),
+    "atlas insurance": ("ATIL", True),
+    "ghandhara automobiles": ("GAL", True),
+    "ghandhara industries": ("GHNI", True),
+    "ghandhara tyre": ("GTYR", True),
+    "universal insurance": ("UVIC", True),
+    "janana de malucho": ("JDMT", True),
+    "gammon pakistan": ("GAMON", True),
+    "lucky cement": ("LUCK", True),
+    "cherat packaging": ("CPPL", True),
+    "mirpurkhas sugar": ("MIRKS", True),
+    "glaxosmithkline pakistan": ("GLAXO", True),
+    "baluchistan glass": ("BGL", True),
+    "sanofi-aventis": ("HPL", True),
+}
+
+NAME_TYPO_FIXES = {
+    "dany pak cement limited": "D.G. Khan Cement Company Limited",
+    "waves singer pakistan limited": "Waves Corporation Limited",
 }
 
 NON_OPERATIONAL_SUPPLIER_PATTERNS = [
     r"chartered\s+accountant",
     r"credit\s+rating\s+agency",
+    r"credit\s+rating\s+company",
     r"lloyd.?s\s+register",
     r"state\s+bank\s+of\s+pakistan",
     r"\b(?:audit|external\s+audit|rating)\s+services\b",
+]
+
+EMPLOYEE_FUND_PATTERNS = [
+    r"provident\s+fund",
+    r"gratuity\s+fund",
+    r"pension\s+fund",
+    r"staff\s+fund",
+    r"workers.?\s+profit",
 ]
 
 
@@ -190,7 +224,7 @@ def validate_psx_symbol(
             return sym, True
         name_toks = _tokenize(clean_name)
         off_toks = _tokenize(off_name)
-        if not name_toks or not off_toks or (name_toks & off_toks):
+        if name_toks and off_toks and (name_toks & off_toks):
             return sym, True
 
     name_toks = _tokenize(clean_name)
@@ -220,6 +254,11 @@ def _is_noise_supplier(name: str, item_or_service: str, sector: str) -> bool:
         ):
             return True
     return False
+
+
+def _is_employee_fund(name: str, activity: str) -> bool:
+    combined = f"{name} {activity}".lower()
+    return any(re.search(pat, combined) for pat in EMPLOYEE_FUND_PATTERNS)
 
 
 def sanitize_graph_dict(data: dict, official_dir: Dict[str, str]) -> dict:
@@ -252,12 +291,15 @@ def sanitize_graph_dict(data: dict, official_dir: Dict[str, str]) -> dict:
     is_bank = "bank" in sector.lower()
     for assoc in data.get("associates") or []:
         assoc["name"] = (assoc.get("name") or "").strip()
+        activity = (assoc.get("business_activity") or "").strip()
         low = assoc["name"].lower()
         if not assoc["name"] or low in seen:
             continue
         if parent and low == parent.lower():
             continue
-        if is_bank and ("fund" in low or "mutual fund" in (assoc.get("business_activity") or "").lower()):
+        if _is_employee_fund(assoc["name"], activity):
+            continue
+        if is_bank and ("fund" in low or "mutual fund" in activity.lower()):
             continue
         seen.add(low)
         sym, listed = validate_psx_symbol(assoc["name"], assoc.get("psx_symbol"), official_dir)
@@ -294,13 +336,18 @@ def sanitize_graph_dict(data: dict, official_dir: Dict[str, str]) -> dict:
     seen = set()
     clean_comp = []
     for comp in data.get("competitors") or []:
-        comp["name"] = (comp.get("name") or "").strip()
-        if not comp["name"] or comp["name"].lower() in seen:
+        raw_name = (comp.get("name") or "").strip()
+        fixed_name = NAME_TYPO_FIXES.get(raw_name.lower(), raw_name)
+        comp["name"] = fixed_name
+        low = fixed_name.lower()
+        if not fixed_name or low in seen:
             continue
-        sym, _ = validate_psx_symbol(comp["name"], comp.get("psx_symbol"), official_dir)
+        if "credit rating" in low or "credit rating" in (comp.get("reason") or "").lower():
+            continue
+        sym, _ = validate_psx_symbol(fixed_name, comp.get("psx_symbol"), official_dir)
         if sym == own_sym:
             continue
-        seen.add(comp["name"].lower())
+        seen.add(low)
         comp["psx_symbol"] = sym
         clean_comp.append(comp)
     data["competitors"] = clean_comp
@@ -746,16 +793,16 @@ STRICT RULES:
 1. PARENT, SUBSIDIARIES & ASSOCIATES (STRICTLY FROM PDF):
   - Only set `parent_company` if an entity holds a controlling stake (>50% or explicitly called "Holding Company" / "Parent Company"). Do NOT repeat `parent_company` inside `associates`.
   - Extract all Subsidiaries (>50% ownership or controlled) and Associated Companies / Joint Ventures (20%-50% or significant influence) from Note 1, Long-Term Investments Note, and Related Party Notes.
-  - For Commercial Banks, do NOT list open-ended mutual funds / collective investment schemes under `associates`.
+  - Do NOT list employee provident/gratuity funds or (for Commercial Banks) open-ended mutual funds under `associates`.
   - Include exact `ownership_pct` whenever written in the PDF (do not guess).
-  - Only set `psx_symbol` if you are 100% certain of the exact official PSX ticker (e.g., ATRL not ARL, OGDC not OGDCL, SEARL not SEARLE, GATM not GATI, UBDL not UBL for United Brands, AGL not AGTL for Agritech). If unsure or unlisted, set `psx_symbol = null`.
+  - Only set `psx_symbol` if you are 100% certain of the exact official PSX ticker (e.g., ATRL not ARL, OGDC not OGDCL, SEARL not SEARLE, GATM not GATI, ATIL not AICL for Atlas Insurance, GAL not AGL for Ghandhara Automobiles, GHNI not GIL for Ghandhara Industries, GTYR not GTR, CPPL not CPL, GLAXO not GSK). If unsure or unlisted, set `psx_symbol = null`.
   - Do NOT include the company itself in any list.
 2. SUPPLIERS & CUSTOMERS (OPERATIONAL ONLY):
   - Extract real operational suppliers/vendors (raw materials, gas/power like SNGP/SSGC/PSO, OEMs, packaging, logistics).
   - STRICTLY EXCLUDE external auditors, credit rating agencies, regulators (SBP/SECP), and routine commercial banks providing loans/accounts from `suppliers`.
   - Extract real named customers/buyers/distributors (CPPA-G for IPPs, OMCs, major corporate buyers). Do NOT invent fake names.
 3. COMPETITORS (PSX PEERS):
-  - Extract competitors mentioned in the PDF (`source = "pdf_report"`) plus 3-4 direct PSX-listed sector peers (`source = "sector_peer"`) with exact current PSX tickers (note: FFBL merged into FFC; DAWH is now ENGROH).
+  - Extract competitors mentioned in the PDF (`source = "pdf_report"`) plus 3-4 direct PSX-listed sector peers (`source = "sector_peer"`) with exact current PSX tickers (note: FFBL merged into FFC; DAWH is now ENGROH). Never list credit rating agencies as competitors.
 4. DEDUPLICATE & TRIM:
   - Never repeat the same company twice inside the same list. No leading or trailing spaces in names.
 """
