@@ -190,7 +190,7 @@
           },
           {
             "name": "Gul Ahmed Textile Mills Limited",
-            "psx_symbol": "GATI",
+            "psx_symbol": "GATM",
             "source": "sector_peer",
             "reason": "Direct textile and fabric processing peer"
           },
@@ -257,36 +257,8 @@
             "business_activity": "Exchange company and remittance services"
           }
         ],
-        "associates": [
-          {
-            "name": "ABL Income Fund",
-            "psx_symbol": null,
-            "is_listed": false,
-            "ownership_pct": null,
-            "business_activity": "Open-ended income mutual fund"
-          },
-          {
-            "name": "ABL Stock Fund",
-            "psx_symbol": null,
-            "is_listed": false,
-            "ownership_pct": null,
-            "business_activity": "Open-ended equity mutual fund"
-          },
-          {
-            "name": "ABL Cash Fund",
-            "psx_symbol": null,
-            "is_listed": false,
-            "ownership_pct": null,
-            "business_activity": "Open-ended money market mutual fund"
-          }
-        ],
+        "associates": [],
         "suppliers": [
-          {
-            "name": "State Bank of Pakistan",
-            "psx_symbol": null,
-            "item_or_service": "Central banking services, statutory reserves, and rediscounting",
-            "is_related_party": false
-          },
           {
             "name": "National Bank of Pakistan",
             "psx_symbol": "NBP",
@@ -405,12 +377,6 @@
             "psx_symbol": null,
             "item_or_service": "Pharmaceutical products and materials",
             "is_related_party": true
-          },
-          {
-            "name": "Standard Chartered Bank (Pakistan) Limited",
-            "psx_symbol": "SCBPL",
-            "item_or_service": "Banking and financial services",
-            "is_related_party": true
           }
         ],
         "customers": [
@@ -442,7 +408,7 @@
           },
           {
             "name": "The Searle Company Limited",
-            "psx_symbol": "SEARLE",
+            "psx_symbol": "SEARL",
             "source": "sector_peer",
             "reason": "Direct pharmaceutical sector peer in Pakistan"
           },
@@ -504,7 +470,7 @@
           },
           {
             "name": "Attock Refinery Limited",
-            "psx_symbol": "ARL",
+            "psx_symbol": "ATRL",
             "item_or_service": "Refined petroleum and energy products",
             "is_related_party": true
           },
@@ -850,7 +816,7 @@
           },
           {
             "name": "Century Insurance Company Limited",
-            "psx_symbol": "CNIC",
+            "psx_symbol": "CENI",
             "source": "sector_peer",
             "reason": "General insurance peer on PSX"
           }
@@ -888,8 +854,8 @@
         "company_name": "Agriauto Industries Limited",
         "period_label": "FY2025",
         "sector": "Automobile Parts & Accessories",
-        "parent_company": "Thal Limited",
-        "parent_ownership_pct": 7.35,
+        "parent_company": null,
+        "parent_ownership_pct": null,
         "subsidiaries": [
           {
             "name": "Agriauto Stamping Company (Private) Limited",
@@ -905,12 +871,6 @@
             "name": "Shabbir Tiles and Ceramics Limited",
             "psx_symbol": "STCL",
             "item_or_service": "Purchase of goods",
-            "is_related_party": true
-          },
-          {
-            "name": "Habib Metropolitan Bank Limited",
-            "psx_symbol": "HMB",
-            "item_or_service": "Banking services and financing",
             "is_related_party": true
           },
           {
@@ -1211,7 +1171,7 @@
         "competitors": [
           {
             "name": "Dawood Hercules Corporation Limited",
-            "psx_symbol": "DAWH",
+            "psx_symbol": "ENGROH",
             "source": "sector_peer",
             "reason": "Major investment and holding company peer"
           },
@@ -1223,7 +1183,7 @@
           },
           {
             "name": "Jubilee Life Insurance Company Limited",
-            "psx_symbol": "JUBL",
+            "psx_symbol": "JLICL",
             "source": "sector_peer",
             "reason": "Financial sector and investment peer"
           }
@@ -1270,13 +1230,6 @@
           }
         ],
         "associates": [
-          {
-            "name": "Arif Habib Corporation Limited",
-            "psx_symbol": "AHCL",
-            "is_listed": true,
-            "ownership_pct": null,
-            "business_activity": "Parent holding and investment company"
-          },
           {
             "name": "Arif Habib Dolmen REIT Management Limited",
             "psx_symbol": null,
@@ -1443,20 +1396,7 @@
           }
         ],
         "associates": [],
-        "suppliers": [
-          {
-            "name": "Lloyd\u2019s Register Quality Assurance",
-            "psx_symbol": null,
-            "item_or_service": "Quality assurance and certification audit services",
-            "is_related_party": false
-          },
-          {
-            "name": "The Pakistan Credit Rating Agency Limited",
-            "psx_symbol": null,
-            "item_or_service": "Credit rating services",
-            "is_related_party": false
-          }
-        ],
+        "suppliers": [],
         "customers": [
           {
             "name": "MCB Bank Limited",
@@ -1736,7 +1676,7 @@
           },
           {
             "name": "Javedan Corporation Limited",
-            "psx_symbol": "JCL",
+            "psx_symbol": "JVDC",
             "is_listed": true,
             "ownership_pct": 0.3,
             "business_activity": "Real estate development and construction"
@@ -1745,7 +1685,7 @@
         "suppliers": [
           {
             "name": "Pakistan Telecommunication Company Limited",
-            "psx_symbol": "PTCL",
+            "psx_symbol": "PTC",
             "item_or_service": "Telecommunication and internet services",
             "is_related_party": false
           }
@@ -1761,12 +1701,12 @@
         "competitors": [
           {
             "name": "Javedan Corporation Limited",
-            "psx_symbol": "JCL",
+            "psx_symbol": "JVDC",
             "source": "pdf_report",
             "reason": "Listed equity investment peer"
           },
           {
-            "name": " Arif Habib Corporation Limited",
+            "name": "Arif Habib Corporation Limited",
             "psx_symbol": "AHCL",
             "source": "sector_peer",
             "reason": "Direct investment and holding company peer on PSX"
@@ -1900,38 +1840,7 @@
             "business_activity": "Power generation"
           }
         ],
-        "suppliers": [
-          {
-            "name": "Allied Bank Limited",
-            "psx_symbol": "ABL",
-            "item_or_service": "Banking and financial services",
-            "is_related_party": false
-          },
-          {
-            "name": "Askari Bank Limited",
-            "psx_symbol": "AKBL",
-            "item_or_service": "Banking and financial services",
-            "is_related_party": false
-          },
-          {
-            "name": "Meezan Bank Limited",
-            "psx_symbol": "MEBL",
-            "item_or_service": "Islamic banking services",
-            "is_related_party": false
-          },
-          {
-            "name": "United Bank Limited",
-            "psx_symbol": "UBL",
-            "item_or_service": "Banking and financial services",
-            "is_related_party": false
-          },
-          {
-            "name": "MCB Bank Limited",
-            "psx_symbol": "MCB",
-            "item_or_service": "Banking and financial services",
-            "is_related_party": false
-          }
-        ],
+        "suppliers": [],
         "customers": [
           {
             "name": "AKD Group Holdings (Private) Limited",
@@ -2157,7 +2066,7 @@
         "competitors": [
           {
             "name": "Jubilee Life Insurance Company Limited",
-            "psx_symbol": "JUBL",
+            "psx_symbol": "JLICL",
             "source": "sector_peer",
             "reason": "Direct life insurance sector peer on PSX"
           },
@@ -2219,7 +2128,7 @@
         "associates": [
           {
             "name": "Shahmurad Sugar Mills Limited",
-            "psx_symbol": "SSML",
+            "psx_symbol": "SHSML",
             "is_listed": true,
             "ownership_pct": 15.625,
             "business_activity": "Sugar and Ethanol manufacturing"
@@ -2235,7 +2144,7 @@
         "suppliers": [
           {
             "name": "Shahmurad Sugar Mills Limited",
-            "psx_symbol": "SSML",
+            "psx_symbol": "SHSML",
             "item_or_service": "Purchase of goods",
             "is_related_party": true
           },
@@ -2249,7 +2158,7 @@
         "customers": [
           {
             "name": "Shahmurad Sugar Mills Limited",
-            "psx_symbol": "SSML",
+            "psx_symbol": "SHSML",
             "item_or_service": "Sale of goods",
             "is_related_party": true
           }
@@ -2257,7 +2166,7 @@
         "competitors": [
           {
             "name": "Shahmurad Sugar Mills Limited",
-            "psx_symbol": "SSML",
+            "psx_symbol": "SHSML",
             "source": "pdf_report",
             "reason": "Direct sugar and allied sector peer"
           },
@@ -2397,26 +2306,7 @@
             "business_activity": "Educational and related services"
           }
         ],
-        "suppliers": [
-          {
-            "name": "Meezan Bank Limited",
-            "psx_symbol": "MEBL",
-            "item_or_service": "Banking and Shariah Compliant Deposits",
-            "is_related_party": false
-          },
-          {
-            "name": "NBP Islamic Bank",
-            "psx_symbol": null,
-            "item_or_service": "Long term financing and short term borrowings",
-            "is_related_party": false
-          },
-          {
-            "name": "BankIslami Pakistan Limited",
-            "psx_symbol": null,
-            "item_or_service": "Long term financing and bank balances",
-            "is_related_party": false
-          }
-        ],
+        "suppliers": [],
         "customers": [
           {
             "name": "I.A Textiles - AOP",
@@ -2515,13 +2405,13 @@
         "competitors": [
           {
             "name": "Mehran Sugar Mills Limited",
-            "psx_symbol": "MEHR",
+            "psx_symbol": "MRNS",
             "source": "sector_peer",
             "reason": "Direct sugar sector peer in Sindh"
           },
           {
             "name": "Al-Noor Sugar Mills Limited",
-            "psx_symbol": "ALNSR",
+            "psx_symbol": "ALNRS",
             "source": "sector_peer",
             "reason": "Direct sugar sector peer in Sindh"
           },
@@ -2579,7 +2469,7 @@
           },
           {
             "name": "Attock Refinery Limited",
-            "psx_symbol": "ARL",
+            "psx_symbol": "ATRL",
             "is_listed": true,
             "ownership_pct": 1.68,
             "business_activity": "Manufacturing production and sale of petroleum products"
@@ -2595,7 +2485,7 @@
         "suppliers": [
           {
             "name": "Attock Refinery Limited",
-            "psx_symbol": "ARL",
+            "psx_symbol": "ATRL",
             "item_or_service": "Petroleum products",
             "is_related_party": true
           },
@@ -2757,7 +2647,7 @@
         "associates": [
           {
             "name": "The Premier Sugar Mills and Distillery Company Ltd.",
-            "psx_symbol": "PSM",
+            "psx_symbol": "PMRS",
             "is_listed": true,
             "ownership_pct": 10.67,
             "business_activity": "Manufacturing and sale of white sugar and spirit"
@@ -2784,24 +2674,11 @@
             "business_activity": "Sugar manufacturing and allied products"
           }
         ],
-        "suppliers": [
-          {
-            "name": "MCB Bank Limited",
-            "psx_symbol": "MCB",
-            "item_or_service": "Banking Services",
-            "is_related_party": false
-          },
-          {
-            "name": "Bank Al-Habib Limited",
-            "psx_symbol": "BAHL",
-            "item_or_service": "Banking Services",
-            "is_related_party": false
-          }
-        ],
+        "suppliers": [],
         "customers": [],
         "competitors": [
           {
-            "name": " Jahangir Siddiqui & Co. Limited",
+            "name": "Jahangir Siddiqui & Co. Limited",
             "psx_symbol": "JSCL",
             "source": "sector_peer",
             "reason": "Direct investment sector peer on PSX"
@@ -2814,7 +2691,7 @@
           },
           {
             "name": "Dawood Hercules Corporation Limited",
-            "psx_symbol": "DAWH",
+            "psx_symbol": "ENGROH",
             "source": "sector_peer",
             "reason": "Major investment holding company peer"
           }
@@ -3006,7 +2883,7 @@
           },
           {
             "name": "Atlas Insurance Limited",
-            "psx_symbol": "AICL",
+            "psx_symbol": "ATIL",
             "item_or_service": "General insurance and takaful services",
             "is_related_party": true
           },
@@ -3125,7 +3002,7 @@
           },
           {
             "name": "Attock Gen Limited",
-            "psx_symbol": "AGL",
+            "psx_symbol": null,
             "is_listed": false,
             "ownership_pct": 30.0,
             "business_activity": "Power generation and supply."
@@ -3501,12 +3378,6 @@
         "customers": [],
         "competitors": [
           {
-            "name": "VIS Credit Rating Company Limited",
-            "psx_symbol": null,
-            "source": "pdf_report",
-            "reason": "Credit rating agency mentioned in report"
-          },
-          {
             "name": "Habib Bank Limited",
             "psx_symbol": "HBL",
             "source": "sector_peer",
@@ -3567,7 +3438,7 @@
         "associates": [
           {
             "name": "Janana De Malucho Textile Mills Ltd.",
-            "psx_symbol": "JDM",
+            "psx_symbol": "JDMT",
             "is_listed": true,
             "ownership_pct": 25.24,
             "business_activity": "Manufacture and sale of yarn"
@@ -3581,7 +3452,7 @@
           },
           {
             "name": "Gammon Pakistan Ltd.",
-            "psx_symbol": "GAMMON",
+            "psx_symbol": "GAMON",
             "is_listed": true,
             "ownership_pct": null,
             "business_activity": "Construction and engineering"
@@ -3595,21 +3466,21 @@
           },
           {
             "name": "The Universal Insurance Company Ltd.",
-            "psx_symbol": "UIC",
+            "psx_symbol": "UVIC",
             "is_listed": true,
             "ownership_pct": null,
             "business_activity": "Insurance business"
           },
           {
             "name": "The Ghandhara Tyre and Rubber Company of Pakistan Ltd.",
-            "psx_symbol": "GTR",
+            "psx_symbol": "GTYR",
             "is_listed": true,
             "ownership_pct": null,
             "business_activity": "Manufacture and sale of tyres and tubes"
           },
           {
             "name": "Ghandhara Automobiles Ltd.",
-            "psx_symbol": "GHANDHARA",
+            "psx_symbol": "GAL",
             "is_listed": true,
             "ownership_pct": null,
             "business_activity": "Assembly and sale of commercial vehicles"
@@ -3634,7 +3505,7 @@
         "competitors": [
           {
             "name": "Janana De Malucho Textile Mills Ltd.",
-            "psx_symbol": "JDM",
+            "psx_symbol": "JDMT",
             "source": "pdf_report",
             "reason": "Associated textile company in the woollen and yarn sector"
           },
@@ -3932,14 +3803,14 @@
         "associates": [
           {
             "name": "Cherat Packaging Limited",
-            "psx_symbol": "CPL",
+            "psx_symbol": "CPPL",
             "is_listed": true,
             "ownership_pct": 7.35,
             "business_activity": "Manufacturer of Polypropylene and Flexible Packaging"
           },
           {
             "name": "Mirpurkhas Sugar Mills Limited",
-            "psx_symbol": "MSM",
+            "psx_symbol": "MIRKS",
             "is_listed": true,
             "ownership_pct": 5.4,
             "business_activity": "Manufacturer and seller of sugar and paper"
@@ -3961,7 +3832,7 @@
           },
           {
             "name": "Cherat Packaging Limited",
-            "psx_symbol": "CPL",
+            "psx_symbol": "CPPL",
             "item_or_service": "Packing Material",
             "is_related_party": true
           },
@@ -4569,8 +4440,8 @@
         "subsidiaries": [
           {
             "name": "Nishat Packaging Limited",
-            "psx_symbol": "NCL",
-            "is_listed": true,
+            "psx_symbol": null,
+            "is_listed": false,
             "ownership_pct": 55.0,
             "business_activity": "Manufacture and supply of packaging materials"
           },
@@ -4589,45 +4460,13 @@
             "business_activity": "International distribution and sales"
           }
         ],
-        "associates": [
-          {
-            "name": "Nishat Mills Limited",
-            "psx_symbol": "NML",
-            "is_listed": true,
-            "ownership_pct": 8.61,
-            "business_activity": "Textile manufacturing and spinning"
-          }
-        ],
+        "associates": [],
         "suppliers": [
           {
             "name": "Nishat Packaging Limited",
-            "psx_symbol": "NCL",
+            "psx_symbol": null,
             "item_or_service": "Packing material",
             "is_related_party": true
-          },
-          {
-            "name": "State Bank of Pakistan",
-            "psx_symbol": null,
-            "item_or_service": "Refinance and financial facilities",
-            "is_related_party": false
-          },
-          {
-            "name": "National Bank of Pakistan",
-            "psx_symbol": "NBP",
-            "item_or_service": "Term finance loans",
-            "is_related_party": false
-          },
-          {
-            "name": "Faysal Bank Limited",
-            "psx_symbol": "FABL",
-            "item_or_service": "Islamic diminishing musharakah facilities",
-            "is_related_party": false
-          },
-          {
-            "name": "MCB Islamic Bank Limited",
-            "psx_symbol": null,
-            "item_or_service": "Credit and financing facilities",
-            "is_related_party": false
           }
         ],
         "customers": [
@@ -4818,8 +4657,8 @@
         "subsidiaries": [
           {
             "name": "Engro Corporation Limited",
-            "psx_symbol": "ENGRO",
-            "is_listed": true,
+            "psx_symbol": null,
+            "is_listed": false,
             "ownership_pct": 100.0,
             "business_activity": "Managng investments in subsidiaries and associates"
           },
@@ -4956,12 +4795,6 @@
             "psx_symbol": null,
             "item_or_service": "Engineering and machinery services",
             "is_related_party": true
-          },
-          {
-            "name": "Meezan Bank Limited",
-            "psx_symbol": "MEBL",
-            "item_or_service": "Supply chain financing and banking services",
-            "is_related_party": false
           }
         ],
         "customers": [
@@ -5868,20 +5701,6 @@
             "is_listed": false,
             "ownership_pct": null,
             "business_activity": "Exchange services"
-          },
-          {
-            "name": "First Habib Modaraba Employee Contributory Provident Fund",
-            "psx_symbol": null,
-            "is_listed": false,
-            "ownership_pct": null,
-            "business_activity": "Employees provident fund"
-          },
-          {
-            "name": "First Habib Modaraba Staff Gratuity Fund",
-            "psx_symbol": null,
-            "is_listed": false,
-            "ownership_pct": null,
-            "business_activity": "Staff gratuity fund"
           }
         ],
         "suppliers": [],
@@ -5992,7 +5811,7 @@
           },
           {
             "name": "Lucky Cement Limited",
-            "psx_symbol": "LCL",
+            "psx_symbol": "LUCK",
             "item_or_service": "Cement and building materials",
             "is_related_party": true
           },
@@ -6097,7 +5916,7 @@
         "associates": [
           {
             "name": "Ghandhara Industries Limited",
-            "psx_symbol": "GIL",
+            "psx_symbol": "GHNI",
             "is_listed": true,
             "ownership_pct": 17.91,
             "business_activity": "Assembly and sale of Isuzu trucks"
@@ -6106,7 +5925,7 @@
         "suppliers": [
           {
             "name": "Ghandhara Tyre and Rubber Company Limited",
-            "psx_symbol": "GTR",
+            "psx_symbol": "GTYR",
             "item_or_service": "Tyres, tubes and flaps",
             "is_related_party": true
           }
@@ -6114,7 +5933,7 @@
         "customers": [
           {
             "name": "Ghandhara Industries Limited",
-            "psx_symbol": "GIL",
+            "psx_symbol": "GHNI",
             "item_or_service": "Contract assembly and vehicle parts",
             "is_related_party": true
           },
@@ -6128,7 +5947,7 @@
         "competitors": [
           {
             "name": "Ghandhara Industries Limited",
-            "psx_symbol": "GIL",
+            "psx_symbol": "GHNI",
             "source": "pdf_report",
             "reason": "Commercial vehicle assembler and associate company"
           },
@@ -6270,7 +6089,7 @@
           },
           {
             "name": "Baluchistan Glass Limited",
-            "psx_symbol": "BZG",
+            "psx_symbol": "BGL",
             "source": "sector_peer",
             "reason": "Direct glass container and tableware peer on PSX"
           },
@@ -6323,14 +6142,14 @@
         "associates": [
           {
             "name": "Ghandhara Automobiles Limited",
-            "psx_symbol": "AGL",
+            "psx_symbol": "GAL",
             "is_listed": true,
             "ownership_pct": null,
             "business_activity": "Assembly and sale of motor vehicles"
           },
           {
             "name": "Ghandhara Tyre and Rubber Company Limited",
-            "psx_symbol": "GTR",
+            "psx_symbol": "GTYR",
             "is_listed": true,
             "ownership_pct": null,
             "business_activity": "Manufacturing of automotive tyres and tubes"
@@ -6351,7 +6170,7 @@
           },
           {
             "name": "Gammon Pakistan Limited",
-            "psx_symbol": "GAMM",
+            "psx_symbol": "GAMON",
             "is_listed": true,
             "ownership_pct": null,
             "business_activity": "Construction and engineering works"
@@ -6365,7 +6184,7 @@
           },
           {
             "name": "Universal Insurance Company Limited",
-            "psx_symbol": "UNIC",
+            "psx_symbol": "UVIC",
             "is_listed": true,
             "ownership_pct": null,
             "business_activity": "General insurance business"
@@ -6388,13 +6207,13 @@
         "suppliers": [
           {
             "name": "Ghandhara Tyre and Rubber Company Limited",
-            "psx_symbol": "GTR",
+            "psx_symbol": "GTYR",
             "item_or_service": "Tyres",
             "is_related_party": true
           },
           {
             "name": "Ghandhara Automobiles Limited",
-            "psx_symbol": "AGL",
+            "psx_symbol": "GAL",
             "item_or_service": "Vehicle assembly services and parts",
             "is_related_party": true
           },
@@ -6426,7 +6245,7 @@
         "customers": [
           {
             "name": "Ghandhara Automobiles Limited",
-            "psx_symbol": "AGL",
+            "psx_symbol": "GAL",
             "item_or_service": "Parts and services",
             "is_related_party": true
           },
@@ -6588,7 +6407,7 @@
         "competitors": [
           {
             "name": "Sanofi-Aventis Pakistan Limited",
-            "psx_symbol": "SNIP",
+            "psx_symbol": "HPL",
             "source": "sector_peer",
             "reason": "Direct multinational pharmaceutical peer listed on PSX"
           },
@@ -6751,7 +6570,7 @@
           },
           {
             "name": "GlaxoSmithKline Pakistan Limited",
-            "psx_symbol": "GSK",
+            "psx_symbol": "GLAXO",
             "item_or_service": "Procurement, manufacturing and inventory management services",
             "is_related_party": true
           }
@@ -6760,7 +6579,7 @@
         "competitors": [
           {
             "name": "GlaxoSmithKline Pakistan Limited",
-            "psx_symbol": "GSK",
+            "psx_symbol": "GLAXO",
             "source": "sector_peer",
             "reason": "Direct pharmaceutical and healthcare sector peer"
           },
@@ -7410,8 +7229,8 @@
             "reason": "Direct independent power producer peer on PSX"
           },
           {
-            "name": " Lal Pir Power Limited",
-            "psx_symbol": "LALPK",
+            "name": "Lal Pir Power Limited",
+            "psx_symbol": "LPL",
             "source": "sector_peer",
             "reason": "Direct independent power producer peer on PSX"
           },
@@ -9122,7 +8941,7 @@
           },
           {
             "name": "Gadoon Textile Mills Limited",
-            "psx_symbol": "GADL",
+            "psx_symbol": "GADT",
             "item_or_service": "Cement sales",
             "is_related_party": true
           },
@@ -9135,7 +8954,7 @@
         ],
         "competitors": [
           {
-            "name": "Dany Pak Cement Limited",
+            "name": "D.G. Khan Cement Company Limited",
             "psx_symbol": "DGKC",
             "source": "sector_peer",
             "reason": "Direct cement peer in Pakistan market"
@@ -9403,43 +9222,7 @@
             "business_activity": "Foreign exchange and currency exchange services"
           }
         ],
-        "associates": [
-          {
-            "name": "Meezan Islamic Fund",
-            "psx_symbol": null,
-            "is_listed": true,
-            "ownership_pct": 9.71,
-            "business_activity": "Open-ended Islamic collective investment scheme"
-          },
-          {
-            "name": "Al Meezan Mutual Fund",
-            "psx_symbol": null,
-            "is_listed": true,
-            "ownership_pct": 6.41,
-            "business_activity": "Open-ended mutual fund scheme"
-          },
-          {
-            "name": "KSE Meezan Index Fund",
-            "psx_symbol": null,
-            "is_listed": true,
-            "ownership_pct": 10.39,
-            "business_activity": "Index tracker mutual fund"
-          },
-          {
-            "name": "Meezan Gold Fund",
-            "psx_symbol": null,
-            "is_listed": true,
-            "ownership_pct": 43.43,
-            "business_activity": "Commodity based mutual fund"
-          },
-          {
-            "name": "Meezan Asset Allocation Fund",
-            "psx_symbol": null,
-            "is_listed": true,
-            "ownership_pct": 26.27,
-            "business_activity": "Asset allocation investment fund"
-          }
-        ],
+        "associates": [],
         "suppliers": [],
         "customers": [],
         "competitors": [
@@ -9541,7 +9324,7 @@
         "associates": [
           {
             "name": "Agritech Limited",
-            "psx_symbol": "AGTL",
+            "psx_symbol": "AGL",
             "is_listed": true,
             "ownership_pct": null,
             "business_activity": "Manufacturing and sale of urea fertilizer"
@@ -9955,7 +9738,7 @@
           },
           {
             "name": "Attock Refinery Limited",
-            "psx_symbol": "ARL",
+            "psx_symbol": "ATRL",
             "is_listed": true,
             "ownership_pct": null,
             "business_activity": "Refining and sale of petroleum products"
@@ -9973,19 +9756,12 @@
             "is_listed": true,
             "ownership_pct": null,
             "business_activity": "Manufacturing and sale of cement"
-          },
-          {
-            "name": "The Attock Oil Company Limited",
-            "psx_symbol": null,
-            "is_listed": false,
-            "ownership_pct": null,
-            "business_activity": "Holding company with diversified oil interests"
           }
         ],
         "suppliers": [
           {
             "name": "Attock Refinery Limited",
-            "psx_symbol": "ARL",
+            "psx_symbol": "ATRL",
             "item_or_service": "Stores and operational reimbursements",
             "is_related_party": true
           },
@@ -10025,7 +9801,7 @@
         "competitors": [
           {
             "name": "Attock Refinery Limited",
-            "psx_symbol": "ARL",
+            "psx_symbol": "ATRL",
             "source": "sector_peer",
             "reason": "Direct PSX-listed oil refining sector peer"
           },
@@ -10092,7 +9868,7 @@
         "associates": [
           {
             "name": "Kohinoor Power Company Limited",
-            "psx_symbol": "KPCL",
+            "psx_symbol": "KOHP",
             "is_listed": true,
             "ownership_pct": 23.1,
             "business_activity": "Leasing out machinery and buildings"
@@ -10110,12 +9886,12 @@
         "competitors": [
           {
             "name": "Kohinoor Energy Limited",
-            "psx_symbol": "KEL",
+            "psx_symbol": "KOHE",
             "source": "pdf_report",
             "reason": "Common directorship and energy sector peer"
           },
           {
-            "name": "waves singer pakistan limited",
+            "name": "Waves Corporation Limited",
             "psx_symbol": "WAVES",
             "source": "sector_peer",
             "reason": "Direct appliances and electrical sector peer"
@@ -10237,14 +10013,14 @@
         ],
         "competitors": [
           {
-            "name": " Fauji Fertilizer Bin Qasim Limited",
-            "psx_symbol": "FFBL",
+            "name": "Fauji Fertilizer Bin Qasim Limited",
+            "psx_symbol": "FFC",
             "source": "sector_peer",
             "reason": "Direct Port Qasim industrial peer"
           },
           {
             "name": "Engro Corporation Limited",
-            "psx_symbol": "ENGRO",
+            "psx_symbol": null,
             "source": "sector_peer",
             "reason": "Major industrial and handling sector peer"
           },
@@ -10381,7 +10157,7 @@
             "is_related_party": true
           },
           {
-            "name": " Pak-Arab Refinery Limited",
+            "name": "Pak-Arab Refinery Limited",
             "psx_symbol": null,
             "item_or_service": "Crude oil and condensate",
             "is_related_party": true
@@ -10390,7 +10166,7 @@
         "competitors": [
           {
             "name": "Oil & Gas Development Company Limited",
-            "psx_symbol": "OGDCL",
+            "psx_symbol": "OGDC",
             "source": "sector_peer",
             "reason": "Direct E&P sector peer in Pakistan"
           },
@@ -10648,7 +10424,7 @@
           },
           {
             "name": "Pakistan International Airlines Corporation Limited",
-            "psx_symbol": "PIOC",
+            "psx_symbol": null,
             "item_or_service": "Aviation fuel (Jet Fuel)",
             "is_related_party": true
           },
@@ -10756,14 +10532,7 @@
             "business_activity": "Technology and power systems services"
           }
         ],
-        "suppliers": [
-          {
-            "name": "Crowe Hussain Chaudhury & Co Chartered Accountants",
-            "psx_symbol": null,
-            "item_or_service": "External audit services",
-            "is_related_party": false
-          }
-        ],
+        "suppliers": [],
         "customers": [],
         "competitors": [
           {
@@ -10975,7 +10744,7 @@
           },
           {
             "name": "United Brands Limited",
-            "psx_symbol": "UBL",
+            "psx_symbol": "UBDL",
             "item_or_service": "Commercial and distribution products",
             "is_related_party": true
           }
