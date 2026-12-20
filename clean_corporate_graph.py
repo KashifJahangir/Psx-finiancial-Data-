@@ -1,12 +1,10 @@
 #!/usr/bin/env python3
 """
-PSX Corporate Graph Cleaner & Ticker Validator (v2.1)
-- Uses official {SYMBOL: Full Legal Name} directory from financials.psx.com.pk + JSON
-- Uses Jaccard similarity (>= 0.60) on full non-legal-suffix tokens:
-    * Keeps valid tickers like NRL, PRL, PPL, SYS, NATF, ISL, PCAL, JSBL, JSGCL, JSIL
-    * Blocks cross-links (Tariq Glass != TRG, Atlas Insurance != AICL)
-    * Blocks unlisted group entities (Maple Leaf Power != MLCF, Arif Habib Dolmen REIT != AHCL)
-- Only checks competitor NAME (never reason) for placeholder patterns
+PSX Corporate Graph Cleaner & Ticker Validator (v2.2)
+- Keeps BOTH financials.psx.com.pk dropdown names AND JSON company_name aliases per symbol
+- Validates tickers via exact normalized overrides + Jaccard similarity (>= 0.60)
+- Only matches bare ticker names when ALL-CAPS (prevents UK brand "Next" -> NEXT)
+- Preserves Pakistani "Co. Ltd." public companies while blocking foreign "Co., Ltd." / Pvt / LLC / FZE
 - Zero Gemini API calls required.
 """
 
@@ -14,7 +12,7 @@ import csv
 import json
 import re
 from pathlib import Path
-from typing import Dict, Optional, Tuple
+from typing import Dict, List, Optional, Tuple
 
 import requests
 from bs4 import BeautifulSoup
@@ -27,22 +25,21 @@ HTTP_HEADERS = {
     )
 }
 
-# Only strip generic legal/country boilerplate—keep sector words for accurate Jaccard matching
 LEGAL_SUFFIXES = {
     "limited", "ltd", "private", "pvt", "company", "co", "the", "and", "of",
     "for", "in", "pakistan", "pak", "corp", "corporation", "inc", "llc",
 }
 
 # Private or foreign legal suffixes -> NEVER listed on PSX
+# Note: requires comma in "Co., Ltd" so Pakistani "Co. Ltd." public companies are NOT blocked
 PRIVATE_OR_FOREIGN_RE = re.compile(
     r"(?:\(\s*(?:private|pvt\.?)\s*\)|\bpvt\.?\s+ltd|\bprivate\s+limited\b|"
     r"\bllc\b|\bfze\b|\bfzco\b|\bdmcc\b|\bb\.v\.?\b|\bgmbh\b|\bs\.a\.l\.?\b|"
     r"\bs\.a\.?\b|\bpte\.?\b|\bpty\.?\b|\binc\.?\b|\bplc\b|\bkgaa\b|\ba/s\b|"
-    r"\bw\.l\.l\.?\b|\bco\.,?\s*ltd\b|\b-\s*aop\b)",
+    r"\bw\.l\.l\.?\b|\bco\.,\s*ltd\b|\b-\s*aop\b)",
     re.IGNORECASE,
 )
 
-# Exact normalized-name overrides (matched strictly on normalized full name, NOT loose substring)
 EXACT_NAME_OVERRIDES: Dict[str, Tuple[Optional[str], bool]] = {
     "sngpl": ("SNGP", True),
     "sui northern gas pipelines": ("SNGP", True),
@@ -57,12 +54,14 @@ EXACT_NAME_OVERRIDES: Dict[str, Tuple[Optional[str], bool]] = {
     "kohinoor power": ("KOHP", True),
     "nishat packaging": (None, False),
     "attock gen": (None, False),
+    "attock oil": (None, False),
     "attock refinery": ("ATRL", True),
-    "attock oil": ("ATRL", True),
     "national refinery": ("NRL", True),
     "pakistan refinery": ("PRL", True),
     "pakistan petroleum": ("PPL", True),
     "oil gas development": ("OGDC", True),
+    "mari energies": ("MARI", True),
+    "mari petroleum": ("MARI", True),
     "searle": ("SEARL", True),
     "gul ahmed textile mills": ("GATM", True),
     "gatron industries": ("GATI", True),
@@ -83,6 +82,8 @@ EXACT_NAME_OVERRIDES: Dict[str, Tuple[Optional[str], bool]] = {
     "premier sugar mills distillery": ("PMRS", True),
     "mirpurkhas sugar mills": ("MIRKS", True),
     "engro": (None, False),
+    "engro fertilizer": ("EFERT", True),
+    "engro fertilizers": ("EFERT", True),
     "dawood hercules": ("ENGROH", True),
     "engro holdings": ("ENGROH", True),
     "dawood lawrencepur": ("DLL", True),
@@ -105,6 +106,7 @@ EXACT_NAME_OVERRIDES: Dict[str, Tuple[Optional[str], bool]] = {
     "colgate palmolive": ("COLG", True),
     "citi pharma": ("CPHL", True),
     "glaxosmithkline": ("GLAXO", True),
+    "haleon": ("HALEON", True),
     "baluchistan glass": ("BGL", True),
     "balochistan glass": ("BGL", True),
     "tariq glass industries": ("TGL", True),
@@ -122,6 +124,8 @@ EXACT_NAME_OVERRIDES: Dict[str, Tuple[Optional[str], bool]] = {
     "engro foods": ("FCEPL", True),
     "shezan international": ("SHEZ", True),
     "at tahur": ("PREMA", True),
+    "mitchell s fruit farms": ("MFFL", True),
+    "mitchels fruit farms": ("MFFL", True),
     "power cement": ("POWER", True),
     "tri pack films": ("TRIPF", True),
     "blessed textiles": ("BTL", True),
@@ -133,8 +137,12 @@ EXACT_NAME_OVERRIDES: Dict[str, Tuple[Optional[str], bool]] = {
     "nishat chunian power": ("NCPL", True),
     "pakistan oxygen": ("PAKOXY", True),
     "ecopack": ("ECOP", True),
+    "agha steel industries": ("AGHA", True),
     "amreli steels": ("ASTL", True),
     "aisha steel mills": ("ASL", True),
+    "siddiqsons tinplate": ("STPL", True),
+    "siddiqsons tin plate": ("STPL", True),
+    "waves": ("WAVES", True),
     "fazal cloth mills": ("FZCM", True),
     "crescent jute products": ("CJPL", True),
     "premier insurance": ("PINL", True),
@@ -195,7 +203,7 @@ EXACT_NAME_OVERRIDES: Dict[str, Tuple[Optional[str], bool]] = {
     "shakarganj": ("SML", True),
     "al meezan investment management": (None, False),
     "central depository": (None, False),
-    "pakistan credit rating agency": (None, False),
+    "pakistan credit rating agency": ("GEMPACRA", True),
     "dic": (None, False),
     "salfi textile mills": ("SALT", True),
     "tata textile mills": ("TATM", True),
@@ -253,7 +261,6 @@ EMPLOYEE_FUND_PATTERNS = [
     r"empowerment\s+trust",
 ]
 
-# Checked ONLY against competitor NAME (never reason!)
 PLACEHOLDER_COMPETITOR_NAME_PATTERNS = [
     r"sector\s+peers?$",
     r"\blimited\s+peer$",
@@ -283,14 +290,23 @@ def jaccard(a: set, b: set) -> float:
     return len(a & b) / len(a | b)
 
 
-def build_official_psx_directory(stocks: Dict[str, dict]) -> Dict[str, str]:
-    """Combines full legal names from financials.psx.com.pk dropdown + existing JSON."""
-    directory: Dict[str, str] = {}
+def build_official_psx_directory(stocks: Dict[str, dict]) -> Dict[str, List[str]]:
+    """Stores BOTH JSON company_name AND financials.psx.com.pk dropdown name per symbol."""
+    directory: Dict[str, List[str]] = {}
+
+    def add_alias(sym: str, label: str):
+        sym = sym.upper().strip()
+        label = label.strip()
+        if not sym or not label:
+            return
+        lst = directory.setdefault(sym, [])
+        if label not in lst:
+            lst.append(label)
 
     for sym, entry in stocks.items():
         d = entry.get("data")
         if isinstance(d, dict) and d.get("company_name"):
-            directory[sym.upper()] = d["company_name"].strip()
+            add_alias(sym, d["company_name"])
 
     try:
         resp = requests.get(f"{FIN_BASE}/", headers=HTTP_HEADERS, timeout=(10, 25))
@@ -305,11 +321,11 @@ def build_official_psx_directory(stocks: Dict[str, dict]) -> Dict[str, str]:
                 clean_label = re.sub(rf"\s*\({re.escape(val)}\)\s*$", "", label, flags=re.I)
                 clean_label = re.sub(rf"^{re.escape(val)}\s*[-–—:]\s*", "", clean_label, flags=re.I).strip()
                 if clean_label:
-                    directory[val] = clean_label
+                    add_alias(val, clean_label)
                     added += 1
-        print(f"Loaded {len(directory)} official PSX symbol->name mappings ({added} from financials.psx.com.pk).")
+        print(f"Loaded {len(directory)} official PSX symbols ({added} dropdown labels).")
     except Exception as e:
-        print(f"[WARN] Could not fetch financials.psx.com.pk ({e}). Using {len(directory)} names from JSON + overrides.")
+        print(f"[WARN] Could not fetch financials.psx.com.pk ({e}). Using {len(directory)} symbols from JSON.")
 
     return directory
 
@@ -317,43 +333,38 @@ def build_official_psx_directory(stocks: Dict[str, dict]) -> Dict[str, str]:
 def validate_symbol(
     name: str,
     raw_symbol: Optional[str],
-    official_dir: Dict[str, str],
-    dir_tokens: Dict[str, set],
+    official_dir: Dict[str, List[str]],
+    dir_tokens: Dict[str, List[set]],
 ) -> Tuple[Optional[str], bool]:
-    """Strictly validates PSX ticker via exact override + Jaccard similarity (>= 0.60)."""
     clean_name = (name or "").strip()
 
-    # 1. Private / foreign entities are NEVER listed on PSX
     if PRIVATE_OR_FOREIGN_RE.search(clean_name):
         return None, False
 
-    # 2. Exact normalized override (no loose substring collisions)
     norm = normalized_key(clean_name)
     if norm in EXACT_NAME_OVERRIDES:
         return EXACT_NAME_OVERRIDES[norm]
 
-    # 3. Direct symbol match (when entity name itself is a ticker like "NML", "GATM", "BOK")
-    sym = (raw_symbol or "").strip().upper() or None
-    if clean_name.upper() in official_dir:
-        return clean_name.upper(), True
+    # Only match bare ticker names if ALL-CAPS (e.g., "NML", "BOK", NOT "Next")
+    if clean_name.isupper() and clean_name in official_dir:
+        return clean_name, True
 
+    sym = (raw_symbol or "").strip().upper() or None
     name_toks = core_tokens(clean_name)
 
-    # 4. Validate candidate symbol strictly via Jaccard >= 0.60
-    if sym and sym in official_dir:
-        off_toks = dir_tokens.get(sym, set())
-        if jaccard(name_toks, off_toks) >= 0.60:
+    if sym and sym in dir_tokens:
+        if any(jaccard(name_toks, off_toks) >= 0.60 for off_toks in dir_tokens[sym]):
             return sym, True
 
-    # 5. High-confidence lookup across official directory (Jaccard >= 0.70)
     if name_toks:
         best_sym = None
         best_score = 0.0
-        for cand_sym, off_toks in dir_tokens.items():
-            score = jaccard(name_toks, off_toks)
-            if score >= 0.70 and score > best_score:
-                best_score = score
-                best_sym = cand_sym
+        for cand_sym, toks_list in dir_tokens.items():
+            for off_toks in toks_list:
+                score = jaccard(name_toks, off_toks)
+                if score >= 0.70 and score > best_score:
+                    best_score = score
+                    best_sym = cand_sym
         if best_sym:
             return best_sym, True
 
@@ -394,8 +405,8 @@ def is_mutual_fund_associate(name: str, activity: str, sector: str) -> bool:
 
 def clean_company_data(
     data: dict,
-    official_dir: Dict[str, str],
-    dir_tokens: Dict[str, set],
+    official_dir: Dict[str, List[str]],
+    dir_tokens: Dict[str, List[set]],
     stats: dict,
 ) -> dict:
     if not isinstance(data, dict):
@@ -506,7 +517,7 @@ def clean_company_data(
         clean_cust.append(cust)
     data["customers"] = clean_cust
 
-    # 5. Competitors (check ONLY competitor NAME for placeholders, never reason!)
+    # 5. Competitors
     seen = set()
     clean_comp = []
     for comp in data.get("competitors") or []:
@@ -543,7 +554,10 @@ def main():
     wrapper = json.loads(db_path.read_text(encoding="utf-8"))
     stocks = wrapper.get("stocks", {})
     official_dir = build_official_psx_directory(stocks)
-    dir_tokens = {sym: core_tokens(name) for sym, name in official_dir.items()}
+    dir_tokens = {
+        sym: [core_tokens(alias) for alias in aliases]
+        for sym, aliases in official_dir.items()
+    }
 
     stats = {
         "companies_cleaned": 0,
@@ -588,7 +602,7 @@ def main():
                 "updated_at": entry.get("updated_at", ""),
             })
 
-    print("\n=== CLEAN REPORT (v2.1) ===")
+    print("\n=== CLEAN REPORT (v2.2) ===")
     for k, v in stats.items():
         print(f"  {k}: {v}")
     print(f"Saved cleaned DB -> {db_path}")
