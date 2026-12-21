@@ -1,6 +1,50 @@
 {
-  "updated_at_utc": "2026-12-21T21:15:49.942772+00:00",
+  "updated_at_utc": "2026-12-21T21:19:28.200403+00:00",
   "insider_transactions": [
+    {
+      "date": "2026-12-21",
+      "symbol": "AKBL",
+      "insider_name": "Askari Bank Limited",
+      "role": "CEO / Executive",
+      "action": "DISCLOSED",
+      "shares": null,
+      "price": null,
+      "post_holding_pct": null,
+      "source_pdf_url": "https://dps.psx.com.pk/download/document/291400.pdf"
+    },
+    {
+      "date": "2026-12-21",
+      "symbol": "DADX",
+      "insider_name": "Dadex Eternit Limited",
+      "role": "CEO / Executive",
+      "action": "DISCLOSED",
+      "shares": null,
+      "price": null,
+      "post_holding_pct": null,
+      "source_pdf_url": null
+    },
+    {
+      "date": "2026-12-21",
+      "symbol": "WAFI",
+      "insider_name": "Wafi Energy Pakistan Limited",
+      "role": "CEO / Executive",
+      "action": "DISCLOSED",
+      "shares": null,
+      "price": null,
+      "post_holding_pct": null,
+      "source_pdf_url": null
+    },
+    {
+      "date": "2026-12-21",
+      "symbol": "MEHT",
+      "insider_name": "Mehmood Textile Mills Limited",
+      "role": "CEO / Executive",
+      "action": "DISCLOSED",
+      "shares": null,
+      "price": null,
+      "post_holding_pct": null,
+      "source_pdf_url": "https://dps.psx.com.pk/download/document/291387.pdf"
+    },
     {
       "date": "2026-12-18",
       "symbol": "SHFA",
@@ -22,50 +66,6 @@
       "price": null,
       "post_holding_pct": null,
       "source_pdf_url": null
-    },
-    {
-      "date": "2026-12-17",
-      "symbol": "CSIL",
-      "insider_name": "Crescent Star Insurance Limited",
-      "role": "CEO / Executive",
-      "action": "DISCLOSED",
-      "shares": null,
-      "price": null,
-      "post_holding_pct": null,
-      "source_pdf_url": "https://dps.psx.com.pk/download/document/291225.pdf"
-    },
-    {
-      "date": "2026-12-17",
-      "symbol": "POL",
-      "insider_name": "Pakistan Oilfields Limited",
-      "role": "CEO / Executive",
-      "action": "DISCLOSED",
-      "shares": null,
-      "price": null,
-      "post_holding_pct": null,
-      "source_pdf_url": "https://dps.psx.com.pk/download/document/291172.pdf"
-    },
-    {
-      "date": "2026-12-17",
-      "symbol": "TPL",
-      "insider_name": "TPL Corp Limited",
-      "role": "CEO / Executive",
-      "action": "DISCLOSED",
-      "shares": null,
-      "price": null,
-      "post_holding_pct": null,
-      "source_pdf_url": null
-    },
-    {
-      "date": "2026-12-17",
-      "symbol": "CSIL",
-      "insider_name": "Crescent Star Insurance Limited",
-      "role": "CEO / Executive",
-      "action": "DISCLOSED",
-      "shares": null,
-      "price": null,
-      "post_holding_pct": null,
-      "source_pdf_url": "https://dps.psx.com.pk/download/document/291169.pdf"
     }
   ],
   "major_shareholding": {
