@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """
-PSX Long-Term & Short-Term Investments Extractor (v1.2)
-- Reads latest Annual Report PDFs from financials.psx.com.pk (or cached URLs in psx_corporate_graph.json)
-- Targets ONLY Long-Term Investments & Short-Term Investments note pages
-- Uses gemini-3.5-flash-lite with rate-limit pacing + exponential backoff retries
+PSX Long-Term & Short-Term Investments Extractor (v1.3)
+- Supports single GEMINI_API_KEY or comma-separated GEMINI_API_KEYS rotation
+- Circuit breaker: stops immediately when daily 429 quota is exhausted (no wasted Actions minutes)
+- Retries transient 502/503/504 errors from financials.psx.com.pk
+- Auto-fixes common PSX investee spelling variants & upgrades misclassified listed equities
 - Resumable: skips completed, scanned_pdf, no_annual_pdf_found, and no_investment_notes_found
 """
 
@@ -37,10 +38,15 @@ OUTPUT_JSON = Path("output/psx_investments_portfolio.json")
 OUTPUT_CSV = Path("output/investments_summary.csv")
 CORP_GRAPH_JSON = Path("output/psx_corporate_graph.json")
 
-# Global pace-limiter for Gemini API calls (avoids 429 RPM/TPM bursts)
+GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-3.5-flash-lite")
+
+# Rate-limit & circuit-breaker state
 GEMINI_LOCK = threading.Lock()
 LAST_GEMINI_CALL = 0.0
-MIN_SECONDS_BETWEEN_CALLS = 4.5
+MIN_SECONDS_BETWEEN_CALLS = 5.0
+CONSECUTIVE_429 = 0
+MAX_CONSECUTIVE_429 = 3
+QUOTA_EXHAUSTED_EVENT = threading.Event()
 
 INVESTMENT_KEYWORDS = [
     ("long term investments", 8),
@@ -75,14 +81,122 @@ LEGAL_SUFFIXES = {
 
 PRIVATE_OR_FOREIGN_RE = re.compile(
     r"(?:\(\s*(?:private\vert{}pvt\.?)\s*\)|\bpvt\.?\s+ltd|\bprivate\s+limited\b|"
-    r"\bllc\b|\bfze\b|\bfzco\b|\bdmcc\b|\bb\.v\.?\b|\bgmbh\b|\bpte\.?\b|\binc\.?\b)",
+    r"\bllc\b|\bfze\b|\bfzco\b|\bdmcc\b|\bb\.v\.?\b|\bgmbh\b|\bpte\.?\b|\binc\.?\b|"
+    r"\bco\.,\s*ltd\b)",
     re.IGNORECASE,
 )
+
+# Common OCR/report spelling variants for PSX-listed investees
+EXACT_NAME_OVERRIDES: Dict[str, Optional[str]] = {
+    "indus motors": "INDU",
+    "indus motor": "INDU",
+    "engro fertilizer": "EFERT",
+    "engro fertilizers": "EFERT",
+    "engro holding": "ENGROH",
+    "engro holdings": "ENGROH",
+    "dawood hercules": "ENGROH",
+    "abot laboratories": "ABOT",
+    "abbott laboratories": "ABOT",
+    "hinoon laboratories": "HINOON",
+    "highnoon laboratories": "HINOON",
+    "servis industries": "SRVI",
+    "service industries": "SRVI",
+    "mcb investment management": "MCBIM",
+    "lse capital": "LSECL",
+    "lse ventures": "LSEVL",
+    "lse financial services": "LSEFSL",
+    "mari energies": "MARI",
+    "mari petroleum": "MARI",
+    "haleon": "HALEON",
+    "glaxosmithkline": "GLAXO",
+    "fatima fertilizer": "FATIMA",
+    "fauji fertilizer": "FFC",
+    "fauji fertilizer bin qasim": "FFC",
+    "sui northern gas pipelines": "SNGP",
+    "sui southern gas": "SSGC",
+    "national refinery": "NRL",
+    "attock refinery": "ATRL",
+    "pakistan refinery": "PRL",
+    "pakistan petroleum": "PPL",
+    "oil gas development": "OGDC",
+    "pakistan state oil": "PSO",
+    "attock petroleum": "APL",
+    "lucky cement": "LUCK",
+    "d g khan cement": "DGKC",
+    "dg khan cement": "DGKC",
+    "maple leaf cement factory": "MLCF",
+    "cherat cement": "CHCC",
+    "fauji cement": "FCCL",
+    "bestway cement": "BWCL",
+    "cherat packaging": "CPPL",
+    "century paper board mills": "CEPB",
+    "ferozsons laboratories": "FEROZ",
+    "tariq glass industries": "TGL",
+    "wafi energy": "WAFI",
+    "international industries": "INIL",
+    "international steels": "ISL",
+    "systems": "SYS",
+    "nishat mills": "NML",
+    "lalpir power": "LPL",
+    "pakgen power": "PKGP",
+    "hub power": "HUBC",
+    "mcb bank": "MCB",
+    "united bank": "UBL",
+    "habib bank": "HBL",
+    "meezan bank": "MEBL",
+    "allied bank": "ABL",
+    "national bank": "NBP",
+    "bank alfalah": "BAFL",
+    "bank al habib": "BAHL",
+    "askari bank": "AKBL",
+    "adamjee insurance": "AICL",
+    "efu general insurance": "EFUG",
+    "efu life assurance": "EFUL",
+    "jubilee life insurance": "JLICL",
+    "jubilee general insurance": "JGICL",
+    "atlas honda": "ATLH",
+    "atlas battery": "ATBA",
+    "honda atlas cars": "HCAR",
+    "shahmurad sugar mills": "SHSML",
+    "premier sugar mills distillery": "PMRS",
+    "javedan": "JVDC",
+    "arif habib": "AHL",
+    "arif habib corporation": "AHCL",
+    "pakistan stock exchange": "PSX",
+}
+
+
+class KeyRotator:
+    def __init__(self, keys: List[str]):
+        self.keys = keys
+        self.idx = 0
+        self.clients = [genai.Client(api_key=k) for k in keys]
+        self.lock = threading.Lock()
+
+    def current(self) -> Tuple[int, genai.Client]:
+        with self.lock:
+            return self.idx, self.clients[self.idx]
+
+    def rotate(self, failed_idx: int) -> bool:
+        """Rotates to the next API key if available. Returns False if all keys exhausted."""
+        with self.lock:
+            if self.idx != failed_idx:
+                return True  # Another thread already rotated
+            if self.idx + 1 < len(self.clients):
+                self.idx += 1
+                print(f"  [KEY ROTATE] Switching to API key #{self.idx + 1}/{len(self.clients)}")
+                return True
+            return False
 
 
 def core_tokens(name: str) -> set:
     words = re.findall(r"[a-z0-9]+", (name or "").lower())
     return {w for w in words if len(w) >= 2 and w not in LEGAL_SUFFIXES}
+
+
+def normalized_key(name: str) -> str:
+    words = re.findall(r"[a-z0-9]+", (name or "").lower())
+    return " ".join(w for w in words if w not in LEGAL_SUFFIXES)
 
 
 def jaccard(a: set, b: set) -> float:
@@ -142,6 +256,10 @@ def validate_psx_symbol(
     if not clean_name or PRIVATE_OR_FOREIGN_RE.search(clean_name):
         return None
 
+    norm = normalized_key(clean_name)
+    if norm in EXACT_NAME_OVERRIDES:
+        return EXACT_NAME_OVERRIDES[norm]
+
     if clean_name.isupper() and clean_name in official_dir:
         return clean_name
 
@@ -177,6 +295,22 @@ def get_cached_pdf_metas() -> Dict[str, dict]:
         except Exception:
             pass
     return metas
+
+
+def download_pdf_with_retry(url: str) -> bytes:
+    last_err = None
+    for attempt in range(1, 4):
+        try:
+            r = requests.get(url, headers=HTTP_HEADERS, timeout=(15, 60))
+            if r.status_code in (502, 503, 504):
+                raise requests.HTTPError(f"{r.status_code} Server Error for url: {url}")
+            r.raise_for_status()
+            return r.content
+        except Exception as e:
+            last_err = e
+            if attempt < 3:
+                time.sleep(3 * attempt)
+    raise last_err
 
 
 def fetch_latest_annual_pdf_meta(symbol: str) -> Optional[dict]:
@@ -294,35 +428,54 @@ def parse_json_safe(raw_text: str) -> dict:
     return json.loads(txt)
 
 
-def call_gemini_extract(client: genai.Client, symbol: str, excerpt: str) -> dict:
-    global LAST_GEMINI_CALL
+def call_gemini_extract(rotator: KeyRotator, symbol: str, excerpt: str) -> dict:
+    global LAST_GEMINI_CALL, CONSECUTIVE_429
     prompt = EXTRACTION_PROMPT.format(symbol=symbol, excerpt=excerpt)
     last_err = None
 
-    for attempt in range(1, 5):
+    for attempt in range(1, 4):
+        if QUOTA_EXHAUSTED_EVENT.is_set():
+            raise RuntimeError("DAILY_QUOTA_CIRCUIT_OPEN")
+
         with GEMINI_LOCK:
             wait = MIN_SECONDS_BETWEEN_CALLS - (time.time() - LAST_GEMINI_CALL)
             if wait > 0:
                 time.sleep(wait)
             LAST_GEMINI_CALL = time.time()
 
+        key_idx, client = rotator.current()
         try:
             resp = client.models.generate_content(
-                model="gemini-3.5-flash-lite",
+                model=GEMINI_MODEL,
                 contents=prompt,
                 config=types.GenerateContentConfig(
                     response_mime_type="application/json",
                     temperature=0.0,
                 ),
             )
+            with GEMINI_LOCK:
+                CONSECUTIVE_429 = 0
             return parse_json_safe(resp.text)
         except Exception as e:
             last_err = e
             msg = str(e)
-            if any(code in msg for code in ("429", "RESOURCE_EXHAUSTED", "503", "UNAVAILABLE", "DEADLINE_EXCEEDED")):
-                backoff = 10 * attempt
-                print(f"  [RETRY {attempt}/4] {symbol} rate-limited/transient error, sleeping {backoff}s...")
-                time.sleep(backoff)
+            if "429" in msg or "RESOURCE_EXHAUSTED" in msg:
+                # Try rotating to another key first
+                if rotator.rotate(key_idx):
+                    continue
+                if attempt < 3:
+                    backoff = 12 * attempt
+                    print(f"  [RETRY {attempt}/3] {symbol} 429 rate-limit, sleeping {backoff}s...")
+                    time.sleep(backoff)
+                    continue
+                with GEMINI_LOCK:
+                    CONSECUTIVE_429 += 1
+                    if CONSECUTIVE_429 >= MAX_CONSECUTIVE_429:
+                        QUOTA_EXHAUSTED_EVENT.set()
+                        print("\n[CIRCUIT BREAKER] Daily Gemini quota exhausted. Stopping early to save progress.")
+                raise
+            if any(code in msg for code in ("503", "UNAVAILABLE", "DEADLINE_EXCEEDED")):
+                time.sleep(10 * attempt)
                 continue
             raise
 
@@ -332,10 +485,13 @@ def call_gemini_extract(client: genai.Client, symbol: str, excerpt: str) -> dict
 def process_symbol(
     symbol: str,
     meta: Optional[dict],
-    client: genai.Client,
+    rotator: KeyRotator,
     official_dir: Dict[str, List[str]],
     dir_tokens: Dict[str, List[set]],
-) -> Tuple[str, dict]:
+) -> Tuple[str, Optional[dict]]:
+    if QUOTA_EXHAUSTED_EVENT.is_set():
+        return symbol, None  # Do not overwrite existing entry
+
     now_iso = datetime.now().strftime("%Y-%m-%dT%H:%M:%S")
     if not meta or not meta.get("pdf_url"):
         meta = fetch_latest_annual_pdf_meta(symbol)
@@ -349,9 +505,8 @@ def process_symbol(
         }
 
     try:
-        r = requests.get(meta["pdf_url"], headers=HTTP_HEADERS, timeout=(15, 60))
-        r.raise_for_status()
-        if not r.content.startswith(b"%PDF"):
+        pdf_bytes = download_pdf_with_retry(meta["pdf_url"])
+        if not pdf_bytes.startswith(b"%PDF"):
             return symbol, {
                 "status": "invalid_pdf",
                 "message": "Downloaded file is not a valid PDF",
@@ -360,7 +515,7 @@ def process_symbol(
                 "data": None,
             }
 
-        excerpt, pages, status_flag = extract_investment_pages(r.content)
+        excerpt, pages, status_flag = extract_investment_pages(pdf_bytes)
         if status_flag != "ok":
             return symbol, {
                 "status": status_flag,
@@ -370,7 +525,7 @@ def process_symbol(
                 "data": None,
             }
 
-        extracted = call_gemini_extract(client, symbol, excerpt)
+        extracted = call_gemini_extract(rotator, symbol, excerpt)
         extracted["source_pages"] = pages
 
         for key in ("long_term_investments", "short_term_investments"):
@@ -380,10 +535,14 @@ def process_symbol(
                 if not inv_name:
                     continue
                 item["investee_name"] = inv_name
-                if item.get("category") == "listed_equity":
-                    item["psx_symbol"] = validate_psx_symbol(
+                cat = item.get("category")
+                if cat in ("listed_equity", "unlisted_equity"):
+                    sym_match = validate_psx_symbol(
                         inv_name, item.get("psx_symbol"), official_dir, dir_tokens
                     )
+                    item["psx_symbol"] = sym_match
+                    if sym_match and cat == "unlisted_equity":
+                        item["category"] = "listed_equity"
                 else:
                     item["psx_symbol"] = None
                 cleaned.append(item)
@@ -397,6 +556,8 @@ def process_symbol(
             "data": extracted,
         }
     except Exception as e:
+        if "DAILY_QUOTA_CIRCUIT_OPEN" in str(e):
+            return symbol, None
         return symbol, {
             "status": "extraction_error",
             "message": str(e)[:200],
@@ -447,17 +608,18 @@ def save_outputs(db: dict):
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--symbols", type=str, default="", help="Comma-separated PSX symbols (e.g., BWCL,LUCK,UBL)")
-    parser.add_argument("--limit", type=int, default=50, help="Max pending stocks to process in this run")
-    parser.add_argument("--workers", type=int, default=3, help="Parallel worker threads for PDF downloads")
+    parser.add_argument("--symbols", type=str, default="", help="Comma-separated PSX symbols")
+    parser.add_argument("--limit", type=int, default=60, help="Max pending stocks to process in this run")
+    parser.add_argument("--workers", type=int, default=2, help="Parallel worker threads")
     parser.add_argument("--force", action="store_true", help="Re-process already completed symbols")
     args = parser.parse_args()
 
-    api_key = os.environ.get("GEMINI_API_KEY")
-    if not api_key:
-        raise RuntimeError("GEMINI_API_KEY environment variable is required.")
+    raw_keys = os.environ.get("GEMINI_API_KEYS") or os.environ.get("GEMINI_API_KEY") or ""
+    keys = [k.strip() for k in raw_keys.split(",") if k.strip()]
+    if not keys:
+        raise RuntimeError("GEMINI_API_KEY or GEMINI_API_KEYS environment variable is required.")
 
-    client = genai.Client(api_key=api_key)
+    rotator = KeyRotator(keys)
     official_dir = fetch_official_psx_directory()
     dir_tokens = {
         sym: [core_tokens(alias) for alias in aliases]
@@ -472,6 +634,24 @@ def main():
 
     stocks = db.setdefault("stocks", {})
 
+    # Re-validate PSX symbols on already completed records (zero API calls)
+    for entry in stocks.values():
+        d = entry.get("data")
+        if entry.get("status") == "completed" and isinstance(d, dict):
+            for key in ("long_term_investments", "short_term_investments"):
+                for item in d.get(key) or []:
+                    cat = item.get("category")
+                    if cat in ("listed_equity", "unlisted_equity"):
+                        sym_match = validate_psx_symbol(
+                            item.get("investee_name", ""),
+                            item.get("psx_symbol"),
+                            official_dir,
+                            dir_tokens,
+                        )
+                        item["psx_symbol"] = sym_match
+                        if sym_match and cat == "unlisted_equity":
+                            item["category"] = "listed_equity"
+
     skip_statuses = ("completed", "scanned_pdf", "no_annual_pdf_found", "no_investment_notes_found")
     if args.symbols.strip():
         target_symbols = [s.strip().upper() for s in args.symbols.split(",") if s.strip()]
@@ -485,16 +665,18 @@ def main():
                 if stocks.get(s, {}).get("status") not in skip_statuses
             ][: args.limit]
 
-    print(f"Processing {len(target_symbols)} symbols (workers={args.workers})...")
+    print(f"Processing up to {len(target_symbols)} symbols (keys={len(keys)}, workers={args.workers}, model={GEMINI_MODEL})...")
 
     with ThreadPoolExecutor(max_workers=args.workers) as pool:
         futures = {
-            pool.submit(process_symbol, sym, cached_metas.get(sym), client, official_dir, dir_tokens): sym
+            pool.submit(process_symbol, sym, cached_metas.get(sym), rotator, official_dir, dir_tokens): sym
             for sym in target_symbols
         }
         done_count = 0
         for fut in as_completed(futures):
             sym, result = fut.result()
+            if result is None:
+                continue
             stocks[sym] = result
             done_count += 1
             d = result.get("data") or {}
@@ -502,7 +684,7 @@ def main():
             st = len(d.get("short_term_investments") or [])
             extra = f" | {result['message']}" if result["status"] == "extraction_error" else ""
             print(f"[{done_count}/{len(target_symbols)}] {sym}: {result['status']} (LT={lt}, ST={st}){extra}")
-            if done_count % 10 == 0:
+            if done_count % 5 == 0:
                 save_outputs(db)
 
     save_outputs(db)
