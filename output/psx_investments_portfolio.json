@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-21T05:22:58",
+  "updated_at": "2026-12-21T07:43:14",
   "summary": {
-    "total_stocks": 161,
-    "completed": 23,
-    "failed_or_pending": 138
+    "total_stocks": 174,
+    "completed": 32,
+    "failed_or_pending": 142
   },
   "stocks": {
     "AASM": {
@@ -1364,16 +1364,41 @@
       "data": null
     },
     "AKZO": {
-      "status": "extraction_error",
-      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+      "status": "completed",
+      "message": "OK",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=145599",
         "period": "2019",
         "posting_date": "2020-04-09",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T04:54:42",
-      "data": null
+      "updated_at": "2026-12-21T07:05:34",
+      "data": {
+        "symbol": "AKZO",
+        "company_name": "AkzoNobel Pakistan Limited",
+        "as_of_date": "2019-12-31",
+        "period_label": "FY2019",
+        "currency_unit": "PKR in thousands",
+        "long_term_investments": [],
+        "short_term_investments": [],
+        "total_long_term_value": 0,
+        "total_short_term_value": 0,
+        "extraction_notes": "No explicit long-term or short-term investment schedules (such as investments in subsidiaries, associates, or marketable securities) were disclosed in the provided annual report excerpt pages, excluding retirement benefit plan assets disclosures.",
+        "source_pages": [
+          55,
+          58,
+          66,
+          67,
+          68,
+          73,
+          74,
+          83,
+          91,
+          98,
+          100,
+          102
+        ]
+      }
     },
     "ALAC": {
       "status": "scanned_pdf",
@@ -1867,16 +1892,82 @@
       "data": null
     },
     "ALTN": {
-      "status": "extraction_error",
-      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+      "status": "completed",
+      "message": "OK",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=260926",
         "period": "2025",
         "posting_date": "2025-10-03",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T04:54:42",
-      "data": null
+      "updated_at": "2026-12-21T07:05:34",
+      "data": {
+        "symbol": "ALTN",
+        "company_name": "Altern Energy Limited",
+        "as_of_date": "2025-06-30",
+        "period_label": "FY2025",
+        "currency_unit": "PKR in thousand",
+        "long_term_investments": [],
+        "short_term_investments": [
+          {
+            "investee_name": "NBP Income Fund Cash Plan - II",
+            "psx_symbol": null,
+            "category": "mutual_fund",
+            "classification": "FVTPL",
+            "shares_or_units": 0,
+            "cost_value": null,
+            "carrying_or_market_value": 0,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "NBP Islamic Daily Dividend Fund",
+            "psx_symbol": null,
+            "category": "mutual_fund",
+            "classification": "FVTPL",
+            "shares_or_units": 4806,
+            "cost_value": null,
+            "carrying_or_market_value": 48,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "NBP Money Market Fund",
+            "psx_symbol": null,
+            "category": "mutual_fund",
+            "classification": "FVTPL",
+            "shares_or_units": 831869528,
+            "cost_value": null,
+            "carrying_or_market_value": 95200,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "HBL Asset Management Limited",
+            "psx_symbol": null,
+            "category": "mutual_fund",
+            "classification": "FVTPL",
+            "shares_or_units": 5563983,
+            "cost_value": null,
+            "carrying_or_market_value": 575052,
+            "ownership_pct": null
+          }
+        ],
+        "total_long_term_value": 3204510,
+        "total_short_term_value": 670300,
+        "extraction_notes": "Extracted from Notes 7 and 11.1 in the financial statements. Note 7 lists Long term investment at 3,204,510 thousand rupees (details of subsidiary/associate not fully broken down into individual line items in the text excerpt). Short term investments are detailed in Note 11.1.",
+        "source_pages": [
+          35,
+          39,
+          46,
+          58,
+          66,
+          70,
+          71,
+          73,
+          109,
+          132,
+          133,
+          144
+        ]
+      }
     },
     "AMBL": {
       "status": "scanned_pdf",
@@ -1891,16 +1982,36 @@
       "data": null
     },
     "AMTEX": {
-      "status": "extraction_error",
-      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+      "status": "completed",
+      "message": "OK",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261814",
         "period": "2025",
         "posting_date": "2025-10-08",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T04:54:42",
-      "data": null
+      "updated_at": "2026-12-21T07:05:34",
+      "data": {
+        "symbol": "AMTEX",
+        "company_name": "Amtex Limited",
+        "as_of_date": "2025-06-30",
+        "period_label": "FY2025",
+        "currency_unit": "PKR",
+        "long_term_investments": [],
+        "short_term_investments": [],
+        "total_long_term_value": 0,
+        "total_short_term_value": 0,
+        "extraction_notes": "Reviewed financial statement notes and risk management disclosures; no long-term or short-term investments in equity, mutual funds, or securities are held or disclosed in the provided annual report pages.",
+        "source_pages": [
+          49,
+          51,
+          55,
+          59,
+          71,
+          73,
+          80
+        ]
+      }
     },
     "ANL": {
       "status": "no_investment_notes_found",
@@ -1915,16 +2026,33 @@
       "data": null
     },
     "ANSM": {
-      "status": "extraction_error",
-      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+      "status": "completed",
+      "message": "OK",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=268467",
         "period": "2025",
         "posting_date": "2026-01-08",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T04:54:42",
-      "data": null
+      "updated_at": "2026-12-21T07:05:34",
+      "data": {
+        "symbol": "ANSM",
+        "company_name": "Ansari Sugar Mills Limited",
+        "as_of_date": "2025-09-30",
+        "period_label": "FY2025",
+        "currency_unit": "PKR",
+        "long_term_investments": [],
+        "short_term_investments": [],
+        "total_long_term_value": 0,
+        "total_short_term_value": 0,
+        "extraction_notes": "Reviewed the provided annual report pages including notes to the financial statements (Note 31.6 mentions investment in Pakistan Investment bonds carried at fair values, but no detailed breakdown, specific names, or values for long-term or short-term investments were disclosed in the text provided).",
+        "source_pages": [
+          29,
+          46,
+          58,
+          79
+        ]
+      }
     },
     "ANTM": {
       "status": "no_investment_notes_found",
@@ -1951,16 +2079,113 @@
       "data": null
     },
     "APL": {
-      "status": "extraction_error",
-      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+      "status": "completed",
+      "message": "OK",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=260891",
         "period": "2025",
         "posting_date": "2025-10-03",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T04:56:33",
-      "data": null
+      "updated_at": "2026-12-21T07:05:40",
+      "data": {
+        "symbol": "APL",
+        "company_name": "Attock Petroleum Limited",
+        "as_of_date": "2025-06-30",
+        "period_label": "FY2025",
+        "currency_unit": "Rupees ('000)",
+        "long_term_investments": [
+          {
+            "investee_name": "National Refinery Limited",
+            "psx_symbol": "NRL",
+            "category": "listed_equity",
+            "classification": "associate",
+            "shares_or_units": 799665,
+            "cost_value": 321865,
+            "carrying_or_market_value": 301916,
+            "ownership_pct": 1.0
+          },
+          {
+            "investee_name": "Attock Refinery Limited",
+            "psx_symbol": "ATRL",
+            "category": "listed_equity",
+            "classification": "associate",
+            "shares_or_units": 1790000,
+            "cost_value": 310502,
+            "carrying_or_market_value": 1398355,
+            "ownership_pct": 1.68
+          },
+          {
+            "investee_name": "Attock Information Technology Services (Private) Limited",
+            "psx_symbol": null,
+            "category": "unlisted_equity",
+            "classification": "associate",
+            "shares_or_units": 450000,
+            "cost_value": 4500,
+            "carrying_or_market_value": 83380,
+            "ownership_pct": 10.0
+          }
+        ],
+        "short_term_investments": [
+          {
+            "investee_name": "Treasury bills",
+            "psx_symbol": null,
+            "category": "govt_securities",
+            "classification": "amortized_cost",
+            "shares_or_units": null,
+            "cost_value": null,
+            "carrying_or_market_value": 11370524,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Pakistan Investment Bonds",
+            "psx_symbol": null,
+            "category": "govt_securities",
+            "classification": "amortized_cost",
+            "shares_or_units": null,
+            "cost_value": null,
+            "carrying_or_market_value": 22088998,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Conventional Mutual funds",
+            "psx_symbol": null,
+            "category": "mutual_fund",
+            "classification": "FVTPL",
+            "shares_or_units": null,
+            "cost_value": null,
+            "carrying_or_market_value": 4600683,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Shariah compliant Mutual funds",
+            "psx_symbol": null,
+            "category": "mutual_fund",
+            "classification": "FVTPL",
+            "shares_or_units": null,
+            "cost_value": null,
+            "carrying_or_market_value": 400000,
+            "ownership_pct": null
+          }
+        ],
+        "total_long_term_value": 1627288,
+        "total_short_term_value": 38460205,
+        "extraction_notes": "Extracted from Note 15 (Long Term Investments in Associates) and Note 21 (Short Term Investments), along with statement of financial position references.",
+        "source_pages": [
+          177,
+          181,
+          190,
+          192,
+          207,
+          215,
+          221,
+          222,
+          224,
+          225,
+          226,
+          240
+        ]
+      }
     },
     "ARCTM": {
       "status": "scanned_pdf",
@@ -1975,16 +2200,48 @@
       "data": null
     },
     "ARM": {
-      "status": "extraction_error",
-      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+      "status": "completed",
+      "message": "OK",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=216526",
         "period": "2023",
         "posting_date": "2023-10-04",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T04:56:38",
-      "data": null
+      "updated_at": "2026-12-21T07:05:47",
+      "data": {
+        "symbol": "ARM",
+        "company_name": "Allied Rental Modaraba",
+        "as_of_date": "2023-06-30",
+        "period_label": "FY2023",
+        "currency_unit": "PKR",
+        "long_term_investments": [],
+        "short_term_investments": [
+          {
+            "investee_name": "Mutual Fund",
+            "psx_symbol": null,
+            "category": "mutual_fund",
+            "classification": "FVTPL",
+            "shares_or_units": null,
+            "cost_value": null,
+            "carrying_or_market_value": 31934583,
+            "ownership_pct": null
+          }
+        ],
+        "total_long_term_value": 0,
+        "total_short_term_value": 31934583,
+        "extraction_notes": "Extracted from Notes 37.1.2 and 44.2 regarding short term investment in mutual fund as of June 30, 2023.",
+        "source_pages": [
+          29,
+          50,
+          72,
+          73,
+          103,
+          104,
+          111,
+          112
+        ]
+      }
     },
     "ARMG": {
       "status": "no_annual_pdf_found",
@@ -1996,28 +2253,115 @@
       "data": null
     },
     "ARPAK": {
-      "status": "extraction_error",
-      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+      "status": "completed",
+      "message": "OK",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261929",
         "period": "2025",
         "posting_date": "2025-10-09",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T04:56:42",
-      "data": null
+      "updated_at": "2026-12-21T07:05:52",
+      "data": {
+        "symbol": "ARPAK",
+        "company_name": "Arpak International Investments Limited",
+        "as_of_date": "2025-06-30",
+        "period_label": "FY2025",
+        "currency_unit": "Rupees",
+        "long_term_investments": [
+          {
+            "investee_name": "The Premier Sugar Mills and Distillery Company Ltd.",
+            "psx_symbol": "PMRS",
+            "category": "listed_equity",
+            "classification": "associate",
+            "shares_or_units": 400000,
+            "cost_value": 8800000,
+            "carrying_or_market_value": 110064000,
+            "ownership_pct": 10.67
+          },
+          {
+            "investee_name": "Premier Board Mills Ltd.",
+            "psx_symbol": null,
+            "category": "unlisted_equity",
+            "classification": "associate",
+            "shares_or_units": 600000,
+            "cost_value": 6000000,
+            "carrying_or_market_value": 88702742,
+            "ownership_pct": 10.63
+          },
+          {
+            "investee_name": "Premier Grain Ethanol Ltd.",
+            "psx_symbol": null,
+            "category": "unlisted_equity",
+            "classification": "associate",
+            "shares_or_units": 3200000,
+            "cost_value": 32000000,
+            "carrying_or_market_value": 32000000,
+            "ownership_pct": null
+          }
+        ],
+        "short_term_investments": [
+          {
+            "investee_name": "First Habib Cash Fund",
+            "psx_symbol": null,
+            "category": "mutual_fund",
+            "classification": "FVTPL",
+            "shares_or_units": 5231,
+            "cost_value": null,
+            "carrying_or_market_value": 531451,
+            "ownership_pct": null
+          }
+        ],
+        "total_long_term_value": 230766742,
+        "total_short_term_value": 531451,
+        "extraction_notes": "Extracted from Note 14 (Long Term Investments) and Note 17 (Short Term Investments - At FVTPL) of the financial statements for the year ended June 30, 2025.",
+        "source_pages": [
+          15,
+          18,
+          29,
+          37,
+          41,
+          45,
+          50,
+          53,
+          54,
+          55,
+          56,
+          58
+        ]
+      }
     },
     "ARUJ": {
-      "status": "extraction_error",
-      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+      "status": "completed",
+      "message": "OK",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=265641",
         "period": "2025",
         "posting_date": "2025-11-13",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T04:58:25",
-      "data": null
+      "updated_at": "2026-12-21T07:06:10",
+      "data": {
+        "symbol": "ARUJ",
+        "company_name": "Aruj Industries Limited",
+        "as_of_date": "2025-06-30",
+        "period_label": "FY2025",
+        "currency_unit": "Rupees",
+        "long_term_investments": [],
+        "short_term_investments": [],
+        "total_long_term_value": 0,
+        "total_short_term_value": 0,
+        "extraction_notes": "Reviewed financial statements, note disclosures (specifically financial instruments, risks, and shareholding categories), and confirmed that the company does not hold any long-term or short-term investments as explicitly stated in the other price risk note ('The Company is not exposed to equity securities price risk as its investment is not in any securities').",
+        "source_pages": [
+          32,
+          34,
+          37,
+          44,
+          45,
+          46,
+          52
+        ]
+      }
     },
     "ASC": {
       "status": "extraction_error",
@@ -2028,7 +2372,7 @@
         "posting_date": "2019-11-07",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T04:58:32",
+      "updated_at": "2026-12-21T07:06:20",
       "data": null
     },
     "ARPL": {
@@ -2040,7 +2384,7 @@
         "posting_date": "2025-12-02",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T04:56:47",
+      "updated_at": "2026-12-21T07:05:54",
       "data": null
     },
     "ASHT": {
@@ -2076,7 +2420,7 @@
         "posting_date": "2025-09-26",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T04:58:36",
+      "updated_at": "2026-12-21T07:06:26",
       "data": null
     },
     "ASRL": {
@@ -2100,7 +2444,7 @@
         "posting_date": "2018-01-22",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T04:58:41",
+      "updated_at": "2026-12-21T07:07:17",
       "data": null
     },
     "ASTL": {
@@ -2136,20 +2480,407 @@
         "posting_date": "2025-09-08",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T05:00:16",
+      "updated_at": "2026-12-21T07:08:06",
       "data": null
     },
     "ATIL": {
-      "status": "extraction_error",
-      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+      "status": "completed",
+      "message": "OK",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=273204",
         "period": "2025",
         "posting_date": "2026-03-30",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T05:00:23",
-      "data": null
+      "updated_at": "2026-12-21T07:08:17",
+      "data": {
+        "symbol": "ATIL",
+        "company_name": "Atlas Insurance Limited",
+        "as_of_date": "2025-12-31",
+        "period_label": "FY2025",
+        "currency_unit": "PKR in thousand",
+        "long_term_investments": [
+          {
+            "investee_name": "Atlas Honda Limited",
+            "psx_symbol": "ATLH",
+            "category": "listed_equity",
+            "classification": "FVOCI",
+            "shares_or_units": 3518073,
+            "cost_value": 215296,
+            "carrying_or_market_value": 5216071,
+            "ownership_pct": 2.84
+          },
+          {
+            "investee_name": "Atlas Battery Limited",
+            "psx_symbol": "ATBA",
+            "category": "listed_equity",
+            "classification": "FVOCI",
+            "shares_or_units": 610632,
+            "cost_value": 11376,
+            "carrying_or_market_value": 147736,
+            "ownership_pct": 1.74
+          },
+          {
+            "investee_name": "Honda Atlas Cars (Pakistan) Limited",
+            "psx_symbol": "HCAR",
+            "category": "listed_equity",
+            "classification": "FVOCI",
+            "shares_or_units": 850000,
+            "cost_value": 9795,
+            "carrying_or_market_value": 233325,
+            "ownership_pct": 0.6
+          },
+          {
+            "investee_name": "Cherat Packaging Limited",
+            "psx_symbol": "CPPL",
+            "category": "listed_equity",
+            "classification": "FVOCI",
+            "shares_or_units": 4518526,
+            "cost_value": 407244,
+            "carrying_or_market_value": 443855,
+            "ownership_pct": 9.2
+          },
+          {
+            "investee_name": "Atlas Stock Market Fund",
+            "psx_symbol": null,
+            "category": "mutual_fund",
+            "classification": "FVOCI",
+            "shares_or_units": 96895,
+            "cost_value": 65975,
+            "carrying_or_market_value": 211037,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Atlas Islamic Stock Fund",
+            "psx_symbol": null,
+            "category": "mutual_fund",
+            "classification": "FVOCI",
+            "shares_or_units": 436193,
+            "cost_value": 242681,
+            "carrying_or_market_value": 717572,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Adamjee Insurance Company Limited",
+            "psx_symbol": "AICL",
+            "category": "listed_equity",
+            "classification": "FVOCI",
+            "shares_or_units": 800000,
+            "cost_value": 33384,
+            "carrying_or_market_value": 64904,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Cherat Cement Company Limited",
+            "psx_symbol": "CHCC",
+            "category": "listed_equity",
+            "classification": "FVOCI",
+            "shares_or_units": 3535580,
+            "cost_value": 91761,
+            "carrying_or_market_value": 1179187,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Lucky Cement Limited",
+            "psx_symbol": "LUCK",
+            "category": "listed_equity",
+            "classification": "FVOCI",
+            "shares_or_units": 759899,
+            "cost_value": 129310,
+            "carrying_or_market_value": 360922,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Fauji Cement Company Limited",
+            "psx_symbol": "FCCL",
+            "category": "listed_equity",
+            "classification": "FVOCI",
+            "shares_or_units": 1319500,
+            "cost_value": 40284,
+            "carrying_or_market_value": 73826,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Maple Leaf Cement Factory Limited",
+            "psx_symbol": "MLCF",
+            "category": "listed_equity",
+            "classification": "FVOCI",
+            "shares_or_units": 854000,
+            "cost_value": 51885,
+            "carrying_or_market_value": 100285,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "DG Khan Cement Company Limited",
+            "psx_symbol": "DGKC",
+            "category": "listed_equity",
+            "classification": "FVOCI",
+            "shares_or_units": 414000,
+            "cost_value": 63695,
+            "carrying_or_market_value": 95183,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "The Hub Power Company Limited",
+            "psx_symbol": "HUBC",
+            "category": "listed_equity",
+            "classification": "FVOCI",
+            "shares_or_units": 1335000,
+            "cost_value": 136857,
+            "carrying_or_market_value": 295542,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Pakistan Oilfields Limited",
+            "psx_symbol": "POL",
+            "category": "listed_equity",
+            "classification": "FVOCI",
+            "shares_or_units": 154600,
+            "cost_value": 75231,
+            "carrying_or_market_value": 94076,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Mari Petroleum Company Limited",
+            "psx_symbol": "MARI",
+            "category": "listed_equity",
+            "classification": "FVOCI",
+            "shares_or_units": 105411,
+            "cost_value": 29024,
+            "carrying_or_market_value": 75463,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Oil & Gas Development Company Limited",
+            "psx_symbol": "OGDC",
+            "category": "listed_equity",
+            "classification": "FVOCI",
+            "shares_or_units": 879498,
+            "cost_value": 116957,
+            "carrying_or_market_value": 247218,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Pakistan Petroleum Limited",
+            "psx_symbol": "PPL",
+            "category": "listed_equity",
+            "classification": "FVOCI",
+            "shares_or_units": 931600,
+            "cost_value": 107851,
+            "carrying_or_market_value": 219438,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Pakistan State Oil Company Limited",
+            "psx_symbol": "PSO",
+            "category": "listed_equity",
+            "classification": "FVOCI",
+            "shares_or_units": 414380,
+            "cost_value": 87050,
+            "carrying_or_market_value": 196482,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Attock Petroleum Limited",
+            "psx_symbol": "APL",
+            "category": "listed_equity",
+            "classification": "FVOCI",
+            "shares_or_units": 205000,
+            "cost_value": 102426,
+            "carrying_or_market_value": 111840,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Sui Northern Gas Pipelines Limited",
+            "psx_symbol": "SNGP",
+            "category": "listed_equity",
+            "classification": "FVOCI",
+            "shares_or_units": 396000,
+            "cost_value": 46931,
+            "carrying_or_market_value": 47330,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Engro Holdings Limited",
+            "psx_symbol": "ENGROH",
+            "category": "listed_equity",
+            "classification": "FVOCI",
+            "shares_or_units": 895279,
+            "cost_value": 118969,
+            "carrying_or_market_value": 212423,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Fauji Fertilizer Company Limited",
+            "psx_symbol": "FFC",
+            "category": "listed_equity",
+            "classification": "FVOCI",
+            "shares_or_units": 811905,
+            "cost_value": 107196,
+            "carrying_or_market_value": 479600,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Engro Fertilizers Limited",
+            "psx_symbol": "EFERT",
+            "category": "listed_equity",
+            "classification": "FVOCI",
+            "shares_or_units": 793000,
+            "cost_value": 91390,
+            "carrying_or_market_value": 179496,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Fatima Fertilizer Limited",
+            "psx_symbol": "FATIMA",
+            "category": "listed_equity",
+            "classification": "FVOCI",
+            "shares_or_units": 503983,
+            "cost_value": 72799,
+            "carrying_or_market_value": 76409,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Abot Laboratories (Pakistan) Limited",
+            "psx_symbol": null,
+            "category": "listed_equity",
+            "classification": "FVOCI",
+            "shares_or_units": 45120,
+            "cost_value": 43461,
+            "carrying_or_market_value": 47382,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "GlaxoSmithKline Pakistan Limited",
+            "psx_symbol": "GLAXO",
+            "category": "listed_equity",
+            "classification": "FVOCI",
+            "shares_or_units": 115500,
+            "cost_value": 33894,
+            "carrying_or_market_value": 45020,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Haleon Pakistan Limited",
+            "psx_symbol": "HALEON",
+            "category": "listed_equity",
+            "classification": "FVOCI",
+            "shares_or_units": 108000,
+            "cost_value": 89769,
+            "carrying_or_market_value": 89999,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Hinoon Laboratories Limited",
+            "psx_symbol": null,
+            "category": "listed_equity",
+            "classification": "FVOCI",
+            "shares_or_units": 43000,
+            "cost_value": 34329,
+            "carrying_or_market_value": 43967,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Systems Limited",
+            "psx_symbol": "SYS",
+            "category": "listed_equity",
+            "classification": "FVOCI",
+            "shares_or_units": 1386555,
+            "cost_value": 129779,
+            "carrying_or_market_value": 236935,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Nishat Mills Limited",
+            "psx_symbol": "NML",
+            "category": "listed_equity",
+            "classification": "FVOCI",
+            "shares_or_units": 480000,
+            "cost_value": 34708,
+            "carrying_or_market_value": 84754,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Servis Industries Limited",
+            "psx_symbol": null,
+            "category": "listed_equity",
+            "classification": "FVOCI",
+            "shares_or_units": 24729,
+            "cost_value": 26378,
+            "carrying_or_market_value": 38948,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Arabian Sea Country Club Limited",
+            "psx_symbol": null,
+            "category": "unlisted_equity",
+            "classification": "FVOCI",
+            "shares_or_units": 50000,
+            "cost_value": 500,
+            "carrying_or_market_value": 0,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "National Investment (Unit) Trust",
+            "psx_symbol": null,
+            "category": "mutual_fund",
+            "classification": "FVOCI",
+            "shares_or_units": 32785,
+            "cost_value": 1337,
+            "carrying_or_market_value": 5500,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Pakistan Investment Bonds",
+            "psx_symbol": null,
+            "category": "govt_securities",
+            "classification": "amortized_cost",
+            "shares_or_units": null,
+            "cost_value": 461111,
+            "carrying_or_market_value": 478223,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Term Finance Certificates",
+            "psx_symbol": null,
+            "category": "sukuk_tfc",
+            "classification": "FVOCI",
+            "shares_or_units": 20000,
+            "cost_value": 20000,
+            "carrying_or_market_value": 20000,
+            "ownership_pct": null
+          }
+        ],
+        "short_term_investments": [
+          {
+            "investee_name": "Treasury Bills",
+            "psx_symbol": null,
+            "category": "govt_securities",
+            "classification": "amortized_cost",
+            "shares_or_units": null,
+            "cost_value": 2487821,
+            "carrying_or_market_value": 2533856,
+            "ownership_pct": null
+          }
+        ],
+        "total_long_term_value": 16052497,
+        "total_short_term_value": 2533856,
+        "extraction_notes": "Extracted from Notes 10 and 11 of the 2025 financial statements.",
+        "source_pages": [
+          58,
+          70,
+          140,
+          144,
+          145,
+          146,
+          147,
+          148,
+          149,
+          158,
+          163,
+          194
+        ]
+      }
     },
     "ATLH": {
       "status": "completed",
@@ -2293,7 +3024,7 @@
         "posting_date": "2025-10-03",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T05:00:27",
+      "updated_at": "2026-12-21T07:08:21",
       "data": null
     },
     "AVN": {
@@ -2357,7 +3088,7 @@
         "posting_date": "2019-10-07",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T05:00:32",
+      "updated_at": "2026-12-21T07:08:36",
       "data": null
     },
     "BAFL": {
@@ -2369,7 +3100,7 @@
         "posting_date": "2026-03-05",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T05:02:09",
+      "updated_at": "2026-12-21T07:09:10",
       "data": null
     },
     "BAPL": {
@@ -2576,7 +3307,7 @@
         "posting_date": "2026-05-04",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T05:02:20",
+      "updated_at": "2026-12-21T07:10:18",
       "data": null
     },
     "BCL": {
@@ -2612,7 +3343,7 @@
         "posting_date": "2025-10-09",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T05:02:24",
+      "updated_at": "2026-12-21T07:10:23",
       "data": null
     },
     "BELA": {
@@ -2636,7 +3367,7 @@
         "posting_date": "2026-01-05",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T05:02:15",
+      "updated_at": "2026-12-21T07:09:57",
       "data": null
     },
     "BERG": {
@@ -2648,7 +3379,7 @@
         "posting_date": "2025-10-07",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T05:04:01",
+      "updated_at": "2026-12-21T07:11:02",
       "data": null
     },
     "BFAGRO": {
@@ -2660,43 +3391,43 @@
         "posting_date": "2025-10-07",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T05:04:08",
+      "updated_at": "2026-12-21T07:11:49",
       "data": null
     },
     "BFBIO": {
       "status": "extraction_error",
-      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+      "message": "502 Server Error: Bad Gateway for url: https://financials.psx.com.pk/lib/DownloadPDF.php?id=261040",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261040",
         "period": "2025",
         "posting_date": "2025-10-03",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T05:04:12",
+      "updated_at": "2026-12-21T07:12:10",
       "data": null
     },
     "BFMOD": {
       "status": "extraction_error",
-      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+      "message": "502 Server Error: Bad Gateway for url: https://financials.psx.com.pk/lib/DownloadPDF.php?id=261329",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261329",
         "period": "2025",
         "posting_date": "2025-10-06",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T05:04:17",
+      "updated_at": "2026-12-21T07:12:11",
       "data": null
     },
     "BGL": {
       "status": "extraction_error",
-      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+      "message": "502 Server Error: Bad Gateway for url: https://financials.psx.com.pk/lib/DownloadPDF.php?id=260650",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=260650",
         "period": "2025",
         "posting_date": "2025-10-01",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T05:05:53",
+      "updated_at": "2026-12-21T07:12:12",
       "data": null
     },
     "BILF": {
@@ -2713,14 +3444,14 @@
     },
     "BHAT": {
       "status": "extraction_error",
-      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+      "message": "502 Server Error: Bad Gateway for url: https://financials.psx.com.pk/lib/DownloadPDF.php?id=261180",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261180",
         "period": "2025",
         "posting_date": "2025-10-06",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T05:05:59",
+      "updated_at": "2026-12-21T07:12:13",
       "data": null
     },
     "BLUEX": {
@@ -2741,7 +3472,7 @@
         "posting_date": "2025-09-30",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T05:06:04",
+      "updated_at": "2026-12-21T07:12:15",
       "data": null
     },
     "BIPLS": {
@@ -2753,19 +3484,19 @@
         "posting_date": "2022-04-01",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T05:07:45",
+      "updated_at": "2026-12-21T07:12:16",
       "data": null
     },
     "BIPL": {
       "status": "extraction_error",
-      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+      "message": "502 Server Error: Bad Gateway for url: https://financials.psx.com.pk/lib/DownloadPDF.php?id=272177",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=272177",
         "period": "2025",
         "posting_date": "2026-03-06",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T05:06:08",
+      "updated_at": "2026-12-21T07:12:15",
       "data": null
     },
     "BML": {
@@ -2777,7 +3508,7 @@
         "posting_date": "2026-03-05",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T05:07:51",
+      "updated_at": "2026-12-21T07:12:54",
       "data": null
     },
     "BNL": {
@@ -2789,7 +3520,7 @@
         "posting_date": "2025-10-07",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T05:07:56",
+      "updated_at": "2026-12-21T07:13:46",
       "data": null
     },
     "BPBL": {
@@ -2813,7 +3544,7 @@
         "posting_date": "2025-09-26",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T05:08:00",
+      "updated_at": "2026-12-21T07:14:02",
       "data": null
     },
     "BROT": {
@@ -2849,7 +3580,7 @@
         "posting_date": "2026-03-09",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T05:09:37",
+      "updated_at": "2026-12-21T07:14:07",
       "data": null
     },
     "BRRG": {
@@ -2873,7 +3604,7 @@
         "posting_date": "2026-03-05",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T05:09:44",
+      "updated_at": "2026-12-21T07:14:43",
       "data": null
     },
     "BPL": {
@@ -2885,7 +3616,7 @@
         "posting_date": "2025-11-06",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T05:09:48",
+      "updated_at": "2026-12-21T07:15:36",
       "data": null
     },
     "BUXL": {
@@ -2897,7 +3628,7 @@
         "posting_date": "2025-10-06",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T05:11:30",
+      "updated_at": "2026-12-21T07:15:57",
       "data": null
     },
     "BTL": {
@@ -2909,7 +3640,7 @@
         "posting_date": "2025-10-06",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T05:09:53",
+      "updated_at": "2026-12-21T07:15:48",
       "data": null
     },
     "BWCL": {
@@ -2921,7 +3652,7 @@
         "posting_date": "2025-08-13",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T05:11:36",
+      "updated_at": "2026-12-21T07:16:34",
       "data": null
     },
     "BWHL": {
@@ -2933,7 +3664,7 @@
         "posting_date": "2025-09-15",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T05:11:41",
+      "updated_at": "2026-12-21T07:17:27",
       "data": null
     },
     "CECL": {
@@ -2957,7 +3688,7 @@
         "posting_date": "2021-10-05",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T05:11:45",
+      "updated_at": "2026-12-21T07:17:39",
       "data": null
     },
     "CASH": {
@@ -2969,7 +3700,7 @@
         "posting_date": "2025-10-08",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T05:13:22",
+      "updated_at": "2026-12-21T07:17:48",
       "data": null
     },
     "CCM": {
@@ -2981,7 +3712,7 @@
         "posting_date": "2025-10-06",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T05:13:29",
+      "updated_at": "2026-12-21T07:18:29",
       "data": null
     },
     "CENI": {
@@ -2993,7 +3724,7 @@
         "posting_date": "2026-04-07",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T05:13:33",
+      "updated_at": "2026-12-21T07:19:13",
       "data": null
     },
     "CEPB": {
@@ -3005,7 +3736,7 @@
         "posting_date": "2025-10-07",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T05:13:38",
+      "updated_at": "2026-12-21T07:19:32",
       "data": null
     },
     "CFL": {
@@ -3017,7 +3748,7 @@
         "posting_date": "2025-10-06",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T05:15:14",
+      "updated_at": "2026-12-21T07:19:37",
       "data": null
     },
     "CHAS": {
@@ -3029,7 +3760,7 @@
         "posting_date": "2026-01-12",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T05:15:21",
+      "updated_at": "2026-12-21T07:20:20",
       "data": null
     },
     "CHBL": {
@@ -3041,7 +3772,7 @@
         "posting_date": "2025-10-31",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T05:15:26",
+      "updated_at": "2026-12-21T07:21:04",
       "data": null
     },
     "CHCC": {
@@ -3053,7 +3784,7 @@
         "posting_date": "2025-09-18",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T05:15:30",
+      "updated_at": "2026-12-21T07:21:23",
       "data": null
     },
     "CJPL": {
@@ -3065,7 +3796,7 @@
         "posting_date": "2025-10-07",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T05:17:07",
+      "updated_at": "2026-12-21T07:21:29",
       "data": null
     },
     "CLOV": {
@@ -3077,7 +3808,7 @@
         "posting_date": "2025-10-07",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T05:17:12",
+      "updated_at": "2026-12-21T07:22:12",
       "data": null
     },
     "CLVL": {
@@ -3089,7 +3820,7 @@
         "posting_date": "2025-10-08",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T05:17:17",
+      "updated_at": "2026-12-21T07:22:55",
       "data": null
     },
     "CNERGY": {
@@ -3101,7 +3832,7 @@
         "posting_date": "2025-10-02",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T05:17:23",
+      "updated_at": "2026-12-21T07:23:16",
       "data": null
     },
     "COLG": {
@@ -3113,7 +3844,7 @@
         "posting_date": "2025-09-04",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T05:18:59",
+      "updated_at": "2026-12-21T07:23:20",
       "data": null
     },
     "CPAL": {
@@ -3125,7 +3856,7 @@
         "posting_date": "2020-10-20",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T05:19:03",
+      "updated_at": "2026-12-21T07:23:59",
       "data": null
     },
     "CPHL": {
@@ -3137,7 +3868,7 @@
         "posting_date": "2025-10-07",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T05:19:09",
+      "updated_at": "2026-12-21T07:24:51",
       "data": null
     },
     "CPPL": {
@@ -3149,7 +3880,7 @@
         "posting_date": "2025-10-02",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T05:19:15",
+      "updated_at": "2026-12-21T07:25:07",
       "data": null
     },
     "CSM": {
@@ -3197,7 +3928,7 @@
         "posting_date": "2025-10-06",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T05:20:50",
+      "updated_at": "2026-12-21T07:25:12",
       "data": null
     },
     "DAAG": {
@@ -3233,7 +3964,7 @@
         "posting_date": "2025-10-07",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T05:20:55",
+      "updated_at": "2026-12-21T07:25:49",
       "data": null
     },
     "CSIL": {
@@ -3245,7 +3976,7 @@
         "posting_date": "2026-04-07",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T05:21:00",
+      "updated_at": "2026-12-21T07:26:42",
       "data": null
     },
     "DCH": {
@@ -3269,7 +4000,7 @@
         "posting_date": "2025-03-27",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T05:21:07",
+      "updated_at": "2026-12-21T07:26:54",
       "data": null
     },
     "DATM": {
@@ -3281,7 +4012,7 @@
         "posting_date": "2023-03-08",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T03:31:35",
+      "updated_at": "2026-12-21T07:27:03",
       "data": null
     },
     "DCTL": {
@@ -3305,7 +4036,7 @@
         "posting_date": "2024-04-04",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T03:31:37",
+      "updated_at": "2026-12-21T07:27:40",
       "data": null
     },
     "DCL": {
@@ -3317,7 +4048,7 @@
         "posting_date": "2025-10-06",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T03:31:46",
+      "updated_at": "2026-12-21T07:28:33",
       "data": null
     },
     "DEL": {
@@ -3346,26 +4077,26 @@
     },
     "DCR": {
       "status": "extraction_error",
-      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+      "message": "502 Server Error: Bad Gateway for url: https://financials.psx.com.pk/lib/DownloadPDF.php?id=263721",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=263721",
         "period": "2025",
         "posting_date": "2025-10-28",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T03:32:02",
+      "updated_at": "2026-12-21T07:28:45",
       "data": null
     },
     "DDCI": {
       "status": "extraction_error",
-      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+      "message": "502 Server Error: Bad Gateway for url: https://financials.psx.com.pk/lib/DownloadPDF.php?id=154502",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=154502",
         "period": "2020",
         "posting_date": "2020-10-09",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T03:33:26",
+      "updated_at": "2026-12-21T07:28:46",
       "data": null
     },
     "DHPL": {
@@ -3382,50 +4113,50 @@
     },
     "DDSL": {
       "status": "extraction_error",
-      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+      "message": "502 Server Error: Bad Gateway for url: https://financials.psx.com.pk/lib/DownloadPDF.php?id=154484",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=154484",
         "period": "2020",
         "posting_date": "2020-10-09",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T03:33:31",
+      "updated_at": "2026-12-21T07:28:47",
       "data": null
     },
     "DFSM": {
       "status": "extraction_error",
-      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+      "message": "502 Server Error: Bad Gateway for url: https://financials.psx.com.pk/lib/DownloadPDF.php?id=261128",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261128",
         "period": "2025",
         "posting_date": "2025-10-06",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T03:33:45",
+      "updated_at": "2026-12-21T07:28:48",
       "data": null
     },
     "DGKC": {
       "status": "extraction_error",
-      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+      "message": "502 Server Error: Bad Gateway for url: https://financials.psx.com.pk/lib/DownloadPDF.php?id=260947",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=260947",
         "period": "2025",
         "posting_date": "2025-10-03",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T03:33:57",
+      "updated_at": "2026-12-21T07:28:49",
       "data": null
     },
     "DIIL": {
       "status": "extraction_error",
-      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+      "message": "502 Server Error: Bad Gateway for url: https://financials.psx.com.pk/lib/DownloadPDF.php?id=261214",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261214",
         "period": "2025",
         "posting_date": "2025-10-06",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T03:35:12",
+      "updated_at": "2026-12-21T07:28:50",
       "data": null
     },
     "DINT": {
@@ -3437,7 +4168,7 @@
         "posting_date": "2025-10-06",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T03:35:22",
+      "updated_at": "2026-12-21T07:28:51",
       "data": null
     },
     "DKL": {
@@ -3449,7 +4180,7 @@
         "posting_date": "2021-10-12",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T03:35:33",
+      "updated_at": "2026-12-21T07:28:54",
       "data": null
     },
     "DKTM": {
@@ -3461,7 +4192,7 @@
         "posting_date": "2026-03-06",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T03:35:48",
+      "updated_at": "2026-12-21T07:29:31",
       "data": null
     },
     "DLL": {
@@ -3473,7 +4204,7 @@
         "posting_date": "2026-03-24",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T03:36:56",
+      "updated_at": "2026-12-21T07:30:24",
       "data": null
     },
     "DMC": {
@@ -3485,7 +4216,7 @@
         "posting_date": "2025-10-07",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T03:37:12",
+      "updated_at": "2026-12-21T07:30:36",
       "data": null
     },
     "DNCC": {
@@ -3509,7 +4240,7 @@
         "posting_date": "2020-10-06",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T03:37:21",
+      "updated_at": "2026-12-21T07:30:45",
       "data": null
     },
     "DMTM": {
@@ -3521,7 +4252,7 @@
         "posting_date": "2026-03-06",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T03:37:37",
+      "updated_at": "2026-12-21T07:31:27",
       "data": null
     },
     "DMTX": {
@@ -3533,7 +4264,7 @@
         "posting_date": "2024-10-07",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T03:38:43",
+      "updated_at": "2026-12-21T07:32:11",
       "data": null
     },
     "DOL": {
@@ -3545,7 +4276,7 @@
         "posting_date": "2025-09-26",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T03:39:02",
+      "updated_at": "2026-12-21T07:32:30",
       "data": null
     },
     "DSML": {
@@ -3581,7 +4312,7 @@
         "posting_date": "2025-10-06",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T03:39:08",
+      "updated_at": "2026-12-21T07:32:35",
       "data": null
     },
     "DSIL": {
@@ -3593,7 +4324,7 @@
         "posting_date": "2025-10-06",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T03:39:23",
+      "updated_at": "2026-12-21T07:33:17",
       "data": null
     },
     "DSL": {
@@ -3605,7 +4336,7 @@
         "posting_date": "2025-10-09",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T03:40:31",
+      "updated_at": "2026-12-21T07:34:05",
       "data": null
     },
     "DWSM": {
@@ -3617,7 +4348,7 @@
         "posting_date": "2026-01-27",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T03:40:53",
+      "updated_at": "2026-12-21T07:34:16",
       "data": null
     },
     "DWTM": {
@@ -3629,7 +4360,7 @@
         "posting_date": "2025-10-06",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T03:40:55",
+      "updated_at": "2026-12-21T07:34:25",
       "data": null
     },
     "DYNO": {
@@ -3641,7 +4372,7 @@
         "posting_date": "2025-09-29",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T03:41:11",
+      "updated_at": "2026-12-21T07:35:08",
       "data": null
     },
     "ECOP": {
@@ -3653,7 +4384,7 @@
         "posting_date": "2025-10-07",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T03:42:23",
+      "updated_at": "2026-12-21T07:35:56",
       "data": null
     },
     "EFERT": {
@@ -3665,7 +4396,7 @@
         "posting_date": "2026-03-04",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T03:42:44",
+      "updated_at": "2026-12-21T07:36:07",
       "data": null
     },
     "EFGH": {
@@ -3677,7 +4408,163 @@
         "posting_date": "2024-04-26",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T03:42:48",
+      "updated_at": "2026-12-21T07:36:16",
+      "data": null
+    },
+    "ELCM": {
+      "status": "scanned_pdf",
+      "message": "Skipped: scanned_pdf",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=260799",
+        "period": "2025",
+        "posting_date": "2025-10-02",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-21T07:38:08",
+      "data": null
+    },
+    "EFOODS": {
+      "status": "extraction_error",
+      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=128169",
+        "period": "2018",
+        "posting_date": "2019-04-02",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-21T07:36:54",
+      "data": null
+    },
+    "EFUG": {
+      "status": "extraction_error",
+      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=272201",
+        "period": "2025",
+        "posting_date": "2026-03-09",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-21T07:37:47",
+      "data": null
+    },
+    "EFUL": {
+      "status": "extraction_error",
+      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=272219",
+        "period": "2025",
+        "posting_date": "2026-03-09",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-21T07:37:59",
+      "data": null
+    },
+    "ELSM": {
+      "status": "extraction_error",
+      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261260",
+        "period": "2025",
+        "posting_date": "2025-10-06",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-21T07:38:12",
+      "data": null
+    },
+    "EMCO": {
+      "status": "extraction_error",
+      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=259810",
+        "period": "2025",
+        "posting_date": "2025-09-23",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-21T07:38:46",
+      "data": null
+    },
+    "ENGRO": {
+      "status": "extraction_error",
+      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=228527",
+        "period": "2023",
+        "posting_date": "2024-04-04",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-21T07:39:39",
+      "data": null
+    },
+    "ENGROH": {
+      "status": "extraction_error",
+      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=273640",
+        "period": "2025",
+        "posting_date": "2026-04-07",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-21T07:39:51",
+      "data": null
+    },
+    "EWIC": {
+      "status": "no_investment_notes_found",
+      "message": "Skipped: no_investment_notes_found",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=273901",
+        "period": "2025",
+        "posting_date": "2026-04-09",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-21T07:41:42",
+      "data": null
+    },
+    "EWLA": {
+      "status": "scanned_pdf",
+      "message": "Skipped: scanned_pdf",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=EWLA_Q4_2016",
+        "period": "2016",
+        "posting_date": "2018-01-22",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-21T07:41:45",
+      "data": null
+    },
+    "EPCL": {
+      "status": "extraction_error",
+      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=273548",
+        "period": "2025",
+        "posting_date": "2026-04-06",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-21T07:40:08",
+      "data": null
+    },
+    "EPQL": {
+      "status": "extraction_error",
+      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=271968",
+        "period": "2025",
+        "posting_date": "2026-03-04",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-21T07:40:37",
+      "data": null
+    },
+    "ESBL": {
+      "status": "extraction_error",
+      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261541",
+        "period": "2025",
+        "posting_date": "2025-10-07",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-21T07:41:31",
       "data": null
     }
   }
