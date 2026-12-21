@@ -1,6 +1,8 @@
 name: PSX Investments Portfolio Scraper
 
 on:
+  schedule:
+    - cron: "15 8 * * *"   # Daily at 08:15 UTC (1:15 PM PKT) after quota reset
   workflow_dispatch:
     inputs:
       symbols:
@@ -41,6 +43,7 @@ jobs:
       - name: Run PSX Investments Extractor
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
         run: |
           FORCE_FLAG=""
           if [ "${{ github.event.inputs.force }}" = "true" ]; then
@@ -48,8 +51,8 @@ jobs:
           fi
           python extract_psx_investments.py \
             --symbols "${{ github.event.inputs.symbols }}" \
-            --limit "${{ github.event.inputs.limit }}" \
-            --workers 4 \
+            --limit "${{ github.event.inputs.limit || '60' }}" \
+            --workers 2 \
             $FORCE_FLAG
 
       - name: Commit & Push updated portfolio JSON
