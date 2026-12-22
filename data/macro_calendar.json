@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-22T19:33:53.414355+00:00",
+  "updated_at_utc": "2026-12-22T19:40:07.280550+00:00",
   "macro_events": [
     {
       "date": "2026-12-14",
@@ -58,5 +58,90 @@
       "consensus": "TBD"
     }
   ],
-  "upcoming_board_meetings": []
+  "upcoming_board_meetings": [
+    {
+      "date": "2026-12-22",
+      "symbol": "NONS",
+      "company": "Noon Sugar Mills Limited",
+      "agenda": "Board Meeting"
+    },
+    {
+      "date": "2026-12-22",
+      "symbol": "ABHI",
+      "company": "ABHI Microfinance Bank Limited",
+      "agenda": "Board Meeting in Progress of ABHI Microfinance Bank Limited"
+    },
+    {
+      "date": "2026-12-22",
+      "symbol": "SBL",
+      "company": "Samba Bank Limited",
+      "agenda": "BOARD MEETING (Other than Financials)"
+    },
+    {
+      "date": "2026-12-22",
+      "symbol": "SASML",
+      "company": "Sindh Abadgars Sugar Mills Limited",
+      "agenda": "Board Meeting"
+    },
+    {
+      "date": "2026-12-22",
+      "symbol": "UVIC",
+      "company": "The Universal Insurance Company Limited",
+      "agenda": "Extract of Board Meeting - Allotment of Unsubscribed Portion of Right Issue"
+    },
+    {
+      "date": "2026-12-22",
+      "symbol": "BIPL",
+      "company": "BankIslami Pakistan Limited",
+      "agenda": "Board Meeting other than Financial Results"
+    },
+    {
+      "date": "2026-12-22",
+      "symbol": "HABSM",
+      "company": "Habib Sugar Mills Limited",
+      "agenda": "Board Meeting on December 29, 2026"
+    },
+    {
+      "date": "2026-12-22",
+      "symbol": "JSML",
+      "company": "Jauharabad Sugar Mills Limited",
+      "agenda": "Board Meeting"
+    },
+    {
+      "date": "2026-12-21",
+      "symbol": "EFERT",
+      "company": "Engro Fertilizers Limited",
+      "agenda": "Board Meeting In Progress"
+    },
+    {
+      "date": "2026-12-21",
+      "symbol": "SANE",
+      "company": "Salman Noman Enterprises Limited",
+      "agenda": "Board Meeting"
+    },
+    {
+      "date": "2026-12-21",
+      "symbol": "KPUS",
+      "company": "Khairpur Sugar Mills Limited",
+      "agenda": "Notice for Board Meeting for the financial year ended September 30, 2026"
+    },
+    {
+      "date": "2026-12-21",
+      "symbol": "AGL",
+      "company": "Agritech Limited",
+      "agenda": "Board Meeting other than Financial Results - Agritech Limited"
+    },
+    {
+      "date": "2026-12-21",
+      "symbol": "SML",
+      "company": "Shakarganj Limited",
+      "agenda": "Board Meeting Other Than Financial Results"
+    },
+    {
+      "date": "2026-12-21",
+      "symbol": "GLOT",
+      "company": "Globe Textile Mills Limited",
+      "agenda": "Board Meeting"
+    }
+  ]
 }
