@@ -64,5 +64,9 @@ jobs:
             echo "No changes to commit."
           else
             git commit -m "Update PSX Long-Term & Short-Term Investments JSON"
-            git push
+            for i in 1 2 3; do
+              git pull --rebase origin main && git push && break
+              echo "Push failed (attempt $i), retrying..."
+              sleep 5
+            done
           fi
