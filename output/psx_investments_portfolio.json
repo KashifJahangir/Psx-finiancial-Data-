@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-21T07:43:14",
+  "updated_at": "2026-12-22T04:55:34",
   "summary": {
     "total_stocks": 174,
-    "completed": 32,
-    "failed_or_pending": 142
+    "completed": 43,
+    "failed_or_pending": 131
   },
   "stocks": {
     "AASM": {
@@ -839,8 +839,8 @@
           },
           {
             "investee_name": "LSE Capital Limited",
-            "psx_symbol": null,
-            "category": "unlisted_equity",
+            "psx_symbol": "LSECL",
+            "category": "listed_equity",
             "classification": "FVTPL",
             "shares_or_units": null,
             "cost_value": null,
@@ -849,8 +849,8 @@
           },
           {
             "investee_name": "LSE Ventures Limited",
-            "psx_symbol": null,
-            "category": "unlisted_equity",
+            "psx_symbol": "LSEVL",
+            "category": "listed_equity",
             "classification": "FVTPL",
             "shares_or_units": null,
             "cost_value": null,
@@ -1060,8 +1060,8 @@
           },
           {
             "investee_name": "MCB Investment Management Limited",
-            "psx_symbol": null,
-            "category": "unlisted_equity",
+            "psx_symbol": "MCBIM",
+            "category": "listed_equity",
             "classification": "associate",
             "shares_or_units": 5462000,
             "cost_value": 149789,
@@ -1432,7 +1432,7 @@
         "short_term_investments": [
           {
             "investee_name": "Indus Motors Company Limited",
-            "psx_symbol": null,
+            "psx_symbol": "INDU",
             "category": "listed_equity",
             "classification": "FVTPL",
             "shares_or_units": 97680,
@@ -1462,7 +1462,7 @@
           },
           {
             "investee_name": "Engro Fertilizer Limited",
-            "psx_symbol": null,
+            "psx_symbol": "EFERT",
             "category": "listed_equity",
             "classification": "FVTPL",
             "shares_or_units": 412000,
@@ -1612,7 +1612,7 @@
           },
           {
             "investee_name": "Engro Holding Limited",
-            "psx_symbol": null,
+            "psx_symbol": "ENGROH",
             "category": "listed_equity",
             "classification": "FVTPL",
             "shares_or_units": 9441,
@@ -2364,28 +2364,108 @@
       }
     },
     "ASC": {
-      "status": "extraction_error",
-      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+      "status": "completed",
+      "message": "OK",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=139033",
         "period": "2109",
         "posting_date": "2019-11-07",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T07:06:20",
-      "data": null
+      "updated_at": "2026-12-22T04:51:56",
+      "data": {
+        "symbol": "ASC",
+        "company_name": "Al Shaheer Corporation Limited",
+        "as_of_date": "2019-06-30",
+        "period_label": "FY2019",
+        "currency_unit": "Rupees in '000",
+        "long_term_investments": [
+          {
+            "investee_name": "Al Shaheer Farms (Private) Limited",
+            "psx_symbol": null,
+            "category": "unlisted_equity",
+            "classification": "subsidiary",
+            "shares_or_units": 5570000,
+            "cost_value": 55700,
+            "carrying_or_market_value": 19049,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "FBR Refund Settlement Company (Private) Limited - Sales tax refund bonds",
+            "psx_symbol": null,
+            "category": "other",
+            "classification": "amortized_cost",
+            "shares_or_units": 832,
+            "cost_value": 73756,
+            "carrying_or_market_value": 74593,
+            "ownership_pct": null
+          }
+        ],
+        "short_term_investments": [
+          {
+            "investee_name": "Mutual fund units",
+            "psx_symbol": null,
+            "category": "mutual_fund",
+            "classification": "FVTPL",
+            "shares_or_units": null,
+            "cost_value": null,
+            "carrying_or_market_value": 626,
+            "ownership_pct": null
+          }
+        ],
+        "total_long_term_value": 93642,
+        "total_short_term_value": 626,
+        "extraction_notes": "Extracted from Note 10 (Long-term investments) and Note 17 (Short-term investment) of the unconsolidated financial statements for the year ended June 30, 2019.",
+        "source_pages": [
+          36,
+          38,
+          42,
+          46,
+          47,
+          48,
+          51,
+          53,
+          61,
+          69,
+          72,
+          74
+        ]
+      }
     },
     "ARPL": {
-      "status": "extraction_error",
-      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+      "status": "completed",
+      "message": "OK",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=266685",
         "period": "2025",
         "posting_date": "2025-12-02",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T07:05:54",
-      "data": null
+      "updated_at": "2026-12-22T04:51:56",
+      "data": {
+        "symbol": "ARPL",
+        "company_name": "Archroma Pakistan Limited",
+        "as_of_date": "2025-09-30",
+        "period_label": "FY2025",
+        "currency_unit": "Rupees in '000",
+        "long_term_investments": [],
+        "short_term_investments": [],
+        "total_long_term_value": 0,
+        "total_short_term_value": 0,
+        "extraction_notes": "No explicit long-term or short-term investment schedules (other than cash and cash equivalents / certificates of investments under Note 12) were disclosed in the provided annual report excerpt.",
+        "source_pages": [
+          226,
+          228,
+          242,
+          243,
+          255,
+          261,
+          269,
+          271,
+          276,
+          277
+        ]
+      }
     },
     "ASHT": {
       "status": "scanned_pdf",
@@ -2412,16 +2492,41 @@
       "data": null
     },
     "ASL": {
-      "status": "extraction_error",
-      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+      "status": "completed",
+      "message": "OK",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=260195",
         "period": "2025",
         "posting_date": "2025-09-26",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T07:06:26",
-      "data": null
+      "updated_at": "2026-12-22T04:52:06",
+      "data": {
+        "symbol": "ASL",
+        "company_name": "Aisha Steel Limited",
+        "as_of_date": "2025-06-30",
+        "period_label": "FY2025",
+        "currency_unit": "PKR in thousands",
+        "long_term_investments": [],
+        "short_term_investments": [],
+        "total_long_term_value": 0,
+        "total_short_term_value": 0,
+        "extraction_notes": "Reviewed the annual report pages including financial statements and notes up to June 30, 2025. No long-term or short-term investments were disclosed in the financial statements or notes.",
+        "source_pages": [
+          36,
+          37,
+          69,
+          70,
+          78,
+          98,
+          101,
+          102,
+          105,
+          106,
+          118,
+          120
+        ]
+      }
     },
     "ASRL": {
       "status": "scanned_pdf",
@@ -2436,16 +2541,40 @@
       "data": null
     },
     "ASLCPS": {
-      "status": "extraction_error",
-      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+      "status": "completed",
+      "message": "OK",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=ASLCPS_Q4_2017",
         "period": "2017",
         "posting_date": "2018-01-22",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T07:07:17",
-      "data": null
+      "updated_at": "2026-12-22T04:52:15",
+      "data": {
+        "symbol": "ASLCPS",
+        "company_name": "Aisha Steel Mills Limited",
+        "as_of_date": "2017-06-30",
+        "period_label": "FY2017",
+        "currency_unit": "PKR in thousands",
+        "long_term_investments": [],
+        "short_term_investments": [],
+        "total_long_term_value": 0,
+        "total_short_term_value": 0,
+        "extraction_notes": "No long-term or short-term investments were disclosed in the provided annual report pages for ASLCPS. The report includes pattern of shareholding and general financial statement notes (property, plant and equipment, share capital, financial instruments) but no specific investment portfolio holdings.",
+        "source_pages": [
+          39,
+          44,
+          45,
+          47,
+          48,
+          51,
+          89,
+          90,
+          95,
+          108,
+          109
+        ]
+      }
     },
     "ASTL": {
       "status": "scanned_pdf",
@@ -2480,7 +2609,7 @@
         "posting_date": "2025-09-08",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T07:08:06",
+      "updated_at": "2026-12-22T04:52:21",
       "data": null
     },
     "ATIL": {
@@ -2742,7 +2871,7 @@
           },
           {
             "investee_name": "Abot Laboratories (Pakistan) Limited",
-            "psx_symbol": null,
+            "psx_symbol": "ABOT",
             "category": "listed_equity",
             "classification": "FVOCI",
             "shares_or_units": 45120,
@@ -2772,7 +2901,7 @@
           },
           {
             "investee_name": "Hinoon Laboratories Limited",
-            "psx_symbol": null,
+            "psx_symbol": "HINOON",
             "category": "listed_equity",
             "classification": "FVOCI",
             "shares_or_units": 43000,
@@ -2802,7 +2931,7 @@
           },
           {
             "investee_name": "Servis Industries Limited",
-            "psx_symbol": null,
+            "psx_symbol": "SRVI",
             "category": "listed_equity",
             "classification": "FVOCI",
             "shares_or_units": 24729,
@@ -3016,16 +3145,92 @@
       }
     },
     "ATRL": {
-      "status": "extraction_error",
-      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+      "status": "completed",
+      "message": "OK",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=260900",
         "period": "2025",
         "posting_date": "2025-10-03",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T07:08:21",
-      "data": null
+      "updated_at": "2026-12-22T04:52:26",
+      "data": {
+        "symbol": "ATRL",
+        "company_name": "Attock Refinery Limited",
+        "as_of_date": "2025-06-30",
+        "period_label": "FY2025",
+        "currency_unit": "PKR in thousands",
+        "long_term_investments": [
+          {
+            "investee_name": "National Refinery Limited",
+            "psx_symbol": "NRL",
+            "category": "listed_equity",
+            "classification": "associate",
+            "shares_or_units": 19991640,
+            "cost_value": 8046635,
+            "carrying_or_market_value": 4865000,
+            "ownership_pct": 25.0
+          },
+          {
+            "investee_name": "Attock Petroleum Limited",
+            "psx_symbol": "APL",
+            "category": "listed_equity",
+            "classification": "associate",
+            "shares_or_units": 27216206,
+            "cost_value": 4463485,
+            "carrying_or_market_value": 13053000,
+            "ownership_pct": 21.88
+          },
+          {
+            "investee_name": "Attock Gen Limited",
+            "psx_symbol": null,
+            "category": "unlisted_equity",
+            "classification": "associate",
+            "shares_or_units": 7482957,
+            "cost_value": 748295,
+            "carrying_or_market_value": 748295,
+            "ownership_pct": 30.0
+          },
+          {
+            "investee_name": "Attock Information Technology Services (Private) Limited",
+            "psx_symbol": null,
+            "category": "unlisted_equity",
+            "classification": "associate",
+            "shares_or_units": 450000,
+            "cost_value": 4500,
+            "carrying_or_market_value": 4500,
+            "ownership_pct": 10.0
+          },
+          {
+            "investee_name": "Attock Hospital (Private) Limited",
+            "psx_symbol": null,
+            "category": "unlisted_equity",
+            "classification": "subsidiary",
+            "shares_or_units": 200000,
+            "cost_value": 2000,
+            "carrying_or_market_value": 2000,
+            "ownership_pct": 100.0
+          }
+        ],
+        "short_term_investments": [],
+        "total_long_term_value": 13264915,
+        "total_short_term_value": 48654020,
+        "extraction_notes": "Long-term investments extracted from Note 14 of the financial statements. Short-term investments aggregate figure (48,654,020 Rs '000) obtained from the Statement of Financial Position (Note 21), as individual short-term investment holdings were not itemized in the provided excerpts.",
+        "source_pages": [
+          131,
+          161,
+          170,
+          171,
+          172,
+          178,
+          187,
+          214,
+          220,
+          225,
+          244,
+          283
+        ]
+      }
     },
     "AVN": {
       "status": "no_investment_notes_found",
@@ -3080,16 +3285,33 @@
       }
     },
     "AYTM": {
-      "status": "extraction_error",
-      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+      "status": "completed",
+      "message": "OK",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=136310",
         "period": "2019",
         "posting_date": "2019-10-07",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T07:08:36",
-      "data": null
+      "updated_at": "2026-12-22T04:52:33",
+      "data": {
+        "symbol": "AYTM",
+        "company_name": "Ayesha Textile Mills Limited",
+        "as_of_date": "2019-06-30",
+        "period_label": "FY2019",
+        "currency_unit": "PKR in thousands",
+        "long_term_investments": [],
+        "short_term_investments": [],
+        "total_long_term_value": 0,
+        "total_short_term_value": 0,
+        "extraction_notes": "No long-term or short-term investments notes or tables were present in the provided annual report excerpts for the year ended 30 June 2019.",
+        "source_pages": [
+          23,
+          24,
+          36,
+          40
+        ]
+      }
     },
     "BAFL": {
       "status": "extraction_error",
@@ -3100,7 +3322,7 @@
         "posting_date": "2026-03-05",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T07:09:10",
+      "updated_at": "2026-12-22T04:53:05",
       "data": null
     },
     "BAPL": {
@@ -3299,16 +3521,52 @@
       }
     },
     "BATA": {
-      "status": "extraction_error",
-      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+      "status": "completed",
+      "message": "OK",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=276593",
         "period": "2025",
         "posting_date": "2026-05-04",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T07:10:18",
-      "data": null
+      "updated_at": "2026-12-22T04:53:30",
+      "data": {
+        "symbol": "BATA",
+        "company_name": "Bata Pakistan Limited",
+        "as_of_date": "2025-12-31",
+        "period_label": "FY2025",
+        "currency_unit": "Rupees in '000",
+        "long_term_investments": [],
+        "short_term_investments": [
+          {
+            "investee_name": "Habib Metropolitan Bank Limited",
+            "psx_symbol": null,
+            "category": "term_deposit",
+            "classification": "amortized_cost",
+            "shares_or_units": null,
+            "cost_value": 45044,
+            "carrying_or_market_value": 45044,
+            "ownership_pct": null
+          }
+        ],
+        "total_long_term_value": 0,
+        "total_short_term_value": 45044,
+        "extraction_notes": "Extracted from Note 18 (Short Term Investments) and Note 25 / Note 18.1 regarding Term Deposit Receipts with Habib Metropolitan Bank Limited.",
+        "source_pages": [
+          89,
+          94,
+          101,
+          102,
+          112,
+          113,
+          115,
+          123,
+          126,
+          130,
+          135,
+          138
+        ]
+      }
     },
     "BCL": {
       "status": "no_investment_notes_found",
@@ -3335,16 +3593,36 @@
       "data": null
     },
     "BECO": {
-      "status": "extraction_error",
-      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+      "status": "completed",
+      "message": "OK",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261855",
         "period": "2025",
         "posting_date": "2025-10-09",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T07:10:23",
-      "data": null
+      "updated_at": "2026-12-22T04:53:46",
+      "data": {
+        "symbol": "BECO",
+        "company_name": "Beco Steel Limited",
+        "as_of_date": "2025-06-30",
+        "period_label": "FY2025",
+        "currency_unit": "Rupees",
+        "long_term_investments": [],
+        "short_term_investments": [],
+        "total_long_term_value": 0,
+        "total_short_term_value": 0,
+        "extraction_notes": "No explicit long-term or short-term investment schedules or specific holdings were found in the provided annual report excerpts.",
+        "source_pages": [
+          12,
+          73,
+          74,
+          87,
+          99,
+          106,
+          114
+        ]
+      }
     },
     "BELA": {
       "status": "scanned_pdf",
@@ -3359,16 +3637,39 @@
       "data": null
     },
     "BAFS": {
-      "status": "extraction_error",
-      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+      "status": "completed",
+      "message": "OK",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=268261",
         "period": "2025",
         "posting_date": "2026-01-05",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T07:09:57",
-      "data": null
+      "updated_at": "2026-12-22T04:53:17",
+      "data": {
+        "symbol": "BAFS",
+        "company_name": "Baba Farid Sugar Mills Limited",
+        "as_of_date": "2025-09-30",
+        "period_label": "FY2025",
+        "currency_unit": "Rupees",
+        "long_term_investments": [],
+        "short_term_investments": [],
+        "total_long_term_value": 0,
+        "total_short_term_value": 0,
+        "extraction_notes": "Note 15 shows short-term investment in HBL Islamic Money Market Fund with a closing balance of nil for 2025 (opening/previous year showed 306,400 which was fully redeemed). No long-term investments were reported.",
+        "source_pages": [
+          14,
+          41,
+          63,
+          64,
+          69,
+          70,
+          71,
+          74,
+          77,
+          102
+        ]
+      }
     },
     "BERG": {
       "status": "extraction_error",
@@ -3379,55 +3680,197 @@
         "posting_date": "2025-10-07",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T07:11:02",
+      "updated_at": "2026-12-22T04:53:56",
       "data": null
     },
     "BFAGRO": {
-      "status": "extraction_error",
-      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+      "status": "completed",
+      "message": "OK",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261507",
         "period": "2025",
         "posting_date": "2025-10-07",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T07:11:49",
-      "data": null
+      "updated_at": "2026-12-22T04:53:57",
+      "data": {
+        "symbol": "BFAGRO",
+        "company_name": "Barkat Frisian Agro Limited",
+        "as_of_date": "2025-06-30",
+        "period_label": "FY2025",
+        "currency_unit": "Rupees",
+        "long_term_investments": [],
+        "short_term_investments": [
+          {
+            "investee_name": "Mutual Funds",
+            "psx_symbol": null,
+            "category": "mutual_fund",
+            "classification": "FVTPL",
+            "shares_or_units": null,
+            "cost_value": null,
+            "carrying_or_market_value": 1021462467,
+            "ownership_pct": null
+          }
+        ],
+        "total_long_term_value": 0,
+        "total_short_term_value": 1021462467,
+        "extraction_notes": "Extracted from Note 24 (Short term investments) of the financial statements for the year ended June 30, 2025. Specific details of individual mutual funds/units are not disclosed in the report.",
+        "source_pages": [
+          23,
+          62,
+          66,
+          68,
+          73,
+          75,
+          76,
+          84,
+          92,
+          93,
+          95,
+          96
+        ]
+      }
     },
     "BFBIO": {
-      "status": "extraction_error",
-      "message": "502 Server Error: Bad Gateway for url: https://financials.psx.com.pk/lib/DownloadPDF.php?id=261040",
+      "status": "completed",
+      "message": "OK",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261040",
         "period": "2025",
         "posting_date": "2025-10-03",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T07:12:10",
-      "data": null
+      "updated_at": "2026-12-22T04:54:19",
+      "data": {
+        "symbol": "BFBIO",
+        "company_name": "BF Biosciences Limited",
+        "as_of_date": "2025-06-30",
+        "period_label": "FY2025",
+        "currency_unit": "Rupees",
+        "long_term_investments": [],
+        "short_term_investments": [
+          {
+            "investee_name": "ABL Cash Fund",
+            "psx_symbol": null,
+            "category": "mutual_fund",
+            "classification": "FVTPL",
+            "shares_or_units": 32232920,
+            "cost_value": null,
+            "carrying_or_market_value": 330555043,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "HBL Money Market Fund",
+            "psx_symbol": null,
+            "category": "mutual_fund",
+            "classification": "FVTPL",
+            "shares_or_units": 3274,
+            "cost_value": null,
+            "carrying_or_market_value": 321198,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "HBL Cash Fund",
+            "psx_symbol": null,
+            "category": "mutual_fund",
+            "classification": "FVTPL",
+            "shares_or_units": 1260106,
+            "cost_value": null,
+            "carrying_or_market_value": 130235097,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "MCB Cash Management Optimizer Fund",
+            "psx_symbol": null,
+            "category": "mutual_fund",
+            "classification": "FVTPL",
+            "shares_or_units": 2670584,
+            "cost_value": null,
+            "carrying_or_market_value": 273219452,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "UBL Money Market Fund",
+            "psx_symbol": null,
+            "category": "mutual_fund",
+            "classification": "FVTPL",
+            "shares_or_units": 2084824,
+            "cost_value": null,
+            "carrying_or_market_value": 210844242,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Alfalah Money Market Fund",
+            "psx_symbol": null,
+            "category": "mutual_fund",
+            "classification": "FVTPL",
+            "shares_or_units": 2237548,
+            "cost_value": null,
+            "carrying_or_market_value": 221553487,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "UBL Liquidity Plus Fund",
+            "psx_symbol": null,
+            "category": "mutual_fund",
+            "classification": "FVTPL",
+            "shares_or_units": 75,
+            "cost_value": null,
+            "carrying_or_market_value": 7623,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Alfalah Cash Fund",
+            "psx_symbol": null,
+            "category": "mutual_fund",
+            "classification": "FVTPL",
+            "shares_or_units": 21,
+            "cost_value": null,
+            "carrying_or_market_value": 10528,
+            "ownership_pct": null
+          }
+        ],
+        "total_long_term_value": 0,
+        "total_short_term_value": 1166746670,
+        "extraction_notes": "Long term investments are nil. Short term investments were extracted from Note 24 (Short term investments) detailing mutual fund holdings as at June 30, 2025.",
+        "source_pages": [
+          53,
+          57,
+          70,
+          71,
+          78,
+          88,
+          91,
+          97,
+          98,
+          99,
+          103,
+          105
+        ]
+      }
     },
     "BFMOD": {
       "status": "extraction_error",
-      "message": "502 Server Error: Bad Gateway for url: https://financials.psx.com.pk/lib/DownloadPDF.php?id=261329",
+      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261329",
         "period": "2025",
         "posting_date": "2025-10-06",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T07:12:11",
+      "updated_at": "2026-12-22T04:54:40",
       "data": null
     },
     "BGL": {
       "status": "extraction_error",
-      "message": "502 Server Error: Bad Gateway for url: https://financials.psx.com.pk/lib/DownloadPDF.php?id=260650",
+      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=260650",
         "period": "2025",
         "posting_date": "2025-10-01",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-21T07:12:12",
+      "updated_at": "2026-12-22T04:54:40",
       "data": null
     },
     "BILF": {
