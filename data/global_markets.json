@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-23T19:20:39.259589+00:00",
+  "updated_at_utc": "2026-12-23T19:49:27.352617+00:00",
   "updated_at_pkt": "2026-12-24 12:14 AM PKT",
   "indices": [
     {
@@ -7,26 +7,26 @@
       "symbol": "^GSPC",
       "name": "S&P 500",
       "unit": "US",
-      "price": 7356.96,
-      "change": 7.8,
-      "change_pct": 0.11
+      "price": 7357.84,
+      "change": 8.68,
+      "change_pct": 0.12
     },
     {
       "code": "NASDAQ",
       "symbol": "^IXIC",
       "name": "NASDAQ Composite",
       "unit": "US",
-      "price": 24934.18,
-      "change": -83.1,
-      "change_pct": -0.33
+      "price": 24939.98,
+      "change": -77.29,
+      "change_pct": -0.31
     },
     {
       "code": "DOW",
       "symbol": "^DJI",
       "name": "Dow Jones Industrial",
       "unit": "US",
-      "price": 50013.5,
-      "change": 213.67,
+      "price": 50014.19,
+      "change": 214.36,
       "change_pct": 0.43
     },
     {
@@ -81,36 +81,36 @@
       "symbol": "DX-Y.NYB",
       "name": "US Dollar Index",
       "unit": "USD",
-      "price": 106.347,
-      "change": 0.187,
-      "change_pct": 0.18
+      "price": 106.359,
+      "change": 0.199,
+      "change_pct": 0.19
     },
     {
       "code": "EURUSD",
       "symbol": "EURUSD=X",
       "name": "EUR / USD",
       "unit": "USD",
-      "price": 1.0678,
-      "change": -0.0029,
-      "change_pct": -0.27
+      "price": 1.0675,
+      "change": -0.0032,
+      "change_pct": -0.3
     },
     {
       "code": "GBPUSD",
       "symbol": "GBPUSD=X",
       "name": "GBP / USD",
       "unit": "USD",
-      "price": 1.2751,
-      "change": -0.0027,
-      "change_pct": -0.21
+      "price": 1.2746,
+      "change": -0.0032,
+      "change_pct": -0.25
     },
     {
       "code": "USDJPY",
       "symbol": "JPY=X",
       "name": "USD / JPY",
       "unit": "JPY",
-      "price": 161.794,
-      "change": 0.102,
-      "change_pct": 0.06
+      "price": 161.837,
+      "change": 0.145,
+      "change_pct": 0.09
     },
     {
       "code": "USDCNY",
@@ -135,9 +135,9 @@
       "symbol": "AED=X",
       "name": "USD / AED",
       "unit": "AED",
-      "price": 3.6725,
-      "change": 0.001,
-      "change_pct": 0.03
+      "price": 3.6724,
+      "change": 0.0009,
+      "change_pct": 0.02
     }
   ],
   "commodities": [
@@ -146,72 +146,72 @@
       "symbol": "GC=F",
       "name": "Gold Futures",
       "unit": "USD/oz",
-      "price": 3621.9,
-      "change": 14.6,
-      "change_pct": 0.4
+      "price": 3622.6,
+      "change": 15.3,
+      "change_pct": 0.42
     },
     {
       "code": "SILVER",
       "symbol": "SI=F",
       "name": "Silver Futures",
       "unit": "USD/oz",
-      "price": 41.89,
-      "change": 0.91,
-      "change_pct": 2.23
+      "price": 41.86,
+      "change": 0.88,
+      "change_pct": 2.15
     },
     {
       "code": "COPPER",
       "symbol": "HG=F",
       "name": "Copper Futures",
       "unit": "USD/lb",
-      "price": 5.47,
+      "price": 5.48,
       "change": 0.09,
-      "change_pct": 1.59
+      "change_pct": 1.62
     },
     {
       "code": "BRENT",
       "symbol": "BZ=F",
       "name": "Brent Crude",
       "unit": "USD/bbl",
-      "price": 88.17,
-      "change": -5.73,
-      "change_pct": -6.1
+      "price": 88.48,
+      "change": -5.42,
+      "change_pct": -5.77
     },
     {
       "code": "WTI",
       "symbol": "CL=F",
       "name": "WTI Crude",
       "unit": "USD/bbl",
-      "price": 80.87,
-      "change": -3.47,
-      "change_pct": -4.11
+      "price": 81.32,
+      "change": -3.02,
+      "change_pct": -3.58
     },
     {
       "code": "NATGAS",
       "symbol": "NG=F",
       "name": "Henry Hub Natural Gas",
       "unit": "USD/MMBtu",
-      "price": 3.16,
-      "change": -0.42,
-      "change_pct": -11.68
+      "price": 3.17,
+      "change": -0.4,
+      "change_pct": -11.29
     },
     {
       "code": "COTTON",
       "symbol": "CT=F",
       "name": "US Cotton #2",
       "unit": "USc/lb",
-      "price": 89.33,
-      "change": -0.77,
-      "change_pct": -0.85
+      "price": 89.44,
+      "change": -0.66,
+      "change_pct": -0.73
     },
     {
       "code": "WHEAT",
       "symbol": "ZW=F",
       "name": "CBOT Wheat",
       "unit": "USc/bu",
-      "price": 553.0,
-      "change": 5.5,
-      "change_pct": 1.0
+      "price": 553.5,
+      "change": 6.0,
+      "change_pct": 1.1
     },
     {
       "code": "SUGAR",

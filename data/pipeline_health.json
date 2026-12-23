@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-23T19:22:37.230124+00:00",
+  "updated_at_utc": "2026-12-23T19:50:17.718017+00:00",
   "overall_status": "HEALTHY",
   "healthy_count": 11,
   "total_feeds": 11,
@@ -10,7 +10,7 @@
       "status": "HEALTHY",
       "records": 1,
       "data_mode": "STANDARD",
-      "updated_at_utc": "2026-12-23T19:20:21Z",
+      "updated_at_utc": "2026-12-23T19:49:06Z",
       "age_days": 0.0
     },
     "fipi_lipi.json": {
@@ -18,69 +18,69 @@
       "records": 11,
       "data_mode": "BASELINE_FALLBACK",
       "updated_at_utc": "2026-12-23T19:14:42.627524+00:00",
-      "age_days": 0.01
+      "age_days": 0.02
     },
     "global_markets.json": {
       "status": "HEALTHY",
       "records": 8,
       "data_mode": "STANDARD",
-      "updated_at_utc": "2026-12-23T19:20:39.259589+00:00",
+      "updated_at_utc": "2026-12-23T19:49:27.352617+00:00",
       "age_days": 0.0
     },
     "macro_calendar.json": {
       "status": "HEALTHY",
       "records": 8,
       "data_mode": "STANDARD",
-      "updated_at_utc": "2026-12-23T19:20:35.079322+00:00",
+      "updated_at_utc": "2026-12-23T19:49:21.961972+00:00",
       "age_days": 0.0
     },
     "sukuk_and_debt.json": {
       "status": "HEALTHY",
       "records": 6,
       "data_mode": "STANDARD",
-      "updated_at_utc": "2026-12-23T19:20:35.079322+00:00",
+      "updated_at_utc": "2026-12-23T19:49:21.961972+00:00",
       "age_days": 0.0
     },
     "insider_and_shareholding.json": {
       "status": "HEALTHY",
       "records": 9,
       "data_mode": "STANDARD",
-      "updated_at_utc": "2026-12-23T19:20:35.079322+00:00",
+      "updated_at_utc": "2026-12-23T19:49:21.961972+00:00",
       "age_days": 0.0
     },
     "financial_news_wire.json": {
       "status": "HEALTHY",
       "records": 50,
       "data_mode": "STANDARD",
-      "updated_at_utc": "2026-12-23T19:20:35.079322+00:00",
+      "updated_at_utc": "2026-12-23T19:49:21.961972+00:00",
       "age_days": 0.0
     },
     "sbp_macro_timeseries.json": {
       "status": "HEALTHY",
       "records": 7,
       "data_mode": "STANDARD",
-      "updated_at_utc": "2026-12-23T19:20:42.935932+00:00",
+      "updated_at_utc": "2026-12-23T19:49:30.810774+00:00",
       "age_days": 0.0
     },
     "mufap_holdings_and_form34.json": {
       "status": "HEALTHY",
       "records": 16,
       "data_mode": "STANDARD",
-      "updated_at_utc": "2026-12-23T19:22:05.116866+00:00",
+      "updated_at_utc": "2026-12-23T19:49:31.792889+00:00",
       "age_days": 0.0
     },
     "psx_dfc_mts.json": {
       "status": "HEALTHY",
       "records": 18,
       "data_mode": "LIVE_PSX_DFC",
-      "updated_at_utc": "2026-12-23T19:22:07.585419+00:00",
+      "updated_at_utc": "2026-12-23T19:49:33.835147+00:00",
       "age_days": 0.0
     },
     "psx_filings_parsed.json": {
       "status": "HEALTHY",
       "records": 80,
       "data_mode": "LIVE_PSX_PDF_EXTRACTED",
-      "updated_at_utc": "2026-12-23T19:22:37.161643+00:00",
+      "updated_at_utc": "2026-12-23T19:50:17.645395+00:00",
       "age_days": 0.0
     }
   }
