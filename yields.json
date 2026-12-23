@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-23T19:20:21Z",
+  "updated_at_utc": "2026-12-23T19:34:35.795624+00:00",
   "tbill_source": "SBP EasyData API",
   "tbills": {
     "TBILL_3M_CUTOFF": {
@@ -44,7 +44,7 @@
     "2023": 16.92,
     "2024": 12.47,
     "2025": 10.75,
-    "2026": 12.8
+    "2026": 12.56
   },
   "cpi_source": "SBP EasyData API",
   "cpi": {
@@ -133,7 +133,7 @@
       }
     ]
   },
-  "mpc_source": "State Bank of Pakistan (sbp.org.pk)",
+  "mpc_source": "https://www.sbp.org.pk/our-operations/monetary-policy",
   "mpc_monetary_policy": {
     "policy_rate": 12.0,
     "ceiling_rate": 13.0,
@@ -148,19 +148,19 @@
     "cpi_yoy_latest_pct": 9.7,
     "cpi_fy_forecast_pct": 8.5,
     "real_gdp_growth_pct": 3.75,
-    "usd_pkr": 275.8,
+    "usd_pkr": 278.5,
     "kibor_6m_offer_pct": 12.51
   },
   "macro_fx": {
-    "usd_pkr_spot": 275.8,
-    "usd_pkr_fy_forecast": 287.41,
+    "usd_pkr_spot": 278.5,
+    "usd_pkr_fy_forecast": 286.02,
     "industrial_electricity_pkr_kwh": 38.5
   },
   "energy": {
-    "brent_usd_bbl": 88.17,
-    "arab_light_usd_bbl": 89.75,
+    "brent_usd_bbl": 73.5,
+    "arab_light_usd_bbl": 75.0,
     "intl_lng_jkm_usd_mmbtu": 12.8,
-    "domestic_wellhead_gas_index_yoy_pct": 5.84
+    "domestic_wellhead_gas_index_yoy_pct": 5.0
   },
   "power": {
     "ipp_capacity_factor_pct": 42.5,
@@ -169,7 +169,7 @@
     "circular_debt_pkr_bln": 1675.0
   },
   "cement": {
-    "richards_bay_coal_usd_t": 96.37,
+    "richards_bay_coal_usd_t": 100.8,
     "local_cement_bag_avg_pkr": 1420.0,
     "apcma_local_dispatches_yoy_pct": 4.2,
     "apcma_export_dispatches_yoy_pct": 12.0
@@ -183,17 +183,17 @@
     "nfmdc_urea_offtake_yoy_pct": 2.5
   },
   "steel_and_engineering": {
-    "hrc_steel_usd_t": 626.51,
-    "iron_ore_usd_t": 161.91,
+    "hrc_steel_usd_t": 487.5,
+    "iron_ore_usd_t": 90.6,
     "local_rebar_pkr_t": 248000.0
   },
   "textiles_and_autos": {
-    "cotton_cotlook_a_usc_lb": 89.33,
-    "psf_china_usd_t": 1111.6,
+    "cotton_cotlook_a_usc_lb": 82.0,
+    "psf_china_usd_t": 980.0,
     "pbs_textile_exports_yoy_pct": 7.5,
     "pama_auto_sales_yoy_pct": 18.0,
-    "usd_jpy": 161.8,
-    "hrc_steel_usd_t": 626.51
+    "usd_jpy": 152.0,
+    "hrc_steel_usd_t": 487.5
   },
   "historical_cpi_by_year": {
     "2016": 2.86,
@@ -246,7 +246,5 @@
     "2024": 12.16,
     "2025": 11.18,
     "2026": 12.51
-  },
-  "macro_enrichment_updated_utc": "2026-12-23T17:57:17.760009+00:00",
-  "macro_enrichment_updated_pkt": "2026-12-23 10:57 PM PKT"
+  }
 }
