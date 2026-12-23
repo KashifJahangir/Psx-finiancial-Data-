@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-23T19:14:44.182572+00:00",
+  "updated_at_utc": "2026-12-23T19:20:35.079322+00:00",
   "anchor_6m_kibor_pct": 12.51,
   "gop_ijara_sukuk_curve": [
     {
@@ -101,5 +101,306 @@
       "indicative_yield_pct": 13.76
     }
   ],
-  "psx_debt_market_quotes": []
+  "psx_debt_market_quotes": [
+    {
+      "symbol": "P01GHS020927",
+      "name": "1 Yr Dis GoP Hybrid Sukuk Mat-02-Sep-27",
+      "price_or_yield": "5,000",
+      "volume": "September 04, 2026"
+    },
+    {
+      "symbol": "P01GHS050827",
+      "name": "1 Yr Dis GoP Hybrid Sukuk Mat-05-Aug-27",
+      "price_or_yield": "5,000",
+      "volume": "August 10, 2026"
+    },
+    {
+      "symbol": "P01GHS080727",
+      "name": "1 Yr Dis GoP Hybrid Sukuk Mat-08-Jul-27",
+      "price_or_yield": "5,000",
+      "volume": "July 13, 2026"
+    },
+    {
+      "symbol": "P01GHS091227",
+      "name": "1-Year GoP Hybrid Sukuk Mat-09-Dec-27",
+      "price_or_yield": "5,000",
+      "volume": "December 11, 2026"
+    },
+    {
+      "symbol": "P01GHS100627",
+      "name": "1 Yr Dis GoP Hybrid Sukuk Mat-10-Jun-27",
+      "price_or_yield": "5,000",
+      "volume": "June 15, 2026"
+    },
+    {
+      "symbol": "P01GHS111127",
+      "name": "1 Yr Dis GoP Hybrid Sukuk Mat-11-Nov-27",
+      "price_or_yield": "5,000",
+      "volume": "November 20, 2026"
+    },
+    {
+      "symbol": "P01GHS130527",
+      "name": "1 Yr DIS GoP Hybrid Sukuk Mat-13-May-27",
+      "price_or_yield": "5,000",
+      "volume": "May 18, 2026"
+    },
+    {
+      "symbol": "P01GHS141027",
+      "name": "1 Yr Dis GoP Hybrid Sukuk Mat-14-Oct-27",
+      "price_or_yield": "5,000",
+      "volume": "October 16, 2026"
+    },
+    {
+      "symbol": "P01GHS150427",
+      "name": "1 Yr DIS GoP Hybrid Sukuk Mat-15-Apr-27",
+      "price_or_yield": "5,000",
+      "volume": "April 20, 2026"
+    },
+    {
+      "symbol": "P01GHS160927",
+      "name": "1-Yr Dis GoP Hybrid Sukuk Mat-16-Sep-27",
+      "price_or_yield": "5,000",
+      "volume": "September 18, 2026"
+    },
+    {
+      "symbol": "P01GHS190827",
+      "name": "1 Yr Dis GoP Hybrid Sukuk Mat-19-Aug-27",
+      "price_or_yield": "5,000",
+      "volume": "August 21, 2026"
+    },
+    {
+      "symbol": "P01GHS200527",
+      "name": "1 Yr Dis GoP Hybrid Sukuk Mat -20-May-27",
+      "price_or_yield": "5,000",
+      "volume": "May 25, 2026"
+    },
+    {
+      "symbol": "P01GHS220727",
+      "name": "1 Yr Dis GoP Hybrid Sukuk Mat-22-Jul-27",
+      "price_or_yield": "5,000",
+      "volume": "July 27, 2026"
+    },
+    {
+      "symbol": "P01GHS230627",
+      "name": "1 Yr Dis GoP Hybrid Sukuk Mat-23-Jun-27",
+      "price_or_yield": "5,000",
+      "volume": "June 30, 2026"
+    },
+    {
+      "symbol": "P01GHS251127",
+      "name": "1 Yr Dis GoP Hybrid Sukuk Mat-25-Nov-27",
+      "price_or_yield": "5,000",
+      "volume": "November 27, 2026"
+    },
+    {
+      "symbol": "P01GHS281027",
+      "name": "1-Yr DIS GoP Hybrid Sukuk Mat-28-Oct-27",
+      "price_or_yield": "5,000",
+      "volume": "October 30, 2026"
+    },
+    {
+      "symbol": "P01GHS290427",
+      "name": "1 Yr DIS GoP Hybrid Sukuk Mat-29-Apr-27",
+      "price_or_yield": "5,000",
+      "volume": "May 05, 2026"
+    },
+    {
+      "symbol": "P01GHS300927",
+      "name": "1 Yr GoP Hybrid Sukuk Mat-30-Sep-27",
+      "price_or_yield": "5,000",
+      "volume": "October 02, 2026"
+    },
+    {
+      "symbol": "P01GIS080227",
+      "name": "1 Year GIS Discounted Mat - 08-Feb-27",
+      "price_or_yield": "5,000",
+      "volume": "February 11, 2026"
+    },
+    {
+      "symbol": "P01GIS210127",
+      "name": "1 Year GIS Discounted Mat - 21-Jan-27",
+      "price_or_yield": "5,000",
+      "volume": "January 26, 2026"
+    },
+    {
+      "symbol": "P01GIS250327",
+      "name": "1 Year GIS Discounted Mat - 25-Mar-27",
+      "price_or_yield": "5,000",
+      "volume": "March 30, 2026"
+    },
+    {
+      "symbol": "P03FRR020528",
+      "name": "3 Year Fixed Rental Rate Mat.02-05-2028",
+      "price_or_yield": "5,000",
+      "volume": "May 06, 2025"
+    },
+    {
+      "symbol": "P03FRR050829",
+      "name": "3 Yr FRR GoP Hybrid Sukuk Mat- 05-Aug-29",
+      "price_or_yield": "5,000",
+      "volume": "August 07, 2026"
+    },
+    {
+      "symbol": "P03FRR070328",
+      "name": "3 Year Fixed Rental Rate Mat.07-03-28",
+      "price_or_yield": "5,000",
+      "volume": "March 11, 2025"
+    },
+    {
+      "symbol": "P03FRR081029",
+      "name": "3 Yr FRR GoP Hybrid Sukuk Mat- 08-Oct-29",
+      "price_or_yield": "5,000",
+      "volume": "October 09, 2026"
+    },
+    {
+      "symbol": "P03FRR090128",
+      "name": "3 Year Fixed Rental Rate Mat.09-01-28",
+      "price_or_yield": "5,000",
+      "volume": "January 13, 2025"
+    },
+    {
+      "symbol": "P03FRR100527",
+      "name": "3 Year Fixed Rental Rate - Mat.10-May-27",
+      "price_or_yield": "5,000",
+      "volume": "May 14, 2024"
+    },
+    {
+      "symbol": "P03FRR141128",
+      "name": "3 Year Fixed Rental Rate Mat 14-11-28",
+      "price_or_yield": "5,000",
+      "volume": "November 18, 2025"
+    },
+    {
+      "symbol": "P03FRR171229",
+      "name": "3 Yr FRR GoP Hybrid Sukuk Mat-17-Dec-29",
+      "price_or_yield": "5,000",
+      "volume": "December 18, 2026"
+    },
+    {
+      "symbol": "P03FRR180629",
+      "name": "3 Yr FRR GoP Hybrid Sukuk Mat- 18-Jun-29",
+      "price_or_yield": "5,000",
+      "volume": "June 22, 2026"
+    },
+    {
+      "symbol": "P03FRR180927",
+      "name": "3 Year Fixed Rental Rate Mat. 18-09-27",
+      "price_or_yield": "5,000",
+      "volume": "September 20, 2024"
+    },
+    {
+      "symbol": "P03FRR211027",
+      "name": "3 Year Fixed Rental Rate Mat.21-10-27",
+      "price_or_yield": "5,000",
+      "volume": "October 23, 2024"
+    },
+    {
+      "symbol": "P03FRR220129",
+      "name": "3 Year Fixed Rental Rate Mat - 22-Jan-29",
+      "price_or_yield": "5,000",
+      "volume": "January 26, 2026"
+    },
+    {
+      "symbol": "P03FRR240127",
+      "name": "3 Year Fixed Rental Rate-Mat. 24-Jan-27",
+      "price_or_yield": "5,000",
+      "volume": "January 26, 2024"
+    },
+    {
+      "symbol": "P03FRR280627",
+      "name": "3 Year Fixed Rental Rate - Mat.28-Jun-27",
+      "price_or_yield": "5,000",
+      "volume": "July 02, 2024"
+    },
+    {
+      "symbol": "P03FRR300528",
+      "name": "3 Year Fixed Rental Rate Mat. 30-05-2028",
+      "price_or_yield": "5,000",
+      "volume": "June 03, 2025"
+    },
+    {
+      "symbol": "P03FRR300928",
+      "name": "3 Year Fixed Rental Rate Mat.30-09-2028",
+      "price_or_yield": "5,000",
+      "volume": "October 02, 2025"
+    },
+    {
+      "symbol": "P03GHS040227",
+      "name": "3-Month Dis Hybrid Sukuk Mat-04-Feb-27",
+      "price_or_yield": "5,000",
+      "volume": "November 13, 2026"
+    },
+    {
+      "symbol": "P03GHS040327",
+      "name": "3-Month Dis Hybrid Sukuk Mat-04-Mar-27",
+      "price_or_yield": "5,000",
+      "volume": "December 11, 2026"
+    },
+    {
+      "symbol": "P03GHS070127",
+      "name": "3-Month Dis Hybrid Sukuk Mat-07-Jan-27",
+      "price_or_yield": "5,000",
+      "volume": "October 16, 2026"
+    },
+    {
+      "symbol": "P03GHS180227",
+      "name": "3-Month Dis Hybrid Sukuk Mat-18-Feb-27",
+      "price_or_yield": "5,000",
+      "volume": "November 27, 2026"
+    },
+    {
+      "symbol": "P03GHS210127",
+      "name": "3-Month Dis Hybrid Sukuk Mat-21-Jan-27",
+      "price_or_yield": "5,000",
+      "volume": "October 30, 2026"
+    },
+    {
+      "symbol": "P03GHS241226",
+      "name": "3-Month Dis Hybrid Sukuk Mat-24-Dec-26",
+      "price_or_yield": "5,000",
+      "volume": "October 02, 2026"
+    },
+    {
+      "symbol": "P03GVR190528",
+      "name": "3 Yr Green Variable Rate - Mat.19-05-28",
+      "price_or_yield": "5,000",
+      "volume": "May 21, 2025"
+    },
+    {
+      "symbol": "P03VRR090128",
+      "name": "3 Yr Variable Rental Rate -Mat.09-01-28",
+      "price_or_yield": "5,000",
+      "volume": "January 13, 2025"
+    },
+    {
+      "symbol": "P03VRR100527",
+      "name": "3 Yr Variable Rental Rate -Mat.10-May-27",
+      "price_or_yield": "5,000",
+      "volume": "May 14, 2024"
+    },
+    {
+      "symbol": "P03VRR180927",
+      "name": "3 Yr Variable Rental Rate Mat 18-09-27",
+      "price_or_yield": "5,000",
+      "volume": "September 20, 2024"
+    },
+    {
+      "symbol": "P03VRR211027",
+      "name": "3 Yr Variable Rental Rate -Mat.21-Oct-27",
+      "price_or_yield": "5,000",
+      "volume": "October 23, 2024"
+    },
+    {
+      "symbol": "P03VRR240127",
+      "name": "3 Yr Variable Rental Rate -Mat.24-Jan-27",
+      "price_or_yield": "5,000",
+      "volume": "January 26, 2024"
+    },
+    {
+      "symbol": "P03VRR280627",
+      "name": "3 Yr Variable Rental Rate -Mat.28-Jun-27",
+      "price_or_yield": "5,000",
+      "volume": "July 02, 2024"
+    }
+  ]
 }

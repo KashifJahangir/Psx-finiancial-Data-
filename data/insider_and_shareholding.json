@@ -1,6 +1,50 @@
 {
-  "updated_at_utc": "2026-12-23T19:14:48.432377+00:00",
+  "updated_at_utc": "2026-12-23T19:20:35.079322+00:00",
   "insider_transactions": [
+    {
+      "date": "2026-12-23",
+      "symbol": "MCB",
+      "insider_name": "MCB Bank Limited",
+      "role": "CEO / Executive",
+      "action": "DISCLOSED",
+      "shares": null,
+      "price": null,
+      "post_holding_pct": null,
+      "source_pdf_url": "https://dps.psx.com.pk/download/document/291550.pdf"
+    },
+    {
+      "date": "2026-12-23",
+      "symbol": "DADX",
+      "insider_name": "Dadex Eternit Limited",
+      "role": "CEO / Executive",
+      "action": "DISCLOSED",
+      "shares": null,
+      "price": null,
+      "post_holding_pct": null,
+      "source_pdf_url": null
+    },
+    {
+      "date": "2026-12-23",
+      "symbol": "GEMPACRA",
+      "insider_name": "The Pakistan Credit Rating Agency Ltd",
+      "role": "CEO / Executive",
+      "action": "DISCLOSED",
+      "shares": null,
+      "price": null,
+      "post_holding_pct": null,
+      "source_pdf_url": "https://dps.psx.com.pk/download/document/291525.pdf"
+    },
+    {
+      "date": "2026-12-23",
+      "symbol": "CPHL",
+      "insider_name": "Citi Pharma Ltd.",
+      "role": "CEO / Executive",
+      "action": "DISCLOSED",
+      "shares": null,
+      "price": null,
+      "post_holding_pct": null,
+      "source_pdf_url": null
+    },
     {
       "date": "2026-12-22",
       "symbol": "WAVESAPP",
@@ -55,50 +99,6 @@
       "price": null,
       "post_holding_pct": null,
       "source_pdf_url": "https://dps.psx.com.pk/download/document/291429.pdf"
-    },
-    {
-      "date": "2026-12-21",
-      "symbol": "AKBL",
-      "insider_name": "Askari Bank Limited",
-      "role": "CEO / Executive",
-      "action": "DISCLOSED",
-      "shares": null,
-      "price": null,
-      "post_holding_pct": null,
-      "source_pdf_url": "https://dps.psx.com.pk/download/document/291400.pdf"
-    },
-    {
-      "date": "2026-12-21",
-      "symbol": "DADX",
-      "insider_name": "Dadex Eternit Limited",
-      "role": "CEO / Executive",
-      "action": "DISCLOSED",
-      "shares": null,
-      "price": null,
-      "post_holding_pct": null,
-      "source_pdf_url": null
-    },
-    {
-      "date": "2026-12-21",
-      "symbol": "WAFI",
-      "insider_name": "Wafi Energy Pakistan Limited",
-      "role": "CEO / Executive",
-      "action": "DISCLOSED",
-      "shares": null,
-      "price": null,
-      "post_holding_pct": null,
-      "source_pdf_url": null
-    },
-    {
-      "date": "2026-12-21",
-      "symbol": "MEHT",
-      "insider_name": "Mehmood Textile Mills Limited",
-      "role": "CEO / Executive",
-      "action": "DISCLOSED",
-      "shares": null,
-      "price": null,
-      "post_holding_pct": null,
-      "source_pdf_url": "https://dps.psx.com.pk/download/document/291387.pdf"
     }
   ],
   "major_shareholding": {

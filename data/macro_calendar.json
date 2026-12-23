@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-23T19:14:44.788177+00:00",
+  "updated_at_utc": "2026-12-23T19:20:35.079322+00:00",
   "macro_events": [
     {
       "date": "2026-12-14",
@@ -58,5 +58,90 @@
       "consensus": "TBD"
     }
   ],
-  "upcoming_board_meetings": []
+  "upcoming_board_meetings": [
+    {
+      "date": "2026-12-23",
+      "symbol": "PNSC",
+      "company": "Pakistan National Shipping Corporation",
+      "agenda": "Board Meeting In Progress"
+    },
+    {
+      "date": "2026-12-23",
+      "symbol": "PAKRI",
+      "company": "Pakistan Reinsurance Company Limited",
+      "agenda": "Board Meeting Other Than Financial Results"
+    },
+    {
+      "date": "2026-12-23",
+      "symbol": "QUET",
+      "company": "Quetta Textile Mills Limited",
+      "agenda": "Board Meeting other Than Financial Results"
+    },
+    {
+      "date": "2026-12-23",
+      "symbol": "ALNRS",
+      "company": "Al-Noor Sugar Mills Limited",
+      "agenda": "BOARD MEETING"
+    },
+    {
+      "date": "2026-12-23",
+      "symbol": "SHSML",
+      "company": "Shahmurad Sugar Mills Limited",
+      "agenda": "BOARD MEETING"
+    },
+    {
+      "date": "2026-12-23",
+      "symbol": "SANSM",
+      "company": "Sanghar Sugar Mills Limited",
+      "agenda": "Board Meeting"
+    },
+    {
+      "date": "2026-12-22",
+      "symbol": "NONS",
+      "company": "Noon Sugar Mills Limited",
+      "agenda": "Board Meeting"
+    },
+    {
+      "date": "2026-12-22",
+      "symbol": "ABHI",
+      "company": "ABHI Microfinance Bank Limited",
+      "agenda": "Board Meeting in Progress of ABHI Microfinance Bank Limited"
+    },
+    {
+      "date": "2026-12-22",
+      "symbol": "SBL",
+      "company": "Samba Bank Limited",
+      "agenda": "BOARD MEETING (Other than Financials)"
+    },
+    {
+      "date": "2026-12-22",
+      "symbol": "SASML",
+      "company": "Sindh Abadgars Sugar Mills Limited",
+      "agenda": "Board Meeting"
+    },
+    {
+      "date": "2026-12-22",
+      "symbol": "UVIC",
+      "company": "The Universal Insurance Company Limited",
+      "agenda": "Extract of Board Meeting - Allotment of Unsubscribed Portion of Right Issue"
+    },
+    {
+      "date": "2026-12-22",
+      "symbol": "BIPL",
+      "company": "BankIslami Pakistan Limited",
+      "agenda": "Board Meeting other than Financial Results"
+    },
+    {
+      "date": "2026-12-22",
+      "symbol": "HABSM",
+      "company": "Habib Sugar Mills Limited",
+      "agenda": "Board Meeting on December 29, 2026"
+    },
+    {
+      "date": "2026-12-22",
+      "symbol": "JSML",
+      "company": "Jauharabad Sugar Mills Limited",
+      "agenda": "Board Meeting"
+    }
+  ]
 }
