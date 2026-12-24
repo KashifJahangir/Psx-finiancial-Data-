@@ -1,13 +1,217 @@
 {
-  "updated_at_utc": "2026-12-24T19:16:38.552239+00:00",
-  "count": 25,
+  "updated_at_utc": "2026-12-24T19:50:21.814696+00:00",
+  "count": 50,
   "articles": [
     {
+      "source": "Dawn Business",
+      "title": "Govt raises petrol price by Rs2 per litre, keeps diesel rate unchanged at Rs314",
+      "summary": "The government on Thursday raised the price of petrol by Rs2 per litre and kept the diesel rate unchanged at Rs314 per litre, according to a notification issued by the Oil and Gas Regulatory Authority (Ogra). Following t",
+      "url": "https://www.dawn.com/news/2053508/govt-raises-petrol-price-by-rs2-per-litre-keeps-diesel-rate-unchanged-at-rs314",
+      "published_at": "Thu, 24 Dec 2026 22:34:31 +0500",
+      "tickers": []
+    },
+    {
+      "source": "Dawn Business",
+      "title": "IMF says Middle East war has slowed Pakistan's economic recovery, calls for pursuing structural reforms",
+      "summary": "",
+      "url": "https://www.dawn.com/news/2053426/imf-says-middle-east-war-has-slowed-pakistans-economic-recovery-calls-for-pursuing-structural-reforms",
+      "published_at": "Thu, 24 Dec 2026 10:38:22 +0500",
+      "tickers": []
+    },
+    {
+      "source": "Dawn Business",
+      "title": "Pakistan, Oman to explore industrial partnerships, expand bilateral trade and investment",
+      "summary": "",
+      "url": "https://www.dawn.com/news/2053439/pakistan-oman-to-explore-industrial-partnerships-expand-bilateral-trade-and-investment",
+      "published_at": "Thu, 24 Dec 2026 08:35:13 +0500",
+      "tickers": []
+    },
+    {
+      "source": "Dawn Business",
+      "title": "National Economic Council okays nine projects worth over Rs344bn",
+      "summary": "ISLAMABAD: The Executive Committee of the National Economic Council (Ecnec) on Wednesday approved nine development projects at an estimated cost of more than Rs344 billion. The meeting of Ecnec, presided over by Deputy P",
+      "url": "https://www.dawn.com/news/2053395/national-economic-council-okays-nine-projects-worth-over-rs344bn",
+      "published_at": "Thu, 24 Dec 2026 08:45:36 +0500",
+      "tickers": []
+    },
+    {
+      "source": "Dawn Business",
+      "title": "Food minister claims no flour crisis in Punjab",
+      "summary": "LAHORE: The Punjab government on Wednesday said the province has sufficient wheat reserves and there is no flour crisis. Addressing a joint press conference, Punjab Minister for Agriculture Ashiq Kirmani and Minister for",
+      "url": "https://www.dawn.com/news/2053394/food-minister-claims-no-flour-crisis-in-punjab",
+      "published_at": "Thu, 24 Dec 2026 06:49:48 +0500",
+      "tickers": []
+    },
+    {
+      "source": "Dawn Business",
+      "title": "Stocks edge lower amid security concerns",
+      "summary": "KARACHI: The Pakistan Stock Exchange (PSX) remained under pressure for a second consecutive session, with investors lacking direction amid a dearth of positive news and growing regional security concerns. Pakistan’s airs",
+      "url": "https://www.dawn.com/news/2053387/stocks-edge-lower-amid-security-concerns",
+      "published_at": "Thu, 24 Dec 2026 07:30:50 +0500",
+      "tickers": []
+    },
+    {
+      "source": "Dawn Business",
+      "title": "IHC upholds SECP's statutory powers to investigate companies’ financial affairs",
+      "summary": "",
+      "url": "https://www.dawn.com/news/2053430/ihc-upholds-secps-statutory-powers-to-investigate-companies-financial-affairs",
+      "published_at": "Thu, 24 Dec 2026 07:38:05 +0500",
+      "tickers": []
+    },
+    {
+      "source": "Dawn Business",
+      "title": "Net inflows in Pakistan Investment Bonds, treasury bills total $233m",
+      "summary": "KARACHI: Despite offering returns of more than 12 per cent, domestic bonds and treasury bills could attract significant investment from only three countries. In less than six months, Pakistan Investment Bonds (PIBs) and ",
+      "url": "https://www.dawn.com/news/2053391/net-inflows-in-pakistan-investment-bonds-treasury-bills-total-233m",
+      "published_at": "Thu, 24 Dec 2026 07:43:11 +0500",
+      "tickers": []
+    },
+    {
+      "source": "Dawn Business",
+      "title": "Govt raises petrol, diesel prices by Re1 per litre",
+      "summary": "The government on Wednesday increased the prices of petrol and diesel by Re1 per litre, according to a notification issued by the Oil and Gas Regulatory Authority (Ogra). Following the revision, petrol will retail at Rs3",
+      "url": "https://www.dawn.com/news/2053268/govt-raises-petrol-diesel-prices-by-re1-per-litre",
+      "published_at": "Wed, 23 Dec 2026 22:00:31 +0500",
+      "tickers": []
+    },
+    {
+      "source": "Dawn Business",
+      "title": "FBR chairman vows to remove regulatory, procedural hurdles",
+      "summary": "",
+      "url": "https://www.dawn.com/news/2053428/fbr-chairman-vows-to-remove-regulatory-procedural-hurdles",
+      "published_at": "Thu, 24 Dec 2026 07:34:07 +0500",
+      "tickers": []
+    },
+    {
+      "source": "Dawn Business",
+      "title": "IMF says governance reforms offer biggest GDP gains for Pakistan",
+      "summary": "",
+      "url": "https://www.dawn.com/news/2053204/imf-says-governance-reforms-offer-biggest-gdp-gains-for-pakistan",
+      "published_at": "Wed, 23 Dec 2026 09:56:08 +0500",
+      "tickers": []
+    },
+    {
+      "source": "Dawn Business",
+      "title": "Pakistan risks losing $2.8bn in EU exports without GSP+: FPCCI",
+      "summary": "• Textiles, clothing account for 95pc of projected losses • FBR to start upgrading faceless customs system in January KARACHI: Federation of Pakistan Chambers of Commerce and Industry (FPCCI) President Atif Ikram Sheikh ",
+      "url": "https://www.dawn.com/news/2053161/pakistan-risks-losing-28bn-in-eu-exports-without-gsp-fpcci",
+      "published_at": "Wed, 23 Dec 2026 09:03:50 +0500",
+      "tickers": []
+    },
+    {
+      "source": "Dawn Business",
+      "title": "IHC asks FBR to monitor industrial production lines only",
+      "summary": "",
+      "url": "https://www.dawn.com/news/2053211/ihc-asks-fbr-to-monitor-industrial-production-lines-only",
+      "published_at": "Wed, 23 Dec 2026 09:37:07 +0500",
+      "tickers": []
+    },
+    {
+      "source": "Dawn Business",
+      "title": "PTI floats nationalising sugar mills if crisis unsolvable",
+      "summary": "ISLAMABAD: The opposition PTI on Tuesday suggested that the government nationalise sugar mills if it cannot resolve the industry’s issues as farmers continue to protest over ‘insufficient’ support price. The party also d",
+      "url": "https://www.dawn.com/news/2053150/pti-floats-nationalising-sugar-mills-if-crisis-unsolvable",
+      "published_at": "Wed, 23 Dec 2026 07:05:28 +0500",
+      "tickers": []
+    },
+    {
+      "source": "Dawn Business",
+      "title": "Govt raises petrol price by Re1 per litre as diesel rate remains unchanged",
+      "summary": "The government on Tuesday increased the price of petrol by Re1 per litre but left the diesel rate unchanged at Rs313 per litre, according to a notification issued by the Oil and Gas Regulatory Authority (Ogra). Following",
+      "url": "https://www.dawn.com/news/2053052/govt-raises-petrol-price-by-re1-per-litre-as-diesel-rate-remains-unchanged",
+      "published_at": "Tue, 22 Dec 2026 22:00:17 +0500",
+      "tickers": []
+    },
+    {
+      "source": "Dawn Business",
+      "title": "Regional trade gap widens 28pc in first five months of FY27",
+      "summary": "",
+      "url": "https://www.dawn.com/news/2053206/regional-trade-gap-widens-28pc-in-first-five-months-of-fy27",
+      "published_at": "Wed, 23 Dec 2026 08:59:09 +0500",
+      "tickers": []
+    },
+    {
+      "source": "Dawn Business",
+      "title": "Punjab revises sugarcane price band",
+      "summary": "LAHORE: In a swift policy reversal just days after fixing a flat rate, the Punjab government has revised the minimum purchase price of sugarcane for the 2026-27 crushing season to a flexible band of Rs400 to Rs425 per 40",
+      "url": "https://www.dawn.com/news/2053149/punjab-revises-sugarcane-price-band",
+      "published_at": "Wed, 23 Dec 2026 07:05:38 +0500",
+      "tickers": []
+    },
+    {
+      "source": "Dawn Business",
+      "title": "Oil prices jump 3pc on escalating Middle East attacks",
+      "summary": "LONDON: Oil prices jumped nearly three per cent on Tuesday after Yemen’s Houthis said they had attacked Saudi energy facilities, while Iran’s Revolutionary Guards said four tankers were on fire after being hit by explosi",
+      "url": "https://www.dawn.com/news/2053152/oil-prices-jump-3pc-on-escalating-middle-east-attacks",
+      "published_at": "Wed, 23 Dec 2026 07:05:38 +0500",
+      "tickers": []
+    },
+    {
+      "source": "Dawn Business",
+      "title": "CCP approves NLC's acquisition of Pakistan National Shipping Corporation",
+      "summary": "",
+      "url": "https://www.dawn.com/news/2053201/ccp-approves-nlcs-acquisition-of-pakistan-national-shipping-corporation",
+      "published_at": "Wed, 23 Dec 2026 08:10:10 +0500",
+      "tickers": []
+    },
+    {
+      "source": "Dawn Business",
+      "title": "Bank AL Habib to set up Rs1bn tech subsidiary, notifies PSX",
+      "summary": "",
+      "url": "https://www.dawn.com/news/2053203/bank-al-habib-to-set-up-rs1bn-tech-subsidiary-notifies-psx",
+      "published_at": "Wed, 23 Dec 2026 08:29:57 +0500",
+      "tickers": [
+        "BAHL"
+      ]
+    },
+    {
+      "source": "Dawn Business",
+      "title": "Punjab Revenue Authority, Sindh Revenue Board agree to share tax data",
+      "summary": "LAHORE: The Punjab Revenue Authority (PRA) and the Sindh Revenue Board (SRB) have agreed to focus on sharing tax-related data, reforms, the tax collection mechanism, pending cases, and measures to make digital payments m",
+      "url": "https://www.dawn.com/news/2053146/punjab-revenue-authority-sindh-revenue-board-agree-to-share-tax-data",
+      "published_at": "Wed, 23 Dec 2026 08:42:26 +0500",
+      "tickers": [
+        "KEL"
+      ]
+    },
+    {
+      "source": "Dawn Business",
+      "title": "PSX edges higher amid geopolitical uncertainty",
+      "summary": "KARACHI: Despite a rebound in oil prices, driven by renewed supply fears as attacks on oil tankers in the Strait of Hormuz escalated, the Pakistan Stock Exchange (PSX) closed in the green on Tuesday, as some investors pu",
+      "url": "https://www.dawn.com/news/2053142/psx-edges-higher-amid-geopolitical-uncertainty",
+      "published_at": "Wed, 23 Dec 2026 07:59:16 +0500",
+      "tickers": []
+    },
+    {
+      "source": "Dawn Business",
+      "title": "Senate panel orders end to wheat blockades, warns Punjab-KP dispute threatens Ramazan supplies",
+      "summary": "ISLAMABAD: A Senate committee on Tuesday unanimously agreed to ensure the free movement of wheat and flour between provinces, warning that trucks were being intercepted, mills sealed and consignments seized, raising the ",
+      "url": "https://www.dawn.com/news/2053045/senate-panel-orders-end-to-wheat-blockades-warns-punjab-kp-dispute-threatens-ramazan-supplies",
+      "published_at": "Tue, 22 Dec 2026 20:28:40 +0500",
+      "tickers": []
+    },
+    {
+      "source": "Dawn Business",
+      "title": "Pakistan, Oman reaffirm commitment to continuing mediation efforts amid regional conflict",
+      "summary": "Pakistan and Oman on Tuesday expressed deep concern over the ongoing conflicts in the region and reaffirmed their commitment to continuing efforts towards the peaceful settlement of disputes. The two countries issued a j",
+      "url": "https://www.dawn.com/news/2053003/pakistan-oman-reaffirm-commitment-to-continuing-mediation-efforts-amid-regional-conflict",
+      "published_at": "Tue, 22 Dec 2026 20:33:34 +0500",
+      "tickers": []
+    },
+    {
+      "source": "Dawn Business",
+      "title": "Perishables, LPG stranded on both sides of Pak-Iran border after closure of Ramdan, Taftan crossings",
+      "summary": "",
+      "url": "https://www.dawn.com/news/2052986/perishables-lpg-stranded-on-both-sides-of-pak-iran-border-after-closure-of-ramdan-taftan-crossings",
+      "published_at": "Tue, 22 Dec 2026 08:40:40 +0500",
+      "tickers": []
+    },
+    {
       "source": "Business Recorder",
-      "title": "Bangladesh orders 20 Chinese fighter jets",
+      "title": "Bangladesh orders 20 Chinese J-10CE fighter jets",
       "summary": "DHAKA: Bangladesh has signed a deal to buy 20 Chinese fighter jets, the South Asian nation’s military said Thursday, in the latest sign of deepening defence ties between Dhaka and Beijing. The agreement to purchase J-10C",
-      "url": "https://www.brecorder.com/news/40455191/bangladesh-orders-20-chinese-fighter-jets",
-      "published_at": "Fri, 25 Dec 2026 00:13:58 +0500",
+      "url": "https://www.brecorder.com/news/40455191/bangladesh-orders-20-chinese-j-10ce-fighter-jets",
+      "published_at": "Fri, 25 Dec 2026 00:16:08 +0500",
       "tickers": []
     },
     {

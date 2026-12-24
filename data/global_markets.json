@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-24T19:16:41.216482+00:00",
+  "updated_at_utc": "2026-12-24T19:50:25.293676+00:00",
   "updated_at_pkt": "2026-12-25 12:07 AM PKT",
   "indices": [
     {
@@ -90,27 +90,27 @@
       "symbol": "EURUSD=X",
       "name": "EUR / USD",
       "unit": "USD",
-      "price": 1.0712,
-      "change": 0.0009,
-      "change_pct": 0.09
+      "price": 1.071,
+      "change": 0.0007,
+      "change_pct": 0.07
     },
     {
       "code": "GBPUSD",
       "symbol": "GBPUSD=X",
       "name": "GBP / USD",
       "unit": "USD",
-      "price": 1.2797,
-      "change": -0.0,
-      "change_pct": -0.0
+      "price": 1.2795,
+      "change": -0.0002,
+      "change_pct": -0.02
     },
     {
       "code": "USDJPY",
       "symbol": "JPY=X",
       "name": "USD / JPY",
       "unit": "JPY",
-      "price": 161.888,
-      "change": 0.279,
-      "change_pct": 0.17
+      "price": 161.925,
+      "change": 0.316,
+      "change_pct": 0.2
     },
     {
       "code": "USDCNY",
