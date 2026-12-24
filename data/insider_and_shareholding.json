@@ -1,6 +1,50 @@
 {
-  "updated_at_utc": "2026-12-24T19:07:40.604713+00:00",
+  "updated_at_utc": "2026-12-24T19:16:38.552239+00:00",
   "insider_transactions": [
+    {
+      "date": "2026-12-24",
+      "symbol": "WAVES",
+      "insider_name": "Waves Corporation Limited",
+      "role": "CEO / Executive",
+      "action": "DISCLOSED",
+      "shares": null,
+      "price": null,
+      "post_holding_pct": null,
+      "source_pdf_url": null
+    },
+    {
+      "date": "2026-12-24",
+      "symbol": "GEMPACRA",
+      "insider_name": "The Pakistan Credit Rating Agency Ltd",
+      "role": "CEO / Executive",
+      "action": "DISCLOSED",
+      "shares": null,
+      "price": null,
+      "post_holding_pct": null,
+      "source_pdf_url": "https://dps.psx.com.pk/download/document/291633.pdf"
+    },
+    {
+      "date": "2026-12-24",
+      "symbol": "NATF",
+      "insider_name": "National Foods Limited",
+      "role": "CEO / Executive",
+      "action": "DISCLOSED",
+      "shares": null,
+      "price": null,
+      "post_holding_pct": null,
+      "source_pdf_url": null
+    },
+    {
+      "date": "2026-12-24",
+      "symbol": "CPHL",
+      "insider_name": "Citi Pharma Ltd.",
+      "role": "CEO / Executive",
+      "action": "DISCLOSED",
+      "shares": null,
+      "price": null,
+      "post_holding_pct": null,
+      "source_pdf_url": null
+    },
     {
       "date": "2026-12-23",
       "symbol": "MCB",
@@ -55,50 +99,6 @@
       "price": null,
       "post_holding_pct": null,
       "source_pdf_url": null
-    },
-    {
-      "date": "2026-12-22",
-      "symbol": "TPLRF1",
-      "insider_name": "TPL REIT Fund I",
-      "role": "CEO / Executive",
-      "action": "DISCLOSED",
-      "shares": null,
-      "price": null,
-      "post_holding_pct": null,
-      "source_pdf_url": null
-    },
-    {
-      "date": "2026-12-22",
-      "symbol": "TPLRF1",
-      "insider_name": "TPL REIT Fund I",
-      "role": "CEO / Executive",
-      "action": "DISCLOSED",
-      "shares": null,
-      "price": null,
-      "post_holding_pct": null,
-      "source_pdf_url": null
-    },
-    {
-      "date": "2026-12-22",
-      "symbol": "LSEVL",
-      "insider_name": "LSE Ventures Limited",
-      "role": "CEO / Executive",
-      "action": "DISCLOSED",
-      "shares": null,
-      "price": null,
-      "post_holding_pct": null,
-      "source_pdf_url": "https://dps.psx.com.pk/download/document/291441.pdf"
-    },
-    {
-      "date": "2026-12-22",
-      "symbol": "MEHT",
-      "insider_name": "Mehmood Textile Mills Limited",
-      "role": "CEO / Executive",
-      "action": "DISCLOSED",
-      "shares": null,
-      "price": null,
-      "post_holding_pct": null,
-      "source_pdf_url": "https://dps.psx.com.pk/download/document/291429.pdf"
     }
   ],
   "major_shareholding": {

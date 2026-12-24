@@ -1,413 +1,207 @@
 {
-  "updated_at_utc": "2026-12-23T19:49:21.961972+00:00",
-  "count": 50,
+  "updated_at_utc": "2026-12-24T19:16:38.552239+00:00",
+  "count": 25,
   "articles": [
     {
-      "source": "Dawn Business",
-      "title": "Govt raises petrol, diesel prices by Re1 per litre",
-      "summary": "The government on Wednesday increased the prices of petrol and diesel by Re1 per litre, according to a notification issued by the Oil and Gas Regulatory Authority (Ogra). Following the revision, petrol will retail at Rs3",
-      "url": "https://www.dawn.com/news/2053268/govt-raises-petrol-diesel-prices-by-re1-per-litre",
-      "published_at": "Wed, 23 Dec 2026 22:00:31 +0500",
-      "tickers": []
-    },
-    {
-      "source": "Dawn Business",
-      "title": "IMF says governance reforms offer biggest GDP gains for Pakistan",
-      "summary": "",
-      "url": "https://www.dawn.com/news/2053204/imf-says-governance-reforms-offer-biggest-gdp-gains-for-pakistan",
-      "published_at": "Wed, 23 Dec 2026 09:56:08 +0500",
-      "tickers": []
-    },
-    {
-      "source": "Dawn Business",
-      "title": "Pakistan risks losing $2.8bn in EU exports without GSP+: FPCCI",
-      "summary": "• Textiles, clothing account for 95pc of projected losses • FBR to start upgrading faceless customs system in January KARACHI: Federation of Pakistan Chambers of Commerce and Industry (FPCCI) President Atif Ikram Sheikh ",
-      "url": "https://www.dawn.com/news/2053161/pakistan-risks-losing-28bn-in-eu-exports-without-gsp-fpcci",
-      "published_at": "Wed, 23 Dec 2026 09:03:50 +0500",
-      "tickers": []
-    },
-    {
-      "source": "Dawn Business",
-      "title": "IHC asks FBR to monitor industrial production lines only",
-      "summary": "",
-      "url": "https://www.dawn.com/news/2053211/ihc-asks-fbr-to-monitor-industrial-production-lines-only",
-      "published_at": "Wed, 23 Dec 2026 09:37:07 +0500",
-      "tickers": []
-    },
-    {
-      "source": "Dawn Business",
-      "title": "PTI floats nationalising sugar mills if crisis unsolvable",
-      "summary": "ISLAMABAD: The opposition PTI on Tuesday suggested that the government nationalise sugar mills if it cannot resolve the industry’s issues as farmers continue to protest over ‘insufficient’ support price. The party also d",
-      "url": "https://www.dawn.com/news/2053150/pti-floats-nationalising-sugar-mills-if-crisis-unsolvable",
-      "published_at": "Wed, 23 Dec 2026 07:05:28 +0500",
-      "tickers": []
-    },
-    {
-      "source": "Dawn Business",
-      "title": "Govt raises petrol price by Re1 per litre as diesel rate remains unchanged",
-      "summary": "The government on Tuesday increased the price of petrol by Re1 per litre but left the diesel rate unchanged at Rs313 per litre, according to a notification issued by the Oil and Gas Regulatory Authority (Ogra). Following",
-      "url": "https://www.dawn.com/news/2053052/govt-raises-petrol-price-by-re1-per-litre-as-diesel-rate-remains-unchanged",
-      "published_at": "Tue, 22 Dec 2026 22:00:17 +0500",
-      "tickers": []
-    },
-    {
-      "source": "Dawn Business",
-      "title": "Regional trade gap widens 28pc in first five months of FY27",
-      "summary": "",
-      "url": "https://www.dawn.com/news/2053206/regional-trade-gap-widens-28pc-in-first-five-months-of-fy27",
-      "published_at": "Wed, 23 Dec 2026 08:59:09 +0500",
-      "tickers": []
-    },
-    {
-      "source": "Dawn Business",
-      "title": "Punjab revises sugarcane price band",
-      "summary": "LAHORE: In a swift policy reversal just days after fixing a flat rate, the Punjab government has revised the minimum purchase price of sugarcane for the 2026-27 crushing season to a flexible band of Rs400 to Rs425 per 40",
-      "url": "https://www.dawn.com/news/2053149/punjab-revises-sugarcane-price-band",
-      "published_at": "Wed, 23 Dec 2026 07:05:38 +0500",
-      "tickers": []
-    },
-    {
-      "source": "Dawn Business",
-      "title": "Oil prices jump 3pc on escalating Middle East attacks",
-      "summary": "LONDON: Oil prices jumped nearly three per cent on Tuesday after Yemen’s Houthis said they had attacked Saudi energy facilities, while Iran’s Revolutionary Guards said four tankers were on fire after being hit by explosi",
-      "url": "https://www.dawn.com/news/2053152/oil-prices-jump-3pc-on-escalating-middle-east-attacks",
-      "published_at": "Wed, 23 Dec 2026 07:05:38 +0500",
-      "tickers": []
-    },
-    {
-      "source": "Dawn Business",
-      "title": "CCP approves NLC's acquisition of Pakistan National Shipping Corporation",
-      "summary": "",
-      "url": "https://www.dawn.com/news/2053201/ccp-approves-nlcs-acquisition-of-pakistan-national-shipping-corporation",
-      "published_at": "Wed, 23 Dec 2026 08:10:10 +0500",
-      "tickers": []
-    },
-    {
-      "source": "Dawn Business",
-      "title": "Bank AL Habib to set up Rs1bn tech subsidiary, notifies PSX",
-      "summary": "",
-      "url": "https://www.dawn.com/news/2053203/bank-al-habib-to-set-up-rs1bn-tech-subsidiary-notifies-psx",
-      "published_at": "Wed, 23 Dec 2026 08:29:57 +0500",
-      "tickers": [
-        "BAHL"
-      ]
-    },
-    {
-      "source": "Dawn Business",
-      "title": "Punjab Revenue Authority, Sindh Revenue Board agree to share tax data",
-      "summary": "LAHORE: The Punjab Revenue Authority (PRA) and the Sindh Revenue Board (SRB) have agreed to focus on sharing tax-related data, reforms, the tax collection mechanism, pending cases, and measures to make digital payments m",
-      "url": "https://www.dawn.com/news/2053146/punjab-revenue-authority-sindh-revenue-board-agree-to-share-tax-data",
-      "published_at": "Wed, 23 Dec 2026 08:42:26 +0500",
-      "tickers": [
-        "KEL"
-      ]
-    },
-    {
-      "source": "Dawn Business",
-      "title": "PSX edges higher amid geopolitical uncertainty",
-      "summary": "KARACHI: Despite a rebound in oil prices, driven by renewed supply fears as attacks on oil tankers in the Strait of Hormuz escalated, the Pakistan Stock Exchange (PSX) closed in the green on Tuesday, as some investors pu",
-      "url": "https://www.dawn.com/news/2053142/psx-edges-higher-amid-geopolitical-uncertainty",
-      "published_at": "Wed, 23 Dec 2026 07:59:16 +0500",
-      "tickers": []
-    },
-    {
-      "source": "Dawn Business",
-      "title": "Senate panel orders end to wheat blockades, warns Punjab-KP dispute threatens Ramazan supplies",
-      "summary": "ISLAMABAD: A Senate committee on Tuesday unanimously agreed to ensure the free movement of wheat and flour between provinces, warning that trucks were being intercepted, mills sealed and consignments seized, raising the ",
-      "url": "https://www.dawn.com/news/2053045/senate-panel-orders-end-to-wheat-blockades-warns-punjab-kp-dispute-threatens-ramazan-supplies",
-      "published_at": "Tue, 22 Dec 2026 20:28:40 +0500",
-      "tickers": []
-    },
-    {
-      "source": "Dawn Business",
-      "title": "Pakistan, Oman reaffirm commitment to continuing mediation efforts amid regional conflict",
-      "summary": "Pakistan and Oman on Tuesday expressed deep concern over the ongoing conflicts in the region and reaffirmed their commitment to continuing efforts towards the peaceful settlement of disputes. The two countries issued a j",
-      "url": "https://www.dawn.com/news/2053003/pakistan-oman-reaffirm-commitment-to-continuing-mediation-efforts-amid-regional-conflict",
-      "published_at": "Tue, 22 Dec 2026 20:33:34 +0500",
-      "tickers": []
-    },
-    {
-      "source": "Dawn Business",
-      "title": "Perishables, LPG stranded on both sides of Pak-Iran border after closure of Ramdan, Taftan crossings",
-      "summary": "",
-      "url": "https://www.dawn.com/news/2052986/perishables-lpg-stranded-on-both-sides-of-pak-iran-border-after-closure-of-ramdan-taftan-crossings",
-      "published_at": "Tue, 22 Dec 2026 08:40:40 +0500",
-      "tickers": []
-    },
-    {
-      "source": "Dawn Business",
-      "title": "Uncertainty in the auto market: Used vehicles above 1,200cc lose resale value",
-      "summary": "",
-      "url": "https://www.dawn.com/news/2052982/uncertainty-in-the-auto-market-used-vehicles-above-1200cc-lose-resale-value",
-      "published_at": "Tue, 22 Dec 2026 08:15:47 +0500",
-      "tickers": []
-    },
-    {
-      "source": "Dawn Business",
-      "title": "Govt relies on exports to bail out cane growers",
-      "summary": "• ECC approves export of extra 500,000 tonnes of sugar • State-owned TCP to buy 1m tonnes from mills, borrow Rs120bn against govt credit limit • Move comes weeks after policy to deregulate the sugar sector ISLAMABAD: Wit",
-      "url": "https://www.dawn.com/news/2052941/govt-relies-on-exports-to-bail-out-cane-growers",
-      "published_at": "Tue, 22 Dec 2026 07:51:17 +0500",
-      "tickers": []
-    },
-    {
-      "source": "Dawn Business",
-      "title": "Supreme Court rules TRG share purchase unlawful",
-      "summary": "ISLAMABAD: The Sup­­reme Court on Monday ruled that the acquisition of shares in TRG Pakistan Limited (TRGP) by Greentree Holdings Limited (GTH), funded entirely by Resource Group International Limited (TRGI), violated S",
-      "url": "https://www.dawn.com/news/2052938/supreme-court-rules-trg-share-purchase-unlawful",
-      "published_at": "Tue, 22 Dec 2026 08:50:39 +0500",
-      "tickers": [
-        "TRG"
-      ]
-    },
-    {
-      "source": "Dawn Business",
-      "title": "Pakistan proposes Karachi-Malé direct shipping",
-      "summary": "",
-      "url": "https://www.dawn.com/news/2052983/pakistan-proposes-karachi-male-direct-shipping",
-      "published_at": "Tue, 22 Dec 2026 08:34:21 +0500",
-      "tickers": []
-    },
-    {
-      "source": "Dawn Business",
-      "title": "Govt cuts diesel price by Re1, keeps petrol rate unchanged",
-      "summary": "The government on Monday reduced the price of diesel by Re1 per litre, while keeping petrol unchanged at Rs301 per litre, according to a notification issued by the Oil and Gas Regulatory Authority (Ogra). Following the r",
-      "url": "https://www.dawn.com/news/2052830/govt-cuts-diesel-price-by-re1-keeps-petrol-rate-unchanged",
-      "published_at": "Mon, 21 Dec 2026 22:07:27 +0500",
-      "tickers": []
-    },
-    {
-      "source": "Dawn Business",
-      "title": "Equities tumble after Reko Diq shock",
-      "summary": "KARACHI: The Pakis­tan Stock Exchange (PSX) came under heavy selling pressure on Monday after an initially positive start. The sell-off followed Barrick Mining’s declaration of force majeure at its Reko Diq copper-gold m",
-      "url": "https://www.dawn.com/news/2052933/equities-tumble-after-reko-diq-shock",
-      "published_at": "Tue, 22 Dec 2026 05:42:55 +0500",
-      "tickers": []
-    },
-    {
-      "source": "Dawn Business",
-      "title": "Islamabad seeks preferential access to Chinese market",
-      "summary": "• Ahsan Iqbal says Pakistan wants to become China’s manufacturing and export partner, not just a market for its products • Reaffirms commitment to full security for Chinese workers and professionals ISLAMABAD: Reiteratin",
-      "url": "https://www.dawn.com/news/2052969/islamabad-seeks-preferential-access-to-chinese-market",
-      "published_at": "Tue, 22 Dec 2026 08:17:47 +0500",
-      "tickers": []
-    },
-    {
-      "source": "Dawn Business",
-      "title": "Govt extends austerity measures until March 2027",
-      "summary": "ISLAMABAD: The federal government on Monday extended the austerity measures it reintroduced in September for another three months. The measures, mainly about market closing timings and fuel provision for official vehicle",
-      "url": "https://www.dawn.com/news/2052811/govt-extends-austerity-measures-until-march-2027",
-      "published_at": "Mon, 21 Dec 2026 18:58:15 +0500",
-      "tickers": []
-    },
-    {
-      "source": "Dawn Business",
-      "title": "Bilawal directs Sindh govt to establish provincial finance commission, empower LGs",
-      "summary": "PPP Chairman Bilawal Bhutto-Zardari on Monday directed the Sindh government to establish a provincial finance commission (PFC) and to empower local government, his party said. The development came amidst a debate on crea",
-      "url": "https://www.dawn.com/news/2052806/bilawal-directs-sindh-govt-to-establish-provincial-finance-commission-empower-lgs",
-      "published_at": "Mon, 21 Dec 2026 18:09:51 +0500",
+      "source": "Business Recorder",
+      "title": "Bangladesh orders 20 Chinese fighter jets",
+      "summary": "DHAKA: Bangladesh has signed a deal to buy 20 Chinese fighter jets, the South Asian nation’s military said Thursday, in the latest sign of deepening defence ties between Dhaka and Beijing. The agreement to purchase J-10C",
+      "url": "https://www.brecorder.com/news/40455191/bangladesh-orders-20-chinese-fighter-jets",
+      "published_at": "Fri, 25 Dec 2026 00:13:58 +0500",
       "tickers": []
     },
     {
       "source": "Business Recorder",
-      "title": "Beyond 35-by-35: can Pakistan electrify without fossil-fuel dependence?",
-      "summary": "At COP31 in Antalya, Türkiye, the 35-by-35 Global Electrification Pledge brought renewed attention to the growing role of electricity in the global economy. The ambition is to increase electricity’s share of global final",
-      "url": "https://www.brecorder.com/news/40455011/beyond-35-by-35-can-pakistan-electrify-without-fossil-fuel-dependence",
-      "published_at": "Wed, 23 Dec 2026 23:08:26 +0500",
+      "title": "Standard Chartered, Haier Pakistan enter $150mn strategic financial arrangement",
+      "summary": "Standard Chartered Bank (Pakistan) Limited has entered into a $150 million strategic financial arrangement with Haier Pakistan to support the company’s inventory procurement, distribution, and supply-chain requirements, ",
+      "url": "https://www.brecorder.com/news/40455190/standard-chartered-haier-pakistan-enter-150mn-strategic-financial-arrangement",
+      "published_at": "Fri, 25 Dec 2026 00:01:00 +0500",
       "tickers": []
     },
     {
       "source": "Business Recorder",
-      "title": "Petrol, diesel prices raised by Re1 per litre each",
-      "summary": "Pakistan government increased the prices of petrol and diesel by Re1 each, taking the rates to Rs303 per litre and Rs314 per litre, respectively, effective for Thursday, December 24, 2026. The Oil and Gas Regulatory Auth",
-      "url": "https://www.brecorder.com/news/40455010/petrol-diesel-prices-raised-by-re1-per-litre-each",
-      "published_at": "Wed, 23 Dec 2026 22:05:26 +0500",
+      "title": "SBP-held foreign exchange reserves jump $703mn to $22.55bn",
+      "summary": "Foreign exchange reserves held by the State Bank of Pakistan (SBP) increased by $703 million to $22.55 billion during the week ended December 18, 2026, the central bank said on Thursday. The country’s total liquid foreig",
+      "url": "https://www.brecorder.com/news/40455189/sbp-held-foreign-exchange-reserves-jump-703mn-to-2255bn",
+      "published_at": "Thu, 24 Dec 2026 22:54:39 +0500",
       "tickers": []
     },
     {
       "source": "Business Recorder",
-      "title": "PM Shehbaz calls for greater civil-military synergy to counter security threats",
-      "summary": "Prime Minister Shehbaz Sharif on Wednesday stressed the need for a whole-of-nation approach to address national security challenges, underscoring the importance of close coordination among all elements of national power.",
-      "url": "https://www.brecorder.com/news/40455009/pm-shehbaz-calls-for-greater-civil-military-synergy-to-counter-security-threats",
-      "published_at": "Wed, 23 Dec 2026 21:51:27 +0500",
+      "title": "PM Shehbaz Sharif and Field Marshal Asim Munir: a shared resolve for a stronger Pakistan",
+      "summary": "Pakistan has established itself as a country with considerable military strength and a formidable defence capability on the global stage. At the same time, the country is steadily moving towards greater economic stabilit",
+      "url": "https://www.brecorder.com/news/40455188/pm-shehbaz-sharif-and-field-marshal-asim-munir-a-shared-resolve-for-a-stronger-pakistan",
+      "published_at": "Thu, 24 Dec 2026 22:35:55 +0500",
       "tickers": []
     },
     {
       "source": "Business Recorder",
-      "title": "SpaceX says unauthorized drone use on Starlink in Ukraine was extensive",
-      "summary": "SpaceX said on Wednesday it found extensive unauthorized drone use on its Starlink network in Ukraine, much of which ran through commercial Starlink “minis” bought at retail stores rather than military terminals authoriz",
-      "url": "https://www.brecorder.com/news/40455008/spacex-says-unauthorized-drone-use-on-starlink-in-ukraine-was-extensive",
-      "published_at": "Wed, 23 Dec 2026 21:26:11 +0500",
+      "title": "Govt increases petrol price by Rs2 per litre, keeps diesel rate unchanged",
+      "summary": "Pakistan government increased the price of petrol by Rs2 to Rs305 per litre and kept the diesel rate unchanged at Rs314 per litre, effective from Friday, December 25, 2026. The Oil and Gas Regulatory Authority (OGRA) ann",
+      "url": "https://www.brecorder.com/news/40455187/govt-increases-petrol-price-by-rs2-per-litre-keeps-diesel-rate-unchanged",
+      "published_at": "Thu, 24 Dec 2026 22:19:33 +0500",
       "tickers": []
     },
     {
       "source": "Business Recorder",
-      "title": "Pakistan proposes strategic energy partnership with Brunei Darussalam",
-      "summary": "Pakistan proposed establishing a strategic energy partnership with Brunei Darussalam, as Federal Minister for Petroleum Ali Pervaiz Malik held a meeting with a delegation led by Brunei Darussalam’s Minister for Security ",
-      "url": "https://www.brecorder.com/news/40455007/pakistan-proposes-strategic-energy-partnership-with-brunei-darussalam",
-      "published_at": "Wed, 23 Dec 2026 21:09:31 +0500",
+      "title": "SBP to issue Rs150 commemorative coin to mark Quaid-i-Azam’s 150th birth anniversary",
+      "summary": "The State Bank of Pakistan (SBP) said on Thursday it would issue a commemorative coin of Rs150 to mark the 150th birth anniversary of the Father of the Nation, Quaid-i-Azam Muhammad Ali Jinnah. Muhammad Ali Jinnah was th",
+      "url": "https://www.brecorder.com/news/40455186/sbp-to-issue-rs150-commemorative-coin-to-mark-quaid-i-azams-150th-birth-anniversary",
+      "published_at": "Thu, 24 Dec 2026 21:19:49 +0500",
       "tickers": []
     },
     {
       "source": "Business Recorder",
-      "title": "Pakistan's expanding urban sprawl threatens sea turtle nests",
-      "summary": "KARACHI: In the black of night, dozens of tiny turtles shuffle towards the sea across Pakistan’s sandy southern shoreline, part of a journey repeated each winter that is increasingly under threat from expanding urban are",
-      "url": "https://www.brecorder.com/news/40455006/pakistans-expanding-urban-sprawl-threatens-sea-turtle-nests",
-      "published_at": "Wed, 23 Dec 2026 21:10:08 +0500",
+      "title": "Wall Street rises on trade optimism, megacap gains ahead of Christmas",
+      "summary": "Wall Street advanced in a shortened pre-Christmas session on Thursday, lifted by megacap stocks as an extension of the US-China trade truce boosted sentiment, with all three major indexes on track for weekly gains. The U",
+      "url": "https://www.brecorder.com/news/40455183/wall-street-rises-on-trade-optimism-megacap-gains-ahead-of-christmas",
+      "published_at": "Thu, 24 Dec 2026 20:25:38 +0500",
       "tickers": []
     },
     {
       "source": "Business Recorder",
-      "title": "China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
-      "summary": "BEIJING/WASHINGTON/SINGAPORE: China is considering broad new rare earth export restrictions, including a possible outright ban, in retaliation for sweeping US legislation aimed at its access to advanced artificial intell",
-      "url": "https://www.brecorder.com/news/40455005/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say",
-      "published_at": "Wed, 23 Dec 2026 20:45:26 +0500",
+      "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
+      "summary": "KYIV: Ukraine and Russia began the first of three holiday ceasefires with no major assaults or strikes reported on Thursday, though each accused the other of violations, with Kyiv reporting Russian artillery, small arms ",
+      "url": "https://www.brecorder.com/news/40455182/ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins",
+      "published_at": "Thu, 24 Dec 2026 20:00:15 +0500",
       "tickers": []
     },
     {
       "source": "Business Recorder",
-      "title": "Pakistan reports 13th polio case of 2026 in Bajaur",
-      "summary": "Pakistan reported its 13th polio case of 2026 on Wednesday after an 18-month-old girl tested positive for the crippling virus in Bajaur district of Khyber Pakhtunkhwa (KP). The Regional Reference Laboratory for Polio Era",
-      "url": "https://www.brecorder.com/news/40455004/pakistan-reports-13th-polio-case-of-2026-in-bajaur",
-      "published_at": "Wed, 23 Dec 2026 19:59:46 +0500",
+      "title": "Most Gulf shares little changed as investors eschew risk",
+      "summary": "Most Gulf stock markets closed around flat on Thursday, as maritime security risks and Saudi-Houthi hostilities weighed, though gains in Emirates NBD Bank buoyed Dubai shares. Iran’s Revolutionary Guards Navy said on Thu",
+      "url": "https://www.brecorder.com/news/40455181/most-gulf-shares-little-changed-as-investors-eschew-risk",
+      "published_at": "Thu, 24 Dec 2026 18:29:54 +0500",
       "tickers": []
     },
     {
       "source": "Business Recorder",
-      "title": "Israel agrees to Syria dialogue, Eisenkot says after meeting Trump",
-      "summary": "PALM BEACH, FLORIDA: Israel has agreed to a dialogue on Syria, Prime Minister Gadi Eisenkot told reporters after his first in-person meeting with US President Donald Trump in Florida, reopening a possible diplomatic path",
-      "url": "https://www.brecorder.com/news/40455003/israel-agrees-to-syria-dialogue-eisenkot-says-after-meeting-trump",
-      "published_at": "Wed, 23 Dec 2026 19:46:03 +0500",
-      "tickers": []
-    },
-    {
-      "source": "Business Recorder",
-      "title": "Meta smart glasses could face Dutch ban over privacy backlash",
-      "summary": "AMSTERDAM: Meta will learn on Thursday if it can continue to sell its smart glasses in the Netherlands, where it faces a challenge from digital rights groups concerned that the devices could be used to secretly film wome",
-      "url": "https://www.brecorder.com/news/40455001/meta-smart-glasses-could-face-dutch-ban-over-privacy-backlash",
-      "published_at": "Wed, 23 Dec 2026 18:55:06 +0500",
-      "tickers": []
-    },
-    {
-      "source": "Business Recorder",
-      "title": "Gulf bourses end mixed as shipping risks, regional tensions weigh",
-      "summary": "Gulf stock markets ended mixedon Wednesday, as maritime threats, simmering hostilities between Saudi Arabia and the Houthis, and stalled diplomatic efforts weighed on sentiment. Oil fell over $2 on Wednesday after US Pre",
-      "url": "https://www.brecorder.com/news/40455000/gulf-bourses-end-mixed-as-shipping-risks-regional-tensions-weigh",
-      "published_at": "Wed, 23 Dec 2026 18:47:35 +0500",
-      "tickers": []
-    },
-    {
-      "source": "Business Recorder",
-      "title": "Aluminium slumps to nearly 15-month low as surplus looms",
-      "summary": "Aluminium fell to its lowest in almost 15 months on Wednesday as the market braced for a surplus and as US President Donald Trump said there were no immediate plans for new military action against Iran. Benchmark three-m",
-      "url": "https://www.brecorder.com/news/40454999/aluminium-slumps-to-nearly-15-month-low-as-surplus-looms",
-      "published_at": "Wed, 23 Dec 2026 18:33:37 +0500",
-      "tickers": []
-    },
-    {
-      "source": "Business Recorder",
-      "title": "Toyota and Nissan in talks on tie-up",
-      "summary": "TOKYO: Toyota is in talks about a potential tie-up that would give it a stake in struggling rival Nissan, the Nikkei newspaper reported on Wednesday, a deal that could reshape Japan’s car industry battling intense compet",
-      "url": "https://www.brecorder.com/news/40454998/toyota-and-nissan-in-talks-on-tie-up",
-      "published_at": "Wed, 23 Dec 2026 18:23:57 +0500",
+      "title": "Copper climbs on Chilean mine halt, US-China trade truce",
+      "summary": "Copper climbed back above $12,000 on Thursday after Anglo American confirmed a longer suspension of operations at a major copper mine in Chile, while a six-month extension of the US-China trade truce lifted broader marke",
+      "url": "https://www.brecorder.com/news/40455180/copper-climbs-on-chilean-mine-halt-us-china-trade-truce",
+      "published_at": "Thu, 24 Dec 2026 17:02:09 +0500",
       "tickers": [
         "KEL"
       ]
     },
     {
       "source": "Business Recorder",
-      "title": "Death toll from landslide in southern Peru climbs to 34",
-      "summary": "LIMA: A devastating landslide in southern Peru has killed at least 34 people, regional authorities said on Wednesday, as the South American country battles the effects of heavy rains from the strongest El Niño weather ph",
-      "url": "https://www.brecorder.com/news/40454997/death-toll-from-landslide-in-southern-peru-climbs-to-34",
-      "published_at": "Wed, 23 Dec 2026 18:14:03 +0500",
+      "title": "Palm oil posts nearly 4% weekly gains, highest close in nine weeks",
+      "summary": "JAKARTA: Malaysian palm oil futures rose on Thursday and posted their second straight weekly gainon stronger Chicago soyoil prices, firm exports and slowing production, although thin holiday trading capped gains. The ben",
+      "url": "https://www.brecorder.com/news/40455179/palm-oil-posts-nearly-4-weekly-gains-highest-close-in-nine-weeks",
+      "published_at": "Thu, 24 Dec 2026 16:59:09 +0500",
       "tickers": []
     },
     {
       "source": "Business Recorder",
-      "title": "Pakistan rupee registers gain against US dollar",
-      "summary": "The Pakistani rupee strengthened against the US dollar, appreciating 0.01% in the inter-bank market on Wednesday. At close, the local currency settled at 276.12, a gain of Re0.03, against the greenback. Interbank closing",
-      "url": "https://www.brecorder.com/news/40454996/pakistan-rupee-registers-gain-against-us-dollar",
-      "published_at": "Wed, 23 Dec 2026 19:48:54 +0500",
+      "title": "Industrials stocks drag Sri Lankan shares lower",
+      "summary": "Sri Lankan shares closed down on Thursday, pressured by industrials stocks. The CSE All-Share index declined 0.09% to 20,790.95 points. John Keells Holdings and DFCC Bank were the biggest drag, down 2.56% and 1.37%, resp",
+      "url": "https://www.brecorder.com/news/40455178/industrials-stocks-drag-sri-lankan-shares-lower",
+      "published_at": "Thu, 24 Dec 2026 16:50:51 +0500",
       "tickers": []
     },
     {
       "source": "Business Recorder",
-      "title": "SAPM calls for integrated plan to safeguard Pakistan’s fuel supplies",
-      "summary": "Special Assistant to the Prime Minister (SAPM) on Energy Lieutenant General (Retd) Muhammad Zafar Iqbal has stressed the need for an integrated strategy to address immediate risks to Pakistan’s fuel supplies while ensuri",
-      "url": "https://www.brecorder.com/news/40454993/sapm-calls-for-integrated-plan-to-safeguard-pakistans-fuel-supplies",
-      "published_at": "Wed, 23 Dec 2026 18:00:40 +0500",
+      "title": "Asia rice: Indian rice export prices steady, trading slows ahead of holiday",
+      "summary": "Indian rice export prices held steady this week near their highest level in more than 21 months, while trading activity in most key Asian hubs remained muted ahead of the holidays. India’s 5% broken parboiled variety was",
+      "url": "https://www.brecorder.com/news/40455177/asia-rice-indian-rice-export-prices-steady-trading-slows-ahead-of-holiday",
+      "published_at": "Thu, 24 Dec 2026 16:48:34 +0500",
       "tickers": []
     },
     {
       "source": "Business Recorder",
-      "title": "Trump to sign first farm bill since 2018 at Mar-a-Lago",
-      "summary": "PALM BEACH, FLORIDA: President Donald Trump will sign the first five-year farm bill since 2018 at his Mar-a-Lago club on Wednesday, enacting a nearly $1.4 trillion package that updates subsidies, raises farm loan limits,",
-      "url": "https://www.brecorder.com/news/40454995/trump-to-sign-first-farm-bill-since-2018-at-mar-a-lago",
-      "published_at": "Wed, 23 Dec 2026 17:56:41 +0500",
+      "title": "Oil prices, corporate flows push Indian rupee to sharpest weekly fall in sixteen",
+      "summary": "MUMBAI: The Indian rupee logged its sharpest weekly decline since mid-September as a jump in oil prices combined with a broadly stronger dollar and upbeat corporate demand for the greenback to weigh on the South Asian cu",
+      "url": "https://www.brecorder.com/news/40455176/oil-prices-corporate-flows-push-indian-rupee-to-sharpest-weekly-fall-in-sixteen",
+      "published_at": "Thu, 24 Dec 2026 16:43:16 +0500",
       "tickers": []
     },
     {
       "source": "Business Recorder",
-      "title": "Israeli strikes kill five people in Gaza, health ministry says",
-      "summary": "JERUSALEM: Israeli strikes killed five people in Gaza on Wednesday, according to Gaza’s Health Ministry, bringing the number of those killed since new Israeli Prime Minister Gadi Eisenkot took power to at least 49. Gaza’",
-      "url": "https://www.brecorder.com/news/40454994/israeli-strikes-kill-five-people-in-gaza-health-ministry-says",
-      "published_at": "Wed, 23 Dec 2026 17:30:26 +0500",
+      "title": "Indian shares post worst week in 2 months on rate, oil woes",
+      "summary": "Indian shares recorded their worst week in two months on Thursday as rising market expectations of tighter Federal Reserve policy next year and oil-price volatility weighed on investor sentiment. A souring external envir",
+      "url": "https://www.brecorder.com/news/40455175/indian-shares-post-worst-week-in-2-months-on-rate-oil-woes",
+      "published_at": "Thu, 24 Dec 2026 16:40:10 +0500",
       "tickers": []
     },
     {
       "source": "Business Recorder",
-      "title": "Palm oil drops as investors book profits after two-day jump",
-      "summary": "JAKARTA: Malaysian palm oil futures reversed early gains to close lower on Wednesday as profit-taking after a two-day jump and technical corrections weighed on prices. The benchmark palm oil contract for March delivery o",
-      "url": "https://www.brecorder.com/news/40454992/palm-oil-drops-as-investors-book-profits-after-two-day-jump",
-      "published_at": "Wed, 23 Dec 2026 17:21:32 +0500",
+      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+      "summary": "AMSTERDAM: A Dutch court on Thursday ordered US tech giant Meta to immediately halt sales of its smart glasses in the Netherlands, ruling that the devices posed an unacceptable threat to privacy by enabling widespread co",
+      "url": "https://www.brecorder.com/news/40455174/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-in-the-netherlands",
+      "published_at": "Thu, 24 Dec 2026 16:33:27 +0500",
       "tickers": []
     },
     {
       "source": "Business Recorder",
-      "title": "Indian rupee dips as year-end flows, oil worries pinch",
-      "summary": "MUMBAI: The Indian rupee ended marginally weaker on Wednesday after touching a three-week low of 93 per dollar as year-end corporate dollar demand and elevated oil prices pressured the South Asian unit. The Indian rupee ",
-      "url": "https://www.brecorder.com/news/40454991/indian-rupee-dips-as-year-end-flows-oil-worries-pinch",
-      "published_at": "Wed, 23 Dec 2026 17:15:17 +0500",
+      "title": "Rupee registers gain against US dollar",
+      "summary": "The Pakistani rupee strengthened against the US dollar in the inter-bank market on Thursday. At close, the local currency settled at 276.11, a gain of Re0.01, against the greenback. Interbank closing #ExchangeRate for to",
+      "url": "https://www.brecorder.com/news/40455173/intra-day-update-rupee-records-gain-against-us-dollar",
+      "published_at": "Thu, 24 Dec 2026 20:29:49 +0500",
       "tickers": []
     },
     {
       "source": "Business Recorder",
-      "title": "Turbat airport ready for A320 operations after Rs944mn upgrade",
-      "summary": "The Pakistan Airports Authority (PAA) has completed the improvement and rehabilitation of Turbat International Airport at a cost of Rs944 million, enabling the facility to accommodate Airbus A320 aircraft and significant",
-      "url": "https://www.brecorder.com/news/40454988/turbat-airport-ready-for-a320-operations-after-rs944mn-upgrade",
-      "published_at": "Wed, 23 Dec 2026 17:09:43 +0500",
+      "title": "Karachi Kings retain Hasan Ali for PSL 2027",
+      "summary": "Karachi Kings have retained Pakistan fast bowler Hasan Ali ahead of the 12th edition of the Pakistan Super League (PSL). The franchise announced the development in a post on X. \"You need a wicket, you go to Hassan Ali!\" ",
+      "url": "https://www.brecorder.com/news/40455172/karachi-kings-retain-hasan-ali-for-psl-2027",
+      "published_at": "Thu, 24 Dec 2026 16:27:24 +0500",
       "tickers": []
     },
     {
       "source": "Business Recorder",
-      "title": "Indian shares inch higher as oil retreat spurs reversal of intraday losses",
-      "summary": "Indian shares edged higher in late trade on Wednesday after hitting one-month lows in the previous session, as oil prices reversed gains after US President Donald Trump said no immediate action on Iran was planned. The N",
-      "url": "https://www.brecorder.com/news/40454990/indian-shares-inch-higher-as-oil-retreat-spurs-reversal-of-intraday-losses",
-      "published_at": "Wed, 23 Dec 2026 17:08:55 +0500",
+      "title": "Govt offers investors seven-year tariff, market returns in DISCO privatisation push",
+      "summary": "In a key development towards transforming Pakistan’s power distribution sector, the Steering Committee, chaired by Finance Minister Muhammad Aurangzeb, has endorsed the proposed post-privatisation regulatory framework, p",
+      "url": "https://www.brecorder.com/news/40455171/govt-offers-investors-seven-year-tariff-market-returns-in-disco-privatisation-push",
+      "published_at": "Thu, 24 Dec 2026 16:46:01 +0500",
       "tickers": []
     },
     {
       "source": "Business Recorder",
-      "title": "Haris Rauf clarifies remarks on overseas players’ salaries in PSL",
-      "summary": "Pakistan fast bowler Haris Rauf has clarified his recent remarks regarding overseas players’ salaries in the Pakistan Super League (PSL), saying his comments were taken out of context and his interview was misrepresented",
-      "url": "https://www.brecorder.com/news/40454987/haris-rauf-clarifies-remarks-on-overseas-players-salaries-in-psl",
-      "published_at": "Wed, 23 Dec 2026 16:37:51 +0500",
+      "title": "Gold price gains Rs4,400 per tola in Pakistan",
+      "summary": "Gold prices in Pakistan increased on Thursday in line with their gain in the international market. In the local market, gold price per tola reached Rs387,136 after a gain of Rs4,400 during the day. Similarly, 10-gram gol",
+      "url": "https://www.brecorder.com/news/40455170/gold-price-drops-by-rs2700-per-tola-in-pakistan",
+      "published_at": "Thu, 24 Dec 2026 17:19:35 +0500",
       "tickers": []
     },
     {
       "source": "Business Recorder",
-      "title": "Pakistan launches digital Hajj training for 2027 pilgrims",
-      "summary": "The Ministry of Religious Affairs (MoRA) has launched digital Hajj training for pilgrims of Hajj 2027, through the Pak Hajj App for the first time in Pakistan’s history, state media Radio Pakistan reported on Wednesday. ",
-      "url": "https://www.brecorder.com/news/40454986/pakistan-launches-digital-hajj-training-for-2027-pilgrims",
-      "published_at": "Wed, 23 Dec 2026 16:30:59 +0500",
+      "title": "Pakistan’s mobile revenue per user rises 4% QoQ to Rs360",
+      "summary": "Pakistan’s average monthly mobile revenue per user (ARPU) increased 4 percent to Rs360 during April-June 2026, compared to Rs346 in the preceding quarter, though remaining 5.5 percent below the year-ago level , according",
+      "url": "https://www.brecorder.com/news/40455169/pakistans-mobile-revenue-per-user-rises-4-qoq-to-rs360",
+      "published_at": "Thu, 24 Dec 2026 15:45:09 +0500",
       "tickers": []
     },
     {
       "source": "Business Recorder",
-      "title": "Putin says Eurasian bloc to launch free trade initiative with Pakistan",
-      "summary": "Russian President Vladimir Putin said on Tuesday that efforts would be launched to establish a free trade area with Pakistan, describing the South Asian country as an emerging economy with a domestic market of 260 millio",
-      "url": "https://www.brecorder.com/news/40454984/putin-says-eurasian-bloc-to-launch-free-trade-initiative-with-pakistan",
-      "published_at": "Wed, 23 Dec 2026 15:53:43 +0500",
+      "title": "SECP publishes list of illegal deposit-taking offenders for first time",
+      "summary": "The Securities and Exchange Commission of Pakistan (SECP), for the first time,  publicly named 82 companies and their executives involved in illegal deposit-taking and fraudulent investment schemes, as it stepped up effo",
+      "url": "https://www.brecorder.com/news/40455168/secp-publishes-list-of-illegal-deposit-taking-offenders-for-first-time",
+      "published_at": "Thu, 24 Dec 2026 16:05:28 +0500",
+      "tickers": []
+    },
+    {
+      "source": "Business Recorder",
+      "title": "Pakistan rejects Afghan Taliban’s claim of airstrikes in North Waziristan",
+      "summary": "Pakistan on Thursday dismissed the Afghan Taliban regime’s claims of airstrikes in the North Waziristan district of Khyber Pakhtunkhwa, terming them “baseless and fabricated”. In a statement issued through its official f",
+      "url": "https://www.brecorder.com/news/40455166/pakistan-rejects-afghan-talibans-claim-of-airstrikes-in-north-waziristan",
+      "published_at": "Thu, 24 Dec 2026 14:48:26 +0500",
+      "tickers": []
+    },
+    {
+      "source": "Business Recorder",
+      "title": "Air India expands Mumbai international operations to offset Pakistan airspace closure",
+      "summary": "Air India will significantly expand its international operations from Mumbai to offset operational challenges and costs arising from Pakistan’s closure of ​airspace to Indian carriers. The carrier’s international routes ",
+      "url": "https://www.brecorder.com/news/40455167/air-india-expands-mumbai-international-operations-to-offset-pakistan-airspace-closure",
+      "published_at": "Thu, 24 Dec 2026 14:45:01 +0500",
+      "tickers": []
+    },
+    {
+      "source": "Business Recorder",
+      "title": "Pakistan, Saudi Arabia discuss strengthening economic ties, regional security",
+      "summary": "Deputy Prime Minister and Foreign Minister Ishaq Dar held a telephone conversation with Saudi Foreign Minister Prince Faisal bin Farhan Al Saud on Thursday, discussing bilateral cooperation and recent developments in the",
+      "url": "https://www.brecorder.com/news/40455165/pakistan-saudi-arabia-discuss-strengthening-economic-ties-regional-security",
+      "published_at": "Thu, 24 Dec 2026 14:11:54 +0500",
       "tickers": []
     }
   ]
