@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-25T19:03:55.803383+00:00",
+  "updated_at_utc": "2026-12-25T19:37:27.695725+00:00",
   "macro_events": [
     {
       "date": "2026-12-14",
@@ -58,5 +58,90 @@
       "consensus": "TBD"
     }
   ],
-  "upcoming_board_meetings": []
+  "upcoming_board_meetings": [
+    {
+      "date": "2026-12-24",
+      "symbol": "ILP",
+      "company": "Interloop Limited",
+      "agenda": "Outcome of the Board Meeting (Other Than Financial Results)"
+    },
+    {
+      "date": "2026-12-24",
+      "symbol": "NGLEL",
+      "company": "Ningbo Green Light Energy Limited",
+      "agenda": "Board Meeting Other than Financial results"
+    },
+    {
+      "date": "2026-12-24",
+      "symbol": "TCORP",
+      "company": "Tariq Corporation Limited",
+      "agenda": "Board Meeting"
+    },
+    {
+      "date": "2026-12-24",
+      "symbol": "SKRS",
+      "company": "Sakrand Sugar Mills Limited",
+      "agenda": "Board Meeting"
+    },
+    {
+      "date": "2026-12-24",
+      "symbol": "DWSM",
+      "company": "Dewan Sugar Mills Limited",
+      "agenda": "Board Meeting"
+    },
+    {
+      "date": "2026-12-24",
+      "symbol": "GATI",
+      "company": "Gatron (Industries) Limited",
+      "agenda": "Emergent Board Meeting"
+    },
+    {
+      "date": "2026-12-24",
+      "symbol": "PNSC",
+      "company": "Pakistan National Shipping Corporation",
+      "agenda": "PNSC Board Meeting"
+    },
+    {
+      "date": "2026-12-23",
+      "symbol": "PNSC",
+      "company": "Pakistan National Shipping Corporation",
+      "agenda": "Board Meeting In Progress"
+    },
+    {
+      "date": "2026-12-23",
+      "symbol": "PAKRI",
+      "company": "Pakistan Reinsurance Company Limited",
+      "agenda": "Board Meeting Other Than Financial Results"
+    },
+    {
+      "date": "2026-12-23",
+      "symbol": "QUET",
+      "company": "Quetta Textile Mills Limited",
+      "agenda": "Board Meeting other Than Financial Results"
+    },
+    {
+      "date": "2026-12-23",
+      "symbol": "ALNRS",
+      "company": "Al-Noor Sugar Mills Limited",
+      "agenda": "BOARD MEETING"
+    },
+    {
+      "date": "2026-12-23",
+      "symbol": "SHSML",
+      "company": "Shahmurad Sugar Mills Limited",
+      "agenda": "BOARD MEETING"
+    },
+    {
+      "date": "2026-12-23",
+      "symbol": "SANSM",
+      "company": "Sanghar Sugar Mills Limited",
+      "agenda": "Board Meeting"
+    },
+    {
+      "date": "2026-12-22",
+      "symbol": "NONS",
+      "company": "Noon Sugar Mills Limited",
+      "agenda": "Board Meeting"
+    }
+  ]
 }
