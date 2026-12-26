@@ -101,8 +101,11 @@ jobs:
         continue-on-error: true
         run: python scripts/market/psx_dfc_mts_scraper.py --assets-dir data
 
-      - name: Stage 5 — Run Data Freshness & Fallback Watchdog
-        run: python scripts/ops/data_freshness_watchdog.py --assets-dir data
+      - name: Stage 5 — Rebuild Lightweight Mobile Screener Summaries & Run Watchdog + QA Gate
+        run: |
+          python scripts/ops/build_screener_summaries.py
+          python scripts/ops/data_freshness_watchdog.py --assets-dir data
+          python scripts/ops/validate_data_quality.py --root .
 
       - name: Publish Step Summary
         if: always()
@@ -133,7 +136,10 @@ jobs:
             data/fipi_lipi.json \
             data/psx_filings_parsed.json \
             data/psx_dfc_mts.json \
-            data/pipeline_health.json
+            data/pipeline_health.json \
+            data/summaries/investment_book_summary.json \
+            data/summaries/revenue_mix_summary.json \
+            data/summaries/conglomerate_groups.json
           if git diff --staged --quiet; then
             echo "No changes to commit."
           else
@@ -186,26 +192,30 @@ jobs:
           pip install -r requirements.txt -r requirements-playwright.txt
           playwright install chromium
 
-      - name: Update Corporate Structure & Broker Consensus Targets
+      - name: Update Corporate Structure, Credit Ratings, FIPI/LIPI (Browser) & Broker Consensus Targets
         if: steps.gate.outputs.should_run == 'true'
         env:
           TICKERANALYSTS_CLERK_HOST: ${{ secrets.TICKERANALYSTS_CLERK_HOST }}
           TICKERANALYSTS_CLERK_COOKIE: ${{ secrets.TICKERANALYSTS_CLERK_COOKIE }}
         run: |
           python scripts/institutional/build_corporate_intelligence.py --fundamentals PSX_All_Fundamentals.json --max-consensus 50
+          python scripts/institutional/scrape_credit_ratings.py --fundamentals PSX_All_Fundamentals.json --output data/credit_ratings.json
           python scripts/institutional/scrape_broker_picks.py
           python scripts/institutional/scrape_pak_broker_reports.py
+          python scripts/market/fipi_lipi_scraper.py --assets-dir data --use-playwright
+          python scripts/ops/data_freshness_watchdog.py --assets-dir data
+          python scripts/ops/validate_data_quality.py --root .
 
-      - name: Commit & Push Consensus & Structure Datasets
+      - name: Commit & Push Consensus, Credit Ratings & Structure Datasets
         if: steps.gate.outputs.should_run == 'true'
         run: |
           git config --local user.name "github-actions[bot]"
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/corporate_structure.json data/consensus_estimates.json
+          git add data/corporate_structure.json data/credit_ratings.json data/consensus_estimates.json data/fipi_lipi.json data/pipeline_health.json
           if git diff --staged --quiet; then
             echo "No changes to consensus or structure datasets."
           else
-            git commit -m "chore(consensus): update broker targets & corporate structure"
+            git commit -m "chore(consensus): update broker targets, credit ratings & corporate structure"
             for i in 1 2 3; do
               git pull --rebase origin "${{ github.ref_name }}" && git push && exit 0
               echo "Push conflict (attempt $i/3), retrying in 5s..."

@@ -1,0 +1,468 @@
+{
+  "updated_at_utc": "2026-12-26T19:38:54.101193+00:00",
+  "data_mode": "VERIFIED_BASELINE",
+  "live_scraped_count": 0,
+  "total_rated_issuers": 46,
+  "ratings": {
+    "ABL": {
+      "symbol": "ABL",
+      "company_name": "Allied Bank Ltd.",
+      "agency": "PACRA",
+      "long_term": "AAA",
+      "short_term": "A1+",
+      "outlook": "Stable",
+      "grade_score": 100,
+      "source": "PACRA Verified Baseline"
+    },
+    "AIRLINK": {
+      "symbol": "AIRLINK",
+      "company_name": "Air Link Communication Ltd.",
+      "agency": "PACRA",
+      "long_term": "A+",
+      "short_term": "A1",
+      "outlook": "Stable",
+      "grade_score": 76,
+      "source": "PACRA Verified Baseline"
+    },
+    "AKBL": {
+      "symbol": "AKBL",
+      "company_name": "Askari Bank Ltd.",
+      "agency": "PACRA",
+      "long_term": "AA+",
+      "short_term": "A1+",
+      "outlook": "Stable",
+      "grade_score": 94,
+      "source": "PACRA Verified Baseline"
+    },
+    "APL": {
+      "symbol": "APL",
+      "company_name": "Attock Petroleum Ltd.",
+      "agency": "PACRA",
+      "long_term": "AA+",
+      "short_term": "A1+",
+      "outlook": "Stable",
+      "grade_score": 94,
+      "source": "PACRA Verified Baseline"
+    },
+    "ATRL": {
+      "symbol": "ATRL",
+      "company_name": "Attock Refinery Ltd.",
+      "agency": "PACRA",
+      "long_term": "AA",
+      "short_term": "A1+",
+      "outlook": "Stable",
+      "grade_score": 88,
+      "source": "PACRA Verified Baseline"
+    },
+    "BAFL": {
+      "symbol": "BAFL",
+      "company_name": "Bank Alfalah Ltd.",
+      "agency": "PACRA",
+      "long_term": "AAA",
+      "short_term": "A1+",
+      "outlook": "Stable",
+      "grade_score": 100,
+      "source": "PACRA Verified Baseline"
+    },
+    "BAHL": {
+      "symbol": "BAHL",
+      "company_name": "Bank AL Habib Ltd.",
+      "agency": "PACRA",
+      "long_term": "AAA",
+      "short_term": "A1+",
+      "outlook": "Stable",
+      "grade_score": 100,
+      "source": "PACRA Verified Baseline"
+    },
+    "BIPL": {
+      "symbol": "BIPL",
+      "company_name": "BankIslami Pakistan Limited",
+      "agency": "PACRA",
+      "long_term": "AA-",
+      "short_term": "A1+",
+      "outlook": "Stable",
+      "grade_score": 82,
+      "source": "PACRA Verified Baseline"
+    },
+    "BOP": {
+      "symbol": "BOP",
+      "company_name": "The Bank of Punjab",
+      "agency": "PACRA",
+      "long_term": "AA+",
+      "short_term": "A1+",
+      "outlook": "Stable",
+      "grade_score": 94,
+      "source": "PACRA Verified Baseline"
+    },
+    "BWCL": {
+      "symbol": "BWCL",
+      "company_name": "Bestway Cement Ltd.",
+      "agency": "VIS",
+      "long_term": "AA",
+      "short_term": "A-1+",
+      "outlook": "Stable",
+      "grade_score": 88,
+      "source": "VIS Verified Baseline"
+    },
+    "CHCC": {
+      "symbol": "CHCC",
+      "company_name": "Cherat Cement Company Ltd.",
+      "agency": "VIS",
+      "long_term": "AA-",
+      "short_term": "A-1+",
+      "outlook": "Stable",
+      "grade_score": 82,
+      "source": "VIS Verified Baseline"
+    },
+    "DGKC": {
+      "symbol": "DGKC",
+      "company_name": "D.G. Khan Cement Co. Ltd.",
+      "agency": "PACRA",
+      "long_term": "AA-",
+      "short_term": "A1+",
+      "outlook": "Stable",
+      "grade_score": 82,
+      "source": "PACRA Verified Baseline"
+    },
+    "EFERT": {
+      "symbol": "EFERT",
+      "company_name": "Engro Fertilizers Ltd.",
+      "agency": "PACRA",
+      "long_term": "AA",
+      "short_term": "A1+",
+      "outlook": "Stable",
+      "grade_score": 88,
+      "source": "PACRA Verified Baseline"
+    },
+    "ENGRO": {
+      "symbol": "ENGRO",
+      "company_name": "ENGRO",
+      "agency": "PACRA",
+      "long_term": "AA+",
+      "short_term": "A1+",
+      "outlook": "Stable",
+      "grade_score": 94,
+      "source": "PACRA Verified Baseline"
+    },
+    "ENGROH": {
+      "symbol": "ENGROH",
+      "company_name": "Engro Holdings Ltd.",
+      "agency": "PACRA",
+      "long_term": "AA+",
+      "short_term": "A1+",
+      "outlook": "Stable",
+      "grade_score": 94,
+      "source": "PACRA Verified Baseline"
+    },
+    "EPCL": {
+      "symbol": "EPCL",
+      "company_name": "Engro Polymer & Chemicals Limited",
+      "agency": "PACRA",
+      "long_term": "AA",
+      "short_term": "A1+",
+      "outlook": "Stable",
+      "grade_score": 88,
+      "source": "PACRA Verified Baseline"
+    },
+    "FABL": {
+      "symbol": "FABL",
+      "company_name": "Faysal Bank Ltd.",
+      "agency": "PACRA / VIS",
+      "long_term": "AA",
+      "short_term": "A1+",
+      "outlook": "Stable",
+      "grade_score": 88,
+      "source": "PACRA / VIS Verified Baseline"
+    },
+    "FATIMA": {
+      "symbol": "FATIMA",
+      "company_name": "Fatima Fertilizer Company Ltd.",
+      "agency": "PACRA",
+      "long_term": "AA+",
+      "short_term": "A1+",
+      "outlook": "Stable",
+      "grade_score": 94,
+      "source": "PACRA Verified Baseline"
+    },
+    "FCCL": {
+      "symbol": "FCCL",
+      "company_name": "Fauji Cement Company Ltd.",
+      "agency": "PACRA",
+      "long_term": "AA-",
+      "short_term": "A1+",
+      "outlook": "Stable",
+      "grade_score": 82,
+      "source": "PACRA Verified Baseline"
+    },
+    "FFC": {
+      "symbol": "FFC",
+      "company_name": "Fauji Fertilizer Company Ltd.",
+      "agency": "PACRA",
+      "long_term": "AA+",
+      "short_term": "A1+",
+      "outlook": "Stable",
+      "grade_score": 94,
+      "source": "PACRA Verified Baseline"
+    },
+    "HBL": {
+      "symbol": "HBL",
+      "company_name": "Habib Bank Ltd.",
+      "agency": "VIS",
+      "long_term": "AAA",
+      "short_term": "A-1+",
+      "outlook": "Stable",
+      "grade_score": 100,
+      "source": "VIS Verified Baseline"
+    },
+    "HMB": {
+      "symbol": "HMB",
+      "company_name": "Habib Metropolitan Bank Ltd.",
+      "agency": "PACRA",
+      "long_term": "AA+",
+      "short_term": "A1+",
+      "outlook": "Stable",
+      "grade_score": 94,
+      "source": "PACRA Verified Baseline"
+    },
+    "HUBC": {
+      "symbol": "HUBC",
+      "company_name": "The Hub Power Company Ltd.",
+      "agency": "PACRA",
+      "long_term": "AA+",
+      "short_term": "A1+",
+      "outlook": "Stable",
+      "grade_score": 94,
+      "source": "PACRA Verified Baseline"
+    },
+    "ILP": {
+      "symbol": "ILP",
+      "company_name": "Interloop Ltd.",
+      "agency": "VIS",
+      "long_term": "AA-",
+      "short_term": "A-1+",
+      "outlook": "Stable",
+      "grade_score": 82,
+      "source": "VIS Verified Baseline"
+    },
+    "INIL": {
+      "symbol": "INIL",
+      "company_name": "International Industries Ltd.",
+      "agency": "PACRA",
+      "long_term": "AA-",
+      "short_term": "A1+",
+      "outlook": "Stable",
+      "grade_score": 82,
+      "source": "PACRA Verified Baseline"
+    },
+    "ISL": {
+      "symbol": "ISL",
+      "company_name": "International Steels Ltd.",
+      "agency": "PACRA",
+      "long_term": "A+",
+      "short_term": "A1",
+      "outlook": "Stable",
+      "grade_score": 76,
+      "source": "PACRA Verified Baseline"
+    },
+    "JSBL": {
+      "symbol": "JSBL",
+      "company_name": "JS Bank Limited",
+      "agency": "PACRA",
+      "long_term": "AA",
+      "short_term": "A1+",
+      "outlook": "Stable",
+      "grade_score": 88,
+      "source": "PACRA Verified Baseline"
+    },
+    "KEL": {
+      "symbol": "KEL",
+      "company_name": "K-Electric Ltd.",
+      "agency": "VIS / PACRA",
+      "long_term": "AA",
+      "short_term": "A-1",
+      "outlook": "Stable",
+      "grade_score": 88,
+      "source": "VIS / PACRA Verified Baseline"
+    },
+    "LUCK": {
+      "symbol": "LUCK",
+      "company_name": "Lucky Cement Ltd.",
+      "agency": "VIS",
+      "long_term": "AA+",
+      "short_term": "A-1+",
+      "outlook": "Stable",
+      "grade_score": 94,
+      "source": "VIS Verified Baseline"
+    },
+    "MARI": {
+      "symbol": "MARI",
+      "company_name": "Mari Energies Ltd.",
+      "agency": "VIS",
+      "long_term": "AA+",
+      "short_term": "A-1+",
+      "outlook": "Stable",
+      "grade_score": 94,
+      "source": "VIS Verified Baseline"
+    },
+    "MCB": {
+      "symbol": "MCB",
+      "company_name": "MCB Bank Ltd.",
+      "agency": "PACRA",
+      "long_term": "AAA",
+      "short_term": "A1+",
+      "outlook": "Stable",
+      "grade_score": 100,
+      "source": "PACRA Verified Baseline"
+    },
+    "MEBL": {
+      "symbol": "MEBL",
+      "company_name": "Meezan Bank Ltd.",
+      "agency": "VIS",
+      "long_term": "AAA",
+      "short_term": "A-1+",
+      "outlook": "Stable",
+      "grade_score": 100,
+      "source": "VIS Verified Baseline"
+    },
+    "MLCF": {
+      "symbol": "MLCF",
+      "company_name": "Maple Leaf Cement Factory Ltd.",
+      "agency": "PACRA",
+      "long_term": "A+",
+      "short_term": "A1",
+      "outlook": "Stable",
+      "grade_score": 76,
+      "source": "PACRA Verified Baseline"
+    },
+    "MUGHAL": {
+      "symbol": "MUGHAL",
+      "company_name": "Mughal Iron & Steel Industries Limited",
+      "agency": "VIS",
+      "long_term": "A+",
+      "short_term": "A-1",
+      "outlook": "Stable",
+      "grade_score": 76,
+      "source": "VIS Verified Baseline"
+    },
+    "NBP": {
+      "symbol": "NBP",
+      "company_name": "National Bank of Pakistan",
+      "agency": "PACRA / VIS",
+      "long_term": "AAA",
+      "short_term": "A1+",
+      "outlook": "Stable",
+      "grade_score": 100,
+      "source": "PACRA / VIS Verified Baseline"
+    },
+    "NML": {
+      "symbol": "NML",
+      "company_name": "Nishat Mills Ltd.",
+      "agency": "PACRA",
+      "long_term": "AA",
+      "short_term": "A1+",
+      "outlook": "Stable",
+      "grade_score": 88,
+      "source": "PACRA Verified Baseline"
+    },
+    "OGDC": {
+      "symbol": "OGDC",
+      "company_name": "Oil & Gas Development Co. Ltd.",
+      "agency": "VIS",
+      "long_term": "AAA",
+      "short_term": "A-1+",
+      "outlook": "Stable",
+      "grade_score": 100,
+      "source": "VIS Verified Baseline"
+    },
+    "PAEL": {
+      "symbol": "PAEL",
+      "company_name": "Pak Elektron Ltd.",
+      "agency": "PACRA",
+      "long_term": "A+",
+      "short_term": "A1",
+      "outlook": "Stable",
+      "grade_score": 76,
+      "source": "PACRA Verified Baseline"
+    },
+    "PKGS": {
+      "symbol": "PKGS",
+      "company_name": "Packages Ltd.",
+      "agency": "PACRA",
+      "long_term": "AA+",
+      "short_term": "A1+",
+      "outlook": "Stable",
+      "grade_score": 94,
+      "source": "PACRA Verified Baseline"
+    },
+    "PPL": {
+      "symbol": "PPL",
+      "company_name": "Pakistan Petroleum Ltd.",
+      "agency": "VIS",
+      "long_term": "AA+",
+      "short_term": "A-1+",
+      "outlook": "Stable",
+      "grade_score": 94,
+      "source": "VIS Verified Baseline"
+    },
+    "PSO": {
+      "symbol": "PSO",
+      "company_name": "Pakistan State Oil Company Ltd.",
+      "agency": "VIS",
+      "long_term": "AA+",
+      "short_term": "A-1+",
+      "outlook": "Stable",
+      "grade_score": 94,
+      "source": "VIS Verified Baseline"
+    },
+    "SAZEW": {
+      "symbol": "SAZEW",
+      "company_name": "Sazgar Engineering Works Ltd.",
+      "agency": "PACRA",
+      "long_term": "A+",
+      "short_term": "A1",
+      "outlook": "Positive",
+      "grade_score": 76,
+      "source": "PACRA Verified Baseline"
+    },
+    "SEARL": {
+      "symbol": "SEARL",
+      "company_name": "The Searle Company Ltd.",
+      "agency": "VIS",
+      "long_term": "AA-",
+      "short_term": "A-1",
+      "outlook": "Stable",
+      "grade_score": 82,
+      "source": "VIS Verified Baseline"
+    },
+    "SNBL": {
+      "symbol": "SNBL",
+      "company_name": "Soneri Bank Limited",
+      "agency": "PACRA",
+      "long_term": "AA-",
+      "short_term": "A1+",
+      "outlook": "Stable",
+      "grade_score": 82,
+      "source": "PACRA Verified Baseline"
+    },
+    "SYS": {
+      "symbol": "SYS",
+      "company_name": "Systems Ltd.",
+      "agency": "VIS",
+      "long_term": "AA",
+      "short_term": "A-1+",
+      "outlook": "Positive",
+      "grade_score": 88,
+      "source": "VIS Verified Baseline"
+    },
+    "UBL": {
+      "symbol": "UBL",
+      "company_name": "United Bank Ltd.",
+      "agency": "VIS",
+      "long_term": "AAA",
+      "short_term": "A-1+",
+      "outlook": "Stable",
+      "grade_score": 100,
+      "source": "VIS Verified Baseline"
+    }
+  }
+}

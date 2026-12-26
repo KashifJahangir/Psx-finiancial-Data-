@@ -15,6 +15,7 @@ on:
           - investments
           - revenue
           - corporate_graph
+          - annual_deep
       year:
         description: 'Target fiscal year (used by revenue extractor, e.g. 2025 or 2026)'
         required: false
@@ -126,6 +127,26 @@ jobs:
           python scripts/extractors/psx_corporate_graph_extractor.py $ARGS
           python scripts/extractors/clean_corporate_graph.py
 
+      - name: Run Master Annual Deep Intelligence Extractor (10 Institutional Modules)
+        if: steps.target.outputs.name == 'annual_deep'
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
+        run: |
+          FORCE_FLAG=""
+          if [ "${{ inputs.force }}" = "true" ]; then FORCE_FLAG="--force"; fi
+          python scripts/extractors/psx_annual_deep_extractor.py \
+            --symbols "${{ inputs.symbols || '' }}" \
+            --limit "${{ inputs.limit || '40' }}" \
+            --workers "${{ inputs.workers || '2' }}" \
+            $FORCE_FLAG
+
+      - name: Rebuild Lightweight Mobile Screener Summaries & Validate QA Gate
+        if: always()
+        run: |
+          python scripts/ops/build_screener_summaries.py
+          python scripts/ops/validate_data_quality.py --root .
+
       - name: Upload CSV Progress Reports as Workflow Artifact
         if: always()
         uses: actions/upload-artifact@v4
@@ -134,16 +155,16 @@ jobs:
           path: output/*.csv
           if-no-files-found: ignore
 
-      - name: Commit & Push Updated Extractor JSON
+      - name: Commit & Push Updated Extractor JSON & Summaries
         if: always()
         run: |
           git config --local user.name "github-actions[bot]"
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
-          git add output/*.json || true
+          git add output/*.json data/summaries/*.json || true
           if git diff --staged --quiet; then
             echo "No JSON updates to commit."
           else
-            git commit -m "chore(extractors): update PSX ${{ steps.target.outputs.name }} dataset"
+            git commit -m "chore(extractors): update PSX ${{ steps.target.outputs.name }} dataset & summaries"
             for i in 1 2 3; do
               git pull --rebase origin "${{ github.ref_name }}" && git push && exit 0
               echo "Push conflict (attempt $i/3), retrying in 5s..."

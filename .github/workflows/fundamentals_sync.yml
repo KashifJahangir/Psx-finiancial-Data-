@@ -90,19 +90,21 @@ jobs:
             python scripts/fundamentals/scrape_psx_all.py --resume --symbols $SYMBOLS
           fi
 
-      - name: Rebuild Compressed SQLite Archive (PSX_All_Fundamentals.db.gz)
+      - name: Rebuild Compressed SQLite Archive, Screener Summaries & Run QA Gate
         if: always()
         run: |
           python scripts/fundamentals/build_fundamentals_db.py \
             --input PSX_All_Fundamentals.json \
             --output PSX_All_Fundamentals.db.gz
+          python scripts/ops/build_screener_summaries.py
+          python scripts/ops/validate_data_quality.py --root .
 
-      - name: Commit & Push Updated Fundamentals & SQLite DB
+      - name: Commit & Push Updated Fundamentals, Summaries & SQLite DB
         if: always()
         run: |
           git config --local user.name "github-actions[bot]"
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
-          git add PSX_All_Fundamentals.json PSX_All_Fundamentals.db.gz data/index_constituents_history.json
+          git add PSX_All_Fundamentals.json PSX_All_Fundamentals.db.gz data/index_constituents_history.json data/summaries/*.json
           if git diff --staged --quiet; then
             echo "No changes detected."
           else

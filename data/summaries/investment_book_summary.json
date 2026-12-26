@@ -1,0 +1,5530 @@
+{
+  "updated_at_utc": "2026-12-26T19:38:51.117944+00:00",
+  "total_companies": 180,
+  "hidden_asset_candidates": 57,
+  "items": [
+    {
+      "symbol": "FNBM",
+      "company_name": "First National Bank Modaraba",
+      "sector": "",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": null,
+      "market_cap_pkr_mln": 16.0,
+      "long_term_inv_pkr_mln": 0.0,
+      "short_term_inv_pkr_mln": 331.77,
+      "total_investments_pkr_mln": 331.77,
+      "investments_to_mcap_pct": 2073.56,
+      "is_hidden_asset_candidate": true,
+      "holdings_count": 2,
+      "top_holdings": [
+        {
+          "name": "National Bank Aitmaad - term deposit certificates",
+          "psx_symbol": null,
+          "category": "term_deposit",
+          "value_pkr_mln": 326.0
+        },
+        {
+          "name": "Neelum Jehlum (Pvt.) Ltd. Sukuk",
+          "psx_symbol": null,
+          "category": "sukuk_tfc",
+          "value_pkr_mln": 5.77
+        }
+      ]
+    },
+    {
+      "symbol": "IGIL",
+      "company_name": "IGI Life Insurance Limited",
+      "sector": "Financials",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 18.5,
+      "market_cap_pkr_mln": 3158.9,
+      "long_term_inv_pkr_mln": 0.0,
+      "short_term_inv_pkr_mln": 38147.32,
+      "total_investments_pkr_mln": 38147.32,
+      "investments_to_mcap_pct": 1207.61,
+      "is_hidden_asset_candidate": true,
+      "holdings_count": 87,
+      "top_holdings": [
+        {
+          "name": "Market Treasury Bills",
+          "psx_symbol": null,
+          "category": "govt_securities",
+          "value_pkr_mln": 8595.92
+        },
+        {
+          "name": "Pakistan Investment Bonds",
+          "psx_symbol": null,
+          "category": "govt_securities",
+          "value_pkr_mln": 6007.95
+        },
+        {
+          "name": "NBP Fixed Term Munafa Plan-X (NBP Mustahkam Fund II)",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 1104.94
+        }
+      ]
+    },
+    {
+      "symbol": "BIPL",
+      "company_name": "BankIslami Pakistan Limited",
+      "sector": "Financials",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 23.83,
+      "market_cap_pkr_mln": 27030.19,
+      "long_term_inv_pkr_mln": 322887.1,
+      "short_term_inv_pkr_mln": 0.0,
+      "total_investments_pkr_mln": 322887.1,
+      "investments_to_mcap_pct": 1194.54,
+      "is_hidden_asset_candidate": true,
+      "holdings_count": 1,
+      "top_holdings": [
+        {
+          "name": "BIPL Exchange Company (Private) Limited",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 1200.0
+        }
+      ]
+    },
+    {
+      "symbol": "BOK",
+      "company_name": "The Bank of Khyber",
+      "sector": "Financials",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 24.53,
+      "market_cap_pkr_mln": 30491.58,
+      "long_term_inv_pkr_mln": 275151.63,
+      "short_term_inv_pkr_mln": 0.0,
+      "total_investments_pkr_mln": 275151.63,
+      "investments_to_mcap_pct": 902.39,
+      "is_hidden_asset_candidate": true,
+      "holdings_count": 10,
+      "top_holdings": [
+        {
+          "name": "Ijarah Sukuks",
+          "psx_symbol": null,
+          "category": "govt_securities",
+          "value_pkr_mln": 118145.34
+        },
+        {
+          "name": "Market Treasury Bills",
+          "psx_symbol": null,
+          "category": "govt_securities",
+          "value_pkr_mln": 75909.72
+        },
+        {
+          "name": "Pakistan Investment Bonds",
+          "psx_symbol": null,
+          "category": "govt_securities",
+          "value_pkr_mln": 72613.46
+        }
+      ]
+    },
+    {
+      "symbol": "EFUG",
+      "company_name": "EFU General Insurance Limited",
+      "sector": "Financials",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 120.0,
+      "market_cap_pkr_mln": 24236.0,
+      "long_term_inv_pkr_mln": 200151.59,
+      "short_term_inv_pkr_mln": 0.0,
+      "total_investments_pkr_mln": 200151.59,
+      "investments_to_mcap_pct": 825.84,
+      "is_hidden_asset_candidate": true,
+      "holdings_count": 43,
+      "top_holdings": [
+        {
+          "name": "Treasury Bills",
+          "psx_symbol": null,
+          "category": "govt_securities",
+          "value_pkr_mln": 38573.83
+        },
+        {
+          "name": "Pakistan Investment Bonds",
+          "psx_symbol": null,
+          "category": "govt_securities",
+          "value_pkr_mln": 33325.41
+        },
+        {
+          "name": "Government Ijara Sukuks",
+          "psx_symbol": null,
+          "category": "govt_securities",
+          "value_pkr_mln": 23899.47
+        }
+      ]
+    },
+    {
+      "symbol": "JGICL",
+      "company_name": "Jubilee General Insurance Company Limited",
+      "sector": "Financials",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 76.84,
+      "market_cap_pkr_mln": 15303.69,
+      "long_term_inv_pkr_mln": 0.0,
+      "short_term_inv_pkr_mln": 35193.0,
+      "total_investments_pkr_mln": 35193.0,
+      "investments_to_mcap_pct": 229.96,
+      "is_hidden_asset_candidate": true,
+      "holdings_count": 116,
+      "top_holdings": [
+        {
+          "name": "Pakistan Investment Bonds",
+          "psx_symbol": null,
+          "category": "govt_securities",
+          "value_pkr_mln": 9686.08
+        },
+        {
+          "name": "Treasury Bills",
+          "psx_symbol": null,
+          "category": "govt_securities",
+          "value_pkr_mln": 5243.78
+        },
+        {
+          "name": "Fauji Fertilizer Company Limited",
+          "psx_symbol": "FFC",
+          "category": "listed_equity",
+          "value_pkr_mln": 1561.26
+        }
+      ]
+    },
+    {
+      "symbol": "JSCL",
+      "company_name": "Jahangir Siddiqui & Co. Ltd.",
+      "sector": "Financials",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 18.5,
+      "market_cap_pkr_mln": 18731.02,
+      "long_term_inv_pkr_mln": 31511.68,
+      "short_term_inv_pkr_mln": 5002.75,
+      "total_investments_pkr_mln": 36514.43,
+      "investments_to_mcap_pct": 194.94,
+      "is_hidden_asset_candidate": true,
+      "holdings_count": 23,
+      "top_holdings": [
+        {
+          "name": "JS Bank Limited",
+          "psx_symbol": "JSBL",
+          "category": "listed_equity",
+          "value_pkr_mln": 13773.22
+        },
+        {
+          "name": "EFU General Insurance Limited",
+          "psx_symbol": "EFUG",
+          "category": "listed_equity",
+          "value_pkr_mln": 5109.35
+        },
+        {
+          "name": "Energy Infrastructure Holding (Private) Limited",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 3730.0
+        }
+      ]
+    },
+    {
+      "symbol": "LPL",
+      "company_name": "Lalpir Power Limited",
+      "sector": "Utilities",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 17.5,
+      "market_cap_pkr_mln": 5059.48,
+      "long_term_inv_pkr_mln": 0.0,
+      "short_term_inv_pkr_mln": 9177.75,
+      "total_investments_pkr_mln": 9177.75,
+      "investments_to_mcap_pct": 181.4,
+      "is_hidden_asset_candidate": true,
+      "holdings_count": 4,
+      "top_holdings": [
+        {
+          "name": "MCB Government Securities Plan 1",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 4651.12
+        },
+        {
+          "name": "MCB Pakistan Sovereign fund",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 3403.49
+        },
+        {
+          "name": "MCB Pakistan Fixed Return Plan 25",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 1022.56
+        }
+      ]
+    },
+    {
+      "symbol": "KAPCO",
+      "company_name": "Kot Addu Power Company Limited",
+      "sector": "Utilities",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 25.83,
+      "market_cap_pkr_mln": 22763.35,
+      "long_term_inv_pkr_mln": 0.0,
+      "short_term_inv_pkr_mln": 41071.84,
+      "total_investments_pkr_mln": 41071.84,
+      "investments_to_mcap_pct": 180.43,
+      "is_hidden_asset_candidate": true,
+      "holdings_count": 1,
+      "top_holdings": [
+        {
+          "name": "Mutual Funds (Fixed Rate / Return, Money Market Funds)",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 41071.84
+        }
+      ]
+    },
+    {
+      "symbol": "BNWM",
+      "company_name": "Bannu Woollen Mills Limited",
+      "sector": "Consumer Discretionary",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 63.11,
+      "market_cap_pkr_mln": 584.63,
+      "long_term_inv_pkr_mln": 1039.23,
+      "short_term_inv_pkr_mln": 0.0,
+      "total_investments_pkr_mln": 1039.23,
+      "investments_to_mcap_pct": 177.76,
+      "is_hidden_asset_candidate": true,
+      "holdings_count": 1,
+      "top_holdings": [
+        {
+          "name": "Janana De Malucho Textile Mills Ltd.",
+          "psx_symbol": "JDMT",
+          "category": "listed_equity",
+          "value_pkr_mln": 1039.23
+        }
+      ]
+    },
+    {
+      "symbol": "ATIL",
+      "company_name": "Atlas Insurance Limited",
+      "sector": "Financials",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 83.1,
+      "market_cap_pkr_mln": 11505.01,
+      "long_term_inv_pkr_mln": 16052.5,
+      "short_term_inv_pkr_mln": 2533.86,
+      "total_investments_pkr_mln": 18586.36,
+      "investments_to_mcap_pct": 161.55,
+      "is_hidden_asset_candidate": true,
+      "holdings_count": 35,
+      "top_holdings": [
+        {
+          "name": "Atlas Honda Limited",
+          "psx_symbol": "ATLH",
+          "category": "listed_equity",
+          "value_pkr_mln": 5216.07
+        },
+        {
+          "name": "Treasury Bills",
+          "psx_symbol": null,
+          "category": "govt_securities",
+          "value_pkr_mln": 2533.86
+        },
+        {
+          "name": "Cherat Cement Company Limited",
+          "psx_symbol": "CHCC",
+          "category": "listed_equity",
+          "value_pkr_mln": 1179.19
+        }
+      ]
+    },
+    {
+      "symbol": "ALTN",
+      "company_name": "Altern Energy Limited",
+      "sector": "Utilities",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 6.61,
+      "market_cap_pkr_mln": 2696.28,
+      "long_term_inv_pkr_mln": 3204.51,
+      "short_term_inv_pkr_mln": 670.3,
+      "total_investments_pkr_mln": 3874.81,
+      "investments_to_mcap_pct": 143.71,
+      "is_hidden_asset_candidate": true,
+      "holdings_count": 3,
+      "top_holdings": [
+        {
+          "name": "HBL Asset Management Limited",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 575.05
+        },
+        {
+          "name": "NBP Money Market Fund",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 95.2
+        },
+        {
+          "name": "NBP Islamic Daily Dividend Fund",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 0.05
+        }
+      ]
+    },
+    {
+      "symbol": "BML",
+      "company_name": "BankIslami Pakistan Limited",
+      "sector": "COMMERCIAL BANKS",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 55.81,
+      "market_cap_pkr_mln": 64386.93,
+      "long_term_inv_pkr_mln": 86281.9,
+      "short_term_inv_pkr_mln": 0.0,
+      "total_investments_pkr_mln": 86281.9,
+      "investments_to_mcap_pct": 134.01,
+      "is_hidden_asset_candidate": true,
+      "holdings_count": 8,
+      "top_holdings": [
+        {
+          "name": "GoP Ijarah Sukuks",
+          "psx_symbol": null,
+          "category": "govt_securities",
+          "value_pkr_mln": 38782.58
+        },
+        {
+          "name": "Pakistan Investment Bonds",
+          "psx_symbol": null,
+          "category": "govt_securities",
+          "value_pkr_mln": 35773.75
+        },
+        {
+          "name": "Market Treasury Bills",
+          "psx_symbol": null,
+          "category": "govt_securities",
+          "value_pkr_mln": 8539.72
+        }
+      ]
+    },
+    {
+      "symbol": "HABSM",
+      "company_name": "Habib Sugar Mills Limited",
+      "sector": "Consumer Non-Cyclicals",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 83.5,
+      "market_cap_pkr_mln": 11070.0,
+      "long_term_inv_pkr_mln": 6832.92,
+      "short_term_inv_pkr_mln": 7374.11,
+      "total_investments_pkr_mln": 14207.03,
+      "investments_to_mcap_pct": 128.34,
+      "is_hidden_asset_candidate": true,
+      "holdings_count": 52,
+      "top_holdings": [
+        {
+          "name": "Bank AL Habib Limited",
+          "psx_symbol": "BAHL",
+          "category": "listed_equity",
+          "value_pkr_mln": 4919.78
+        },
+        {
+          "name": "AL Habib Government Securities Fund",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 2118.08
+        },
+        {
+          "name": "AL Habib Money Market Fund",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 1342.4
+        }
+      ]
+    },
+    {
+      "symbol": "ALIFE",
+      "company_name": "Adamjee Life Assurance Company Limited",
+      "sector": "INSURANCE",
+      "is_financial_sector": true,
+      "period_label": "FY2025",
+      "spot_price_pkr": 25.86,
+      "market_cap_pkr_mln": 7888.12,
+      "long_term_inv_pkr_mln": 0.0,
+      "short_term_inv_pkr_mln": 10073.54,
+      "total_investments_pkr_mln": 10073.54,
+      "investments_to_mcap_pct": 127.71,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 35,
+      "top_holdings": [
+        {
+          "name": "MCB Pakistan Stock Market Fund",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 3052.22
+        },
+        {
+          "name": "Pakistan Tobacco Company Limited",
+          "psx_symbol": "PAKT",
+          "category": "listed_equity",
+          "value_pkr_mln": 1780.8
+        },
+        {
+          "name": "Faysal Halal Amdani Fund II",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 1706.14
+        }
+      ]
+    },
+    {
+      "symbol": "EPCL",
+      "company_name": "Engro Polymer & Chemicals Limited",
+      "sector": "Materials",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 33.22,
+      "market_cap_pkr_mln": 29558.19,
+      "long_term_inv_pkr_mln": 12837.0,
+      "short_term_inv_pkr_mln": 21404.33,
+      "total_investments_pkr_mln": 34241.33,
+      "investments_to_mcap_pct": 115.84,
+      "is_hidden_asset_candidate": true,
+      "holdings_count": 4,
+      "top_holdings": [
+        {
+          "name": "Mutual funds",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 19050.66
+        },
+        {
+          "name": "Engro Peroxide (Private) Limited",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 12772.0
+        },
+        {
+          "name": "Term deposit receipts",
+          "psx_symbol": null,
+          "category": "term_deposit",
+          "value_pkr_mln": 2353.67
+        }
+      ]
+    },
+    {
+      "symbol": "FZCM",
+      "company_name": "Fatima Fertilizer Company Limited",
+      "sector": "Consumer Discretionary",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 293.47,
+      "market_cap_pkr_mln": 9663.9,
+      "long_term_inv_pkr_mln": 10248.13,
+      "short_term_inv_pkr_mln": 608.39,
+      "total_investments_pkr_mln": 10856.52,
+      "investments_to_mcap_pct": 112.34,
+      "is_hidden_asset_candidate": true,
+      "holdings_count": 2,
+      "top_holdings": [
+        {
+          "name": "Fatima Energy Limited and Fatima Transmission Company Limite",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 3618.57
+        },
+        {
+          "name": "Multan Real Estate (Private) Limited",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 327.33
+        }
+      ]
+    },
+    {
+      "symbol": "CENI",
+      "company_name": "Century Insurance Company Limited",
+      "sector": "Financials",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 38.72,
+      "market_cap_pkr_mln": 1873.35,
+      "long_term_inv_pkr_mln": 569.09,
+      "short_term_inv_pkr_mln": 1512.44,
+      "total_investments_pkr_mln": 2081.53,
+      "investments_to_mcap_pct": 111.11,
+      "is_hidden_asset_candidate": true,
+      "holdings_count": 30,
+      "top_holdings": [
+        {
+          "name": "Lakson Private Equity Fund",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 394.26
+        },
+        {
+          "name": "Pakistan Investment Bond - 5 years",
+          "psx_symbol": null,
+          "category": "govt_securities",
+          "value_pkr_mln": 339.64
+        },
+        {
+          "name": "Pakistan Investment Bond - 3 years",
+          "psx_symbol": null,
+          "category": "govt_securities",
+          "value_pkr_mln": 328.21
+        }
+      ]
+    },
+    {
+      "symbol": "AHCL",
+      "company_name": "Arif Habib Corporation Limited",
+      "sector": "Financials",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 13.11,
+      "market_cap_pkr_mln": 57941.13,
+      "long_term_inv_pkr_mln": 59498.58,
+      "short_term_inv_pkr_mln": 2522.43,
+      "total_investments_pkr_mln": 62021.01,
+      "investments_to_mcap_pct": 107.04,
+      "is_hidden_asset_candidate": true,
+      "holdings_count": 2,
+      "top_holdings": [
+        {
+          "name": "Sachal Energy Development (Private) Limited",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 2746.47
+        },
+        {
+          "name": "Arif Habib Limited",
+          "psx_symbol": "AHL",
+          "category": "listed_equity",
+          "value_pkr_mln": 2267.81
+        }
+      ]
+    },
+    {
+      "symbol": "IGIHL",
+      "company_name": "IGI Holdings Limited",
+      "sector": "INSURANCE",
+      "is_financial_sector": true,
+      "period_label": "FY2025",
+      "spot_price_pkr": 228.75,
+      "market_cap_pkr_mln": 34100.11,
+      "long_term_inv_pkr_mln": 27311.38,
+      "short_term_inv_pkr_mln": 5964.32,
+      "total_investments_pkr_mln": 33275.7,
+      "investments_to_mcap_pct": 97.58,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 44,
+      "top_holdings": [
+        {
+          "name": "Packages Limited",
+          "psx_symbol": "PKGS",
+          "category": "listed_equity",
+          "value_pkr_mln": 24556.24
+        },
+        {
+          "name": "Hoechst Pakistan Limited",
+          "psx_symbol": "HPL",
+          "category": "listed_equity",
+          "value_pkr_mln": 2755.15
+        },
+        {
+          "name": "Systems Limited",
+          "psx_symbol": "SYS",
+          "category": "listed_equity",
+          "value_pkr_mln": 2293.2
+        }
+      ]
+    },
+    {
+      "symbol": "AGIC",
+      "company_name": "Askari General Insurance Co. Ltd.",
+      "sector": "Financials",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 46.41,
+      "market_cap_pkr_mln": 4128.18,
+      "long_term_inv_pkr_mln": 1103.97,
+      "short_term_inv_pkr_mln": 2897.03,
+      "total_investments_pkr_mln": 4001.0,
+      "investments_to_mcap_pct": 96.92,
+      "is_hidden_asset_candidate": true,
+      "holdings_count": 16,
+      "top_holdings": [
+        {
+          "name": "Pakistan Investment Bonds",
+          "psx_symbol": null,
+          "category": "govt_securities",
+          "value_pkr_mln": 511.83
+        },
+        {
+          "name": "Ijarah Sukuks",
+          "psx_symbol": null,
+          "category": "sukuk_tfc",
+          "value_pkr_mln": 387.14
+        },
+        {
+          "name": "AWT Islamic Income fund",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 329.52
+        }
+      ]
+    },
+    {
+      "symbol": "KTML",
+      "company_name": "Kohinoor Textile Mills Limited",
+      "sector": "Consumer Discretionary",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 41.49,
+      "market_cap_pkr_mln": 57428.11,
+      "long_term_inv_pkr_mln": 9870.87,
+      "short_term_inv_pkr_mln": 45472.73,
+      "total_investments_pkr_mln": 55343.6,
+      "investments_to_mcap_pct": 96.37,
+      "is_hidden_asset_candidate": true,
+      "holdings_count": 10,
+      "top_holdings": [
+        {
+          "name": "Investments - Fair value through profit or loss",
+          "psx_symbol": null,
+          "category": "other",
+          "value_pkr_mln": 36830.35
+        },
+        {
+          "name": "Agritech Limited",
+          "psx_symbol": "AGL",
+          "category": "listed_equity",
+          "value_pkr_mln": 6063.8
+        },
+        {
+          "name": "Pioneer Cement Limited",
+          "psx_symbol": "PIOC",
+          "category": "listed_equity",
+          "value_pkr_mln": 3951.45
+        }
+      ]
+    },
+    {
+      "symbol": "MIRKS",
+      "company_name": "Mirpurkhas Sugar Mills Limited",
+      "sector": "Consumer Non-Cyclicals",
+      "is_financial_sector": false,
+      "period_label": "FY2024",
+      "spot_price_pkr": 28.77,
+      "market_cap_pkr_mln": 2002.06,
+      "long_term_inv_pkr_mln": 1436.73,
+      "short_term_inv_pkr_mln": 468.15,
+      "total_investments_pkr_mln": 1904.88,
+      "investments_to_mcap_pct": 95.15,
+      "is_hidden_asset_candidate": true,
+      "holdings_count": 7,
+      "top_holdings": [
+        {
+          "name": "Unicol Limited",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 1105.63
+        },
+        {
+          "name": "Cherat Cement Company Limited",
+          "psx_symbol": "CHCC",
+          "category": "listed_equity",
+          "value_pkr_mln": 417.89
+        },
+        {
+          "name": "Cherat Cement Company Limited",
+          "psx_symbol": "CHCC",
+          "category": "listed_equity",
+          "value_pkr_mln": 417.89
+        }
+      ]
+    },
+    {
+      "symbol": "FEM",
+      "company_name": "First Equity Modarba",
+      "sector": "MODARABAS",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 12.75,
+      "market_cap_pkr_mln": 614.6,
+      "long_term_inv_pkr_mln": 422.12,
+      "short_term_inv_pkr_mln": 122.41,
+      "total_investments_pkr_mln": 544.53,
+      "investments_to_mcap_pct": 88.6,
+      "is_hidden_asset_candidate": true,
+      "holdings_count": 0,
+      "top_holdings": []
+    },
+    {
+      "symbol": "CRTM",
+      "company_name": "The Crescent Textile Mills Limited",
+      "sector": "Consumer Discretionary",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 60.15,
+      "market_cap_pkr_mln": 6217.0,
+      "long_term_inv_pkr_mln": 4876.68,
+      "short_term_inv_pkr_mln": 600.2,
+      "total_investments_pkr_mln": 5476.88,
+      "investments_to_mcap_pct": 88.1,
+      "is_hidden_asset_candidate": true,
+      "holdings_count": 5,
+      "top_holdings": [
+        {
+          "name": "Crescent Bahuman Limited",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 4150.03
+        },
+        {
+          "name": "Samba Bank Limited",
+          "psx_symbol": "SBL",
+          "category": "listed_equity",
+          "value_pkr_mln": 341.47
+        },
+        {
+          "name": "Crescent Steel and Allied Products Limited",
+          "psx_symbol": "CSAP",
+          "category": "listed_equity",
+          "value_pkr_mln": 215.64
+        }
+      ]
+    },
+    {
+      "symbol": "FTSM",
+      "company_name": "First Tri-Star Modaraba",
+      "sector": "MODARABAS",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 30.05,
+      "market_cap_pkr_mln": 632.14,
+      "long_term_inv_pkr_mln": 555.98,
+      "short_term_inv_pkr_mln": 0.49,
+      "total_investments_pkr_mln": 556.47,
+      "investments_to_mcap_pct": 88.03,
+      "is_hidden_asset_candidate": true,
+      "holdings_count": 11,
+      "top_holdings": [
+        {
+          "name": "Image REIT",
+          "psx_symbol": null,
+          "category": "other",
+          "value_pkr_mln": 555.93
+        },
+        {
+          "name": "Wafi Energy Pak Ltd. (Shell Pak. Ltd.)",
+          "psx_symbol": null,
+          "category": "listed_equity",
+          "value_pkr_mln": 0.3
+        },
+        {
+          "name": "Packages Limited",
+          "psx_symbol": "PKGS",
+          "category": "listed_equity",
+          "value_pkr_mln": 0.14
+        }
+      ]
+    },
+    {
+      "symbol": "DLL",
+      "company_name": "Dawood Lawrencepur Limited",
+      "sector": "Utilities",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 43.62,
+      "market_cap_pkr_mln": 35826.29,
+      "long_term_inv_pkr_mln": 21436.76,
+      "short_term_inv_pkr_mln": 9341.15,
+      "total_investments_pkr_mln": 30777.91,
+      "investments_to_mcap_pct": 85.91,
+      "is_hidden_asset_candidate": true,
+      "holdings_count": 10,
+      "top_holdings": [
+        {
+          "name": "MCB Cash management optimzer",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 2318.51
+        },
+        {
+          "name": "Alhamra Cash Management Optimizer",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 505.55
+        },
+        {
+          "name": "UBL Money Market Fund - Class 'C'",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 137.2
+        }
+      ]
+    },
+    {
+      "symbol": "ALNRS",
+      "company_name": "Al-Noor Sugar Mills Limited",
+      "sector": "Consumer Non-Cyclicals",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 125.95,
+      "market_cap_pkr_mln": 2364.71,
+      "long_term_inv_pkr_mln": 1929.5,
+      "short_term_inv_pkr_mln": 3.24,
+      "total_investments_pkr_mln": 1932.74,
+      "investments_to_mcap_pct": 81.73,
+      "is_hidden_asset_candidate": true,
+      "holdings_count": 4,
+      "top_holdings": [
+        {
+          "name": "Shahmurad Sugar Mills Limited",
+          "psx_symbol": "SHSML",
+          "category": "listed_equity",
+          "value_pkr_mln": 1927.64
+        },
+        {
+          "name": "Term deposit with bank",
+          "psx_symbol": null,
+          "category": "term_deposit",
+          "value_pkr_mln": 3.06
+        },
+        {
+          "name": "Al Noor Modaraba Management (Pvt.) Limited",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 1.86
+        }
+      ]
+    },
+    {
+      "symbol": "MRNS",
+      "company_name": "Mehran Sugar Mills Limited",
+      "sector": "Consumer Non-Cyclicals",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 57.77,
+      "market_cap_pkr_mln": 4494.93,
+      "long_term_inv_pkr_mln": 1232.71,
+      "short_term_inv_pkr_mln": 2431.25,
+      "total_investments_pkr_mln": 3663.96,
+      "investments_to_mcap_pct": 81.51,
+      "is_hidden_asset_candidate": true,
+      "holdings_count": 15,
+      "top_holdings": [
+        {
+          "name": "Lucky Cement Limited",
+          "psx_symbol": "LUCK",
+          "category": "listed_equity",
+          "value_pkr_mln": 594.86
+        },
+        {
+          "name": "Meezan Bank Limited",
+          "psx_symbol": "MEBL",
+          "category": "listed_equity",
+          "value_pkr_mln": 545.19
+        },
+        {
+          "name": "Habib Bank Limited",
+          "psx_symbol": "HBL",
+          "category": "listed_equity",
+          "value_pkr_mln": 219.15
+        }
+      ]
+    },
+    {
+      "symbol": "AICL",
+      "company_name": "Adamjee Insurance Company Limited",
+      "sector": "Financials",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 75.44,
+      "market_cap_pkr_mln": 32067.0,
+      "long_term_inv_pkr_mln": 26001.24,
+      "short_term_inv_pkr_mln": 0.0,
+      "total_investments_pkr_mln": 26001.24,
+      "investments_to_mcap_pct": 81.08,
+      "is_hidden_asset_candidate": true,
+      "holdings_count": 5,
+      "top_holdings": [
+        {
+          "name": "MCB Bank Limited",
+          "psx_symbol": "MCB",
+          "category": "listed_equity",
+          "value_pkr_mln": 22469.02
+        },
+        {
+          "name": "Pakgen Power Limited",
+          "psx_symbol": "PKGP",
+          "category": "listed_equity",
+          "value_pkr_mln": 1562.48
+        },
+        {
+          "name": "MCB Investment Management Limited",
+          "psx_symbol": "MCBIM",
+          "category": "listed_equity",
+          "value_pkr_mln": 1205.08
+        }
+      ]
+    },
+    {
+      "symbol": "INDU",
+      "company_name": "Indus Motor Company Limited",
+      "sector": "Consumer Discretionary",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 1796.86,
+      "market_cap_pkr_mln": 144460.51,
+      "long_term_inv_pkr_mln": 0.0,
+      "short_term_inv_pkr_mln": 116863.13,
+      "total_investments_pkr_mln": 116863.13,
+      "investments_to_mcap_pct": 80.9,
+      "is_hidden_asset_candidate": true,
+      "holdings_count": 22,
+      "top_holdings": [
+        {
+          "name": "Market Treasury Bills (T-Bills)",
+          "psx_symbol": null,
+          "category": "govt_securities",
+          "value_pkr_mln": 55740.35
+        },
+        {
+          "name": "Term Deposit Receipts (TDRs)",
+          "psx_symbol": null,
+          "category": "term_deposit",
+          "value_pkr_mln": 12000.0
+        },
+        {
+          "name": "ABL Cash Fund",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 5007.96
+        }
+      ]
+    },
+    {
+      "symbol": "IDYM",
+      "company_name": "Indus Dyeing & Manufacturing Company Limited",
+      "sector": "Consumer Discretionary",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 141.1,
+      "market_cap_pkr_mln": 9022.41,
+      "long_term_inv_pkr_mln": 6487.16,
+      "short_term_inv_pkr_mln": 738.22,
+      "total_investments_pkr_mln": 7225.38,
+      "investments_to_mcap_pct": 80.08,
+      "is_hidden_asset_candidate": true,
+      "holdings_count": 16,
+      "top_holdings": [
+        {
+          "name": "Indus Home Limited",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 2491.2
+        },
+        {
+          "name": "Indus Wind Energy Limited",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 2260.31
+        },
+        {
+          "name": "Indus Lyallpur Limited",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 1635.0
+        }
+      ]
+    },
+    {
+      "symbol": "FRSM",
+      "company_name": "Faran Sugar Mills Limited",
+      "sector": "Consumer Non-Cyclicals",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 40.16,
+      "market_cap_pkr_mln": 1623.11,
+      "long_term_inv_pkr_mln": 1258.45,
+      "short_term_inv_pkr_mln": 0.0,
+      "total_investments_pkr_mln": 1258.45,
+      "investments_to_mcap_pct": 77.53,
+      "is_hidden_asset_candidate": true,
+      "holdings_count": 3,
+      "top_holdings": [
+        {
+          "name": "Unicol Limited",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 1234.02
+        },
+        {
+          "name": "B.F. Modaraba",
+          "psx_symbol": null,
+          "category": "other",
+          "value_pkr_mln": 14.77
+        },
+        {
+          "name": "Uni Energy Limited",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 9.66
+        }
+      ]
+    },
+    {
+      "symbol": "GADT",
+      "company_name": "Gadoon Textile Mills Limited",
+      "sector": "Consumer Discretionary",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 288.24,
+      "market_cap_pkr_mln": 8598.64,
+      "long_term_inv_pkr_mln": 6518.98,
+      "short_term_inv_pkr_mln": 0.0,
+      "total_investments_pkr_mln": 6518.98,
+      "investments_to_mcap_pct": 75.81,
+      "is_hidden_asset_candidate": true,
+      "holdings_count": 3,
+      "top_holdings": [
+        {
+          "name": "Lucky Core Industries Limited",
+          "psx_symbol": "LCI",
+          "category": "listed_equity",
+          "value_pkr_mln": 4483.38
+        },
+        {
+          "name": "Yunus Energy Limited",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 2034.66
+        },
+        {
+          "name": "Lucky Holdings Limited",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 0.94
+        }
+      ]
+    },
+    {
+      "symbol": "CCM",
+      "company_name": "The Crescent Cotton Mills Limited",
+      "sector": "Consumer Discretionary",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 46.71,
+      "market_cap_pkr_mln": 949.69,
+      "long_term_inv_pkr_mln": 7.37,
+      "short_term_inv_pkr_mln": 680.26,
+      "total_investments_pkr_mln": 687.63,
+      "investments_to_mcap_pct": 72.41,
+      "is_hidden_asset_candidate": true,
+      "holdings_count": 7,
+      "top_holdings": [
+        {
+          "name": "Alfalah Cash Fund",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 392.32
+        },
+        {
+          "name": "Alfalah Money Market Fund",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 149.25
+        },
+        {
+          "name": "The Crescent Textile Mills Limited",
+          "psx_symbol": "CRTM",
+          "category": "listed_equity",
+          "value_pkr_mln": 90.55
+        }
+      ]
+    },
+    {
+      "symbol": "HICL",
+      "company_name": "Habib Insurance Company Limited",
+      "sector": "Financials",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 8.65,
+      "market_cap_pkr_mln": 1679.96,
+      "long_term_inv_pkr_mln": 1208.62,
+      "short_term_inv_pkr_mln": 0.0,
+      "total_investments_pkr_mln": 1208.62,
+      "investments_to_mcap_pct": 71.94,
+      "is_hidden_asset_candidate": true,
+      "holdings_count": 8,
+      "top_holdings": [
+        {
+          "name": "Habib Metropolitan Bank Limited",
+          "psx_symbol": "HMB",
+          "category": "listed_equity",
+          "value_pkr_mln": 663.62
+        },
+        {
+          "name": "Bank AL Habib Limited",
+          "psx_symbol": "BAHL",
+          "category": "listed_equity",
+          "value_pkr_mln": 186.64
+        },
+        {
+          "name": "Bank AL Habib Limited",
+          "psx_symbol": null,
+          "category": "sukuk_tfc",
+          "value_pkr_mln": 150.0
+        }
+      ]
+    },
+    {
+      "symbol": "IML",
+      "company_name": "IML",
+      "sector": "INV. BANKS / INV. COS. / SECURITIES COS.",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 21.27,
+      "market_cap_pkr_mln": 2277.46,
+      "long_term_inv_pkr_mln": 0.0,
+      "short_term_inv_pkr_mln": 1605.33,
+      "total_investments_pkr_mln": 1605.33,
+      "investments_to_mcap_pct": 70.49,
+      "is_hidden_asset_candidate": true,
+      "holdings_count": 7,
+      "top_holdings": [
+        {
+          "name": "Term Deposit Receipts",
+          "psx_symbol": null,
+          "category": "term_deposit",
+          "value_pkr_mln": 1601.93
+        },
+        {
+          "name": "MCB Cash Management Optimizer",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 2.58
+        },
+        {
+          "name": "NIT Money Market Fund",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 0.6
+        }
+      ]
+    },
+    {
+      "symbol": "IPAK",
+      "company_name": "Interplast Limited",
+      "sector": "PAPER, BOARD & PACKAGING",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 28.76,
+      "market_cap_pkr_mln": 21387.26,
+      "long_term_inv_pkr_mln": 13951.22,
+      "short_term_inv_pkr_mln": 0.0,
+      "total_investments_pkr_mln": 13951.22,
+      "investments_to_mcap_pct": 65.23,
+      "is_hidden_asset_candidate": true,
+      "holdings_count": 4,
+      "top_holdings": [
+        {
+          "name": "Global Packaging Films (Private) Limited",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 7919.32
+        },
+        {
+          "name": "PETPAK Films (Private) Limited",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 4428.72
+        },
+        {
+          "name": "Cast Packaging Films (Private) Limited",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 1588.0
+        }
+      ]
+    },
+    {
+      "symbol": "ATRL",
+      "company_name": "Attock Refinery Limited",
+      "sector": "Energy",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 826.0,
+      "market_cap_pkr_mln": 102269.51,
+      "long_term_inv_pkr_mln": 13264.92,
+      "short_term_inv_pkr_mln": 48654.02,
+      "total_investments_pkr_mln": 61918.94,
+      "investments_to_mcap_pct": 60.54,
+      "is_hidden_asset_candidate": true,
+      "holdings_count": 5,
+      "top_holdings": [
+        {
+          "name": "Attock Petroleum Limited",
+          "psx_symbol": "APL",
+          "category": "listed_equity",
+          "value_pkr_mln": 13053.0
+        },
+        {
+          "name": "National Refinery Limited",
+          "psx_symbol": "NRL",
+          "category": "listed_equity",
+          "value_pkr_mln": 4865.0
+        },
+        {
+          "name": "Attock Gen Limited",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 748.29
+        }
+      ]
+    },
+    {
+      "symbol": "APL",
+      "company_name": "Attock Petroleum Limited",
+      "sector": "Energy",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 563.45,
+      "market_cap_pkr_mln": 70912.14,
+      "long_term_inv_pkr_mln": 1627.29,
+      "short_term_inv_pkr_mln": 38460.21,
+      "total_investments_pkr_mln": 40087.5,
+      "investments_to_mcap_pct": 56.53,
+      "is_hidden_asset_candidate": true,
+      "holdings_count": 7,
+      "top_holdings": [
+        {
+          "name": "Pakistan Investment Bonds",
+          "psx_symbol": null,
+          "category": "govt_securities",
+          "value_pkr_mln": 22089.0
+        },
+        {
+          "name": "Treasury bills",
+          "psx_symbol": null,
+          "category": "govt_securities",
+          "value_pkr_mln": 11370.52
+        },
+        {
+          "name": "Conventional Mutual funds",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 4600.68
+        }
+      ]
+    },
+    {
+      "symbol": "CSAP",
+      "company_name": "Crescent Steel and Allied Products Limited",
+      "sector": "Materials",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 78.35,
+      "market_cap_pkr_mln": 6761.79,
+      "long_term_inv_pkr_mln": 2239.54,
+      "short_term_inv_pkr_mln": 1537.4,
+      "total_investments_pkr_mln": 3776.94,
+      "investments_to_mcap_pct": 55.86,
+      "is_hidden_asset_candidate": true,
+      "holdings_count": 5,
+      "top_holdings": [
+        {
+          "name": "CS Capital (Private) Limited",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 705.0
+        },
+        {
+          "name": "Shakarganj Limited",
+          "psx_symbol": "SML",
+          "category": "listed_equity",
+          "value_pkr_mln": 691.11
+        },
+        {
+          "name": "Solution de Energy (Private) Limited",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 200.0
+        }
+      ]
+    },
+    {
+      "symbol": "CSIL",
+      "company_name": "Crescent Star Insurance Limited",
+      "sector": "Financials",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 6.05,
+      "market_cap_pkr_mln": 905.09,
+      "long_term_inv_pkr_mln": 213.07,
+      "short_term_inv_pkr_mln": 261.81,
+      "total_investments_pkr_mln": 474.88,
+      "investments_to_mcap_pct": 52.47,
+      "is_hidden_asset_candidate": true,
+      "holdings_count": 27,
+      "top_holdings": [
+        {
+          "name": "Crescent Star Foods (Private) Limited",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 213.05
+        },
+        {
+          "name": "Pakistan Income Fund",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 126.01
+        },
+        {
+          "name": "S.G. Power Limited",
+          "psx_symbol": "SGPL",
+          "category": "listed_equity",
+          "value_pkr_mln": 45.4
+        }
+      ]
+    },
+    {
+      "symbol": "GGL",
+      "company_name": "Ghani Global Holdings Limited",
+      "sector": "Materials",
+      "is_financial_sector": false,
+      "period_label": "FY2022",
+      "spot_price_pkr": 19.02,
+      "market_cap_pkr_mln": 6877.0,
+      "long_term_inv_pkr_mln": 3581.14,
+      "short_term_inv_pkr_mln": 0.0,
+      "total_investments_pkr_mln": 3581.14,
+      "investments_to_mcap_pct": 52.07,
+      "is_hidden_asset_candidate": true,
+      "holdings_count": 4,
+      "top_holdings": [
+        {
+          "name": "Ghani Chemical Industries Ltd.",
+          "psx_symbol": "GCIL",
+          "category": "listed_equity",
+          "value_pkr_mln": 2056.95
+        },
+        {
+          "name": "Ghani Global Glass Ltd.",
+          "psx_symbol": "GGGL",
+          "category": "listed_equity",
+          "value_pkr_mln": 1423.69
+        },
+        {
+          "name": "G3 Technologies Ltd.",
+          "psx_symbol": "GTECH",
+          "category": "listed_equity",
+          "value_pkr_mln": 100.0
+        }
+      ]
+    },
+    {
+      "symbol": "ENGROH",
+      "company_name": "Engro Holdings Limited",
+      "sector": "INV. BANKS / INV. COS. / SECURITIES COS.",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 296.91,
+      "market_cap_pkr_mln": 334800.58,
+      "long_term_inv_pkr_mln": 166758.84,
+      "short_term_inv_pkr_mln": 226.18,
+      "total_investments_pkr_mln": 166985.02,
+      "investments_to_mcap_pct": 49.88,
+      "is_hidden_asset_candidate": true,
+      "holdings_count": 2,
+      "top_holdings": [
+        {
+          "name": "Engro Corporation Limited (ECL)",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 166758.84
+        },
+        {
+          "name": "Mutual funds units",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 226.18
+        }
+      ]
+    },
+    {
+      "symbol": "DGKC",
+      "company_name": "D.G. Khan Cement Company Limited",
+      "sector": "Materials",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 191.02,
+      "market_cap_pkr_mln": 92040.06,
+      "long_term_inv_pkr_mln": 19694.31,
+      "short_term_inv_pkr_mln": 24360.18,
+      "total_investments_pkr_mln": 44054.49,
+      "investments_to_mcap_pct": 47.86,
+      "is_hidden_asset_candidate": true,
+      "holdings_count": 10,
+      "top_holdings": [
+        {
+          "name": "MCB Bank Limited",
+          "psx_symbol": "MCB",
+          "category": "listed_equity",
+          "value_pkr_mln": 23347.44
+        },
+        {
+          "name": "MCB Bank Limited",
+          "psx_symbol": "MCB",
+          "category": "listed_equity",
+          "value_pkr_mln": 7511.75
+        },
+        {
+          "name": "Nishat Mills Limited",
+          "psx_symbol": "NML",
+          "category": "listed_equity",
+          "value_pkr_mln": 3812.84
+        }
+      ]
+    },
+    {
+      "symbol": "FASM",
+      "company_name": "Faisal Spinning Mills Limited",
+      "sector": "Consumer Discretionary",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 356.02,
+      "market_cap_pkr_mln": 3100.0,
+      "long_term_inv_pkr_mln": 1451.09,
+      "short_term_inv_pkr_mln": 0.0,
+      "total_investments_pkr_mln": 1451.09,
+      "investments_to_mcap_pct": 46.81,
+      "is_hidden_asset_candidate": true,
+      "holdings_count": 1,
+      "top_holdings": [
+        {
+          "name": "Blessed Textiles Limited",
+          "psx_symbol": "BTL",
+          "category": "listed_equity",
+          "value_pkr_mln": 1451.09
+        }
+      ]
+    },
+    {
+      "symbol": "ARPAK",
+      "company_name": "Arpak International Investments Limited",
+      "sector": "MISCELLANEOUS",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 115.27,
+      "market_cap_pkr_mln": 504.4,
+      "long_term_inv_pkr_mln": 230.77,
+      "short_term_inv_pkr_mln": 0.53,
+      "total_investments_pkr_mln": 231.3,
+      "investments_to_mcap_pct": 45.86,
+      "is_hidden_asset_candidate": true,
+      "holdings_count": 4,
+      "top_holdings": [
+        {
+          "name": "The Premier Sugar Mills and Distillery Company Ltd.",
+          "psx_symbol": "PMRS",
+          "category": "listed_equity",
+          "value_pkr_mln": 110.06
+        },
+        {
+          "name": "Premier Board Mills Ltd.",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 88.7
+        },
+        {
+          "name": "Premier Grain Ethanol Ltd.",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 32.0
+        }
+      ]
+    },
+    {
+      "symbol": "DIIL",
+      "company_name": "Diamond Industries Limited",
+      "sector": "MISCELLANEOUS",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 82.55,
+      "market_cap_pkr_mln": 676.17,
+      "long_term_inv_pkr_mln": 303.11,
+      "short_term_inv_pkr_mln": 0.0,
+      "total_investments_pkr_mln": 303.11,
+      "investments_to_mcap_pct": 44.83,
+      "is_hidden_asset_candidate": true,
+      "holdings_count": 2,
+      "top_holdings": [
+        {
+          "name": "Investment available for sale",
+          "psx_symbol": null,
+          "category": "listed_equity",
+          "value_pkr_mln": 236.4
+        },
+        {
+          "name": "Diamond Polymers (Private) Limited",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 66.71
+        }
+      ]
+    },
+    {
+      "symbol": "AKDSL",
+      "company_name": "AKD Securities Limited",
+      "sector": "Financials",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 26.31,
+      "market_cap_pkr_mln": 17404.43,
+      "long_term_inv_pkr_mln": 1012.12,
+      "short_term_inv_pkr_mln": 5432.0,
+      "total_investments_pkr_mln": 6444.12,
+      "investments_to_mcap_pct": 37.03,
+      "is_hidden_asset_candidate": true,
+      "holdings_count": 3,
+      "top_holdings": [
+        {
+          "name": "Quoted Equity Securities",
+          "psx_symbol": null,
+          "category": "listed_equity",
+          "value_pkr_mln": 5432.0
+        },
+        {
+          "name": "Al Jomaih Power Limited",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 440.08
+        },
+        {
+          "name": "Garden View Apartment REIT (formerly Park View Apartment REI",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 343.0
+        }
+      ]
+    },
+    {
+      "symbol": "GCWL",
+      "company_name": "Ghani ChemWorld Limited",
+      "sector": "CHEMICAL",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 10.17,
+      "market_cap_pkr_mln": 2849.14,
+      "long_term_inv_pkr_mln": 1035.52,
+      "short_term_inv_pkr_mln": 0.0,
+      "total_investments_pkr_mln": 1035.52,
+      "investments_to_mcap_pct": 36.35,
+      "is_hidden_asset_candidate": true,
+      "holdings_count": 1,
+      "top_holdings": [
+        {
+          "name": "Ghani Chemical Industries Limited",
+          "psx_symbol": "GCIL",
+          "category": "listed_equity",
+          "value_pkr_mln": 1035.52
+        }
+      ]
+    },
+    {
+      "symbol": "CPPL",
+      "company_name": "Cherat Packaging Limited",
+      "sector": "Materials",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 77.26,
+      "market_cap_pkr_mln": 4472.1,
+      "long_term_inv_pkr_mln": 1551.65,
+      "short_term_inv_pkr_mln": 0.0,
+      "total_investments_pkr_mln": 1551.65,
+      "investments_to_mcap_pct": 34.7,
+      "is_hidden_asset_candidate": true,
+      "holdings_count": 2,
+      "top_holdings": [
+        {
+          "name": "Cherat Cement Company Limited",
+          "psx_symbol": "CHCC",
+          "category": "listed_equity",
+          "value_pkr_mln": 1546.63
+        },
+        {
+          "name": "UniEnergy Limited",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 5.02
+        }
+      ]
+    },
+    {
+      "symbol": "FNEL",
+      "company_name": "First National Equities Limited",
+      "sector": "Financials",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 1.04,
+      "market_cap_pkr_mln": 3207.44,
+      "long_term_inv_pkr_mln": 1069.22,
+      "short_term_inv_pkr_mln": 33.59,
+      "total_investments_pkr_mln": 1102.81,
+      "investments_to_mcap_pct": 34.38,
+      "is_hidden_asset_candidate": true,
+      "holdings_count": 12,
+      "top_holdings": [
+        {
+          "name": "Pakistan Stock Exchange Limited",
+          "psx_symbol": "PSX",
+          "category": "listed_equity",
+          "value_pkr_mln": 1069.22
+        },
+        {
+          "name": "Pakistan Stock Exchange Limited",
+          "psx_symbol": "PSX",
+          "category": "listed_equity",
+          "value_pkr_mln": 12.59
+        },
+        {
+          "name": "The Bank of Punjab",
+          "psx_symbol": "BOP",
+          "category": "listed_equity",
+          "value_pkr_mln": 11.38
+        }
+      ]
+    },
+    {
+      "symbol": "GEMBCEM",
+      "company_name": "Burj Clean Energy Modaraba",
+      "sector": "",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": null,
+      "market_cap_pkr_mln": 1330.0,
+      "long_term_inv_pkr_mln": 310.0,
+      "short_term_inv_pkr_mln": 136.31,
+      "total_investments_pkr_mln": 446.31,
+      "investments_to_mcap_pct": 33.56,
+      "is_hidden_asset_candidate": true,
+      "holdings_count": 3,
+      "top_holdings": [
+        {
+          "name": "BND Holding (Pvt.) Limited",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 310.0
+        },
+        {
+          "name": "Meezan Daily Income Fund",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 68.26
+        },
+        {
+          "name": "Meezan Rozana Amdani Fund",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 68.04
+        }
+      ]
+    },
+    {
+      "symbol": "FATIMA",
+      "company_name": "Fatima Fertilizer Company Limited",
+      "sector": "Materials",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 146.87,
+      "market_cap_pkr_mln": 312816.0,
+      "long_term_inv_pkr_mln": 10748.89,
+      "short_term_inv_pkr_mln": 90018.22,
+      "total_investments_pkr_mln": 100767.11,
+      "investments_to_mcap_pct": 32.21,
+      "is_hidden_asset_candidate": true,
+      "holdings_count": 22,
+      "top_holdings": [
+        {
+          "name": "Ijarah Sukuks",
+          "psx_symbol": null,
+          "category": "govt_securities",
+          "value_pkr_mln": 36840.02
+        },
+        {
+          "name": "Mutual fund",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 30115.92
+        },
+        {
+          "name": "Equity investments",
+          "psx_symbol": null,
+          "category": "listed_equity",
+          "value_pkr_mln": 21813.38
+        }
+      ]
+    },
+    {
+      "symbol": "FFC",
+      "company_name": "Fauji Fertilizer Company Limited",
+      "sector": "Materials",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 575.4,
+      "market_cap_pkr_mln": 826056.91,
+      "long_term_inv_pkr_mln": 79070.29,
+      "short_term_inv_pkr_mln": 181455.74,
+      "total_investments_pkr_mln": 260526.03,
+      "investments_to_mcap_pct": 31.54,
+      "is_hidden_asset_candidate": true,
+      "holdings_count": 11,
+      "top_holdings": [
+        {
+          "name": "Shariah Compliant Funds",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 131936.12
+        },
+        {
+          "name": "Askari Bank Ltd.",
+          "psx_symbol": "AKBL",
+          "category": "listed_equity",
+          "value_pkr_mln": 94325.28
+        },
+        {
+          "name": "Money Market Funds",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 34444.35
+        }
+      ]
+    },
+    {
+      "symbol": "GAMON",
+      "company_name": "Gammon Pakistan Limited",
+      "sector": "Industrials",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 25.43,
+      "market_cap_pkr_mln": 633.16,
+      "long_term_inv_pkr_mln": 189.34,
+      "short_term_inv_pkr_mln": 0.0,
+      "total_investments_pkr_mln": 189.34,
+      "investments_to_mcap_pct": 29.9,
+      "is_hidden_asset_candidate": true,
+      "holdings_count": 1,
+      "top_holdings": [
+        {
+          "name": "Gammon Pakistan Precast (Private) Limited",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 189.34
+        }
+      ]
+    },
+    {
+      "symbol": "KOHC",
+      "company_name": "Kohat Cement Company Limited",
+      "sector": "Materials",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 87.63,
+      "market_cap_pkr_mln": 90349.44,
+      "long_term_inv_pkr_mln": 0.0,
+      "short_term_inv_pkr_mln": 26941.63,
+      "total_investments_pkr_mln": 26941.63,
+      "investments_to_mcap_pct": 29.82,
+      "is_hidden_asset_candidate": true,
+      "holdings_count": 5,
+      "top_holdings": [
+        {
+          "name": "Money Market Mutual Funds - Conventional",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 17216.84
+        },
+        {
+          "name": "Income Mutual Funds - Conventional",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 7742.38
+        },
+        {
+          "name": "Listed Equity Securities",
+          "psx_symbol": null,
+          "category": "listed_equity",
+          "value_pkr_mln": 1676.35
+        }
+      ]
+    },
+    {
+      "symbol": "CHAS",
+      "company_name": "Chashma Sugar Mills Limited",
+      "sector": "Consumer Non-Cyclicals",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 92.55,
+      "market_cap_pkr_mln": 2440.25,
+      "long_term_inv_pkr_mln": 714.66,
+      "short_term_inv_pkr_mln": 0.0,
+      "total_investments_pkr_mln": 714.66,
+      "investments_to_mcap_pct": 29.29,
+      "is_hidden_asset_candidate": true,
+      "holdings_count": 1,
+      "top_holdings": [
+        {
+          "name": "Whole Foods (Private) Limited",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 714.66
+        }
+      ]
+    },
+    {
+      "symbol": "CNERGY",
+      "company_name": "Cnergyico Pk Limited",
+      "sector": "REFINERY",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 10.33,
+      "market_cap_pkr_mln": 64657.88,
+      "long_term_inv_pkr_mln": 18169.97,
+      "short_term_inv_pkr_mln": 0.0,
+      "total_investments_pkr_mln": 18169.97,
+      "investments_to_mcap_pct": 28.1,
+      "is_hidden_asset_candidate": true,
+      "holdings_count": 3,
+      "top_holdings": [
+        {
+          "name": "Cnergyico Isomerate Pk (Private) Limited",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 16931.5
+        },
+        {
+          "name": "Bosicorco OSB 1 (Private) Limited",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 1237.86
+        },
+        {
+          "name": "Other wholly owned subsidiaries (Bosicorco ORB 1 (Private) L",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 0.6
+        }
+      ]
+    },
+    {
+      "symbol": "FHAM",
+      "company_name": "First Habib Modaraba",
+      "sector": "Financials",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 28.29,
+      "market_cap_pkr_mln": 3107.69,
+      "long_term_inv_pkr_mln": 446.58,
+      "short_term_inv_pkr_mln": 312.27,
+      "total_investments_pkr_mln": 758.85,
+      "investments_to_mcap_pct": 24.42,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 8,
+      "top_holdings": [
+        {
+          "name": "Investment in Ijarah GOP Sukuk Bond",
+          "psx_symbol": null,
+          "category": "govt_securities",
+          "value_pkr_mln": 273.78
+        },
+        {
+          "name": "MCB Alhamra Islamic Money Market Fund",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 135.54
+        },
+        {
+          "name": "Engro Fertilizer Limited",
+          "psx_symbol": "EFERT",
+          "category": "listed_equity",
+          "value_pkr_mln": 92.8
+        }
+      ]
+    },
+    {
+      "symbol": "AGIL",
+      "company_name": "Agriauto Industries Limited",
+      "sector": "Consumer Discretionary",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 121.5,
+      "market_cap_pkr_mln": 4897.08,
+      "long_term_inv_pkr_mln": 1144.01,
+      "short_term_inv_pkr_mln": 38.28,
+      "total_investments_pkr_mln": 1182.29,
+      "investments_to_mcap_pct": 24.14,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 1,
+      "top_holdings": [
+        {
+          "name": "Term deposit receipts",
+          "psx_symbol": null,
+          "category": "term_deposit",
+          "value_pkr_mln": 38.28
+        }
+      ]
+    },
+    {
+      "symbol": "BWHL",
+      "company_name": "Baluchistan Wheels Limited",
+      "sector": "Consumer Discretionary",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 220.94,
+      "market_cap_pkr_mln": 2893.67,
+      "long_term_inv_pkr_mln": 0.0,
+      "short_term_inv_pkr_mln": 697.1,
+      "total_investments_pkr_mln": 697.1,
+      "investments_to_mcap_pct": 24.09,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 2,
+      "top_holdings": [
+        {
+          "name": "Treasury bills",
+          "psx_symbol": null,
+          "category": "govt_securities",
+          "value_pkr_mln": 663.31
+        },
+        {
+          "name": "Millat Tractors Limited",
+          "psx_symbol": "MTL",
+          "category": "listed_equity",
+          "value_pkr_mln": 33.79
+        }
+      ]
+    },
+    {
+      "symbol": "HUBC",
+      "company_name": "The Hub Power Company Limited",
+      "sector": "Utilities",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 207.3,
+      "market_cap_pkr_mln": 271079.33,
+      "long_term_inv_pkr_mln": 64806.36,
+      "short_term_inv_pkr_mln": 0.0,
+      "total_investments_pkr_mln": 64806.36,
+      "investments_to_mcap_pct": 23.91,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 6,
+      "top_holdings": [
+        {
+          "name": "Hub Power Holdings Limited (HPHL)",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 38995.53
+        },
+        {
+          "name": "Thar Energy Limited (TEL)",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 11973.82
+        },
+        {
+          "name": "Sindh Engro Coal Mining Company Limited (SECMC)",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 5240.84
+        }
+      ]
+    },
+    {
+      "symbol": "GATM",
+      "company_name": "Gul Ahmed Textile Mills Limited",
+      "sector": "Consumer Discretionary",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 21.26,
+      "market_cap_pkr_mln": 15866.87,
+      "long_term_inv_pkr_mln": 3601.46,
+      "short_term_inv_pkr_mln": 0.0,
+      "total_investments_pkr_mln": 3601.46,
+      "investments_to_mcap_pct": 22.7,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 0,
+      "top_holdings": []
+    },
+    {
+      "symbol": "LCI",
+      "company_name": "Lucky Core Industries Limited",
+      "sector": "Materials",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 172.41,
+      "market_cap_pkr_mln": 87685.68,
+      "long_term_inv_pkr_mln": 0.0,
+      "short_term_inv_pkr_mln": 18711.37,
+      "total_investments_pkr_mln": 18711.37,
+      "investments_to_mcap_pct": 21.34,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 9,
+      "top_holdings": [
+        {
+          "name": "Lucky Islamic Money Market Fund",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 8438.34
+        },
+        {
+          "name": "Faysal Islamic Cash Fund",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 3517.49
+        },
+        {
+          "name": "HBL Islamic Money Market Fund",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 2325.34
+        }
+      ]
+    },
+    {
+      "symbol": "LUCK",
+      "company_name": "Lucky Cement Limited",
+      "sector": "Materials",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 402.33,
+      "market_cap_pkr_mln": 652012.9,
+      "long_term_inv_pkr_mln": 58555.71,
+      "short_term_inv_pkr_mln": 80091.21,
+      "total_investments_pkr_mln": 138646.92,
+      "investments_to_mcap_pct": 21.26,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 13,
+      "top_holdings": [
+        {
+          "name": "Lucky Islamic Money Market Fund",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 28366.58
+        },
+        {
+          "name": "Faysal Islamic Mehdood Muddat Plan VII",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 20180.44
+        },
+        {
+          "name": "Meezan Paaidaar Munafa Plan XXI",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 10062.62
+        }
+      ]
+    },
+    {
+      "symbol": "GAL",
+      "company_name": "Ghandhara Automobiles Limited",
+      "sector": "AUTOMOBILE ASSEMBLER",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 496.06,
+      "market_cap_pkr_mln": 32709.74,
+      "long_term_inv_pkr_mln": 2136.59,
+      "short_term_inv_pkr_mln": 4670.33,
+      "total_investments_pkr_mln": 6806.92,
+      "investments_to_mcap_pct": 20.81,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 3,
+      "top_holdings": [
+        {
+          "name": "Al-Habib Islamic Cash Fund",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 2087.3
+        },
+        {
+          "name": "NBP Islamic Money Market Fund",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 2069.46
+        },
+        {
+          "name": "Alfalah GHP Cash Fund (AGCF)",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 513.57
+        }
+      ]
+    },
+    {
+      "symbol": "CHCC",
+      "company_name": "Cherat Cement Company Limited",
+      "sector": "Materials",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 280.5,
+      "market_cap_pkr_mln": 60787.15,
+      "long_term_inv_pkr_mln": 547.88,
+      "short_term_inv_pkr_mln": 11795.25,
+      "total_investments_pkr_mln": 12343.13,
+      "investments_to_mcap_pct": 20.31,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 3,
+      "top_holdings": [
+        {
+          "name": "Cherat Packaging Limited",
+          "psx_symbol": "CPPL",
+          "category": "listed_equity",
+          "value_pkr_mln": 425.71
+        },
+        {
+          "name": "Mirpurkhas Sugar Mills Limited",
+          "psx_symbol": "MIRKS",
+          "category": "listed_equity",
+          "value_pkr_mln": 116.35
+        },
+        {
+          "name": "UniEnergy Limited",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 8.35
+        }
+      ]
+    },
+    {
+      "symbol": "DWTM",
+      "company_name": "Dewan Textile Mills Limited",
+      "sector": "Consumer Discretionary",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 9.96,
+      "market_cap_pkr_mln": 455.12,
+      "long_term_inv_pkr_mln": 91.77,
+      "short_term_inv_pkr_mln": 0.0,
+      "total_investments_pkr_mln": 91.77,
+      "investments_to_mcap_pct": 20.16,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 1,
+      "top_holdings": [
+        {
+          "name": "Dewan Salman Fibre Limited",
+          "psx_symbol": "DSFL",
+          "category": "listed_equity",
+          "value_pkr_mln": 91.77
+        }
+      ]
+    },
+    {
+      "symbol": "FFLM",
+      "company_name": "First Fidelity Leasing Modaraba",
+      "sector": "Financials",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 12.79,
+      "market_cap_pkr_mln": 336.51,
+      "long_term_inv_pkr_mln": 0.0,
+      "short_term_inv_pkr_mln": 65.65,
+      "total_investments_pkr_mln": 65.65,
+      "investments_to_mcap_pct": 19.51,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 1,
+      "top_holdings": [
+        {
+          "name": "Short term investments under Morabaha arrangement",
+          "psx_symbol": null,
+          "category": "other",
+          "value_pkr_mln": 65.65
+        }
+      ]
+    },
+    {
+      "symbol": "JVDC",
+      "company_name": "Javedan Corporation Limited",
+      "sector": "Real Estate",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 131.57,
+      "market_cap_pkr_mln": 51598.97,
+      "long_term_inv_pkr_mln": 8452.27,
+      "short_term_inv_pkr_mln": 1502.5,
+      "total_investments_pkr_mln": 9954.77,
+      "investments_to_mcap_pct": 19.29,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 8,
+      "top_holdings": [
+        {
+          "name": "Sapphire Bay Islamic Development REIT",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 4268.37
+        },
+        {
+          "name": "Naya Nazimabad Apartment REIT",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 3912.06
+        },
+        {
+          "name": "Term Finance Certificate of Commercial Bank I",
+          "psx_symbol": null,
+          "category": "sukuk_tfc",
+          "value_pkr_mln": 790.5
+        }
+      ]
+    },
+    {
+      "symbol": "MLCF",
+      "company_name": "Maple Leaf Cement Factory Limited",
+      "sector": "Materials",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 98.24,
+      "market_cap_pkr_mln": 110276.92,
+      "long_term_inv_pkr_mln": 9505.9,
+      "short_term_inv_pkr_mln": 11102.41,
+      "total_investments_pkr_mln": 20608.31,
+      "investments_to_mcap_pct": 18.69,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 9,
+      "top_holdings": [
+        {
+          "name": "Agritech Limited",
+          "psx_symbol": "AGL",
+          "category": "listed_equity",
+          "value_pkr_mln": 6063.8
+        },
+        {
+          "name": "Pioneer Cement Limited",
+          "psx_symbol": "PIOC",
+          "category": "listed_equity",
+          "value_pkr_mln": 3951.45
+        },
+        {
+          "name": "Faysal Bank Limited",
+          "psx_symbol": "FABL",
+          "category": "listed_equity",
+          "value_pkr_mln": 3429.33
+        }
+      ]
+    },
+    {
+      "symbol": "DMC",
+      "company_name": "D.M. Corporation Limited (Formerly D.M. Textile Mills Limited)",
+      "sector": "TEXTILE SPINNING",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 177.55,
+      "market_cap_pkr_mln": 490.52,
+      "long_term_inv_pkr_mln": 0.0,
+      "short_term_inv_pkr_mln": 90.64,
+      "total_investments_pkr_mln": 90.64,
+      "investments_to_mcap_pct": 18.48,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 3,
+      "top_holdings": [
+        {
+          "name": "DM Ventures",
+          "psx_symbol": null,
+          "category": "other",
+          "value_pkr_mln": 86.88
+        },
+        {
+          "name": "Al Meezan Mutual Fund",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 2.28
+        },
+        {
+          "name": "Habib Metropolitan Bank Limited",
+          "psx_symbol": null,
+          "category": "term_deposit",
+          "value_pkr_mln": 1.49
+        }
+      ]
+    },
+    {
+      "symbol": "KOIL",
+      "company_name": "Kohinoor Industries Limited",
+      "sector": "Consumer Discretionary",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 33.52,
+      "market_cap_pkr_mln": 1048.47,
+      "long_term_inv_pkr_mln": 20.27,
+      "short_term_inv_pkr_mln": 164.82,
+      "total_investments_pkr_mln": 185.09,
+      "investments_to_mcap_pct": 17.65,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 2,
+      "top_holdings": [
+        {
+          "name": "Atlas Money Market Fund",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 164.82
+        },
+        {
+          "name": "Kohinoor Power Company Limited",
+          "psx_symbol": "KOHP",
+          "category": "listed_equity",
+          "value_pkr_mln": 20.27
+        }
+      ]
+    },
+    {
+      "symbol": "FPJM",
+      "company_name": "First Punjab Modaraba",
+      "sector": "Financials",
+      "is_financial_sector": false,
+      "period_label": "FY2024",
+      "spot_price_pkr": 15.51,
+      "market_cap_pkr_mln": 633.79,
+      "long_term_inv_pkr_mln": 0.0,
+      "short_term_inv_pkr_mln": 109.82,
+      "total_investments_pkr_mln": 109.82,
+      "investments_to_mcap_pct": 17.33,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 0,
+      "top_holdings": []
+    },
+    {
+      "symbol": "JSIL",
+      "company_name": "JS Investments Limited",
+      "sector": "Financials",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 34.75,
+      "market_cap_pkr_mln": 2053.99,
+      "long_term_inv_pkr_mln": 0.27,
+      "short_term_inv_pkr_mln": 351.36,
+      "total_investments_pkr_mln": 351.63,
+      "investments_to_mcap_pct": 17.12,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 4,
+      "top_holdings": [
+        {
+          "name": "Pakistan Investment Bond (5 years PIB)",
+          "psx_symbol": null,
+          "category": "govt_securities",
+          "value_pkr_mln": 219.66
+        },
+        {
+          "name": "Term Finance Certificate of Bank AL Habib Limited",
+          "psx_symbol": null,
+          "category": "sukuk_tfc",
+          "value_pkr_mln": 125.0
+        },
+        {
+          "name": "HBL Investment Fund",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 6.69
+        }
+      ]
+    },
+    {
+      "symbol": "HCAR",
+      "company_name": "Honda Atlas Cars (Pakistan) Limited",
+      "sector": "Consumer Discretionary",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 188.17,
+      "market_cap_pkr_mln": 29712.4,
+      "long_term_inv_pkr_mln": 0.0,
+      "short_term_inv_pkr_mln": 4942.36,
+      "total_investments_pkr_mln": 4942.36,
+      "investments_to_mcap_pct": 16.63,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 0,
+      "top_holdings": []
+    },
+    {
+      "symbol": "AHL",
+      "company_name": "Arif Habib Limited",
+      "sector": "Financials",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 104.49,
+      "market_cap_pkr_mln": 7190.01,
+      "long_term_inv_pkr_mln": 81.12,
+      "short_term_inv_pkr_mln": 1101.58,
+      "total_investments_pkr_mln": 1182.7,
+      "investments_to_mcap_pct": 16.45,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 7,
+      "top_holdings": [
+        {
+          "name": "Quoted Equity Securities",
+          "psx_symbol": null,
+          "category": "listed_equity",
+          "value_pkr_mln": 1016.27
+        },
+        {
+          "name": "Quoted Debt Securities",
+          "psx_symbol": null,
+          "category": "sukuk_tfc",
+          "value_pkr_mln": 59.43
+        },
+        {
+          "name": "Rayaan Commodities (Private) Limited",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 38.0
+        }
+      ]
+    },
+    {
+      "symbol": "CFL",
+      "company_name": "Crescent Fibres Limited",
+      "sector": "Consumer Discretionary",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 87.49,
+      "market_cap_pkr_mln": 867.39,
+      "long_term_inv_pkr_mln": 113.6,
+      "short_term_inv_pkr_mln": 26.56,
+      "total_investments_pkr_mln": 140.16,
+      "investments_to_mcap_pct": 16.16,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 7,
+      "top_holdings": [
+        {
+          "name": "Shakarganj Mills Limited",
+          "psx_symbol": null,
+          "category": "listed_equity",
+          "value_pkr_mln": 69.13
+        },
+        {
+          "name": "The Crescent Textile Mills Limited",
+          "psx_symbol": "CRTM",
+          "category": "listed_equity",
+          "value_pkr_mln": 35.65
+        },
+        {
+          "name": "Samba Bank Limited",
+          "psx_symbol": "SBL",
+          "category": "listed_equity",
+          "value_pkr_mln": 4.58
+        }
+      ]
+    },
+    {
+      "symbol": "FANM",
+      "company_name": "First Al-Noor Modaraba",
+      "sector": "Financials",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 11.91,
+      "market_cap_pkr_mln": 359.2,
+      "long_term_inv_pkr_mln": 15.58,
+      "short_term_inv_pkr_mln": 42.36,
+      "total_investments_pkr_mln": 57.94,
+      "investments_to_mcap_pct": 16.13,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 7,
+      "top_holdings": [
+        {
+          "name": "Al-Noor Sugar Mills Limited",
+          "psx_symbol": "ALNRS",
+          "category": "listed_equity",
+          "value_pkr_mln": 9.41
+        },
+        {
+          "name": "Investment in Sukuk Certificates",
+          "psx_symbol": null,
+          "category": "sukuk_tfc",
+          "value_pkr_mln": 5.0
+        },
+        {
+          "name": "First Imrooz Modaraba",
+          "psx_symbol": "FIMM",
+          "category": "listed_equity",
+          "value_pkr_mln": 0.83
+        }
+      ]
+    },
+    {
+      "symbol": "HASCOL",
+      "company_name": "Hascol Petroleum Limited",
+      "sector": "Energy",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 13.84,
+      "market_cap_pkr_mln": 17294.78,
+      "long_term_inv_pkr_mln": 2493.74,
+      "short_term_inv_pkr_mln": 100.8,
+      "total_investments_pkr_mln": 2594.54,
+      "investments_to_mcap_pct": 15.0,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 0,
+      "top_holdings": []
+    },
+    {
+      "symbol": "ATLH",
+      "company_name": "Atlas Honda Limited",
+      "sector": "Consumer Discretionary",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 1610.05,
+      "market_cap_pkr_mln": 203448.37,
+      "long_term_inv_pkr_mln": 400.52,
+      "short_term_inv_pkr_mln": 30048.66,
+      "total_investments_pkr_mln": 30449.18,
+      "investments_to_mcap_pct": 14.97,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 9,
+      "top_holdings": [
+        {
+          "name": "Atlas Liquid Fund",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 7872.52
+        },
+        {
+          "name": "Atlas Income Fund",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 7660.53
+        },
+        {
+          "name": "Market Treasury Bills",
+          "psx_symbol": null,
+          "category": "govt_securities",
+          "value_pkr_mln": 5999.99
+        }
+      ]
+    },
+    {
+      "symbol": "ISIL",
+      "company_name": "Ismail Industries Limited",
+      "sector": "FOOD & PERSONAL CARE PRODUCTS",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 1708.18,
+      "market_cap_pkr_mln": 118778.92,
+      "long_term_inv_pkr_mln": 14244.66,
+      "short_term_inv_pkr_mln": 1816.01,
+      "total_investments_pkr_mln": 16060.67,
+      "investments_to_mcap_pct": 13.52,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 7,
+      "top_holdings": [
+        {
+          "name": "The Bank of Khyber",
+          "psx_symbol": "BOK",
+          "category": "listed_equity",
+          "value_pkr_mln": 5253.19
+        },
+        {
+          "name": "Ismail Resin (Private) Limited",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 3937.5
+        },
+        {
+          "name": "Bisconni Middle East Manufacturing LLC",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 2527.99
+        }
+      ]
+    },
+    {
+      "symbol": "DYNO",
+      "company_name": "Dynea Pakistan Limited",
+      "sector": "Materials",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 215.01,
+      "market_cap_pkr_mln": 4673.37,
+      "long_term_inv_pkr_mln": 0.0,
+      "short_term_inv_pkr_mln": 625.91,
+      "total_investments_pkr_mln": 625.91,
+      "investments_to_mcap_pct": 13.39,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 6,
+      "top_holdings": [
+        {
+          "name": "Term deposit receipts",
+          "psx_symbol": null,
+          "category": "term_deposit",
+          "value_pkr_mln": 334.78
+        },
+        {
+          "name": "UBL Money Market Fund",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 97.6
+        },
+        {
+          "name": "ABL Govt Securities Fund-B",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 75.56
+        }
+      ]
+    },
+    {
+      "symbol": "DOL",
+      "company_name": "Descon Oxychem Limited",
+      "sector": "Materials",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 30.28,
+      "market_cap_pkr_mln": 5322.7,
+      "long_term_inv_pkr_mln": 0.0,
+      "short_term_inv_pkr_mln": 700.63,
+      "total_investments_pkr_mln": 700.63,
+      "investments_to_mcap_pct": 13.16,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 2,
+      "top_holdings": [
+        {
+          "name": "NBP Money Market Fund",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 700.63
+        },
+        {
+          "name": "NBP Financial Sector Income Fund",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 0.0
+        }
+      ]
+    },
+    {
+      "symbol": "FECM",
+      "company_name": "First Elite Capital Modaraba",
+      "sector": "Financials",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 19.9,
+      "market_cap_pkr_mln": 198.22,
+      "long_term_inv_pkr_mln": 0.0,
+      "short_term_inv_pkr_mln": 25.55,
+      "total_investments_pkr_mln": 25.55,
+      "investments_to_mcap_pct": 12.89,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 2,
+      "top_holdings": [
+        {
+          "name": "Listed Equity Securities",
+          "psx_symbol": null,
+          "category": "listed_equity",
+          "value_pkr_mln": 15.9
+        },
+        {
+          "name": "Meezan Rozana Amdani Fund",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 9.66
+        }
+      ]
+    },
+    {
+      "symbol": "JDMT",
+      "company_name": "Janana De Malucho Textile Mills Limited",
+      "sector": "Consumer Discretionary",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 118.71,
+      "market_cap_pkr_mln": 735.29,
+      "long_term_inv_pkr_mln": 89.85,
+      "short_term_inv_pkr_mln": 0.0,
+      "total_investments_pkr_mln": 89.85,
+      "investments_to_mcap_pct": 12.22,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 1,
+      "top_holdings": [
+        {
+          "name": "Bannu Woollen Mills Ltd.",
+          "psx_symbol": "BNWM",
+          "category": "listed_equity",
+          "value_pkr_mln": 89.85
+        }
+      ]
+    },
+    {
+      "symbol": "ICL",
+      "company_name": "Ittehad Chemicals Limited",
+      "sector": "Materials",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 127.74,
+      "market_cap_pkr_mln": 14241.0,
+      "long_term_inv_pkr_mln": 1698.41,
+      "short_term_inv_pkr_mln": 12.2,
+      "total_investments_pkr_mln": 1710.61,
+      "investments_to_mcap_pct": 12.01,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 3,
+      "top_holdings": [
+        {
+          "name": "ICL Power (Private) Limited",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 1695.91
+        },
+        {
+          "name": "Bank Al-Falah Limited - Term Deposit Receipts",
+          "psx_symbol": null,
+          "category": "term_deposit",
+          "value_pkr_mln": 12.2
+        },
+        {
+          "name": "Ittehad Salt Processing (Private) Limited",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 2.5
+        }
+      ]
+    },
+    {
+      "symbol": "KML",
+      "company_name": "Kohinoor Mills Limited",
+      "sector": "Consumer Discretionary",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 8.04,
+      "market_cap_pkr_mln": 4592.17,
+      "long_term_inv_pkr_mln": 164.8,
+      "short_term_inv_pkr_mln": 374.62,
+      "total_investments_pkr_mln": 539.42,
+      "investments_to_mcap_pct": 11.75,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 3,
+      "top_holdings": [
+        {
+          "name": "MCB Cash Management Optimizer Fund",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 360.16
+        },
+        {
+          "name": "Security General Insurance Company Limited",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 164.8
+        },
+        {
+          "name": "NBP Money Market Fund",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 14.46
+        }
+      ]
+    },
+    {
+      "symbol": "BFAGRO",
+      "company_name": "Barkat Frisian Agro Limited",
+      "sector": "FOOD & PERSONAL CARE PRODUCTS",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 27.26,
+      "market_cap_pkr_mln": 8744.83,
+      "long_term_inv_pkr_mln": 0.0,
+      "short_term_inv_pkr_mln": 1021.46,
+      "total_investments_pkr_mln": 1021.46,
+      "investments_to_mcap_pct": 11.68,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 1,
+      "top_holdings": [
+        {
+          "name": "Mutual Funds",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 1021.46
+        }
+      ]
+    },
+    {
+      "symbol": "ICIBL",
+      "company_name": "Invest Capital Investment Bank Limited",
+      "sector": "Financials",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 14.88,
+      "market_cap_pkr_mln": 727.6,
+      "long_term_inv_pkr_mln": 0.0,
+      "short_term_inv_pkr_mln": 80.14,
+      "total_investments_pkr_mln": 80.14,
+      "investments_to_mcap_pct": 11.01,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 5,
+      "top_holdings": [
+        {
+          "name": "Engro Holdings Limited",
+          "psx_symbol": "ENGROH",
+          "category": "listed_equity",
+          "value_pkr_mln": 4.37
+        },
+        {
+          "name": "Pakistan Petroleum Limited",
+          "psx_symbol": "PPL",
+          "category": "listed_equity",
+          "value_pkr_mln": 2.36
+        },
+        {
+          "name": "TPL Properties Limited",
+          "psx_symbol": "TPLP",
+          "category": "listed_equity",
+          "value_pkr_mln": 1.44
+        }
+      ]
+    },
+    {
+      "symbol": "JSGCL",
+      "company_name": "JS Global Capital Limited",
+      "sector": "Financials",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 130.76,
+      "market_cap_pkr_mln": 3803.13,
+      "long_term_inv_pkr_mln": 106.6,
+      "short_term_inv_pkr_mln": 296.84,
+      "total_investments_pkr_mln": 403.44,
+      "investments_to_mcap_pct": 10.61,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 22,
+      "top_holdings": [
+        {
+          "name": "Pakistan Stock Exchange Limited",
+          "psx_symbol": "PSX",
+          "category": "listed_equity",
+          "value_pkr_mln": 103.49
+        },
+        {
+          "name": "Air Link Communication Limited",
+          "psx_symbol": "AIRLINK",
+          "category": "listed_equity",
+          "value_pkr_mln": 6.6
+        },
+        {
+          "name": "Bank Islami Pakistan Limited - Ehad Sukuk",
+          "psx_symbol": null,
+          "category": "sukuk_tfc",
+          "value_pkr_mln": 3.11
+        }
+      ]
+    },
+    {
+      "symbol": "ATBA",
+      "company_name": "Atlas Battery Limited",
+      "sector": "Consumer Discretionary",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 152.57,
+      "market_cap_pkr_mln": 5882.51,
+      "long_term_inv_pkr_mln": 0.0,
+      "short_term_inv_pkr_mln": 620.69,
+      "total_investments_pkr_mln": 620.69,
+      "investments_to_mcap_pct": 10.55,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 1,
+      "top_holdings": [
+        {
+          "name": "HBL Money Market Fund",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 620.69
+        }
+      ]
+    },
+    {
+      "symbol": "FEROZ",
+      "company_name": "Ferozsons Laboratories Limited",
+      "sector": "Healthcare",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 345.03,
+      "market_cap_pkr_mln": 15860.55,
+      "long_term_inv_pkr_mln": 0.0,
+      "short_term_inv_pkr_mln": 1661.03,
+      "total_investments_pkr_mln": 1661.03,
+      "investments_to_mcap_pct": 10.47,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 9,
+      "top_holdings": [
+        {
+          "name": "HBL Money Market Fund",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 373.01
+        },
+        {
+          "name": "ABL Cash Fund",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 330.56
+        },
+        {
+          "name": "Alfalah Investment Money Market Fund",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 313.19
+        }
+      ]
+    },
+    {
+      "symbol": "ELSM",
+      "company_name": "Ellcot Spinning Mills Limited",
+      "sector": "Consumer Discretionary",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 182.47,
+      "market_cap_pkr_mln": 2153.97,
+      "long_term_inv_pkr_mln": 0.0,
+      "short_term_inv_pkr_mln": 218.97,
+      "total_investments_pkr_mln": 218.97,
+      "investments_to_mcap_pct": 10.17,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 6,
+      "top_holdings": [
+        {
+          "name": "Habib Bank Limited",
+          "psx_symbol": "HBL",
+          "category": "listed_equity",
+          "value_pkr_mln": 63.97
+        },
+        {
+          "name": "Bank Al-Habib Limited",
+          "psx_symbol": "BAHL",
+          "category": "listed_equity",
+          "value_pkr_mln": 52.07
+        },
+        {
+          "name": "Term Deposits",
+          "psx_symbol": null,
+          "category": "term_deposit",
+          "value_pkr_mln": 38.3
+        }
+      ]
+    },
+    {
+      "symbol": "BFBIO",
+      "company_name": "BF Biosciences Limited",
+      "sector": "PHARMACEUTICALS",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 125.84,
+      "market_cap_pkr_mln": 12084.88,
+      "long_term_inv_pkr_mln": 0.0,
+      "short_term_inv_pkr_mln": 1166.75,
+      "total_investments_pkr_mln": 1166.75,
+      "investments_to_mcap_pct": 9.65,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 8,
+      "top_holdings": [
+        {
+          "name": "ABL Cash Fund",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 330.56
+        },
+        {
+          "name": "MCB Cash Management Optimizer Fund",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 273.22
+        },
+        {
+          "name": "Alfalah Money Market Fund",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 221.55
+        }
+      ]
+    },
+    {
+      "symbol": "MARI",
+      "company_name": "Mari Energies Limited",
+      "sector": "Energy",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 672.22,
+      "market_cap_pkr_mln": 797045.25,
+      "long_term_inv_pkr_mln": 32566.61,
+      "short_term_inv_pkr_mln": 38226.46,
+      "total_investments_pkr_mln": 70793.07,
+      "investments_to_mcap_pct": 8.88,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 0,
+      "top_holdings": []
+    },
+    {
+      "symbol": "KOHE",
+      "company_name": "Kohinoor Energy Limited",
+      "sector": "Utilities",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 14.66,
+      "market_cap_pkr_mln": 2565.6,
+      "long_term_inv_pkr_mln": 0.0,
+      "short_term_inv_pkr_mln": 216.29,
+      "total_investments_pkr_mln": 216.29,
+      "investments_to_mcap_pct": 8.43,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 1,
+      "top_holdings": [
+        {
+          "name": "NBP Islamic Daily Dividend Fund",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 216.29
+        }
+      ]
+    },
+    {
+      "symbol": "GWLC",
+      "company_name": "Gharibwal Cement Limited",
+      "sector": "Materials",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 41.96,
+      "market_cap_pkr_mln": 18328.54,
+      "long_term_inv_pkr_mln": 0.0,
+      "short_term_inv_pkr_mln": 1537.52,
+      "total_investments_pkr_mln": 1537.52,
+      "investments_to_mcap_pct": 8.39,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 7,
+      "top_holdings": [
+        {
+          "name": "NBP Islamic Govt Securities Saving Fund",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 594.82
+        },
+        {
+          "name": "Meezan Munafa Plan I",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 501.2
+        },
+        {
+          "name": "Alfalah GHP Income Fund",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 406.12
+        }
+      ]
+    },
+    {
+      "symbol": "JSBL",
+      "company_name": "JS Bank Limited",
+      "sector": "Financials",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 10.57,
+      "market_cap_pkr_mln": 24792.51,
+      "long_term_inv_pkr_mln": 2014.12,
+      "short_term_inv_pkr_mln": 0.0,
+      "total_investments_pkr_mln": 2014.12,
+      "investments_to_mcap_pct": 8.12,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 17,
+      "top_holdings": [
+        {
+          "name": "Js Income Fund",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 580.31
+        },
+        {
+          "name": "JS Large Cap Fund",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 259.34
+        },
+        {
+          "name": "JS Momentum Factor Exchange Traded Fund",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 257.5
+        }
+      ]
+    },
+    {
+      "symbol": "BAHL",
+      "company_name": "Bank Al Habib Limited",
+      "sector": "Financials",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 163.51,
+      "market_cap_pkr_mln": 186741.7,
+      "long_term_inv_pkr_mln": 14384.9,
+      "short_term_inv_pkr_mln": 0.0,
+      "total_investments_pkr_mln": 14384.9,
+      "investments_to_mcap_pct": 7.7,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 11,
+      "top_holdings": [
+        {
+          "name": "AL Habib Stock Fund",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 4000.0
+        },
+        {
+          "name": "AL Habib Cash Fund",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 3350.0
+        },
+        {
+          "name": "AL Habib Exchange Company (Private) Limited",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 3000.0
+        }
+      ]
+    },
+    {
+      "symbol": "HBL",
+      "company_name": "Habib Bank Limited",
+      "sector": "Financials",
+      "is_financial_sector": false,
+      "period_label": "FY2021",
+      "spot_price_pkr": 286.36,
+      "market_cap_pkr_mln": 459476.88,
+      "long_term_inv_pkr_mln": 35088.36,
+      "short_term_inv_pkr_mln": 0.0,
+      "total_investments_pkr_mln": 35088.36,
+      "investments_to_mcap_pct": 7.64,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 19,
+      "top_holdings": [
+        {
+          "name": "Diamond Trust Bank Kenya Limited",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 17540.85
+        },
+        {
+          "name": "Himalayan Bank Limited, Nepal",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 6297.91
+        },
+        {
+          "name": "Jubilee General Insurance Company Limited",
+          "psx_symbol": "JGICL",
+          "category": "listed_equity",
+          "value_pkr_mln": 3352.94
+        }
+      ]
+    },
+    {
+      "symbol": "GHGL",
+      "company_name": "Ghani Glass Limited",
+      "sector": "Materials",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 36.97,
+      "market_cap_pkr_mln": 39998.59,
+      "long_term_inv_pkr_mln": 2936.82,
+      "short_term_inv_pkr_mln": 83.53,
+      "total_investments_pkr_mln": 3020.35,
+      "investments_to_mcap_pct": 7.55,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 5,
+      "top_holdings": [
+        {
+          "name": "RAK Ghani Glass LLC",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 2936.82
+        },
+        {
+          "name": "Riba Free Certificates (RFC) - Bank of Punjab",
+          "psx_symbol": null,
+          "category": "other",
+          "value_pkr_mln": 72.85
+        },
+        {
+          "name": "Engro Fertilizers Limited",
+          "psx_symbol": "EFERT",
+          "category": "listed_equity",
+          "value_pkr_mln": 9.28
+        }
+      ]
+    },
+    {
+      "symbol": "HAFL",
+      "company_name": "Hashoo Agro Limited",
+      "sector": "TEXTILE COMPOSITE",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 499.03,
+      "market_cap_pkr_mln": 550.52,
+      "long_term_inv_pkr_mln": 0.0,
+      "short_term_inv_pkr_mln": 40.26,
+      "total_investments_pkr_mln": 40.26,
+      "investments_to_mcap_pct": 7.31,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 17,
+      "top_holdings": [
+        {
+          "name": "K-ELECTRIC LIMITED",
+          "psx_symbol": "KEL",
+          "category": "listed_equity",
+          "value_pkr_mln": 4.15
+        },
+        {
+          "name": "CNERGYICO PK LIMITED",
+          "psx_symbol": "CNERGY",
+          "category": "listed_equity",
+          "value_pkr_mln": 1.98
+        },
+        {
+          "name": "FAUJI FOODS LIMITED",
+          "psx_symbol": "FFL",
+          "category": "listed_equity",
+          "value_pkr_mln": 1.88
+        }
+      ]
+    },
+    {
+      "symbol": "EFERT",
+      "company_name": "Engro Fertilizers Limited",
+      "sector": "Materials",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 224.02,
+      "market_cap_pkr_mln": 281587.93,
+      "long_term_inv_pkr_mln": 4348.91,
+      "short_term_inv_pkr_mln": 16012.85,
+      "total_investments_pkr_mln": 20361.76,
+      "investments_to_mcap_pct": 7.23,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 3,
+      "top_holdings": [
+        {
+          "name": "Units of Mutual Funds",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 14812.85
+        },
+        {
+          "name": "Pakistan Investment Bonds",
+          "psx_symbol": null,
+          "category": "govt_securities",
+          "value_pkr_mln": 4348.91
+        },
+        {
+          "name": "Term Deposit Receipts",
+          "psx_symbol": null,
+          "category": "term_deposit",
+          "value_pkr_mln": 1200.0
+        }
+      ]
+    },
+    {
+      "symbol": "BWCL",
+      "company_name": "Bestway Cement Limited",
+      "sector": "Materials",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 451.25,
+      "market_cap_pkr_mln": 277066.74,
+      "long_term_inv_pkr_mln": 20025.22,
+      "short_term_inv_pkr_mln": 0.0,
+      "total_investments_pkr_mln": 20025.22,
+      "investments_to_mcap_pct": 7.23,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 3,
+      "top_holdings": [
+        {
+          "name": "United Bank Limited",
+          "psx_symbol": "UBL",
+          "category": "listed_equity",
+          "value_pkr_mln": 19720.19
+        },
+        {
+          "name": "UBL Insurers Limited",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 349.13
+        },
+        {
+          "name": "Pakistan Investment Bonds",
+          "psx_symbol": null,
+          "category": "govt_securities",
+          "value_pkr_mln": 113.0
+        }
+      ]
+    },
+    {
+      "symbol": "FFL",
+      "company_name": "Fauji Foods Limited",
+      "sector": "Consumer Non-Cyclicals",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 14.06,
+      "market_cap_pkr_mln": 37119.06,
+      "long_term_inv_pkr_mln": 210.0,
+      "short_term_inv_pkr_mln": 2450.0,
+      "total_investments_pkr_mln": 2660.0,
+      "investments_to_mcap_pct": 7.17,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 2,
+      "top_holdings": [
+        {
+          "name": "Term Deposit Receipts (TDRs)",
+          "psx_symbol": null,
+          "category": "term_deposit",
+          "value_pkr_mln": 2450.0
+        },
+        {
+          "name": "Investment in Subsidiary Company",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 210.0
+        }
+      ]
+    },
+    {
+      "symbol": "COLG",
+      "company_name": "Colgate-Palmolive (Pakistan) Limited",
+      "sector": "Consumer Non-Cyclicals",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 1304.25,
+      "market_cap_pkr_mln": 290570.49,
+      "long_term_inv_pkr_mln": 0.0,
+      "short_term_inv_pkr_mln": 20198.33,
+      "total_investments_pkr_mln": 20198.33,
+      "investments_to_mcap_pct": 6.95,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 0,
+      "top_holdings": []
+    },
+    {
+      "symbol": "GOC",
+      "company_name": "GOC (Pak) Limited",
+      "sector": "Leisure Products",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 186.06,
+      "market_cap_pkr_mln": 2223.35,
+      "long_term_inv_pkr_mln": 29.07,
+      "short_term_inv_pkr_mln": 125.15,
+      "total_investments_pkr_mln": 154.22,
+      "investments_to_mcap_pct": 6.94,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 3,
+      "top_holdings": [
+        {
+          "name": "Meezan Rozana Amdani Fund",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 125.15
+        },
+        {
+          "name": "Grays Leasing Limited",
+          "psx_symbol": "GRYL",
+          "category": "listed_equity",
+          "value_pkr_mln": 28.5
+        },
+        {
+          "name": "Other investment - at FVTOCI",
+          "psx_symbol": null,
+          "category": "other",
+          "value_pkr_mln": 0.57
+        }
+      ]
+    },
+    {
+      "symbol": "EPQL",
+      "company_name": "Engro Powergen Qadirpur Limited",
+      "sector": "Utilities",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 24.95,
+      "market_cap_pkr_mln": 7916.91,
+      "long_term_inv_pkr_mln": 0.0,
+      "short_term_inv_pkr_mln": 544.74,
+      "total_investments_pkr_mln": 544.74,
+      "investments_to_mcap_pct": 6.88,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 2,
+      "top_holdings": [
+        {
+          "name": "Mutual fund units",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 494.74
+        },
+        {
+          "name": "Treasury bills",
+          "psx_symbol": null,
+          "category": "govt_securities",
+          "value_pkr_mln": 49.99
+        }
+      ]
+    },
+    {
+      "symbol": "LOADS",
+      "company_name": "Loads Limited",
+      "sector": "Consumer Discretionary",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 11.07,
+      "market_cap_pkr_mln": 4547.81,
+      "long_term_inv_pkr_mln": 300.0,
+      "short_term_inv_pkr_mln": 13.08,
+      "total_investments_pkr_mln": 313.08,
+      "investments_to_mcap_pct": 6.88,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 20,
+      "top_holdings": [
+        {
+          "name": "Hi Tech Alloy Wheels Limited (HAWL)",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 859.96
+        },
+        {
+          "name": "Specialized Autoparts Industries (Private) Limited (SAIL)",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 175.0
+        },
+        {
+          "name": "Multiple Autoparts Industries (Private) Limited (MAIL)",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 75.0
+        }
+      ]
+    },
+    {
+      "symbol": "BERG",
+      "company_name": "Berger Paints Pakistan Limited",
+      "sector": "Materials",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 95.28,
+      "market_cap_pkr_mln": 2766.97,
+      "long_term_inv_pkr_mln": 99.39,
+      "short_term_inv_pkr_mln": 91.0,
+      "total_investments_pkr_mln": 190.39,
+      "investments_to_mcap_pct": 6.88,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 3,
+      "top_holdings": [
+        {
+          "name": "Buxly Paints Limited",
+          "psx_symbol": "BUXL",
+          "category": "listed_equity",
+          "value_pkr_mln": 51.44
+        },
+        {
+          "name": "Berger DPI (Private) Limited",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 47.96
+        },
+        {
+          "name": "3S Pharmaceutical (Private) Limited",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 45.41
+        }
+      ]
+    },
+    {
+      "symbol": "BIFO",
+      "company_name": "Bibojee Services Limited",
+      "sector": "Materials",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 96.55,
+      "market_cap_pkr_mln": 4943.47,
+      "long_term_inv_pkr_mln": 0.0,
+      "short_term_inv_pkr_mln": 308.85,
+      "total_investments_pkr_mln": 308.85,
+      "investments_to_mcap_pct": 6.25,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 0,
+      "top_holdings": []
+    },
+    {
+      "symbol": "FCCL",
+      "company_name": "Fauji Cement Company Limited",
+      "sector": "Materials",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 57.36,
+      "market_cap_pkr_mln": 152297.28,
+      "long_term_inv_pkr_mln": 0.0,
+      "short_term_inv_pkr_mln": 9210.1,
+      "total_investments_pkr_mln": 9210.1,
+      "investments_to_mcap_pct": 6.05,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 13,
+      "top_holdings": [
+        {
+          "name": "UBL Money Market Fund",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 1215.88
+        },
+        {
+          "name": "Alfalah GHP Money Market Fund",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 1200.92
+        },
+        {
+          "name": "ABL Money Market Fund",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 1113.34
+        }
+      ]
+    },
+    {
+      "symbol": "HINOON",
+      "company_name": "Highnoon Laboratories Limited",
+      "sector": "Healthcare",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 969.71,
+      "market_cap_pkr_mln": 51314.92,
+      "long_term_inv_pkr_mln": 0.0,
+      "short_term_inv_pkr_mln": 3059.62,
+      "total_investments_pkr_mln": 3059.62,
+      "investments_to_mcap_pct": 5.96,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 32,
+      "top_holdings": [
+        {
+          "name": "Term deposit receipts",
+          "psx_symbol": null,
+          "category": "term_deposit",
+          "value_pkr_mln": 400.37
+        },
+        {
+          "name": "Alfalah GHP Money Market Fund",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 343.45
+        },
+        {
+          "name": "NIT Social Impact Fund",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 260.73
+        }
+      ]
+    },
+    {
+      "symbol": "JSML",
+      "company_name": "Jauharabad Sugar Mills Limited",
+      "sector": "Consumer Non-Cyclicals",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 52.03,
+      "market_cap_pkr_mln": 1827.58,
+      "long_term_inv_pkr_mln": 0.0,
+      "short_term_inv_pkr_mln": 87.86,
+      "total_investments_pkr_mln": 87.86,
+      "investments_to_mcap_pct": 4.81,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 1,
+      "top_holdings": [
+        {
+          "name": "Soneri Bank Limited",
+          "psx_symbol": null,
+          "category": "debt_security",
+          "value_pkr_mln": 87.86
+        }
+      ]
+    },
+    {
+      "symbol": "HTL",
+      "company_name": "Hi-Tech Lubricants Limited",
+      "sector": "Energy",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 35.19,
+      "market_cap_pkr_mln": 5320.41,
+      "long_term_inv_pkr_mln": 0.0,
+      "short_term_inv_pkr_mln": 240.35,
+      "total_investments_pkr_mln": 240.35,
+      "investments_to_mcap_pct": 4.52,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 6,
+      "top_holdings": [
+        {
+          "name": "First Habib Cash Fund",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 227.13
+        },
+        {
+          "name": "Engro Fertilizer Limited",
+          "psx_symbol": "EFERT",
+          "category": "listed_equity",
+          "value_pkr_mln": 8.23
+        },
+        {
+          "name": "UBL Liquidity Plus Fund - Class ‘C’",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 2.69
+        }
+      ]
+    },
+    {
+      "symbol": "GGGL",
+      "company_name": "Ghani Global Glass Limited",
+      "sector": "Materials",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 7.52,
+      "market_cap_pkr_mln": 1838.4,
+      "long_term_inv_pkr_mln": 0.0,
+      "short_term_inv_pkr_mln": 75.0,
+      "total_investments_pkr_mln": 75.0,
+      "investments_to_mcap_pct": 4.08,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 1,
+      "top_holdings": [
+        {
+          "name": "Special Musharakah Certificates",
+          "psx_symbol": null,
+          "category": "other",
+          "value_pkr_mln": 75.0
+        }
+      ]
+    },
+    {
+      "symbol": "HALEON",
+      "company_name": "Haleon Pakistan Limited",
+      "sector": "PHARMACEUTICALS",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 668.48,
+      "market_cap_pkr_mln": 81924.11,
+      "long_term_inv_pkr_mln": 0.0,
+      "short_term_inv_pkr_mln": 3328.1,
+      "total_investments_pkr_mln": 3328.1,
+      "investments_to_mcap_pct": 4.06,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 1,
+      "top_holdings": [
+        {
+          "name": "Market Treasury Bills",
+          "psx_symbol": null,
+          "category": "govt_securities",
+          "value_pkr_mln": 3328.1
+        }
+      ]
+    },
+    {
+      "symbol": "LOTCHEM",
+      "company_name": "Lotte Chemical Pakistan Limited",
+      "sector": "Materials",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": null,
+      "market_cap_pkr_mln": 37930.89,
+      "long_term_inv_pkr_mln": 0.0,
+      "short_term_inv_pkr_mln": 1414.5,
+      "total_investments_pkr_mln": 1414.5,
+      "investments_to_mcap_pct": 3.73,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 1,
+      "top_holdings": [
+        {
+          "name": "Term deposit receipts",
+          "psx_symbol": null,
+          "category": "term_deposit",
+          "value_pkr_mln": 1414.5
+        }
+      ]
+    },
+    {
+      "symbol": "CEPB",
+      "company_name": "Century Paper & Board Mills Limited",
+      "sector": "Materials",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 21.5,
+      "market_cap_pkr_mln": 9416.15,
+      "long_term_inv_pkr_mln": 0.0,
+      "short_term_inv_pkr_mln": 321.04,
+      "total_investments_pkr_mln": 321.04,
+      "investments_to_mcap_pct": 3.41,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 1,
+      "top_holdings": [
+        {
+          "name": "Market Treasury Bills",
+          "psx_symbol": null,
+          "category": "govt_securities",
+          "value_pkr_mln": 321.04
+        }
+      ]
+    },
+    {
+      "symbol": "MSCL",
+      "company_name": "MSC Metropolitan Steel Corporation Limited",
+      "sector": "Materials",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 21.64,
+      "market_cap_pkr_mln": 695.75,
+      "long_term_inv_pkr_mln": 0.7,
+      "short_term_inv_pkr_mln": 23.01,
+      "total_investments_pkr_mln": 23.71,
+      "investments_to_mcap_pct": 3.41,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 3,
+      "top_holdings": [
+        {
+          "name": "Term deposit receipts (TDR)",
+          "psx_symbol": null,
+          "category": "term_deposit",
+          "value_pkr_mln": 23.0
+        },
+        {
+          "name": "Defense saving certificates",
+          "psx_symbol": null,
+          "category": "govt_securities",
+          "value_pkr_mln": 0.7
+        },
+        {
+          "name": "Al-Ameen Islamic Sovereign Fund",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 0.01
+        }
+      ]
+    },
+    {
+      "symbol": "GEMNETS",
+      "company_name": "NETS International Communication Limited",
+      "sector": "",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": null,
+      "market_cap_pkr_mln": 735.52,
+      "long_term_inv_pkr_mln": 0.0,
+      "short_term_inv_pkr_mln": 24.4,
+      "total_investments_pkr_mln": 24.4,
+      "investments_to_mcap_pct": 3.32,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 1,
+      "top_holdings": [
+        {
+          "name": "Term deposit receipts",
+          "psx_symbol": null,
+          "category": "term_deposit",
+          "value_pkr_mln": 24.4
+        }
+      ]
+    },
+    {
+      "symbol": "HPL",
+      "company_name": "Hoechst Pakistan Limited",
+      "sector": "PHARMACEUTICALS",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 3954.0,
+      "market_cap_pkr_mln": 39012.09,
+      "long_term_inv_pkr_mln": 0.0,
+      "short_term_inv_pkr_mln": 1287.43,
+      "total_investments_pkr_mln": 1287.43,
+      "investments_to_mcap_pct": 3.3,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 3,
+      "top_holdings": [
+        {
+          "name": "Treasury Bills",
+          "psx_symbol": null,
+          "category": "govt_securities",
+          "value_pkr_mln": 837.37
+        },
+        {
+          "name": "Bank Al-Habib Money Market Fund",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 250.07
+        },
+        {
+          "name": "Term Deposit Receipts",
+          "psx_symbol": null,
+          "category": "term_deposit",
+          "value_pkr_mln": 200.0
+        }
+      ]
+    },
+    {
+      "symbol": "ASC",
+      "company_name": "Al Shaheer Corporation Limited",
+      "sector": "Consumer Non-Cyclicals",
+      "is_financial_sector": false,
+      "period_label": "FY2019",
+      "spot_price_pkr": 7.14,
+      "market_cap_pkr_mln": 2965.65,
+      "long_term_inv_pkr_mln": 93.64,
+      "short_term_inv_pkr_mln": 0.63,
+      "total_investments_pkr_mln": 94.27,
+      "investments_to_mcap_pct": 3.18,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 3,
+      "top_holdings": [
+        {
+          "name": "FBR Refund Settlement Company (Private) Limited - Sales tax ",
+          "psx_symbol": null,
+          "category": "other",
+          "value_pkr_mln": 74.59
+        },
+        {
+          "name": "Al Shaheer Farms (Private) Limited",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 19.05
+        },
+        {
+          "name": "Mutual fund units",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 0.63
+        }
+      ]
+    },
+    {
+      "symbol": "FABL",
+      "company_name": "Faysal Bank Limited",
+      "sector": "Financials",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 90.86,
+      "market_cap_pkr_mln": 146685.37,
+      "long_term_inv_pkr_mln": 4111.39,
+      "short_term_inv_pkr_mln": 0.0,
+      "total_investments_pkr_mln": 4111.39,
+      "investments_to_mcap_pct": 2.8,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 2,
+      "top_holdings": [
+        {
+          "name": "1Link (Private) Limited",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 4041.7
+        },
+        {
+          "name": "ISE Towers REIT Management Company",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 69.69
+        }
+      ]
+    },
+    {
+      "symbol": "JDWS",
+      "company_name": "JDW Sugar Mills Limited",
+      "sector": "Consumer Non-Cyclicals",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 900.23,
+      "market_cap_pkr_mln": 52076.42,
+      "long_term_inv_pkr_mln": 1049.75,
+      "short_term_inv_pkr_mln": 284.94,
+      "total_investments_pkr_mln": 1334.69,
+      "investments_to_mcap_pct": 2.56,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 3,
+      "top_holdings": [
+        {
+          "name": "Faruki Pulp Mills Limited (FPML)",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 2221.75
+        },
+        {
+          "name": "Deharki Sugar Mills (Private) Limited (DSML)",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 1049.75
+        },
+        {
+          "name": "Faruki Pulp Mills Limited (FPML)",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 284.94
+        }
+      ]
+    },
+    {
+      "symbol": "DSIL",
+      "company_name": "D.S. Industries Limited",
+      "sector": "Consumer Discretionary",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 73.72,
+      "market_cap_pkr_mln": 3196.79,
+      "long_term_inv_pkr_mln": 79.57,
+      "short_term_inv_pkr_mln": 0.0,
+      "total_investments_pkr_mln": 79.57,
+      "investments_to_mcap_pct": 2.49,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 1,
+      "top_holdings": [
+        {
+          "name": "Pervez Ahmed Capital (Private) Limited",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 79.57
+        }
+      ]
+    },
+    {
+      "symbol": "AIRLINK",
+      "company_name": "Air Link Communication Limited",
+      "sector": "Technology",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 95.3,
+      "market_cap_pkr_mln": 45452.01,
+      "long_term_inv_pkr_mln": 0.0,
+      "short_term_inv_pkr_mln": 1108.4,
+      "total_investments_pkr_mln": 1108.4,
+      "investments_to_mcap_pct": 2.44,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 2,
+      "top_holdings": [
+        {
+          "name": "Term Deposits",
+          "psx_symbol": null,
+          "category": "term_deposit",
+          "value_pkr_mln": 1099.0
+        },
+        {
+          "name": "Accrued markup on term deposits",
+          "psx_symbol": null,
+          "category": "other",
+          "value_pkr_mln": 9.4
+        }
+      ]
+    },
+    {
+      "symbol": "BFMOD",
+      "company_name": "B.F. Modaraba",
+      "sector": "Financials",
+      "is_financial_sector": false,
+      "period_label": "FY2024",
+      "spot_price_pkr": 29.75,
+      "market_cap_pkr_mln": 214.93,
+      "long_term_inv_pkr_mln": 5.13,
+      "short_term_inv_pkr_mln": 0.0,
+      "total_investments_pkr_mln": 5.13,
+      "investments_to_mcap_pct": 2.39,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 0,
+      "top_holdings": []
+    },
+    {
+      "symbol": "ESBL",
+      "company_name": "Khadim Ali Shah Bukhari & Co. Limited (ESBL)",
+      "sector": "Financials",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 10.65,
+      "market_cap_pkr_mln": 1788.56,
+      "long_term_inv_pkr_mln": 24.55,
+      "short_term_inv_pkr_mln": 13.58,
+      "total_investments_pkr_mln": 38.13,
+      "investments_to_mcap_pct": 2.13,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 3,
+      "top_holdings": [
+        {
+          "name": "United Bank Limited",
+          "psx_symbol": null,
+          "category": "sukuk_tfc",
+          "value_pkr_mln": 24.55
+        },
+        {
+          "name": "Shares - others",
+          "psx_symbol": null,
+          "category": "listed_equity",
+          "value_pkr_mln": 13.58
+        },
+        {
+          "name": "Mutual funds",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 0.01
+        }
+      ]
+    },
+    {
+      "symbol": "CLVL",
+      "company_name": "Cordoba Logistics & Ventures Limited",
+      "sector": "Industrials",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 26.93,
+      "market_cap_pkr_mln": 1768.02,
+      "long_term_inv_pkr_mln": 30.79,
+      "short_term_inv_pkr_mln": 0.0,
+      "total_investments_pkr_mln": 30.79,
+      "investments_to_mcap_pct": 1.74,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 1,
+      "top_holdings": [
+        {
+          "name": "Neem Exponential Technology Pte Ltd. (HoldCo)",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 30.79
+        }
+      ]
+    },
+    {
+      "symbol": "ABL",
+      "company_name": "Allied Bank Limited",
+      "sector": "Financials",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 172.19,
+      "market_cap_pkr_mln": 197845.86,
+      "long_term_inv_pkr_mln": 3224.31,
+      "short_term_inv_pkr_mln": 0.0,
+      "total_investments_pkr_mln": 3224.31,
+      "investments_to_mcap_pct": 1.63,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 9,
+      "top_holdings": [
+        {
+          "name": "1 Link Private Limited",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 2274.93
+        },
+        {
+          "name": "ABL Exchange Company Private Limited",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 1500.0
+        },
+        {
+          "name": "ABL Asset Management Company Limited",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 500.0
+        }
+      ]
+    },
+    {
+      "symbol": "JKSM",
+      "company_name": "J.K. Spinning Mills Limited",
+      "sector": "Consumer Discretionary",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 282.26,
+      "market_cap_pkr_mln": 42320.57,
+      "long_term_inv_pkr_mln": 0.0,
+      "short_term_inv_pkr_mln": 649.3,
+      "total_investments_pkr_mln": 649.3,
+      "investments_to_mcap_pct": 1.53,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 13,
+      "top_holdings": [
+        {
+          "name": "Term Deposit Receipts",
+          "psx_symbol": null,
+          "category": "term_deposit",
+          "value_pkr_mln": 637.86
+        },
+        {
+          "name": "The Searle Company Limited",
+          "psx_symbol": "SEARL",
+          "category": "listed_equity",
+          "value_pkr_mln": 4.15
+        },
+        {
+          "name": "Habib Bank Limited",
+          "psx_symbol": "HBL",
+          "category": "listed_equity",
+          "value_pkr_mln": 2.37
+        }
+      ]
+    },
+    {
+      "symbol": "ILP",
+      "company_name": "Interloop Limited",
+      "sector": "Consumer Discretionary",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 97.99,
+      "market_cap_pkr_mln": 146254.37,
+      "long_term_inv_pkr_mln": 1727.76,
+      "short_term_inv_pkr_mln": 500.0,
+      "total_investments_pkr_mln": 2227.76,
+      "investments_to_mcap_pct": 1.52,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 1,
+      "top_holdings": [
+        {
+          "name": "Habib Bank Limited",
+          "psx_symbol": null,
+          "category": "sukuk_tfc",
+          "value_pkr_mln": 500.0
+        }
+      ]
+    },
+    {
+      "symbol": "MACFL",
+      "company_name": "Macpac Films Limited",
+      "sector": "Materials",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 44.18,
+      "market_cap_pkr_mln": 3269.87,
+      "long_term_inv_pkr_mln": 0.0,
+      "short_term_inv_pkr_mln": 48.52,
+      "total_investments_pkr_mln": 48.52,
+      "investments_to_mcap_pct": 1.48,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 1,
+      "top_holdings": [
+        {
+          "name": "Term Deposit Receipts (TDRs)",
+          "psx_symbol": null,
+          "category": "term_deposit",
+          "value_pkr_mln": 48.52
+        }
+      ]
+    },
+    {
+      "symbol": "MEHT",
+      "company_name": "Mahmood Textile Mills Limited",
+      "sector": "Consumer Discretionary",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 136.86,
+      "market_cap_pkr_mln": 3838.2,
+      "long_term_inv_pkr_mln": 0.0,
+      "short_term_inv_pkr_mln": 51.12,
+      "total_investments_pkr_mln": 51.12,
+      "investments_to_mcap_pct": 1.33,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 3,
+      "top_holdings": [
+        {
+          "name": "Ghani Chemical Industries Limited",
+          "psx_symbol": "GCIL",
+          "category": "listed_equity",
+          "value_pkr_mln": 42.76
+        },
+        {
+          "name": "Pakistan Stock Exchange Limited",
+          "psx_symbol": "PSX",
+          "category": "listed_equity",
+          "value_pkr_mln": 9.8
+        },
+        {
+          "name": "Ghani Chemworld Limited",
+          "psx_symbol": "GCWL",
+          "category": "listed_equity",
+          "value_pkr_mln": 8.36
+        }
+      ]
+    },
+    {
+      "symbol": "IMS",
+      "company_name": "IMS Securities Ltd",
+      "sector": "INV. BANKS / INV. COS. / SECURITIES COS.",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 17.74,
+      "market_cap_pkr_mln": 23162.31,
+      "long_term_inv_pkr_mln": 0.0,
+      "short_term_inv_pkr_mln": 265.11,
+      "total_investments_pkr_mln": 265.11,
+      "investments_to_mcap_pct": 1.14,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 27,
+      "top_holdings": [
+        {
+          "name": "Investment in market treasury bill",
+          "psx_symbol": null,
+          "category": "govt_securities",
+          "value_pkr_mln": 167.87
+        },
+        {
+          "name": "Pakistan Stock Exchange Limited",
+          "psx_symbol": "PSX",
+          "category": "listed_equity",
+          "value_pkr_mln": 54.64
+        },
+        {
+          "name": "Indus Motor Company Limited",
+          "psx_symbol": "INDU",
+          "category": "listed_equity",
+          "value_pkr_mln": 17.36
+        }
+      ]
+    },
+    {
+      "symbol": "MFL",
+      "company_name": "Matco Foods Limited",
+      "sector": "Consumer Non-Cyclicals",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 46.89,
+      "market_cap_pkr_mln": 5067.39,
+      "long_term_inv_pkr_mln": 55.68,
+      "short_term_inv_pkr_mln": 1.2,
+      "total_investments_pkr_mln": 56.88,
+      "investments_to_mcap_pct": 1.12,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 0,
+      "top_holdings": []
+    },
+    {
+      "symbol": "FIBLM",
+      "company_name": "First IBL Modaraba",
+      "sector": "Financials",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 15.15,
+      "market_cap_pkr_mln": 321.19,
+      "long_term_inv_pkr_mln": 0.0,
+      "short_term_inv_pkr_mln": 3.22,
+      "total_investments_pkr_mln": 3.22,
+      "investments_to_mcap_pct": 1.0,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 4,
+      "top_holdings": [
+        {
+          "name": "The Searle Company Limited",
+          "psx_symbol": "SEARL",
+          "category": "listed_equity",
+          "value_pkr_mln": 2.57
+        },
+        {
+          "name": "Attock Refinery Limited",
+          "psx_symbol": "ATRL",
+          "category": "listed_equity",
+          "value_pkr_mln": 0.46
+        },
+        {
+          "name": "IBL HealthCare Limited",
+          "psx_symbol": "IBLHL",
+          "category": "listed_equity",
+          "value_pkr_mln": 0.17
+        }
+      ]
+    },
+    {
+      "symbol": "BATA",
+      "company_name": "Bata Pakistan Limited",
+      "sector": "Consumer Discretionary",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 809.38,
+      "market_cap_pkr_mln": 5938.53,
+      "long_term_inv_pkr_mln": 0.0,
+      "short_term_inv_pkr_mln": 45.04,
+      "total_investments_pkr_mln": 45.04,
+      "investments_to_mcap_pct": 0.76,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 1,
+      "top_holdings": [
+        {
+          "name": "Habib Metropolitan Bank Limited",
+          "psx_symbol": null,
+          "category": "term_deposit",
+          "value_pkr_mln": 45.04
+        }
+      ]
+    },
+    {
+      "symbol": "BUXL",
+      "company_name": "Buxly Paints Limited",
+      "sector": "Materials",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 295.54,
+      "market_cap_pkr_mln": 473.52,
+      "long_term_inv_pkr_mln": 3.39,
+      "short_term_inv_pkr_mln": 0.0,
+      "total_investments_pkr_mln": 3.39,
+      "investments_to_mcap_pct": 0.72,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 0,
+      "top_holdings": []
+    },
+    {
+      "symbol": "AKBL",
+      "company_name": "Askari Bank Limited",
+      "sector": "Financials",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 110.1,
+      "market_cap_pkr_mln": 179205.85,
+      "long_term_inv_pkr_mln": 1196.7,
+      "short_term_inv_pkr_mln": 0.0,
+      "total_investments_pkr_mln": 1196.7,
+      "investments_to_mcap_pct": 0.67,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 2,
+      "top_holdings": [
+        {
+          "name": "Askari Currency Exchange (Private) Limited",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 1000.0
+        },
+        {
+          "name": "Foundation Securities (Private) Limited",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 196.7
+        }
+      ]
+    },
+    {
+      "symbol": "CJPL",
+      "company_name": "Crescent Jute Products Limited",
+      "sector": "JUTE",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 13.3,
+      "market_cap_pkr_mln": 307.5,
+      "long_term_inv_pkr_mln": 0.0,
+      "short_term_inv_pkr_mln": 1.68,
+      "total_investments_pkr_mln": 1.68,
+      "investments_to_mcap_pct": 0.55,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 3,
+      "top_holdings": [
+        {
+          "name": "Shakarganj Limited",
+          "psx_symbol": "SML",
+          "category": "listed_equity",
+          "value_pkr_mln": 1.51
+        },
+        {
+          "name": "Thal Limited",
+          "psx_symbol": "THALL",
+          "category": "listed_equity",
+          "value_pkr_mln": 0.16
+        },
+        {
+          "name": "Shahzad Textile Mills Limited",
+          "psx_symbol": "SZTM",
+          "category": "listed_equity",
+          "value_pkr_mln": 0.0
+        }
+      ]
+    },
+    {
+      "symbol": "IMAGE",
+      "company_name": "Image Pakistan Limited",
+      "sector": "Consumer Discretionary",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 21.04,
+      "market_cap_pkr_mln": 5086.56,
+      "long_term_inv_pkr_mln": 26.11,
+      "short_term_inv_pkr_mln": 0.0,
+      "total_investments_pkr_mln": 26.11,
+      "investments_to_mcap_pct": 0.51,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 4,
+      "top_holdings": [
+        {
+          "name": "Image Tech Limited",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 19.98
+        },
+        {
+          "name": "Image Global Limited",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 4.0
+        },
+        {
+          "name": "Image International Ltd.",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 1.2
+        }
+      ]
+    },
+    {
+      "symbol": "KOHTM",
+      "company_name": "Kohat Textile Mills Limited",
+      "sector": "TEXTILE SPINNING",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 89.11,
+      "market_cap_pkr_mln": 1867.22,
+      "long_term_inv_pkr_mln": 9.22,
+      "short_term_inv_pkr_mln": 0.0,
+      "total_investments_pkr_mln": 9.22,
+      "investments_to_mcap_pct": 0.49,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 0,
+      "top_holdings": []
+    },
+    {
+      "symbol": "CPHL",
+      "company_name": "Engro Polymer & Chemicals Limited",
+      "sector": "Healthcare",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 59.96,
+      "market_cap_pkr_mln": 14875.11,
+      "long_term_inv_pkr_mln": 0.0,
+      "short_term_inv_pkr_mln": 66.5,
+      "total_investments_pkr_mln": 66.5,
+      "investments_to_mcap_pct": 0.45,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 2,
+      "top_holdings": [
+        {
+          "name": "ZAREA LIMITED",
+          "psx_symbol": "ZAL",
+          "category": "listed_equity",
+          "value_pkr_mln": 63.34
+        },
+        {
+          "name": "ENGRO POLYMER & CHEMICALS LIMITED",
+          "psx_symbol": "EPCL",
+          "category": "listed_equity",
+          "value_pkr_mln": 3.15
+        }
+      ]
+    },
+    {
+      "symbol": "ACPL",
+      "company_name": "Attock Cement Pakistan Limited",
+      "sector": "Materials",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 245.0,
+      "market_cap_pkr_mln": 36445.63,
+      "long_term_inv_pkr_mln": 86.94,
+      "short_term_inv_pkr_mln": 0.0,
+      "total_investments_pkr_mln": 86.94,
+      "investments_to_mcap_pct": 0.24,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 1,
+      "top_holdings": [
+        {
+          "name": "Attock Information Technology Services (Private) Limited",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 86.94
+        }
+      ]
+    },
+    {
+      "symbol": "KOHP",
+      "company_name": "Kohinoor Power Company Limited",
+      "sector": "Consumer Discretionary",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 22.01,
+      "market_cap_pkr_mln": 268.25,
+      "long_term_inv_pkr_mln": 0.0,
+      "short_term_inv_pkr_mln": 0.53,
+      "total_investments_pkr_mln": 0.53,
+      "investments_to_mcap_pct": 0.2,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 3,
+      "top_holdings": [
+        {
+          "name": "Ghani Global Glass Limited",
+          "psx_symbol": "GGGL",
+          "category": "listed_equity",
+          "value_pkr_mln": 0.48
+        },
+        {
+          "name": "Nishat Chunian Power Limited",
+          "psx_symbol": "NCPL",
+          "category": "listed_equity",
+          "value_pkr_mln": 0.05
+        },
+        {
+          "name": "First National Equities Limited",
+          "psx_symbol": "FNEL",
+          "category": "listed_equity",
+          "value_pkr_mln": 0.0
+        }
+      ]
+    },
+    {
+      "symbol": "MEBL",
+      "company_name": "Meezan Bank Limited",
+      "sector": "Financials",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 535.67,
+      "market_cap_pkr_mln": 1019057.83,
+      "long_term_inv_pkr_mln": 1927.74,
+      "short_term_inv_pkr_mln": 0.0,
+      "total_investments_pkr_mln": 1927.74,
+      "investments_to_mcap_pct": 0.19,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 10,
+      "top_holdings": [
+        {
+          "name": "Meezan Exchange Company (Private) Limited",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 1000.0
+        },
+        {
+          "name": "Al Meezan Mutual Fund",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 312.37
+        },
+        {
+          "name": "Meezan Islamic Fund",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 225.08
+        }
+      ]
+    },
+    {
+      "symbol": "JUBS",
+      "company_name": "Jubilee Spinning & Weaving Mills Limited",
+      "sector": "Consumer Discretionary",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 69.7,
+      "market_cap_pkr_mln": 1710.01,
+      "long_term_inv_pkr_mln": 2.92,
+      "short_term_inv_pkr_mln": 0.0,
+      "total_investments_pkr_mln": 2.92,
+      "investments_to_mcap_pct": 0.17,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 5,
+      "top_holdings": [
+        {
+          "name": "Crescent Spinning Mills Limited",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 0.29
+        },
+        {
+          "name": "Crescent Industrial Chemicals Limited",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 0.18
+        },
+        {
+          "name": "Texmac Services (Private) Limited",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 0.05
+        }
+      ]
+    },
+    {
+      "symbol": "HADC",
+      "company_name": "Haydari Construction Company Limited",
+      "sector": "",
+      "is_financial_sector": false,
+      "period_label": "FY2016",
+      "spot_price_pkr": null,
+      "market_cap_pkr_mln": 105.66,
+      "long_term_inv_pkr_mln": 0.17,
+      "short_term_inv_pkr_mln": 0.0,
+      "total_investments_pkr_mln": 0.17,
+      "investments_to_mcap_pct": 0.16,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 2,
+      "top_holdings": [
+        {
+          "name": "Dawood Hercules Limited",
+          "psx_symbol": "ENGROH",
+          "category": "listed_equity",
+          "value_pkr_mln": 0.13
+        },
+        {
+          "name": "Habib Sugar Mills Limited",
+          "psx_symbol": "HABSM",
+          "category": "listed_equity",
+          "value_pkr_mln": 0.0
+        }
+      ]
+    },
+    {
+      "symbol": "FCEPL",
+      "company_name": "FrieslandCampina Engro Pakistan Limited",
+      "sector": "FOOD & PERSONAL CARE PRODUCTS",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 143.2,
+      "market_cap_pkr_mln": 108504.01,
+      "long_term_inv_pkr_mln": 0.0,
+      "short_term_inv_pkr_mln": 140.0,
+      "total_investments_pkr_mln": 140.0,
+      "investments_to_mcap_pct": 0.13,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 1,
+      "top_holdings": [
+        {
+          "name": "Term deposit receipts",
+          "psx_symbol": null,
+          "category": "term_deposit",
+          "value_pkr_mln": 140.0
+        }
+      ]
+    },
+    {
+      "symbol": "FFBL",
+      "company_name": "Fauji Fertilizer Bin Qasim Limited",
+      "sector": "Fertilizer",
+      "is_financial_sector": false,
+      "period_label": "FY2023",
+      "spot_price_pkr": null,
+      "market_cap_pkr_mln": 114800000.0,
+      "long_term_inv_pkr_mln": 25139.28,
+      "short_term_inv_pkr_mln": 33685.52,
+      "total_investments_pkr_mln": 58824.8,
+      "investments_to_mcap_pct": 0.05,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 5,
+      "top_holdings": [
+        {
+          "name": "Islamic fund",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 20693.32
+        },
+        {
+          "name": "Money market funds",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 12992.17
+        },
+        {
+          "name": "Askari Bank Limited",
+          "psx_symbol": "AKBL",
+          "category": "listed_equity",
+          "value_pkr_mln": 5230.99
+        }
+      ]
+    },
+    {
+      "symbol": "DCL",
+      "company_name": "Dewan Cement Limited",
+      "sector": "Materials",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 9.38,
+      "market_cap_pkr_mln": 5147.31,
+      "long_term_inv_pkr_mln": 0.0,
+      "short_term_inv_pkr_mln": 0.88,
+      "total_investments_pkr_mln": 0.88,
+      "investments_to_mcap_pct": 0.02,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 3,
+      "top_holdings": [
+        {
+          "name": "BankIslami Pakistan Limited",
+          "psx_symbol": "BIPL",
+          "category": "listed_equity",
+          "value_pkr_mln": 0.64
+        },
+        {
+          "name": "Faysal Bank Limited",
+          "psx_symbol": "FABL",
+          "category": "listed_equity",
+          "value_pkr_mln": 0.18
+        },
+        {
+          "name": "Samba Bank Limited",
+          "psx_symbol": "SBL",
+          "category": "listed_equity",
+          "value_pkr_mln": 0.06
+        }
+      ]
+    },
+    {
+      "symbol": "ENGRO",
+      "company_name": "Engro Corporation Limited",
+      "sector": "",
+      "is_financial_sector": false,
+      "period_label": "FY2023",
+      "spot_price_pkr": null,
+      "market_cap_pkr_mln": null,
+      "long_term_inv_pkr_mln": 34485.32,
+      "short_term_inv_pkr_mln": 70080.03,
+      "total_investments_pkr_mln": 104565.35,
+      "investments_to_mcap_pct": null,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 8,
+      "top_holdings": [
+        {
+          "name": "Mutual fund units - Conventional / Islamic",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 31047.65
+        },
+        {
+          "name": "FrieslandCampina Engro Pakistan Limited",
+          "psx_symbol": "FCEPL",
+          "category": "listed_equity",
+          "value_pkr_mln": 28885.5
+        },
+        {
+          "name": "Fixed income placements / Term deposit receipts",
+          "psx_symbol": null,
+          "category": "term_deposit",
+          "value_pkr_mln": 20557.46
+        }
+      ]
+    },
+    {
+      "symbol": "MMBLTFC",
+      "company_name": "Mobilink Microfinance Bank Limited",
+      "sector": "",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": null,
+      "market_cap_pkr_mln": null,
+      "long_term_inv_pkr_mln": 95281.45,
+      "short_term_inv_pkr_mln": 0.0,
+      "total_investments_pkr_mln": 95281.45,
+      "investments_to_mcap_pct": null,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 4,
+      "top_holdings": [
+        {
+          "name": "Market Treasury Bills",
+          "psx_symbol": null,
+          "category": "govt_securities",
+          "value_pkr_mln": 85427.18
+        },
+        {
+          "name": "Pakistan Investment Bonds",
+          "psx_symbol": null,
+          "category": "govt_securities",
+          "value_pkr_mln": 7634.48
+        },
+        {
+          "name": "Pakistan Investment Bonds",
+          "psx_symbol": null,
+          "category": "govt_securities",
+          "value_pkr_mln": 1716.39
+        }
+      ]
+    },
+    {
+      "symbol": "DAWH",
+      "company_name": "Dawood Hercules Corporation Limited",
+      "sector": "",
+      "is_financial_sector": false,
+      "period_label": "FY2023",
+      "spot_price_pkr": null,
+      "market_cap_pkr_mln": null,
+      "long_term_inv_pkr_mln": 34485.32,
+      "short_term_inv_pkr_mln": 8550.1,
+      "total_investments_pkr_mln": 43035.42,
+      "investments_to_mcap_pct": null,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 6,
+      "top_holdings": [
+        {
+          "name": "FrieslandCampina Engro Pakistan Limited",
+          "psx_symbol": "FCEPL",
+          "category": "listed_equity",
+          "value_pkr_mln": 28885.5
+        },
+        {
+          "name": "Quoted shares",
+          "psx_symbol": null,
+          "category": "listed_equity",
+          "value_pkr_mln": 7914.53
+        },
+        {
+          "name": "Sindh Engro Coal Mining Company Limited",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 4996.84
+        }
+      ]
+    },
+    {
+      "symbol": "ICI",
+      "company_name": "ICI Pakistan Limited",
+      "sector": "",
+      "is_financial_sector": false,
+      "period_label": "FY2022",
+      "spot_price_pkr": null,
+      "market_cap_pkr_mln": null,
+      "long_term_inv_pkr_mln": 4466.96,
+      "short_term_inv_pkr_mln": 0.0,
+      "total_investments_pkr_mln": 4466.96,
+      "investments_to_mcap_pct": null,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 3,
+      "top_holdings": [
+        {
+          "name": "NutriCo Morinaga (Private) Limited",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 3963.98
+        },
+        {
+          "name": "ICI Pakistan PowerGen Limited",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 500.48
+        },
+        {
+          "name": "Arabian Sea Country Club Limited",
+          "psx_symbol": null,
+          "category": "other",
+          "value_pkr_mln": 2.5
+        }
+      ]
+    },
+    {
+      "symbol": "IGIIL",
+      "company_name": "IGI Holdings Limited",
+      "sector": "",
+      "is_financial_sector": false,
+      "period_label": "FY2015",
+      "spot_price_pkr": null,
+      "market_cap_pkr_mln": null,
+      "long_term_inv_pkr_mln": 2600.86,
+      "short_term_inv_pkr_mln": 0.0,
+      "total_investments_pkr_mln": 2600.86,
+      "investments_to_mcap_pct": null,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 2,
+      "top_holdings": [
+        {
+          "name": "Packages Limited",
+          "psx_symbol": "PKGS",
+          "category": "listed_equity",
+          "value_pkr_mln": 1871.01
+        },
+        {
+          "name": "IGI Life Insurance Limited",
+          "psx_symbol": "IGIL",
+          "category": "listed_equity",
+          "value_pkr_mln": 729.85
+        }
+      ]
+    },
+    {
+      "symbol": "CYAN",
+      "company_name": "Cyan Limited",
+      "sector": "",
+      "is_financial_sector": false,
+      "period_label": "FY2024",
+      "spot_price_pkr": null,
+      "market_cap_pkr_mln": null,
+      "long_term_inv_pkr_mln": 779.08,
+      "short_term_inv_pkr_mln": 1420.58,
+      "total_investments_pkr_mln": 2199.66,
+      "investments_to_mcap_pct": null,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 21,
+      "top_holdings": [
+        {
+          "name": "Dawood Lawrencepur Limited",
+          "psx_symbol": "DLL",
+          "category": "listed_equity",
+          "value_pkr_mln": 779.08
+        },
+        {
+          "name": "MCB Bank Limited",
+          "psx_symbol": "MCB",
+          "category": "listed_equity",
+          "value_pkr_mln": 451.03
+        },
+        {
+          "name": "United Bank Limited",
+          "psx_symbol": "UBL",
+          "category": "listed_equity",
+          "value_pkr_mln": 305.42
+        }
+      ]
+    },
+    {
+      "symbol": "MCBAH",
+      "company_name": "MCB - Arif Habib Savings and Investments Limited",
+      "sector": "",
+      "is_financial_sector": false,
+      "period_label": "FY2022",
+      "spot_price_pkr": null,
+      "market_cap_pkr_mln": null,
+      "long_term_inv_pkr_mln": 605.9,
+      "short_term_inv_pkr_mln": 508.91,
+      "total_investments_pkr_mln": 1114.81,
+      "investments_to_mcap_pct": null,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 14,
+      "top_holdings": [
+        {
+          "name": "Pakistan Income Fund",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 388.25
+        },
+        {
+          "name": "Alhamra Islamic Pension Fund - Equity Sub-Fund",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 195.06
+        },
+        {
+          "name": "MCB Pakistan Fixed Return Fund (MCB Pakistan Fixed Return Pl",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 170.12
+        }
+      ]
+    },
+    {
+      "symbol": "GTECH",
+      "company_name": "G3 Technologies Limited",
+      "sector": "",
+      "is_financial_sector": false,
+      "period_label": "FY2022",
+      "spot_price_pkr": null,
+      "market_cap_pkr_mln": null,
+      "long_term_inv_pkr_mln": 425.19,
+      "short_term_inv_pkr_mln": 659.0,
+      "total_investments_pkr_mln": 1084.19,
+      "investments_to_mcap_pct": null,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 2,
+      "top_holdings": [
+        {
+          "name": "Term deposits receipts - TDRs",
+          "psx_symbol": null,
+          "category": "term_deposit",
+          "value_pkr_mln": 659.0
+        },
+        {
+          "name": "Ghani Chemical Industries Limited",
+          "psx_symbol": "GCIL",
+          "category": "listed_equity",
+          "value_pkr_mln": 425.19
+        }
+      ]
+    },
+    {
+      "symbol": "HCL",
+      "company_name": "Hallmark Company Limited",
+      "sector": "",
+      "is_financial_sector": false,
+      "period_label": "FY2024",
+      "spot_price_pkr": null,
+      "market_cap_pkr_mln": null,
+      "long_term_inv_pkr_mln": 626.4,
+      "short_term_inv_pkr_mln": 0.0,
+      "total_investments_pkr_mln": 626.4,
+      "investments_to_mcap_pct": null,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 1,
+      "top_holdings": [
+        {
+          "name": "Supernet Limited",
+          "psx_symbol": "GEMSPNL",
+          "category": "listed_equity",
+          "value_pkr_mln": 626.4
+        }
+      ]
+    },
+    {
+      "symbol": "BIPLS",
+      "company_name": "BIPL Securities Limited",
+      "sector": "",
+      "is_financial_sector": false,
+      "period_label": "FY2021",
+      "spot_price_pkr": null,
+      "market_cap_pkr_mln": null,
+      "long_term_inv_pkr_mln": 264.24,
+      "short_term_inv_pkr_mln": 205.59,
+      "total_investments_pkr_mln": 469.83,
+      "investments_to_mcap_pct": null,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 9,
+      "top_holdings": [
+        {
+          "name": "Al Jomaih Power Limited",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 241.82
+        },
+        {
+          "name": "Pakistan State Oil Company Limited",
+          "psx_symbol": "PSO",
+          "category": "listed_equity",
+          "value_pkr_mln": 88.76
+        },
+        {
+          "name": "Pakistan Aluminium Beverage Cans Limited",
+          "psx_symbol": "PABC",
+          "category": "listed_equity",
+          "value_pkr_mln": 68.48
+        }
+      ]
+    },
+    {
+      "symbol": "FUDLM",
+      "company_name": "First UDL Modaraba",
+      "sector": "",
+      "is_financial_sector": false,
+      "period_label": "FY2023",
+      "spot_price_pkr": null,
+      "market_cap_pkr_mln": null,
+      "long_term_inv_pkr_mln": 81.9,
+      "short_term_inv_pkr_mln": 246.78,
+      "total_investments_pkr_mln": 328.68,
+      "investments_to_mcap_pct": null,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 14,
+      "top_holdings": [
+        {
+          "name": "HBL Islamic Money Market Fund - HBL AMC",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 180.41
+        },
+        {
+          "name": "Term deposit receipts",
+          "psx_symbol": null,
+          "category": "term_deposit",
+          "value_pkr_mln": 50.0
+        },
+        {
+          "name": "The Searle Company Limited",
+          "psx_symbol": "SEARL",
+          "category": "listed_equity",
+          "value_pkr_mln": 39.02
+        }
+      ]
+    },
+    {
+      "symbol": "EFGH",
+      "company_name": "EFG Hermes Pakistan Limited",
+      "sector": "",
+      "is_financial_sector": false,
+      "period_label": "FY2023",
+      "spot_price_pkr": null,
+      "market_cap_pkr_mln": null,
+      "long_term_inv_pkr_mln": 21.26,
+      "short_term_inv_pkr_mln": 283.14,
+      "total_investments_pkr_mln": 304.4,
+      "investments_to_mcap_pct": null,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 4,
+      "top_holdings": [
+        {
+          "name": "Investment in Government Securities - Treasury Bills",
+          "psx_symbol": null,
+          "category": "govt_securities",
+          "value_pkr_mln": 283.14
+        },
+        {
+          "name": "Pakistan Stock Exchange Ltd.",
+          "psx_symbol": "PSX",
+          "category": "listed_equity",
+          "value_pkr_mln": 16.17
+        },
+        {
+          "name": "LSE Ventures Limited",
+          "psx_symbol": "LSEVL",
+          "category": "listed_equity",
+          "value_pkr_mln": 4.02
+        }
+      ]
+    },
+    {
+      "symbol": "JSGBETF",
+      "company_name": "JS Global Banking Sector Exchange Traded Fund",
+      "sector": "EXCHANGE TRADED FUNDS",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 37.68,
+      "market_cap_pkr_mln": 0.03,
+      "long_term_inv_pkr_mln": 0.0,
+      "short_term_inv_pkr_mln": 263.23,
+      "total_investments_pkr_mln": 263.23,
+      "investments_to_mcap_pct": null,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 8,
+      "top_holdings": [
+        {
+          "name": "Bank of Punjab",
+          "psx_symbol": "BOP",
+          "category": "listed_equity",
+          "value_pkr_mln": 64.62
+        },
+        {
+          "name": "National Bank of Pakistan",
+          "psx_symbol": "NBP",
+          "category": "listed_equity",
+          "value_pkr_mln": 39.62
+        },
+        {
+          "name": "Habib Bank Limited",
+          "psx_symbol": "HBL",
+          "category": "listed_equity",
+          "value_pkr_mln": 28.0
+        }
+      ]
+    },
+    {
+      "symbol": "GHNL",
+      "company_name": "Ghandhara Nissan Limited",
+      "sector": "",
+      "is_financial_sector": false,
+      "period_label": "FY2022",
+      "spot_price_pkr": null,
+      "market_cap_pkr_mln": null,
+      "long_term_inv_pkr_mln": 222.91,
+      "short_term_inv_pkr_mln": 0.0,
+      "total_investments_pkr_mln": 222.91,
+      "investments_to_mcap_pct": null,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 2,
+      "top_holdings": [
+        {
+          "name": "Ghandhara Industries Limited",
+          "psx_symbol": "GHNI",
+          "category": "listed_equity",
+          "value_pkr_mln": 1284.66
+        },
+        {
+          "name": "Ghandhara DF (Private) Limited",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 150.0
+        }
+      ]
+    },
+    {
+      "symbol": "DDCI",
+      "company_name": "Dadabhoy Cement Industries Limited",
+      "sector": "",
+      "is_financial_sector": false,
+      "period_label": "FY2020",
+      "spot_price_pkr": null,
+      "market_cap_pkr_mln": null,
+      "long_term_inv_pkr_mln": 0.0,
+      "short_term_inv_pkr_mln": 118.58,
+      "total_investments_pkr_mln": 118.58,
+      "investments_to_mcap_pct": null,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 0,
+      "top_holdings": []
+    },
+    {
+      "symbol": "DMTX",
+      "company_name": "D.M. Textile Mills Limited",
+      "sector": "",
+      "is_financial_sector": false,
+      "period_label": "FY2024",
+      "spot_price_pkr": null,
+      "market_cap_pkr_mln": null,
+      "long_term_inv_pkr_mln": 7.53,
+      "short_term_inv_pkr_mln": 94.47,
+      "total_investments_pkr_mln": 102.0,
+      "investments_to_mcap_pct": null,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 3,
+      "top_holdings": [
+        {
+          "name": "DM Ventures",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 92.95
+        },
+        {
+          "name": "Long term investment",
+          "psx_symbol": null,
+          "category": "other",
+          "value_pkr_mln": 7.53
+        },
+        {
+          "name": "Fixed deposit certificate",
+          "psx_symbol": null,
+          "category": "term_deposit",
+          "value_pkr_mln": 1.52
+        }
+      ]
+    },
+    {
+      "symbol": "IGIBL",
+      "company_name": "IGI Investment Bank Limited",
+      "sector": "",
+      "is_financial_sector": false,
+      "period_label": "FY2016",
+      "spot_price_pkr": null,
+      "market_cap_pkr_mln": null,
+      "long_term_inv_pkr_mln": 62.34,
+      "short_term_inv_pkr_mln": 10.02,
+      "total_investments_pkr_mln": 72.36,
+      "investments_to_mcap_pct": null,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 7,
+      "top_holdings": [
+        {
+          "name": "New Allied Electronics Industries (Private) Limited - Sukuk",
+          "psx_symbol": null,
+          "category": "sukuk_tfc",
+          "value_pkr_mln": 49.24
+        },
+        {
+          "name": "Azgard Nine Limited IV",
+          "psx_symbol": null,
+          "category": "sukuk_tfc",
+          "value_pkr_mln": 28.18
+        },
+        {
+          "name": "Agritech Limited I",
+          "psx_symbol": null,
+          "category": "sukuk_tfc",
+          "value_pkr_mln": 19.98
+        }
+      ]
+    },
+    {
+      "symbol": "GEMBLUEX",
+      "company_name": "Blue Ex Limited",
+      "sector": "",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": null,
+      "market_cap_pkr_mln": null,
+      "long_term_inv_pkr_mln": 48.22,
+      "short_term_inv_pkr_mln": 0.67,
+      "total_investments_pkr_mln": 48.89,
+      "investments_to_mcap_pct": null,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 4,
+      "top_holdings": [
+        {
+          "name": "Term Deposit Receipt (TDR 3 years)",
+          "psx_symbol": null,
+          "category": "term_deposit",
+          "value_pkr_mln": 25.79
+        },
+        {
+          "name": "Universal Freight Systems (Private) Limited",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 12.43
+        },
+        {
+          "name": "Shyp Guru (Private) Limited",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 10.0
+        }
+      ]
+    },
+    {
+      "symbol": "ARM",
+      "company_name": "Allied Rental Modaraba",
+      "sector": "",
+      "is_financial_sector": false,
+      "period_label": "FY2023",
+      "spot_price_pkr": null,
+      "market_cap_pkr_mln": null,
+      "long_term_inv_pkr_mln": 0.0,
+      "short_term_inv_pkr_mln": 31.93,
+      "total_investments_pkr_mln": 31.93,
+      "investments_to_mcap_pct": null,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 1,
+      "top_holdings": [
+        {
+          "name": "Mutual Fund",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 31.93
+        }
+      ]
+    },
+    {
+      "symbol": "KASBM",
+      "company_name": "KASB Modaraba",
+      "sector": "",
+      "is_financial_sector": false,
+      "period_label": "FY2022",
+      "spot_price_pkr": null,
+      "market_cap_pkr_mln": null,
+      "long_term_inv_pkr_mln": 0.0,
+      "short_term_inv_pkr_mln": 29.28,
+      "total_investments_pkr_mln": 29.28,
+      "investments_to_mcap_pct": null,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 2,
+      "top_holdings": [
+        {
+          "name": "Meezan Bank Ltd - Additional Tier 1 Capital",
+          "psx_symbol": null,
+          "category": "sukuk_tfc",
+          "value_pkr_mln": 20.71
+        },
+        {
+          "name": "Thal Limited",
+          "psx_symbol": "THALL",
+          "category": "listed_equity",
+          "value_pkr_mln": 4.44
+        }
+      ]
+    },
+    {
+      "symbol": "AKDCL",
+      "company_name": "AKD Capital Limited",
+      "sector": "",
+      "is_financial_sector": false,
+      "period_label": "FY2020",
+      "spot_price_pkr": null,
+      "market_cap_pkr_mln": null,
+      "long_term_inv_pkr_mln": 20.84,
+      "short_term_inv_pkr_mln": 0.0,
+      "total_investments_pkr_mln": 20.84,
+      "investments_to_mcap_pct": null,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 2,
+      "top_holdings": [
+        {
+          "name": "Javedan Corporation Limited",
+          "psx_symbol": "JVDC",
+          "category": "listed_equity",
+          "value_pkr_mln": 20.74
+        },
+        {
+          "name": "Creek Developers (Private) Limited",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 0.1
+        }
+      ]
+    },
+    {
+      "symbol": "FCONM",
+      "company_name": "Crescent Modaraba",
+      "sector": "",
+      "is_financial_sector": false,
+      "period_label": "FY2017",
+      "spot_price_pkr": null,
+      "market_cap_pkr_mln": 7.69,
+      "long_term_inv_pkr_mln": 0.0,
+      "short_term_inv_pkr_mln": 16.13,
+      "total_investments_pkr_mln": 16.13,
+      "investments_to_mcap_pct": null,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 0,
+      "top_holdings": []
+    },
+    {
+      "symbol": "HSM",
+      "company_name": "Habib Sugar Mills Limited",
+      "sector": "",
+      "is_financial_sector": false,
+      "period_label": "FY2021",
+      "spot_price_pkr": null,
+      "market_cap_pkr_mln": null,
+      "long_term_inv_pkr_mln": 0.0,
+      "short_term_inv_pkr_mln": 7.59,
+      "total_investments_pkr_mln": 7.59,
+      "investments_to_mcap_pct": null,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 20,
+      "top_holdings": [
+        {
+          "name": "Fauji Cement Company Limited",
+          "psx_symbol": "FCCL",
+          "category": "listed_equity",
+          "value_pkr_mln": 1.81
+        },
+        {
+          "name": "Fauji Foods Limited",
+          "psx_symbol": "FFL",
+          "category": "listed_equity",
+          "value_pkr_mln": 1.65
+        },
+        {
+          "name": "D.G. Khan Cement Company Limited",
+          "psx_symbol": "DGKC",
+          "category": "listed_equity",
+          "value_pkr_mln": 0.88
+        }
+      ]
+    },
+    {
+      "symbol": "BAPL",
+      "company_name": "Bawany Air Products Limited",
+      "sector": "Materials",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 6.32,
+      "market_cap_pkr_mln": 11421.05,
+      "long_term_inv_pkr_mln": 0.0,
+      "short_term_inv_pkr_mln": 0.1,
+      "total_investments_pkr_mln": 0.1,
+      "investments_to_mcap_pct": 0.0,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 0,
+      "top_holdings": []
+    },
+    {
+      "symbol": "CLOV",
+      "company_name": "Clover Pakistan Limited",
+      "sector": "Consumer Non-Cyclicals",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 5.47,
+      "market_cap_pkr_mln": 2833.82,
+      "long_term_inv_pkr_mln": 0.03,
+      "short_term_inv_pkr_mln": 0.0,
+      "total_investments_pkr_mln": 0.03,
+      "investments_to_mcap_pct": 0.0,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 1,
+      "top_holdings": [
+        {
+          "name": "Mutual funds",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 0.03
+        }
+      ]
+    }
+  ]
+}
