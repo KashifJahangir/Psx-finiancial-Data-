@@ -491,7 +491,10 @@ def fetch_psx_screener_bulk() -> dict[str, dict]:
     return bulk
 
 
-def scrape_index_rebalancing_history(out_path: str = "data/index_constituents_history.json") -> dict:
+def scrape_index_rebalancing_history(
+    out_path: str = "data/index_constituents_history.json",
+    valid_symbols: set[str] | None = None,
+) -> dict:
     # Skip if already refreshed within the last 7 days to keep batch runs fast
     if os.path.exists(out_path):
         age_days = (time.time() - os.path.getmtime(out_path)) / 86400.0
@@ -505,6 +508,23 @@ def scrape_index_rebalancing_history(out_path: str = "data/index_constituents_hi
         "KSE30": "https://www.psx.com.pk/psx/product-and-services/indices/kse-30-index",
         "KMI30": "https://www.psx.com.pk/psx/product-and-services/indices/kmi-30-index",
     }
+    stop_words = {
+        "THE", "AND", "FOR", "WITH", "FROM", "THAT", "THIS", "INTO", "OVER", "UNDER",
+        "PSX", "KSE", "KMI", "ALL", "INDEX", "NOTICE", "REVIEW", "PERIOD", "CLOSE",
+        "END", "DATE", "LIST", "OF", "IN", "ON", "TO", "AT", "BY", "AS", "OR", "AN",
+        "BANKS", "BOARD", "CEMENT", "FOOD", "FUND", "GAS", "MUTUAL", "OIL", "POWER",
+        "SHARE", "SHARES", "TOTAL", "MARKET", "CAPITAL", "FREE", "FLOAT", "SECTOR",
+        "LIMITED", "LTD", "PAKISTAN", "STOCK", "EXCHANGE", "RECOMPOSITION", "EFFECT",
+        "EFFECTIVE", "ADDED", "REMOVED", "INCOMING", "OUTGOING", "INCLUDED", "EXCLUDED",
+    }
+    valid_set = {s.upper() for s in valid_symbols} if valid_symbols else None
+
+    def extract_valid_tickers(segment: str) -> list[str]:
+        raw = set(re.findall(r"\b[A-Z][A-Z0-9]{1,9}\b", segment or ""))
+        if valid_set:
+            return sorted(tok for tok in raw if tok in valid_set and tok not in stop_words)[:35]
+        return sorted(tok for tok in raw if tok not in stop_words and len(tok) >= 2)[:35]
+
     history: dict = {
         "updated_at_utc": datetime.now(timezone.utc).isoformat(),
         "indices": {},
@@ -524,7 +544,7 @@ def scrape_index_rebalancing_history(out_path: str = "data/index_constituents_hi
 
         events = []
         for label, pdf_url in pdf_notices[:4]:
-            dt_m = re.search(r"(\d{1,2}[-/][A-Za-z]+[-/]20\d{2})", label)
+            dt_m = re.search(r"(\d{1,2}[-/\s][A-Za-z]{3,9}[-/\s]20\d{2}|[A-Za-z]{3,9}[-/\s]20\d{2})", f"{label} {pdf_url}")
             eff_date = standardize_date(dt_m.group(1)) if dt_m else None
             added, removed = [], []
 
@@ -535,14 +555,22 @@ def scrape_index_rebalancing_history(out_path: str = "data/index_constituents_hi
                         doc = fitz.open(stream=pdf_r.content, filetype="pdf")
                         txt = "\n".join(doc[i].get_text("text") for i in range(min(3, len(doc))))
                         doc.close()
+                        if not eff_date:
+                            pdf_dt = re.search(
+                                r"(?:w\.e\.f\.?|effective\s+(?:from)?|as\s+of)\s*[:\-]?\s*(\d{1,2}[-/\s][A-Za-z]{3,9}[-/\s]20\d{2}|[A-Za-z]{3,9}\s+\d{1,2},?\s+20\d{2})",
+                                txt,
+                                re.I,
+                            )
+                            if pdf_dt:
+                                eff_date = standardize_date(pdf_dt.group(1))
                         inc_m = re.search(r"(?:Incoming|Added|Included)(.*?)(?:Outgoing|Excluded|Removed|$)", txt, re.I | re.S)
                         out_m = re.search(r"(?:Outgoing|Excluded|Removed)(.*?)$", txt, re.I | re.S)
                         if inc_m:
-                            added = sorted(set(re.findall(r"\b[A-Z]{2,7}\b", inc_m.group(1))))[:35]
+                            added = extract_valid_tickers(inc_m.group(1))
                         if out_m:
-                            removed = sorted(set(re.findall(r"\b[A-Z]{2,7}\b", out_m.group(1))))[:35]
-                    except Exception:
-                        pass
+                            removed = extract_valid_tickers(out_m.group(1))
+                    except Exception as exc:
+                        print(f"[Index History] PDF parse warning ({idx_name}): {exc}")
 
             events.append({
                 "notice_title": label,
@@ -656,7 +684,7 @@ def main():
         print(f"Added {added_hist} historical/delisted tickers.")
 
     # 2. Index rebalancing history (cached 7 days)
-    scrape_index_rebalancing_history("data/index_constituents_history.json")
+    scrape_index_rebalancing_history("data/index_constituents_history.json", valid_symbols=set(by_sym.keys()))
 
     # 3. Bulk PSX Screener snapshot
     screener_map = fetch_psx_screener_bulk()

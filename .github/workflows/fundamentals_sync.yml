@@ -1,0 +1,116 @@
+name: PSX Fundamentals Sync & SQLite DB Builder
+
+on:
+  schedule:
+    # Daily incremental backfill at 01:00 UTC (6:00 AM PKT)
+    - cron: '0 1 * * *'
+    # Full monthly PSX scrape on the 1st of every month at 03:00 UTC (8:00 AM PKT)
+    - cron: '0 3 1 * *'
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'Execution mode'
+        required: true
+        default: 'backfill'
+        type: choice
+        options:
+          - backfill
+          - full_monthly
+          - rebuild_db_only
+      batch_size:
+        description: 'Number of symbols to backfill (backfill mode)'
+        required: false
+        default: '65'
+      symbols:
+        description: 'Optional symbols (comma-separated for backfill, space-separated for full_monthly)'
+        required: false
+        default: ''
+
+concurrency:
+  group: pakx-fundamentals-sync
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  sync-fundamentals:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Resolve execution mode
+        id: resolve
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            MODE="${{ inputs.mode }}"
+          elif [ "${{ github.event.schedule }}" = "0 3 1 * *" ]; then
+            MODE="full_monthly"
+          else
+            MODE="backfill"
+          fi
+          echo "mode=$MODE" >> "$GITHUB_OUTPUT"
+          echo "Running fundamentals sync in mode=$MODE"
+
+      - name: Run Incremental Backfill (Quarterly, Dividends, Free-Float, Index History)
+        if: steps.resolve.outputs.mode == 'backfill'
+        timeout-minutes: 30
+        run: |
+          BATCH="${{ inputs.batch_size || '65' }}"
+          SYMS="${{ inputs.symbols || '' }}"
+          if [ -n "$SYMS" ]; then
+            python scripts/fundamentals/backfill_psx_fundamentals.py --input PSX_All_Fundamentals.json --symbols "$SYMS" --max-minutes 18
+          else
+            python scripts/fundamentals/backfill_psx_fundamentals.py --input PSX_All_Fundamentals.json --batch-size "$BATCH" --stale-days 14 --max-minutes 18
+          fi
+
+      - name: Run Full Monthly PSX Fundamentals Scrape
+        if: steps.resolve.outputs.mode == 'full_monthly'
+        timeout-minutes: 320
+        env:
+          SYMBOLS: ${{ inputs.symbols }}
+        run: |
+          if [ -z "$SYMBOLS" ] || [ "$SYMBOLS" = "ALL" ] || [ "$SYMBOLS" = "all" ]; then
+            python scripts/fundamentals/scrape_psx_all.py --resume
+          else
+            python scripts/fundamentals/scrape_psx_all.py --resume --symbols $SYMBOLS
+          fi
+
+      - name: Rebuild Compressed SQLite Archive (PSX_All_Fundamentals.db.gz)
+        if: always()
+        run: |
+          python scripts/fundamentals/build_fundamentals_db.py \
+            --input PSX_All_Fundamentals.json \
+            --output PSX_All_Fundamentals.db.gz
+
+      - name: Commit & Push Updated Fundamentals & SQLite DB
+        if: always()
+        run: |
+          git config --local user.name "github-actions[bot]"
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git add PSX_All_Fundamentals.json PSX_All_Fundamentals.db.gz data/index_constituents_history.json
+          if git diff --staged --quiet; then
+            echo "No changes detected."
+          else
+            git commit -m "chore(fundamentals): sync PSX fundamentals & rebuild SQLite DB (${{ steps.resolve.outputs.mode }})"
+            for i in 1 2 3; do
+              git pull --rebase origin "${{ github.ref_name }}" && git push && exit 0
+              echo "Push conflict (attempt $i/3), retrying in 5s..."
+              sleep 5
+            done
+            exit 1
+          fi

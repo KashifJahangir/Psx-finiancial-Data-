@@ -1,0 +1,153 @@
+name: Deep AI Annual-Report Extractors (Investments, Revenue, Corporate Graph)
+
+on:
+  schedule:
+    # Daily batch at 08:15 UTC (1:15 PM PKT) for pending investment portfolios until 391/391 complete
+    - cron: '15 8 * * *'
+  workflow_dispatch:
+    inputs:
+      target:
+        description: 'Extractor pipeline to run'
+        required: true
+        default: 'investments'
+        type: choice
+        options:
+          - investments
+          - revenue
+          - corporate_graph
+      year:
+        description: 'Target fiscal year (used by revenue extractor, e.g. 2025 or 2026)'
+        required: false
+        default: '2025'
+        type: string
+      scope:
+        description: 'PSX universe (used by corporate_graph: kmi30, kse100, all)'
+        required: false
+        default: 'kmi30'
+        type: choice
+        options:
+          - kmi30
+          - kse100
+          - all
+      symbols:
+        description: 'Optional comma-separated symbols (e.g. LUCK,ENGROH,OGDC)'
+        required: false
+        default: ''
+        type: string
+      limit:
+        description: 'Max pending stocks per run (default 60)'
+        required: false
+        default: '60'
+        type: string
+      workers:
+        description: 'Parallel download workers'
+        required: false
+        default: '2'
+        type: string
+      force:
+        description: 'Re-process already completed symbols?'
+        required: false
+        default: false
+        type: boolean
+
+concurrency:
+  group: pakx-deep-ai-extractors
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  run-extractor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Resolve extractor target
+        id: target
+        run: |
+          TARGET="${{ inputs.target || 'investments' }}"
+          echo "name=$TARGET" >> "$GITHUB_OUTPUT"
+          echo "Selected deep AI extractor: $TARGET"
+
+      - name: Run Investments Portfolio Extractor
+        if: steps.target.outputs.name == 'investments'
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
+        run: |
+          FORCE_FLAG=""
+          if [ "${{ inputs.force }}" = "true" ]; then FORCE_FLAG="--force"; fi
+          python scripts/extractors/extract_psx_investments.py \
+            --symbols "${{ inputs.symbols || '' }}" \
+            --limit "${{ inputs.limit || '60' }}" \
+            --workers "${{ inputs.workers || '2' }}" \
+            $FORCE_FLAG
+
+      - name: Run Revenue Breakdown Extractor
+        if: steps.target.outputs.name == 'revenue'
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
+        run: |
+          FORCE_FLAG=""
+          if [ "${{ inputs.force }}" = "true" ]; then FORCE_FLAG="--force"; fi
+          python scripts/extractors/psx_revenue_extractor.py \
+            --year "${{ inputs.year || '2025' }}" \
+            --symbols "${{ inputs.symbols || '' }}" \
+            --limit "${{ inputs.limit || '60' }}" \
+            --workers "${{ inputs.workers || '2' }}" \
+            $FORCE_FLAG
+
+      - name: Run Corporate Graph Extractor & Cleaner
+        if: steps.target.outputs.name == 'corporate_graph'
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
+        run: |
+          ARGS="--scope ${{ inputs.scope || 'kmi30' }} --workers ${{ inputs.workers || '4' }}"
+          if [ -n "${{ inputs.symbols }}" ]; then ARGS="$ARGS --symbols ${{ inputs.symbols }}"; fi
+          if [ -n "${{ inputs.limit }}" ]; then ARGS="$ARGS --limit ${{ inputs.limit }}"; fi
+          if [ "${{ inputs.force }}" = "true" ]; then ARGS="$ARGS --force"; fi
+          python scripts/extractors/psx_corporate_graph_extractor.py $ARGS
+          python scripts/extractors/clean_corporate_graph.py
+
+      - name: Upload CSV Progress Reports as Workflow Artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: extractor-reports-${{ steps.target.outputs.name }}-${{ github.run_id }}
+          path: output/*.csv
+          if-no-files-found: ignore
+
+      - name: Commit & Push Updated Extractor JSON
+        if: always()
+        run: |
+          git config --local user.name "github-actions[bot]"
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git add output/*.json || true
+          if git diff --staged --quiet; then
+            echo "No JSON updates to commit."
+          else
+            git commit -m "chore(extractors): update PSX ${{ steps.target.outputs.name }} dataset"
+            for i in 1 2 3; do
+              git pull --rebase origin "${{ github.ref_name }}" && git push && exit 0
+              echo "Push conflict (attempt $i/3), retrying in 5s..."
+              sleep 5
+            done
+            exit 1
+          fi

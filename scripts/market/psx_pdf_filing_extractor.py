@@ -18,6 +18,7 @@ import json
 import re
 from pathlib import Path
 from typing import Any, Optional
+from urllib.parse import urljoin
 
 import requests
 from bs4 import BeautifulSoup
@@ -101,6 +102,27 @@ def extract_structured_metrics(text: str) -> dict[str, Any]:
     return out
 
 
+def classify_filing_category(title: str, metrics: dict[str, Any]) -> str:
+    t = (title or "").lower()
+    if "5.6.1" in t or "5.6.4" in t or "disclosure of interest" in t or "transaction of shares" in t:
+        return "INSIDER_TRADE"
+    if "financial result" in t or "eps" in metrics:
+        return "EARNINGS"
+    if "dividend" in t or "cash_dividend_pkr" in metrics or "cash_dividend_pct" in metrics:
+        return "DIVIDEND"
+    if "bonus" in t or "right" in t or "bonus_pct" in metrics or "right_pct" in metrics:
+        return "RIGHTS_BONUS"
+    if "board meeting" in t:
+        return "BOARD_MEETING"
+    if "corporate briefing" in t or "cbs" in t:
+        return "CORPORATE_BRIEFING"
+    if "buyback" in t or "buy-back" in t or "purchase of own shares" in t:
+        return "BUYBACK"
+    if "material" in t or "discovery" in t or "acquisition" in t or "merger" in t:
+        return "MATERIAL_INFO"
+    return "OTHER"
+
+
 def extract_pdf_text_bytes(pdf_bytes: bytes, max_pages: int = 3) -> str:
     if pdfplumber is None or not pdf_bytes:
         return ""
@@ -154,9 +176,9 @@ def fetch_live_psx_filings(max_items: int = 60, max_pdfs: int = 25, timeout: int
 
             pdf_url: Optional[str] = None
             for a in tr.find_all("a", href=True):
-                href = a["href"]
+                href = a["href"].strip()
                 if "download/document" in href or href.lower().endswith(".pdf"):
-                    pdf_url = href if href.startswith("http") else f"https://dps.psx.com.pk{href}"
+                    pdf_url = urljoin("https://dps.psx.com.pk/", href)
                     break
 
             extracted_snippet = ""
@@ -174,13 +196,17 @@ def fetch_live_psx_filings(max_items: int = 60, max_pdfs: int = 25, timeout: int
                             pdf_metrics = extract_structured_metrics(full_text)
                             metrics.update({k: v for k, v in pdf_metrics.items() if v is not None})
                         pdf_downloads += 1
-                except Exception:
-                    pass
+                except Exception as exc:
+                    print(f"[psx_pdf_extractor] PDF download/parse warning ({sym}): {exc}")
+
+            category = classify_filing_category(title, metrics)
+            metrics["event_category"] = category
 
             filings.append({
                 "symbol": sym,
                 "company_name": company,
                 "date": date_str,
+                "category": category,
                 "title": title,
                 "pdf_url": pdf_url,
                 "extracted_metrics": metrics,

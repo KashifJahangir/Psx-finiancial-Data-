@@ -130,19 +130,35 @@ def build_dfc_mts_payload(assets_dir: Path, skip_remote: bool = False) -> dict[s
     month_code = expiry.strftime("%b").upper()
 
     yields_doc = load_json_safe(assets_dir / "yields.json")
-    daily_doc = load_json_safe(assets_dir / "daily_prices.json")
+    if not yields_doc:
+        yields_doc = load_json_safe(assets_dir.parent / "yields.json")
+
+    daily_doc = load_json_safe(assets_dir / "psx_daily_prices.json")
+    if not daily_doc:
+        daily_doc = load_json_safe(assets_dir / "daily_prices.json")
     stocks_map = daily_doc.get("stocks") or {}
 
     kibor_6m = 12.18
-    kibor_section = yields_doc.get("kibor") or {}
-    for k in ("KIBOR_6M_OFFER", "KIBOR_6M", "6M", "kibor_6m"):
-        val = kibor_section.get(k)
-        if isinstance(val, (int, float)) and val > 1.0:
-            kibor_6m = float(val)
-            break
-        if isinstance(val, dict) and isinstance(val.get("value"), (int, float)):
-            kibor_6m = float(val["value"])
-            break
+    kibor_source = "FALLBACK_DEFAULT"
+    macro_section = yields_doc.get("macro") or {}
+    macro_kibor = macro_section.get("kibor_6m_offer_pct")
+    if isinstance(macro_kibor, (int, float)) and macro_kibor > 1.0:
+        kibor_6m = float(macro_kibor)
+        kibor_source = "YIELDS_MACRO_KIBOR_6M"
+    else:
+        kibor_section = yields_doc.get("kibor") or {}
+        for k in ("KIBOR_6M_OFFER", "KIBOR_6M", "6M", "kibor_6m"):
+            val = kibor_section.get(k)
+            if isinstance(val, (int, float)) and val > 1.0:
+                kibor_6m = float(val)
+                kibor_source = f"YIELDS_KIBOR_{k}"
+                break
+            if isinstance(val, dict):
+                cand = val.get("offer") or val.get("value")
+                if isinstance(cand, (int, float)) and cand > 1.0:
+                    kibor_6m = float(cand)
+                    kibor_source = f"YIELDS_KIBOR_{k}"
+                    break
 
     live_spot: dict[str, float] = {}
     live_dfc: dict[str, dict[str, Any]] = {}
@@ -257,6 +273,8 @@ def build_dfc_mts_payload(assets_dir: Path, skip_remote: bool = False) -> dict[s
     return {
         "updated_at_utc": dt.datetime.now(dt.timezone.utc).isoformat(),
         "data_mode": data_mode,
+        "oi_mts_mode": "ESTIMATED_VOLUME_PROXY",
+        "kibor_source": kibor_source,
         "live_dfc_matched": live_matched_count,
         "source": (
             "PSX Live Deliverable Futures (DFC) & NCCPL MTS Monitor"

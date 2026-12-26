@@ -1,0 +1,215 @@
+name: PakX Daily Market, Macro & Intelligence Pipeline
+
+on:
+  schedule:
+    # Mon-Thu 4:15 PM PKT (11:15 UTC) — post PSX close
+    - cron: '15 11 * * 1-4'
+    # Fri 5:15 PM PKT (12:15 UTC) — post Friday PSX close
+    - cron: '15 12 * * 5'
+    # Mon-Fri 8:30 PM PKT (15:30 UTC) — evening sweep for NCCPL FIPI/LIPI & evening PDF filings
+    - cron: '30 15 * * 1-5'
+  workflow_dispatch:
+    inputs:
+      run_broker_consensus:
+        description: 'Also run Playwright Broker Consensus & Corporate Structure job?'
+        required: false
+        default: false
+        type: boolean
+      macro_cadence:
+        description: 'Macro enrichment cadence (auto, daily, weekly, all)'
+        required: false
+        default: 'auto'
+        type: choice
+        options:
+          - auto
+          - daily
+          - weekly
+          - all
+
+concurrency:
+  group: pakx-daily-market-pipeline
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  daily-market-and-macro:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+
+      - name: Install core dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Stage 1 — Scrape PSX Daily EOD Prices & 52-Week Ranges
+        id: stage_prices
+        continue-on-error: true
+        run: python scripts/market/scrape_psx_daily_prices.py
+
+      - name: Stage 2 — Refresh SBP Yields, Macro Enrichment & 15Y Timeseries
+        id: stage_macro
+        continue-on-error: true
+        env:
+          SBP_API_KEY: ${{ secrets.SBP_API_KEY }}
+        run: |
+          set -euo pipefail
+          python scripts/macro/fetch_yields.py
+
+          CADENCE="${{ inputs.macro_cadence || 'auto' }}"
+          if [ "$CADENCE" = "auto" ]; then
+            DAY_OF_MONTH=$(date -u +%d)
+            DAY_OF_WEEK=$(date -u +%u)
+            if [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ "$DAY_OF_MONTH" = "02" ] || [ "$DAY_OF_MONTH" = "16" ]; then
+              CADENCE="all"
+            elif [ "$DAY_OF_WEEK" = "5" ]; then
+              CADENCE="weekly"
+            else
+              CADENCE="daily"
+            fi
+          fi
+          echo "Running macro enrichment with cadence=$CADENCE"
+          python scripts/macro/enrich_yields_macro.py --path yields.json --cadence "$CADENCE"
+          python scripts/macro/sbp_macro_workbench_scraper.py --assets-dir data
+
+      - name: Stage 3 — Refresh PSX Intelligence, News, Debt, FIPI/LIPI & PDF Filings
+        id: stage_intel
+        continue-on-error: true
+        run: |
+          FAIL=0
+          python scripts/market/psx_intelligence_scraper.py \
+            --assets-dir data \
+            --yields-path yields.json \
+            --fundamentals PSX_All_Fundamentals.json || FAIL=1
+          python scripts/market/fipi_lipi_scraper.py --assets-dir data || FAIL=1
+          python scripts/market/psx_pdf_filing_extractor.py --assets-dir data --max-pdfs 30 || FAIL=1
+          exit $FAIL
+
+      - name: Stage 4 — Compute DFC Futures Carry & MTS Leverage (uses fresh prices & 6M KIBOR)
+        id: stage_dfc
+        continue-on-error: true
+        run: python scripts/market/psx_dfc_mts_scraper.py --assets-dir data
+
+      - name: Stage 5 — Run Data Freshness & Fallback Watchdog
+        run: python scripts/ops/data_freshness_watchdog.py --assets-dir data
+
+      - name: Publish Step Summary
+        if: always()
+        run: |
+          {
+            echo "### Daily Market Pipeline Summary"
+            echo "| Stage | Outcome |"
+            echo "|---|---|"
+            echo "| 1. Daily Prices | ${{ steps.stage_prices.outcome }} |"
+            echo "| 2. Macro & Yields | ${{ steps.stage_macro.outcome }} |"
+            echo "| 3. Intel, FIPI & Filings | ${{ steps.stage_intel.outcome }} |"
+            echo "| 4. DFC & MTS | ${{ steps.stage_dfc.outcome }} |"
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Commit & Push Fresh Market Snapshots
+        run: |
+          git config --local user.name "github-actions[bot]"
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git add \
+            yields.json \
+            data/psx_daily_prices.json \
+            data/sbp_macro_timeseries.json \
+            data/global_markets.json \
+            data/sukuk_and_debt.json \
+            data/macro_calendar.json \
+            data/insider_and_shareholding.json \
+            data/financial_news_wire.json \
+            data/fipi_lipi.json \
+            data/psx_filings_parsed.json \
+            data/psx_dfc_mts.json \
+            data/pipeline_health.json
+          if git diff --staged --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "chore(data): daily PSX market, macro & derivatives refresh"
+            for i in 1 2 3; do
+              git pull --rebase origin "${{ github.ref_name }}" && git push && exit 0
+              echo "Push conflict (attempt $i/3), retrying in 5s..."
+              sleep 5
+            done
+            exit 1
+          fi
+
+  weekly-broker-consensus:
+    needs: [daily-market-and-macro]
+    if: >-
+      always() && (
+        (github.event_name == 'workflow_dispatch' && inputs.run_broker_consensus == true) ||
+        (github.event.schedule == '30 15 * * 1-5')
+      )
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+
+    steps:
+      - name: Gate weekly scheduled execution (Fridays only unless dispatched)
+        id: gate
+        run: |
+          DOW=$(date -u +%u)
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ "$DOW" = "5" ]; then
+            echo "should_run=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "should_run=false" >> "$GITHUB_OUTPUT"
+            echo "Skipping Playwright broker consensus (runs Fridays or manual dispatch)."
+          fi
+
+      - name: Checkout repository
+        if: steps.gate.outputs.should_run == 'true'
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        if: steps.gate.outputs.should_run == 'true'
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+
+      - name: Install dependencies + Playwright Chromium
+        if: steps.gate.outputs.should_run == 'true'
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt -r requirements-playwright.txt
+          playwright install chromium
+
+      - name: Update Corporate Structure & Broker Consensus Targets
+        if: steps.gate.outputs.should_run == 'true'
+        env:
+          TICKERANALYSTS_CLERK_HOST: ${{ secrets.TICKERANALYSTS_CLERK_HOST }}
+          TICKERANALYSTS_CLERK_COOKIE: ${{ secrets.TICKERANALYSTS_CLERK_COOKIE }}
+        run: |
+          python scripts/institutional/build_corporate_intelligence.py --fundamentals PSX_All_Fundamentals.json --max-consensus 50
+          python scripts/institutional/scrape_broker_picks.py
+          python scripts/institutional/scrape_pak_broker_reports.py
+
+      - name: Commit & Push Consensus & Structure Datasets
+        if: steps.gate.outputs.should_run == 'true'
+        run: |
+          git config --local user.name "github-actions[bot]"
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/corporate_structure.json data/consensus_estimates.json
+          if git diff --staged --quiet; then
+            echo "No changes to consensus or structure datasets."
+          else
+            git commit -m "chore(consensus): update broker targets & corporate structure"
+            for i in 1 2 3; do
+              git pull --rebase origin "${{ github.ref_name }}" && git push && exit 0
+              echo "Push conflict (attempt $i/3), retrying in 5s..."
+              sleep 5
+            done
+            exit 1
+          fi

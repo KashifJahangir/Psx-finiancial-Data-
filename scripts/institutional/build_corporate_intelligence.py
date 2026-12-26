@@ -433,19 +433,40 @@ def build_consensus_estimates(
                     "updated_at_utc": datetime.now(timezone.utc).isoformat(),
                 }
 
+    # Backfill implied_upside_pct using latest live daily prices
+    spot_prices: dict[str, float] = {}
+    dp_doc = load_json_safe("data/psx_daily_prices.json", {})
+    for sym_k, info in (dp_doc.get("stocks") or {}).items():
+        if isinstance(info, dict):
+            px = info.get("close") or info.get("last") or info.get("current")
+            if isinstance(px, (int, float)) and px > 0:
+                spot_prices[str(sym_k).upper()] = float(px)
+
+    for sym_k, rec in estimates_map.items():
+        if not isinstance(rec, dict):
+            continue
+        tp = rec.get("target_price_pkr")
+        spot_px = spot_prices.get(sym_k.upper())
+        if isinstance(tp, (int, float)) and tp > 0 and spot_px and spot_px > 0:
+            up = round(((tp - spot_px) / spot_px) * 100.0, 2)
+            rec["spot_price_pkr"] = round(spot_px, 2)
+            rec["implied_upside_pct"] = up if -75.0 <= up <= 250.0 else None
+
     atomic_write_json(
         out_path,
         {
             "updated_at_utc": datetime.now(timezone.utc).isoformat(),
             "covered_symbols": len(estimates_map),
-            "estimates": estimates_map,
+            "kse100_broker_target_index": existing.get("kse100_broker_target_index") or 210200,
+            "broker_houses_surveyed": existing.get("broker_houses_surveyed") or 15,
+            "estimates": dict(sorted(estimates_map.items())),
         },
     )
     print(f"   Saved {out_path} ({live_hits} live consensus, {len(estimates_map)} total covered).")
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Build PakX corporate intelligence JSON datasets.")
+    parser = argparse.ArgumentParser(description="Build PakX corporate structure & consensus estimate datasets.")
     parser.add_argument("--fundamentals", default="PSX_All_Fundamentals.json")
     parser.add_argument("--max-consensus", type=int, default=50)
     args = parser.parse_args()
@@ -453,10 +474,11 @@ def main():
     raw = load_json_safe(args.fundamentals, {"stocks": []})
     stocks = raw["stocks"] if isinstance(raw, dict) and isinstance(raw.get("stocks"), list) else (raw if isinstance(raw, list) else [])
 
-    build_filing_and_insider_files(stocks, "data/filing_insights.json", "data/insider_and_shareholding.json")
+    # Note: insider_and_shareholding.json & psx_filings_parsed.json are owned exclusively by
+    # psx_intelligence_scraper.py and psx_pdf_filing_extractor.py to prevent schema clobbering.
     build_corporate_structure(stocks, "data/psx_all_subsidiaries.json", "data/corporate_structure.json")
     build_consensus_estimates(stocks, "data/consensus_estimates.json", max_symbols=args.max_consensus)
-    print("[4/4] Done! All 4 corporate intelligence files updated.")
+    print("Done! Updated corporate_structure.json and consensus_estimates.json.")
 
 
 if __name__ == "__main__":

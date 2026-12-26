@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+debug_*.html
+*.tmp
+*.log
+output/*_summary.csv
+output/batch_summary.csv
+.DS_Store
+Thumbs.db

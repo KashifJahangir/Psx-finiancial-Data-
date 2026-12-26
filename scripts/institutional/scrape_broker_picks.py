@@ -671,6 +671,21 @@ def main():
     if not isinstance(estimates, dict):
         estimates = {}
 
+    # Load latest live PSX daily prices to compute accurate implied_upside_pct
+    spot_prices: dict[str, float] = {}
+    daily_prices_path = "data/psx_daily_prices.json"
+    if os.path.exists(daily_prices_path):
+        try:
+            with open(daily_prices_path, "r", encoding="utf-8") as f:
+                dp_doc = json.load(f)
+            for s, info in (dp_doc.get("stocks") or {}).items():
+                if isinstance(info, dict):
+                    px = info.get("close") or info.get("last") or info.get("current")
+                    if isinstance(px, (int, float)) and px > 0:
+                        spot_prices[str(s).upper()] = float(px)
+        except Exception as exc:
+            print(f"[broker_picks] Warning: could not load {daily_prices_path}: {exc}")
+
     now_iso = datetime.now(timezone.utc).isoformat()
     updated_count = 0
 
@@ -692,6 +707,14 @@ def main():
         )
         final_cnt = cnt or (len(merged_bt) if merged_bt else existing.get("broker_picks_count"))
 
+        spot_px = spot_prices.get(sym.upper())
+        implied_upside = None
+        if isinstance(final_tp, (int, float)) and final_tp > 0 and spot_px and spot_px > 0:
+            raw_up = round(((final_tp - spot_px) / spot_px) * 100.0, 2)
+            # Guard against pre-split or misparsed broker targets outside [-75%, +250%]
+            if -75.0 <= raw_up <= 250.0:
+                implied_upside = raw_up
+
         estimates[sym] = {
             "symbol": sym,
             "source": (
@@ -703,7 +726,8 @@ def main():
             "target_price_pkr": final_tp,
             "min_target_pkr": round(min(valid_tps), 2) if valid_tps else final_tp,
             "max_target_pkr": round(max(valid_tps), 2) if valid_tps else final_tp,
-            "implied_upside_pct": existing.get("implied_upside_pct"),
+            "spot_price_pkr": round(spot_px, 2) if spot_px else existing.get("spot_price_pkr"),
+            "implied_upside_pct": implied_upside,
             "eps_fy1_pkr": existing.get("eps_fy1_pkr"),
             "eps_fy2_pkr": existing.get("eps_fy2_pkr"),
             "broker_picks_count": final_cnt,
@@ -713,16 +737,34 @@ def main():
         }
         updated_count += 1
 
+    # Also backfill implied_upside_pct for all existing estimates using fresh spot prices
+    upsides: list[float] = []
+    for sym, rec in estimates.items():
+        if not isinstance(rec, dict):
+            continue
+        tp = rec.get("target_price_pkr")
+        spot_px = spot_prices.get(sym.upper())
+        if isinstance(tp, (int, float)) and tp > 0 and spot_px and spot_px > 0:
+            up = round(((tp - spot_px) / spot_px) * 100.0, 2)
+            rec["spot_price_pkr"] = round(spot_px, 2)
+            if -75.0 <= up <= 250.0:
+                rec["implied_upside_pct"] = up
+                upsides.append(up)
+            else:
+                rec["implied_upside_pct"] = None
+
     consensus_data["updated_at_utc"] = now_iso
-    consensus_data["kse100_broker_target_index"] = 210200
+    consensus_data["kse100_broker_target_index"] = consensus_data.get("kse100_broker_target_index") or 210200
     consensus_data["broker_houses_surveyed"] = total_brokers
     consensus_data["covered_symbols"] = len(estimates)
+    if upsides:
+        consensus_data["avg_implied_upside_pct"] = round(sum(upsides) / len(upsides), 2)
     consensus_data["estimates"] = dict(sorted(estimates.items()))
 
     atomic_write_json(consensus_path, consensus_data)
     print(
         f"Done in {time.time() - t0:.1f}s! Merged {updated_count} TickerAnalysts stocks into {consensus_path} "
-        f"(Total Covered: {len(estimates)})."
+        f"(Total Covered: {len(estimates)}, Upside Computed: {len(upsides)})."
     )
 
 
