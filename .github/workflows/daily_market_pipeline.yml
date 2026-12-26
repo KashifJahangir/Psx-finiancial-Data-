@@ -96,10 +96,18 @@ jobs:
           python scripts/market/psx_pdf_filing_extractor.py --assets-dir data --max-pdfs 30 || FAIL=1
           exit $FAIL
 
-      - name: Stage 4 — Compute DFC Futures Carry & MTS Leverage (uses fresh prices & 6M KIBOR)
+      - name: Stage 4 — Compute DFC/MTS, Index Weights/Locks/Defaulters, Gold/FX, Commodities, Buybacks/KMI, MUFAP & SBP OMO
         id: stage_dfc
         continue-on-error: true
-        run: python scripts/market/psx_dfc_mts_scraper.py --assets-dir data
+        run: |
+          FAIL=0
+          python scripts/market/psx_dfc_mts_scraper.py --assets-dir data || FAIL=1
+          python scripts/market/scrape_index_weights_and_locks.py || FAIL=1
+          python scripts/market/scrape_local_commodities_and_fx.py || FAIL=1
+          python scripts/institutional/scrape_buybacks_ipos_and_shariah.py || FAIL=1
+          python scripts/institutional/scrape_mufap_funds_directory.py || FAIL=1
+          python scripts/macro/scrape_sbp_auctions_and_omo.py || FAIL=1
+          exit $FAIL
 
       - name: Stage 5 — Rebuild Lightweight Mobile Screener Summaries & Run Watchdog + QA Gate
         run: |
@@ -136,6 +144,16 @@ jobs:
             data/fipi_lipi.json \
             data/psx_filings_parsed.json \
             data/psx_dfc_mts.json \
+            data/index_weights_and_movers.json \
+            data/locks_and_ndm_blocks.json \
+            data/defaulter_segment.json \
+            data/local_commodities_and_spreads.json \
+            data/sector_demand_pulse.json \
+            data/gold_and_fx_benchmarks.json \
+            data/buybacks_and_ipos.json \
+            data/kmi_shariah_directory.json \
+            data/mufap_funds_directory.json \
+            data/sbp_auctions_and_omo.json \
             data/pipeline_health.json \
             data/summaries/investment_book_summary.json \
             data/summaries/revenue_mix_summary.json \

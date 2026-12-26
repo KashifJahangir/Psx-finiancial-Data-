@@ -1,0 +1,126 @@
+{
+  "updated_at_utc": "2026-12-26T19:58:53.393905+00:00",
+  "as_of_date": "2026-12-27",
+  "local_prices": [
+    {
+      "code": "CEMENT_50KG",
+      "name": "Cement (50kg Bag, North Avg)",
+      "price": 1435.0,
+      "unit": "PKR/bag",
+      "source": "PBS SPI / Market"
+    },
+    {
+      "code": "COAL_API4",
+      "name": "Richards Bay Coal (API4)",
+      "price": 106.0,
+      "unit": "USD/ton",
+      "source": "Global Coal Benchmark"
+    },
+    {
+      "code": "UREA_50KG",
+      "name": "Urea (50kg Bag Local)",
+      "price": 4450.0,
+      "unit": "PKR/bag",
+      "source": "PBS SPI / NFDC"
+    },
+    {
+      "code": "DAP_50KG",
+      "name": "DAP Fertilizer (50kg Bag)",
+      "price": 12150.0,
+      "unit": "PKR/bag",
+      "source": "PBS SPI / NFDC"
+    },
+    {
+      "code": "KCA_COTTON",
+      "name": "KCA Local Cotton Spot",
+      "price": 21247.0,
+      "unit": "PKR/maund",
+      "source": "KCA / Cotton Parity"
+    },
+    {
+      "code": "PETROL_MS",
+      "name": "OGRA Motor Spirit (Petrol)",
+      "price": 256.13,
+      "unit": "PKR/L",
+      "source": "OGRA Fortnightly"
+    },
+    {
+      "code": "DIESEL_HSD",
+      "name": "OGRA High Speed Diesel (HSD)",
+      "price": 263.95,
+      "unit": "PKR/L",
+      "source": "OGRA Fortnightly"
+    },
+    {
+      "code": "IND_POWER",
+      "name": "Industrial Grid Tariff",
+      "price": 38.5,
+      "unit": "PKR/kWh",
+      "source": "NEPRA Industrial"
+    }
+  ],
+  "sector_margin_signals": [
+    {
+      "sector": "Cement",
+      "signal": "TAILWIND",
+      "key_spread": "Rs 24,747/ton net of coal",
+      "driver": "Bag Rs 1,435 vs Coal $106/t",
+      "beneficiaries": [
+        "LUCK",
+        "FCCL",
+        "MLCF",
+        "CHCC",
+        "BWCL",
+        "DGKC"
+      ]
+    },
+    {
+      "sector": "Fertilizer",
+      "signal": "TAILWIND",
+      "key_spread": "Urea Rs 4,450 / DAP Rs 12,150",
+      "driver": "Strong pricing power & domestic gas feedstock discount",
+      "beneficiaries": [
+        "FFC",
+        "EFERT",
+        "FATIMA"
+      ]
+    },
+    {
+      "sector": "Textile Exports",
+      "signal": "HEADWIND",
+      "key_spread": "Cotton 88.2c/lb • Local Rs 21,247/md",
+      "driver": "Soft cotton costs support apparel & yarn gross margins",
+      "beneficiaries": [
+        "ILP",
+        "NML",
+        "KTML",
+        "GATM"
+      ]
+    },
+    {
+      "sector": "Oil & Gas E&P / OMCs",
+      "signal": "NEUTRAL",
+      "key_spread": "Brent $88.2/bbl • HSD Rs 263.9/L",
+      "driver": "Natural Gas $3.12/MMBtu • Stable OMC inventory margins",
+      "beneficiaries": [
+        "OGDC",
+        "PPL",
+        "MARI",
+        "PSO",
+        "APL",
+        "ATRL"
+      ]
+    },
+    {
+      "sector": "Sugar & Ethanol",
+      "signal": "NEUTRAL",
+      "key_spread": "World Sugar 17.5c/lb",
+      "driver": "Export quota & ethanol realizations drive earnings",
+      "beneficiaries": [
+        "JDWS",
+        "SHSML",
+        "AABS"
+      ]
+    }
+  ]
+}

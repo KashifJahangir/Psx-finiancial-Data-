@@ -1,0 +1,93 @@
+{
+  "updated_at_utc": "2026-12-26T19:58:42.762287+00:00",
+  "market_date": "2026-12-25",
+  "data_mode": "LIVE_PSX_LOCKS",
+  "upper_lock_count": 9,
+  "lower_lock_count": 0,
+  "ndm_block_count": 0,
+  "upper_locks": [
+    {
+      "symbol": "OBOY",
+      "company_name": "Oilboy Energy Limited",
+      "sector": "OIL & GAS MARKETING COMPANIES",
+      "close": 11.63,
+      "change_pct": 10.03,
+      "volume": 1955868,
+      "streak_days": 1
+    },
+    {
+      "symbol": "FPJM",
+      "company_name": "First Punjab Modaraba",
+      "sector": "MODARABAS",
+      "close": 15.51,
+      "change_pct": 10.0,
+      "volume": 632497,
+      "streak_days": 1
+    },
+    {
+      "symbol": "FANM",
+      "company_name": "First Al-Noor Modaraba",
+      "sector": "MODARABAS",
+      "close": 11.91,
+      "change_pct": 9.97,
+      "volume": 393671,
+      "streak_days": 1
+    },
+    {
+      "symbol": "HAEL",
+      "company_name": "Hala Enterprises Limited",
+      "sector": "TEXTILE COMPOSITE",
+      "close": 28.0,
+      "change_pct": 10.02,
+      "volume": 183181,
+      "streak_days": 1
+    },
+    {
+      "symbol": "FTMM",
+      "company_name": "First Treet Manufacturing Modaraba",
+      "sector": "MODARABAS",
+      "close": 24.71,
+      "change_pct": 10.02,
+      "volume": 96848,
+      "streak_days": 1
+    },
+    {
+      "symbol": "PRWM",
+      "company_name": "Prosperity Weaving Mills Limited",
+      "sector": "TEXTILE WEAVING",
+      "close": 120.95,
+      "change_pct": 10.01,
+      "volume": 39798,
+      "streak_days": 1
+    },
+    {
+      "symbol": "DMC",
+      "company_name": "D.M. Corporation Limited.",
+      "sector": "TEXTILE SPINNING",
+      "close": 177.55,
+      "change_pct": 10.0,
+      "volume": 6552,
+      "streak_days": 1
+    },
+    {
+      "symbol": "BTL",
+      "company_name": "Blessed Textiles Limited",
+      "sector": "TEXTILE COMPOSITE",
+      "close": 882.61,
+      "change_pct": 9.98,
+      "volume": 2651,
+      "streak_days": 1
+    },
+    {
+      "symbol": "FIMM",
+      "company_name": "First Imrooz Modaraba",
+      "sector": "MODARABAS",
+      "close": 246.47,
+      "change_pct": 10.0,
+      "volume": 2471,
+      "streak_days": 1
+    }
+  ],
+  "lower_locks": [],
+  "ndm_block_deals": []
+}

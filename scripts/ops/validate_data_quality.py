@@ -34,7 +34,17 @@ REQUIRED_FEEDS: list[tuple[str, str | None, int]] = [
     ("data/fund_holdings.json", None, 1),
     ("data/mufap_holdings_and_form34.json", "stocks", 5),
     ("data/credit_ratings.json", "ratings", 20),
-    ("data/pipeline_health.json", "feeds", 5),
+    ("data/index_weights_and_movers.json", "indices", 3),
+    ("data/locks_and_ndm_blocks.json", None, 1),
+    ("data/defaulter_segment.json", "flagged_stocks", 10),
+    ("data/local_commodities_and_spreads.json", "local_prices", 5),
+    ("data/sector_demand_pulse.json", "sectors", 4),
+    ("data/gold_and_fx_benchmarks.json", "fx", 1),
+    ("data/buybacks_and_ipos.json", "active_and_recent_buybacks", 3),
+    ("data/kmi_shariah_directory.json", "stocks", 100),
+    ("data/mufap_funds_directory.json", "funds", 15),
+    ("data/sbp_auctions_and_omo.json", "recent_auctions", 2),
+    ("data/pipeline_health.json", "feeds", 15),
 ]
 
 

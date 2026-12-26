@@ -1,0 +1,1306 @@
+{
+  "updated_at_utc": "2026-12-26T19:58:38.798419+00:00",
+  "data_mode": "LIVE_PSX_DPS",
+  "indices": {
+    "KSE100": {
+      "index_code": "KSE100",
+      "data_mode": "LIVE_PSX_DPS",
+      "constituent_count": 99,
+      "net_points_impact": -244.65,
+      "top_positive_contributors": [
+        {
+          "symbol": "POL",
+          "name": "Pakistan Oilfields Limited",
+          "price": 702.34,
+          "change_pct": 1.94,
+          "weight_pct": 1.97,
+          "points_impact": 62.75
+        },
+        {
+          "symbol": "OGDC",
+          "name": "Oil & Gas Development Company Limited",
+          "price": 279.12,
+          "change_pct": 0.73,
+          "weight_pct": 3.89,
+          "points_impact": 47.29
+        },
+        {
+          "symbol": "EFERT",
+          "name": "Engro Fertilizers Limited",
+          "price": 224.02,
+          "change_pct": 0.67,
+          "weight_pct": 2.91,
+          "points_impact": 32.33
+        },
+        {
+          "symbol": "BML",
+          "name": "Bank Makramah Limited",
+          "price": 55.81,
+          "change_pct": 8.75,
+          "weight_pct": 0.25,
+          "points_impact": 29.77
+        },
+        {
+          "symbol": "ENGROH",
+          "name": "Engro Holdings Limited",
+          "price": 296.91,
+          "change_pct": 0.27,
+          "weight_pct": 5.62,
+          "points_impact": 25.62
+        },
+        {
+          "symbol": "MTL",
+          "name": "Millat Tractors Limited",
+          "price": 295.9,
+          "change_pct": 1.29,
+          "weight_pct": 1.15,
+          "points_impact": 24.51
+        },
+        {
+          "symbol": "COLG",
+          "name": "Colgate-Palmolive (Pakistan) Limited",
+          "price": 1304.25,
+          "change_pct": 1.57,
+          "weight_pct": 0.68,
+          "points_impact": 17.65
+        },
+        {
+          "symbol": "SSGC",
+          "name": "Sui Southern Gas Company Limited",
+          "price": 22.87,
+          "change_pct": 3.48,
+          "weight_pct": 0.17,
+          "points_impact": 9.37
+        },
+        {
+          "symbol": "FCCL",
+          "name": "Fauji Cement Company Limited",
+          "price": 57.36,
+          "change_pct": 0.37,
+          "weight_pct": 1.06,
+          "points_impact": 6.51
+        },
+        {
+          "symbol": "FFL",
+          "name": "Fauji Foods Limited",
+          "price": 14.06,
+          "change_pct": 2.18,
+          "weight_pct": 0.15,
+          "points_impact": 5.46
+        },
+        {
+          "symbol": "FFC",
+          "name": "Fauji Fertilizer Company Limited",
+          "price": 575.4,
+          "change_pct": 0.03,
+          "weight_pct": 9.83,
+          "points_impact": 5.14
+        },
+        {
+          "symbol": "HBL",
+          "name": "Habib Bank Limited",
+          "price": 286.36,
+          "change_pct": 0.08,
+          "weight_pct": 3.63,
+          "points_impact": 5.08
+        }
+      ],
+      "top_negative_contributors": [
+        {
+          "symbol": "UBL",
+          "name": "United Bank Limited",
+          "price": 294.69,
+          "change_pct": -1.15,
+          "weight_pct": 5.58,
+          "points_impact": -108.23
+        },
+        {
+          "symbol": "MEBL",
+          "name": "Meezan Bank Limited",
+          "price": 535.67,
+          "change_pct": -0.58,
+          "weight_pct": 5.23,
+          "points_impact": -51.38
+        },
+        {
+          "symbol": "LUCK",
+          "name": "Lucky Cement Limited",
+          "price": 402.33,
+          "change_pct": -0.76,
+          "weight_pct": 3.82,
+          "points_impact": -49.04
+        },
+        {
+          "symbol": "BOP",
+          "name": "The Bank of Punjab",
+          "price": 27.53,
+          "change_pct": -1.92,
+          "weight_pct": 0.82,
+          "points_impact": -26.95
+        },
+        {
+          "symbol": "MARI",
+          "name": "Mari Energies Limited",
+          "price": 672.22,
+          "change_pct": -0.43,
+          "weight_pct": 3.49,
+          "points_impact": -25.49
+        },
+        {
+          "symbol": "CHCC",
+          "name": "Cherat Cement Company Limited",
+          "price": 280.5,
+          "change_pct": -1.98,
+          "weight_pct": 0.71,
+          "points_impact": -23.87
+        },
+        {
+          "symbol": "NBP",
+          "name": "National Bank of Pakistan",
+          "price": 173.82,
+          "change_pct": -0.63,
+          "weight_pct": 1.91,
+          "points_impact": -20.27
+        },
+        {
+          "symbol": "CNERGY",
+          "name": "Cnergyico PK Limited",
+          "price": 10.33,
+          "change_pct": -3.64,
+          "weight_pct": 0.31,
+          "points_impact": -19.34
+        },
+        {
+          "symbol": "ILP",
+          "name": "Interloop Limited",
+          "price": 97.99,
+          "change_pct": -1.74,
+          "weight_pct": 0.59,
+          "points_impact": -17.61
+        },
+        {
+          "symbol": "NML",
+          "name": "Nishat Mills Limited",
+          "price": 120.28,
+          "change_pct": -2.49,
+          "weight_pct": 0.41,
+          "points_impact": -17.54
+        },
+        {
+          "symbol": "ATRL",
+          "name": "Attock Refinery Limited",
+          "price": 826.0,
+          "change_pct": -1.35,
+          "weight_pct": 0.76,
+          "points_impact": -17.46
+        },
+        {
+          "symbol": "HUBC",
+          "name": "The Hub Power Company Limited",
+          "price": 207.3,
+          "change_pct": -0.22,
+          "weight_pct": 4.35,
+          "points_impact": -15.81
+        }
+      ],
+      "top_weighted_constituents": [
+        {
+          "symbol": "FFC",
+          "name": "Fauji Fertilizer Company Limited",
+          "price": 575.4,
+          "change_pct": 0.03,
+          "weight_pct": 9.83,
+          "points_impact": 5.14
+        },
+        {
+          "symbol": "ENGROH",
+          "name": "Engro Holdings Limited",
+          "price": 296.91,
+          "change_pct": 0.27,
+          "weight_pct": 5.62,
+          "points_impact": 25.62
+        },
+        {
+          "symbol": "UBL",
+          "name": "United Bank Limited",
+          "price": 294.69,
+          "change_pct": -1.15,
+          "weight_pct": 5.58,
+          "points_impact": -108.23
+        },
+        {
+          "symbol": "MEBL",
+          "name": "Meezan Bank Limited",
+          "price": 535.67,
+          "change_pct": -0.58,
+          "weight_pct": 5.23,
+          "points_impact": -51.38
+        },
+        {
+          "symbol": "HUBC",
+          "name": "The Hub Power Company Limited",
+          "price": 207.3,
+          "change_pct": -0.22,
+          "weight_pct": 4.35,
+          "points_impact": -15.81
+        },
+        {
+          "symbol": "OGDC",
+          "name": "Oil & Gas Development Company Limited",
+          "price": 279.12,
+          "change_pct": 0.73,
+          "weight_pct": 3.89,
+          "points_impact": 47.29
+        },
+        {
+          "symbol": "LUCK",
+          "name": "Lucky Cement Limited",
+          "price": 402.33,
+          "change_pct": -0.76,
+          "weight_pct": 3.82,
+          "points_impact": -49.04
+        },
+        {
+          "symbol": "HBL",
+          "name": "Habib Bank Limited",
+          "price": 286.36,
+          "change_pct": 0.08,
+          "weight_pct": 3.63,
+          "points_impact": 5.08
+        },
+        {
+          "symbol": "MARI",
+          "name": "Mari Energies Limited",
+          "price": 672.22,
+          "change_pct": -0.43,
+          "weight_pct": 3.49,
+          "points_impact": -25.49
+        },
+        {
+          "symbol": "MCB",
+          "name": "MCB Bank Limited",
+          "price": 384.93,
+          "change_pct": 0.08,
+          "weight_pct": 3.45,
+          "points_impact": 4.34
+        },
+        {
+          "symbol": "BAHL",
+          "name": "Bank AL Habib Limited",
+          "price": 163.51,
+          "change_pct": -0.29,
+          "weight_pct": 2.94,
+          "points_impact": -14.45
+        },
+        {
+          "symbol": "EFERT",
+          "name": "Engro Fertilizers Limited",
+          "price": 224.02,
+          "change_pct": 0.67,
+          "weight_pct": 2.91,
+          "points_impact": 32.33
+        },
+        {
+          "symbol": "PPL",
+          "name": "Pakistan Petroleum Limited",
+          "price": 199.51,
+          "change_pct": -0.14,
+          "weight_pct": 2.88,
+          "points_impact": -7.01
+        },
+        {
+          "symbol": "SYS",
+          "name": "Systems Limited",
+          "price": 114.04,
+          "change_pct": -0.16,
+          "weight_pct": 2.45,
+          "points_impact": -6.47
+        },
+        {
+          "symbol": "POL",
+          "name": "Pakistan Oilfields Limited",
+          "price": 702.34,
+          "change_pct": 1.94,
+          "weight_pct": 1.97,
+          "points_impact": 62.75
+        },
+        {
+          "symbol": "NBP",
+          "name": "National Bank of Pakistan",
+          "price": 173.82,
+          "change_pct": -0.63,
+          "weight_pct": 1.91,
+          "points_impact": -20.27
+        },
+        {
+          "symbol": "BAFL",
+          "name": "Bank Alfalah Limited",
+          "price": 58.3,
+          "change_pct": 0.09,
+          "weight_pct": 1.79,
+          "points_impact": 2.56
+        },
+        {
+          "symbol": "PSO",
+          "name": "Pakistan State Oil Company Limited",
+          "price": 342.24,
+          "change_pct": -0.26,
+          "weight_pct": 1.73,
+          "points_impact": -7.54
+        },
+        {
+          "symbol": "MTL",
+          "name": "Millat Tractors Limited",
+          "price": 295.9,
+          "change_pct": 1.29,
+          "weight_pct": 1.15,
+          "points_impact": 24.51
+        },
+        {
+          "symbol": "FCCL",
+          "name": "Fauji Cement Company Limited",
+          "price": 57.36,
+          "change_pct": 0.37,
+          "weight_pct": 1.06,
+          "points_impact": 6.51
+        },
+        {
+          "symbol": "FABL",
+          "name": "Faysal Bank Limited",
+          "price": 90.86,
+          "change_pct": -0.07,
+          "weight_pct": 1.04,
+          "points_impact": -1.15
+        },
+        {
+          "symbol": "HMB",
+          "name": "Habib Metropolitan Bank Limited",
+          "price": 101.96,
+          "change_pct": 0.26,
+          "weight_pct": 1.04,
+          "points_impact": 4.43
+        },
+        {
+          "symbol": "AKBL",
+          "name": "Askari Bank Limited",
+          "price": 110.1,
+          "change_pct": -0.18,
+          "weight_pct": 1.03,
+          "points_impact": -3.14
+        },
+        {
+          "symbol": "FATIMA",
+          "name": "Fatima Fertilizer Company Limited",
+          "price": 146.87,
+          "change_pct": -0.05,
+          "weight_pct": 1.0,
+          "points_impact": -0.91
+        },
+        {
+          "symbol": "MLCF",
+          "name": "Maple Leaf Cement Factory Limited",
+          "price": 98.24,
+          "change_pct": 0.26,
+          "weight_pct": 1.0,
+          "points_impact": 4.26
+        },
+        {
+          "symbol": "DGKC",
+          "name": "D.G. Khan Cement Company Limited",
+          "price": 191.02,
+          "change_pct": -0.44,
+          "weight_pct": 0.9,
+          "points_impact": -6.72
+        },
+        {
+          "symbol": "BOP",
+          "name": "The Bank of Punjab",
+          "price": 27.53,
+          "change_pct": -1.92,
+          "weight_pct": 0.82,
+          "points_impact": -26.95
+        },
+        {
+          "symbol": "ATRL",
+          "name": "Attock Refinery Limited",
+          "price": 826.0,
+          "change_pct": -1.35,
+          "weight_pct": 0.76,
+          "points_impact": -17.46
+        },
+        {
+          "symbol": "SRVI",
+          "name": "Service Industries Limited",
+          "price": 162.86,
+          "change_pct": -0.2,
+          "weight_pct": 0.74,
+          "points_impact": -2.52
+        },
+        {
+          "symbol": "PSEL",
+          "name": "Pakistan Services Limited",
+          "price": 1099.38,
+          "change_pct": -0.03,
+          "weight_pct": 0.73,
+          "points_impact": -0.37
+        }
+      ]
+    },
+    "KSE30": {
+      "index_code": "KSE30",
+      "data_mode": "LIVE_PSX_DPS",
+      "constituent_count": 30,
+      "net_points_impact": -79.76,
+      "top_positive_contributors": [
+        {
+          "symbol": "POL",
+          "name": "Pakistan Oilfields Limited",
+          "price": 702.34,
+          "change_pct": 1.94,
+          "weight_pct": 2.7,
+          "points_impact": 24.9
+        },
+        {
+          "symbol": "OGDC",
+          "name": "Oil & Gas Development Company Limited",
+          "price": 279.12,
+          "change_pct": 0.73,
+          "weight_pct": 5.32,
+          "points_impact": 18.77
+        },
+        {
+          "symbol": "EFERT",
+          "name": "Engro Fertilizers Limited",
+          "price": 224.02,
+          "change_pct": 0.67,
+          "weight_pct": 3.98,
+          "points_impact": 12.83
+        },
+        {
+          "symbol": "ENGROH",
+          "name": "Engro Holdings Limited",
+          "price": 296.91,
+          "change_pct": 0.27,
+          "weight_pct": 7.69,
+          "points_impact": 10.17
+        },
+        {
+          "symbol": "FCCL",
+          "name": "Fauji Cement Company Limited",
+          "price": 57.36,
+          "change_pct": 0.37,
+          "weight_pct": 1.46,
+          "points_impact": 2.58
+        },
+        {
+          "symbol": "FFC",
+          "name": "Fauji Fertilizer Company Limited",
+          "price": 575.4,
+          "change_pct": 0.03,
+          "weight_pct": 13.47,
+          "points_impact": 2.04
+        },
+        {
+          "symbol": "HBL",
+          "name": "Habib Bank Limited",
+          "price": 286.36,
+          "change_pct": 0.08,
+          "weight_pct": 4.97,
+          "points_impact": 2.02
+        },
+        {
+          "symbol": "MCB",
+          "name": "MCB Bank Limited",
+          "price": 384.93,
+          "change_pct": 0.08,
+          "weight_pct": 4.72,
+          "points_impact": 1.72
+        },
+        {
+          "symbol": "MLCF",
+          "name": "Maple Leaf Cement Factory Limited",
+          "price": 98.24,
+          "change_pct": 0.26,
+          "weight_pct": 1.37,
+          "points_impact": 1.69
+        },
+        {
+          "symbol": "BAFL",
+          "name": "Bank Alfalah Limited",
+          "price": 58.3,
+          "change_pct": 0.09,
+          "weight_pct": 2.45,
+          "points_impact": 1.02
+        }
+      ],
+      "top_negative_contributors": [
+        {
+          "symbol": "UBL",
+          "name": "United Bank Limited",
+          "price": 294.69,
+          "change_pct": -1.15,
+          "weight_pct": 7.64,
+          "points_impact": -42.95
+        },
+        {
+          "symbol": "MEBL",
+          "name": "Meezan Bank Limited",
+          "price": 535.67,
+          "change_pct": -0.58,
+          "weight_pct": 7.16,
+          "points_impact": -20.39
+        },
+        {
+          "symbol": "LUCK",
+          "name": "Lucky Cement Limited",
+          "price": 402.33,
+          "change_pct": -0.76,
+          "weight_pct": 5.23,
+          "points_impact": -19.46
+        },
+        {
+          "symbol": "BOP",
+          "name": "The Bank of Punjab",
+          "price": 27.53,
+          "change_pct": -1.92,
+          "weight_pct": 1.13,
+          "points_impact": -10.7
+        },
+        {
+          "symbol": "MARI",
+          "name": "Mari Energies Limited",
+          "price": 672.22,
+          "change_pct": -0.43,
+          "weight_pct": 4.77,
+          "points_impact": -10.12
+        },
+        {
+          "symbol": "NBP",
+          "name": "National Bank of Pakistan",
+          "price": 173.82,
+          "change_pct": -0.63,
+          "weight_pct": 2.62,
+          "points_impact": -8.04
+        },
+        {
+          "symbol": "ATRL",
+          "name": "Attock Refinery Limited",
+          "price": 826.0,
+          "change_pct": -1.35,
+          "weight_pct": 1.04,
+          "points_impact": -6.93
+        },
+        {
+          "symbol": "HUBC",
+          "name": "The Hub Power Company Limited",
+          "price": 207.3,
+          "change_pct": -0.22,
+          "weight_pct": 5.96,
+          "points_impact": -6.27
+        },
+        {
+          "symbol": "NRL",
+          "name": "National Refinery Limited",
+          "price": 400.8,
+          "change_pct": -2.35,
+          "weight_pct": 0.45,
+          "points_impact": -5.3
+        },
+        {
+          "symbol": "PTC",
+          "name": "Pakistan Telecommunication Company Ltd",
+          "price": 40.29,
+          "change_pct": -1.42,
+          "weight_pct": 0.71,
+          "points_impact": -4.93
+        },
+        {
+          "symbol": "PSO",
+          "name": "Pakistan State Oil Company Limited",
+          "price": 342.24,
+          "change_pct": -0.26,
+          "weight_pct": 2.38,
+          "points_impact": -2.99
+        },
+        {
+          "symbol": "SEARL",
+          "name": "The Searle Company Limited",
+          "price": 73.22,
+          "change_pct": -0.93,
+          "weight_pct": 0.64,
+          "points_impact": -2.91
+        }
+      ],
+      "top_weighted_constituents": [
+        {
+          "symbol": "FFC",
+          "name": "Fauji Fertilizer Company Limited",
+          "price": 575.4,
+          "change_pct": 0.03,
+          "weight_pct": 13.47,
+          "points_impact": 2.04
+        },
+        {
+          "symbol": "ENGROH",
+          "name": "Engro Holdings Limited",
+          "price": 296.91,
+          "change_pct": 0.27,
+          "weight_pct": 7.69,
+          "points_impact": 10.17
+        },
+        {
+          "symbol": "UBL",
+          "name": "United Bank Limited",
+          "price": 294.69,
+          "change_pct": -1.15,
+          "weight_pct": 7.64,
+          "points_impact": -42.95
+        },
+        {
+          "symbol": "MEBL",
+          "name": "Meezan Bank Limited",
+          "price": 535.67,
+          "change_pct": -0.58,
+          "weight_pct": 7.16,
+          "points_impact": -20.39
+        },
+        {
+          "symbol": "HUBC",
+          "name": "The Hub Power Company Limited",
+          "price": 207.3,
+          "change_pct": -0.22,
+          "weight_pct": 5.96,
+          "points_impact": -6.27
+        },
+        {
+          "symbol": "OGDC",
+          "name": "Oil & Gas Development Company Limited",
+          "price": 279.12,
+          "change_pct": 0.73,
+          "weight_pct": 5.32,
+          "points_impact": 18.77
+        },
+        {
+          "symbol": "LUCK",
+          "name": "Lucky Cement Limited",
+          "price": 402.33,
+          "change_pct": -0.76,
+          "weight_pct": 5.23,
+          "points_impact": -19.46
+        },
+        {
+          "symbol": "HBL",
+          "name": "Habib Bank Limited",
+          "price": 286.36,
+          "change_pct": 0.08,
+          "weight_pct": 4.97,
+          "points_impact": 2.02
+        },
+        {
+          "symbol": "MARI",
+          "name": "Mari Energies Limited",
+          "price": 672.22,
+          "change_pct": -0.43,
+          "weight_pct": 4.77,
+          "points_impact": -10.12
+        },
+        {
+          "symbol": "MCB",
+          "name": "MCB Bank Limited",
+          "price": 384.93,
+          "change_pct": 0.08,
+          "weight_pct": 4.72,
+          "points_impact": 1.72
+        },
+        {
+          "symbol": "EFERT",
+          "name": "Engro Fertilizers Limited",
+          "price": 224.02,
+          "change_pct": 0.67,
+          "weight_pct": 3.98,
+          "points_impact": 12.83
+        },
+        {
+          "symbol": "PPL",
+          "name": "Pakistan Petroleum Limited",
+          "price": 199.51,
+          "change_pct": -0.14,
+          "weight_pct": 3.95,
+          "points_impact": -2.78
+        },
+        {
+          "symbol": "SYS",
+          "name": "Systems Limited",
+          "price": 114.04,
+          "change_pct": -0.16,
+          "weight_pct": 3.36,
+          "points_impact": -2.57
+        },
+        {
+          "symbol": "POL",
+          "name": "Pakistan Oilfields Limited",
+          "price": 702.34,
+          "change_pct": 1.94,
+          "weight_pct": 2.7,
+          "points_impact": 24.9
+        },
+        {
+          "symbol": "NBP",
+          "name": "National Bank of Pakistan",
+          "price": 173.82,
+          "change_pct": -0.63,
+          "weight_pct": 2.62,
+          "points_impact": -8.04
+        },
+        {
+          "symbol": "BAFL",
+          "name": "Bank Alfalah Limited",
+          "price": 58.3,
+          "change_pct": 0.09,
+          "weight_pct": 2.45,
+          "points_impact": 1.02
+        },
+        {
+          "symbol": "PSO",
+          "name": "Pakistan State Oil Company Limited",
+          "price": 342.24,
+          "change_pct": -0.26,
+          "weight_pct": 2.38,
+          "points_impact": -2.99
+        },
+        {
+          "symbol": "FCCL",
+          "name": "Fauji Cement Company Limited",
+          "price": 57.36,
+          "change_pct": 0.37,
+          "weight_pct": 1.46,
+          "points_impact": 2.58
+        },
+        {
+          "symbol": "FATIMA",
+          "name": "Fatima Fertilizer Company Limited",
+          "price": 146.87,
+          "change_pct": -0.05,
+          "weight_pct": 1.37,
+          "points_impact": -0.36
+        },
+        {
+          "symbol": "MLCF",
+          "name": "Maple Leaf Cement Factory Limited",
+          "price": 98.24,
+          "change_pct": 0.26,
+          "weight_pct": 1.37,
+          "points_impact": 1.69
+        },
+        {
+          "symbol": "DGKC",
+          "name": "D.G. Khan Cement Company Limited",
+          "price": 191.02,
+          "change_pct": -0.44,
+          "weight_pct": 1.24,
+          "points_impact": -2.67
+        },
+        {
+          "symbol": "BOP",
+          "name": "The Bank of Punjab",
+          "price": 27.53,
+          "change_pct": -1.92,
+          "weight_pct": 1.13,
+          "points_impact": -10.7
+        },
+        {
+          "symbol": "ATRL",
+          "name": "Attock Refinery Limited",
+          "price": 826.0,
+          "change_pct": -1.35,
+          "weight_pct": 1.04,
+          "points_impact": -6.93
+        },
+        {
+          "symbol": "SAZEW",
+          "name": "Sazgar Engineering Works Limited",
+          "price": 1260.67,
+          "change_pct": -0.47,
+          "weight_pct": 0.79,
+          "points_impact": -1.83
+        },
+        {
+          "symbol": "PTC",
+          "name": "Pakistan Telecommunication Company Ltd",
+          "price": 40.29,
+          "change_pct": -1.42,
+          "weight_pct": 0.71,
+          "points_impact": -4.93
+        },
+        {
+          "symbol": "SEARL",
+          "name": "The Searle Company Limited",
+          "price": 73.22,
+          "change_pct": -0.93,
+          "weight_pct": 0.64,
+          "points_impact": -2.91
+        },
+        {
+          "symbol": "SNGP",
+          "name": "Sui Northern Gas Pipelines Limited",
+          "price": 79.66,
+          "change_pct": -0.46,
+          "weight_pct": 0.6,
+          "points_impact": -1.35
+        },
+        {
+          "symbol": "NRL",
+          "name": "National Refinery Limited",
+          "price": 400.8,
+          "change_pct": -2.35,
+          "weight_pct": 0.45,
+          "points_impact": -5.3
+        },
+        {
+          "symbol": "KEL",
+          "name": "K-Electric Limited",
+          "price": 5.35,
+          "change_pct": -1.29,
+          "weight_pct": 0.44,
+          "points_impact": -2.77
+        },
+        {
+          "symbol": "PAEL",
+          "name": "Pak Elektron Limited",
+          "price": 28.25,
+          "change_pct": -1.05,
+          "weight_pct": 0.42,
+          "points_impact": -2.18
+        }
+      ]
+    },
+    "KMI30": {
+      "index_code": "KMI30",
+      "data_mode": "LIVE_PSX_DPS",
+      "constituent_count": 30,
+      "net_points_impact": -335.14,
+      "top_positive_contributors": [
+        {
+          "symbol": "OGDC",
+          "name": "Oil & Gas Development Company Limited",
+          "price": 279.12,
+          "change_pct": 0.73,
+          "weight_pct": 7.31,
+          "points_impact": 130.24
+        },
+        {
+          "symbol": "EFERT",
+          "name": "Engro Fertilizers Limited",
+          "price": 224.02,
+          "change_pct": 0.67,
+          "weight_pct": 5.46,
+          "points_impact": 89.04
+        },
+        {
+          "symbol": "ENGROH",
+          "name": "Engro Holdings Limited",
+          "price": 296.91,
+          "change_pct": 0.27,
+          "weight_pct": 10.88,
+          "points_impact": 72.75
+        },
+        {
+          "symbol": "MTL",
+          "name": "Millat Tractors Limited",
+          "price": 295.9,
+          "change_pct": 1.29,
+          "weight_pct": 2.16,
+          "points_impact": 67.5
+        },
+        {
+          "symbol": "FCCL",
+          "name": "Fauji Cement Company Limited",
+          "price": 57.36,
+          "change_pct": 0.37,
+          "weight_pct": 2.0,
+          "points_impact": 17.93
+        },
+        {
+          "symbol": "FFL",
+          "name": "Fauji Foods Limited",
+          "price": 14.06,
+          "change_pct": 2.18,
+          "weight_pct": 0.29,
+          "points_impact": 15.04
+        },
+        {
+          "symbol": "MLCF",
+          "name": "Maple Leaf Cement Factory Limited",
+          "price": 98.24,
+          "change_pct": 0.26,
+          "weight_pct": 1.88,
+          "points_impact": 11.72
+        },
+        {
+          "symbol": "FFC",
+          "name": "Fauji Fertilizer Company Limited",
+          "price": 575.4,
+          "change_pct": 0.03,
+          "weight_pct": 12.31,
+          "points_impact": 9.44
+        },
+        {
+          "symbol": "NCPL",
+          "name": "Nishat Chunian Power Limited",
+          "price": 40.3,
+          "change_pct": 0.6,
+          "weight_pct": 0.33,
+          "points_impact": 4.82
+        },
+        {
+          "symbol": "AIRLINK",
+          "name": "Air Link Communication Limited",
+          "price": 95.3,
+          "change_pct": 0.27,
+          "weight_pct": 0.46,
+          "points_impact": 3.07
+        }
+      ],
+      "top_negative_contributors": [
+        {
+          "symbol": "MEBL",
+          "name": "Meezan Bank Limited",
+          "price": 535.67,
+          "change_pct": -0.58,
+          "weight_pct": 9.78,
+          "points_impact": -141.01
+        },
+        {
+          "symbol": "LUCK",
+          "name": "Lucky Cement Limited",
+          "price": 402.33,
+          "change_pct": -0.76,
+          "weight_pct": 7.17,
+          "points_impact": -135.06
+        },
+        {
+          "symbol": "MARI",
+          "name": "Mari Energies Limited",
+          "price": 672.22,
+          "change_pct": -0.43,
+          "weight_pct": 6.55,
+          "points_impact": -70.21
+        },
+        {
+          "symbol": "CNERGY",
+          "name": "Cnergyico PK Limited",
+          "price": 10.33,
+          "change_pct": -3.64,
+          "weight_pct": 0.58,
+          "points_impact": -53.27
+        },
+        {
+          "symbol": "NML",
+          "name": "Nishat Mills Limited",
+          "price": 120.28,
+          "change_pct": -2.49,
+          "weight_pct": 0.77,
+          "points_impact": -48.31
+        },
+        {
+          "symbol": "ATRL",
+          "name": "Attock Refinery Limited",
+          "price": 826.0,
+          "change_pct": -1.35,
+          "weight_pct": 1.43,
+          "points_impact": -48.09
+        },
+        {
+          "symbol": "HUBC",
+          "name": "The Hub Power Company Limited",
+          "price": 207.3,
+          "change_pct": -0.22,
+          "weight_pct": 8.18,
+          "points_impact": -43.54
+        },
+        {
+          "symbol": "PRL",
+          "name": "Pakistan Refinery Limited",
+          "price": 72.29,
+          "change_pct": -2.16,
+          "weight_pct": 0.74,
+          "points_impact": -40.1
+        },
+        {
+          "symbol": "NRL",
+          "name": "National Refinery Limited",
+          "price": 400.8,
+          "change_pct": -2.35,
+          "weight_pct": 0.62,
+          "points_impact": -36.77
+        },
+        {
+          "symbol": "PSO",
+          "name": "Pakistan State Oil Company Limited",
+          "price": 342.24,
+          "change_pct": -0.26,
+          "weight_pct": 3.26,
+          "points_impact": -20.78
+        },
+        {
+          "symbol": "SEARL",
+          "name": "The Searle Company Limited",
+          "price": 73.22,
+          "change_pct": -0.93,
+          "weight_pct": 0.87,
+          "points_impact": -20.18
+        },
+        {
+          "symbol": "PPL",
+          "name": "Pakistan Petroleum Limited",
+          "price": 199.51,
+          "change_pct": -0.14,
+          "weight_pct": 5.42,
+          "points_impact": -19.31
+        }
+      ],
+      "top_weighted_constituents": [
+        {
+          "symbol": "FFC",
+          "name": "Fauji Fertilizer Company Limited",
+          "price": 575.4,
+          "change_pct": 0.03,
+          "weight_pct": 12.31,
+          "points_impact": 9.44
+        },
+        {
+          "symbol": "ENGROH",
+          "name": "Engro Holdings Limited",
+          "price": 296.91,
+          "change_pct": 0.27,
+          "weight_pct": 10.88,
+          "points_impact": 72.75
+        },
+        {
+          "symbol": "MEBL",
+          "name": "Meezan Bank Limited",
+          "price": 535.67,
+          "change_pct": -0.58,
+          "weight_pct": 9.78,
+          "points_impact": -141.01
+        },
+        {
+          "symbol": "HUBC",
+          "name": "The Hub Power Company Limited",
+          "price": 207.3,
+          "change_pct": -0.22,
+          "weight_pct": 8.18,
+          "points_impact": -43.54
+        },
+        {
+          "symbol": "OGDC",
+          "name": "Oil & Gas Development Company Limited",
+          "price": 279.12,
+          "change_pct": 0.73,
+          "weight_pct": 7.31,
+          "points_impact": 130.24
+        },
+        {
+          "symbol": "LUCK",
+          "name": "Lucky Cement Limited",
+          "price": 402.33,
+          "change_pct": -0.76,
+          "weight_pct": 7.17,
+          "points_impact": -135.06
+        },
+        {
+          "symbol": "MARI",
+          "name": "Mari Energies Limited",
+          "price": 672.22,
+          "change_pct": -0.43,
+          "weight_pct": 6.55,
+          "points_impact": -70.21
+        },
+        {
+          "symbol": "EFERT",
+          "name": "Engro Fertilizers Limited",
+          "price": 224.02,
+          "change_pct": 0.67,
+          "weight_pct": 5.46,
+          "points_impact": 89.04
+        },
+        {
+          "symbol": "PPL",
+          "name": "Pakistan Petroleum Limited",
+          "price": 199.51,
+          "change_pct": -0.14,
+          "weight_pct": 5.42,
+          "points_impact": -19.31
+        },
+        {
+          "symbol": "SYS",
+          "name": "Systems Limited",
+          "price": 114.04,
+          "change_pct": -0.16,
+          "weight_pct": 4.43,
+          "points_impact": -17.14
+        },
+        {
+          "symbol": "PSO",
+          "name": "Pakistan State Oil Company Limited",
+          "price": 342.24,
+          "change_pct": -0.26,
+          "weight_pct": 3.26,
+          "points_impact": -20.78
+        },
+        {
+          "symbol": "MTL",
+          "name": "Millat Tractors Limited",
+          "price": 295.9,
+          "change_pct": 1.29,
+          "weight_pct": 2.16,
+          "points_impact": 67.5
+        },
+        {
+          "symbol": "FCCL",
+          "name": "Fauji Cement Company Limited",
+          "price": 57.36,
+          "change_pct": 0.37,
+          "weight_pct": 2.0,
+          "points_impact": 17.93
+        },
+        {
+          "symbol": "FATIMA",
+          "name": "Fatima Fertilizer Company Limited",
+          "price": 146.87,
+          "change_pct": -0.05,
+          "weight_pct": 1.88,
+          "points_impact": -2.51
+        },
+        {
+          "symbol": "MLCF",
+          "name": "Maple Leaf Cement Factory Limited",
+          "price": 98.24,
+          "change_pct": 0.26,
+          "weight_pct": 1.88,
+          "points_impact": 11.72
+        },
+        {
+          "symbol": "DGKC",
+          "name": "D.G. Khan Cement Company Limited",
+          "price": 191.02,
+          "change_pct": -0.44,
+          "weight_pct": 1.7,
+          "points_impact": -18.52
+        },
+        {
+          "symbol": "ATRL",
+          "name": "Attock Refinery Limited",
+          "price": 826.0,
+          "change_pct": -1.35,
+          "weight_pct": 1.43,
+          "points_impact": -48.09
+        },
+        {
+          "symbol": "SAZEW",
+          "name": "Sazgar Engineering Works Limited",
+          "price": 1260.67,
+          "change_pct": -0.47,
+          "weight_pct": 1.08,
+          "points_impact": -12.67
+        },
+        {
+          "symbol": "SEARL",
+          "name": "The Searle Company Limited",
+          "price": 73.22,
+          "change_pct": -0.93,
+          "weight_pct": 0.87,
+          "points_impact": -20.18
+        },
+        {
+          "symbol": "SNGP",
+          "name": "Sui Northern Gas Pipelines Limited",
+          "price": 79.66,
+          "change_pct": -0.46,
+          "weight_pct": 0.82,
+          "points_impact": -9.33
+        },
+        {
+          "symbol": "NML",
+          "name": "Nishat Mills Limited",
+          "price": 120.28,
+          "change_pct": -2.49,
+          "weight_pct": 0.77,
+          "points_impact": -48.31
+        },
+        {
+          "symbol": "PRL",
+          "name": "Pakistan Refinery Limited",
+          "price": 72.29,
+          "change_pct": -2.16,
+          "weight_pct": 0.74,
+          "points_impact": -40.1
+        },
+        {
+          "symbol": "GHNI",
+          "name": "Ghandhara Industries Limited",
+          "price": 1098.38,
+          "change_pct": -0.24,
+          "weight_pct": 0.66,
+          "points_impact": -3.93
+        },
+        {
+          "symbol": "NRL",
+          "name": "National Refinery Limited",
+          "price": 400.8,
+          "change_pct": -2.35,
+          "weight_pct": 0.62,
+          "points_impact": -36.77
+        },
+        {
+          "symbol": "CNERGY",
+          "name": "Cnergyico PK Limited",
+          "price": 10.33,
+          "change_pct": -3.64,
+          "weight_pct": 0.58,
+          "points_impact": -53.27
+        },
+        {
+          "symbol": "PAEL",
+          "name": "Pak Elektron Limited",
+          "price": 28.25,
+          "change_pct": -1.05,
+          "weight_pct": 0.58,
+          "points_impact": -15.16
+        },
+        {
+          "symbol": "AIRLINK",
+          "name": "Air Link Communication Limited",
+          "price": 95.3,
+          "change_pct": 0.27,
+          "weight_pct": 0.46,
+          "points_impact": 3.07
+        },
+        {
+          "symbol": "PIBTL",
+          "name": "Pakistan International Bulk Terminal",
+          "price": 12.15,
+          "change_pct": -0.08,
+          "weight_pct": 0.4,
+          "points_impact": -0.8
+        },
+        {
+          "symbol": "NCPL",
+          "name": "Nishat Chunian Power Limited",
+          "price": 40.3,
+          "change_pct": 0.6,
+          "weight_pct": 0.33,
+          "points_impact": 4.82
+        },
+        {
+          "symbol": "FFL",
+          "name": "Fauji Foods Limited",
+          "price": 14.06,
+          "change_pct": 2.18,
+          "weight_pct": 0.29,
+          "points_impact": 15.04
+        }
+      ]
+    }
+  }
+}

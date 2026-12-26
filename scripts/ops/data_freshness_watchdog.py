@@ -30,6 +30,16 @@ FEED_SPECS = [
     ("psx_dfc_mts.json", "dfc_contracts", 5),
     ("psx_filings_parsed.json", "filings", 5),
     ("consensus_estimates.json", "estimates", 14),
+    ("index_weights_and_movers.json", "indices", 5),
+    ("locks_and_ndm_blocks.json", None, 5),
+    ("defaulter_segment.json", "flagged_stocks", 14),
+    ("local_commodities_and_spreads.json", "local_prices", 7),
+    ("sector_demand_pulse.json", "sectors", 35),
+    ("gold_and_fx_benchmarks.json", "fx", 5),
+    ("buybacks_and_ipos.json", "active_and_recent_buybacks", 14),
+    ("kmi_shariah_directory.json", "stocks", 14),
+    ("mufap_funds_directory.json", "funds", 7),
+    ("sbp_auctions_and_omo.json", "recent_auctions", 14),
 ]
 
 DEGRADED_MODE_TOKENS = ("FALLBACK", "SEED", "OFFLINE", "MOCK")

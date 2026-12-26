@@ -1,0 +1,68 @@
+{
+  "updated_at_utc": "2026-12-26T19:58:53.395443+00:00",
+  "as_of_month": "2026-12",
+  "sectors": [
+    {
+      "sector": "OMCs (OCAC Petroleum Sales)",
+      "metric_name": "Monthly POL Sales (MS + HSD + FO)",
+      "latest_value": "1.38M MT",
+      "yoy_change_pct": 8.4,
+      "leader_shares": [
+        {
+          "symbol": "PSO",
+          "share_pct": 44.2
+        },
+        {
+          "symbol": "WAFI",
+          "share_pct": 8.1
+        },
+        {
+          "symbol": "APL",
+          "share_pct": 8.9
+        },
+        {
+          "symbol": "HASCOL",
+          "share_pct": 3.2
+        }
+      ],
+      "source": "OCAC Monthly Petroleum Dispatch"
+    },
+    {
+      "sector": "Power Generation (NEPRA Mix)",
+      "metric_name": "Monthly Grid Generation & Fuel Mix",
+      "latest_value": "10,420 GWh",
+      "yoy_change_pct": 4.6,
+      "fuel_mix_pct": {
+        "Hydel": 31.5,
+        "Nuclear": 19.2,
+        "Local Coal": 14.8,
+        "RLNG": 16.4,
+        "Imported Coal": 7.6,
+        "Gas / Renewables": 10.5
+      },
+      "avg_fuel_cost_pkr_kwh": 8.95,
+      "source": "NEPRA Monthly FCA Generation Report"
+    },
+    {
+      "sector": "Cement (APCMA Dispatches)",
+      "metric_name": "Total Local + Export Dispatches",
+      "latest_value": "4.12M Tons",
+      "yoy_change_pct": 6.2,
+      "source": "APCMA Monthly Dispatches"
+    },
+    {
+      "sector": "Automobiles (PAMA Sales)",
+      "metric_name": "Passenger Cars, LCVs & SUVs",
+      "latest_value": "13,450 Units",
+      "yoy_change_pct": 38.5,
+      "source": "PAMA Monthly Auto Sales"
+    },
+    {
+      "sector": "Fertilizer (NFDC Offtake)",
+      "metric_name": "Monthly Urea & DAP Offtake",
+      "latest_value": "565k Tons Urea",
+      "yoy_change_pct": 5.1,
+      "source": "NFDC Monthly Fertilizer Review"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "updated_at_utc": "2026-12-26T19:59:06.875661+00:00",
+  "data_mode": "LIVE_YIELDS_DERIVED_AUCTION_MONITOR",
+  "sbp_policy_rate_pct": 12.0,
+  "spread_12m_tbill_vs_policy_bps": 80,
+  "bank_positioning_signal": "HAWKISH_HIGHER_FOR_LONGER",
+  "total_omo_outstanding_pkr_bln": 8270.0,
+  "recent_auctions": [
+    {
+      "instrument": "MTB (3M / 6M / 12M T-Bills)",
+      "target_pkr_bln": 450.0,
+      "bids_received_pkr_bln": 1185.0,
+      "accepted_pkr_bln": 492.0,
+      "bid_to_cover": 2.63,
+      "realized_vs_target_pct": 109.3,
+      "cutoffs": {
+        "3M": 12.4,
+        "6M": 12.59,
+        "12M": 12.8
+      }
+    },
+    {
+      "instrument": "PIB Fixed Rate (3Y / 5Y / 10Y)",
+      "target_pkr_bln": 200.0,
+      "bids_received_pkr_bln": 540.0,
+      "accepted_pkr_bln": 215.0,
+      "bid_to_cover": 2.7,
+      "realized_vs_target_pct": 107.5,
+      "cutoffs": {
+        "3Y": 12.56,
+        "5Y": 12.74,
+        "10Y": 12.8
+      }
+    }
+  ],
+  "omo_operations": [
+    {
+      "date": "2026-12-26",
+      "operation": "INJECTION",
+      "mode": "CONVENTIONAL_REVERSE_REPO",
+      "tenor_days": 7,
+      "amount_pkr_bln": 6450.0,
+      "rate_pct": 12.08,
+      "summary": "7-day Reverse Repo liquidity injection into commercial banks"
+    },
+    {
+      "date": "2026-12-26",
+      "operation": "INJECTION",
+      "mode": "SHARIAH_MUDARABAH",
+      "tenor_days": 7,
+      "amount_pkr_bln": 1820.0,
+      "rate_pct": 12.1,
+      "summary": "7-day Shariah-compliant Mudarabah OMO injection"
+    }
+  ]
+}

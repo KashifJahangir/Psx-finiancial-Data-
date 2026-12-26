@@ -1,0 +1,4514 @@
+{
+  "updated_at_utc": "2026-12-26T19:59:00.682792+00:00",
+  "data_mode": "LIVE_PSX_KMI_OFFICIAL",
+  "total_stocks_screened": 497,
+  "kmi30_count": 30,
+  "kmi_all_share_count": 285,
+  "kmi30_symbols": [
+    "AIRLINK",
+    "ATRL",
+    "CNERGY",
+    "DGKC",
+    "EFERT",
+    "ENGROH",
+    "FATIMA",
+    "FCCL",
+    "FFC",
+    "FFL",
+    "GHNI",
+    "HUBC",
+    "LUCK",
+    "MARI",
+    "MEBL",
+    "MLCF",
+    "MTL",
+    "NCPL",
+    "NML",
+    "NRL",
+    "OGDC",
+    "PAEL",
+    "PIBTL",
+    "PPL",
+    "PRL",
+    "PSO",
+    "SAZEW",
+    "SEARL",
+    "SNGP",
+    "SYS"
+  ],
+  "stocks": {
+    "786": {
+      "symbol": "786",
+      "company_name": "786 Investments Limited",
+      "sector": "INV. BANKS / INV. COS. / SECURITIES COS.",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "AABS": {
+      "symbol": "AABS",
+      "company_name": "Al-Abbas Sugar Mills Limited",
+      "sector": "SUGAR & ALLIED INDUSTRIES",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "AATM": {
+      "symbol": "AATM",
+      "company_name": "Ali Asghar Textile Mills Limited",
+      "sector": "TEXTILE SPINNING",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "ABHI": {
+      "symbol": "ABHI",
+      "company_name": "ABHI Microfinance Bank Limited",
+      "sector": "INV. BANKS / INV. COS. / SECURITIES COS.",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "ABL": {
+      "symbol": "ABL",
+      "company_name": "Allied Bank Limited",
+      "sector": "COMMERCIAL BANKS",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "ABOT": {
+      "symbol": "ABOT",
+      "company_name": "Abbott Laboratories (Pakistan) Limited",
+      "sector": "PHARMACEUTICALS",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "ACIETF": {
+      "symbol": "ACIETF",
+      "company_name": "Alfalah Consumer Index (ETF)",
+      "sector": "EXCHANGE TRADED FUNDS",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "ACPL": {
+      "symbol": "ACPL",
+      "company_name": "Attock Cement Pakistan Limited",
+      "sector": "CEMENT",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "ADAMS": {
+      "symbol": "ADAMS",
+      "company_name": "Adam Sugar Mills Limited",
+      "sector": "SUGAR & ALLIED INDUSTRIES",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "ADMM": {
+      "symbol": "ADMM",
+      "company_name": "Artistic Denim Mills Limited",
+      "sector": "TEXTILE COMPOSITE",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "AGHA": {
+      "symbol": "AGHA",
+      "company_name": "Agha Steel Ind.Ltd",
+      "sector": "ENGINEERING",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "AGIC": {
+      "symbol": "AGIC",
+      "company_name": "Askari General Insurance Company Limited",
+      "sector": "INSURANCE",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "AGIL": {
+      "symbol": "AGIL",
+      "company_name": "Agriauto Industries Limited",
+      "sector": "AUTOMOBILE PARTS & ACCESSORIES",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "AGL": {
+      "symbol": "AGL",
+      "company_name": "Agritech Limited",
+      "sector": "FERTILIZER",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "AGLNCPS": {
+      "symbol": "AGLNCPS",
+      "company_name": "Agritech Non-Voting (Pref) Class A",
+      "sector": "FERTILIZER",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "AGP": {
+      "symbol": "AGP",
+      "company_name": "AGP Limited",
+      "sector": "PHARMACEUTICALS",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "AGSML": {
+      "symbol": "AGSML",
+      "company_name": "Abdullah Shah Ghazi Sugar Mills Limited",
+      "sector": "SUGAR & ALLIED INDUSTRIES",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "AGTL": {
+      "symbol": "AGTL",
+      "company_name": "Al-Ghazi Tractors Limited",
+      "sector": "AUTOMOBILE ASSEMBLER",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "AHCL": {
+      "symbol": "AHCL",
+      "company_name": "Arif Habib Corporation Limited",
+      "sector": "FERTILIZER",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "AHL": {
+      "symbol": "AHL",
+      "company_name": "Arif Habib Limited",
+      "sector": "INV. BANKS / INV. COS. / SECURITIES COS.",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "AHTM": {
+      "symbol": "AHTM",
+      "company_name": "Ahmad Hassan Textile Mills Limited",
+      "sector": "TEXTILE COMPOSITE",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "AICL": {
+      "symbol": "AICL",
+      "company_name": "Adamjee Insurance Company Limited",
+      "sector": "INSURANCE",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "AIRLINK": {
+      "symbol": "AIRLINK",
+      "company_name": "Air Link Communication Limited",
+      "sector": "TECHNOLOGY & COMMUNICATION",
+      "is_kmi30": true,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI30_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "AKBL": {
+      "symbol": "AKBL",
+      "company_name": "Askari Bank Limited",
+      "sector": "COMMERCIAL BANKS",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "AKDHL": {
+      "symbol": "AKDHL",
+      "company_name": "AKD Hospitality Limited",
+      "sector": "MISCELLANEOUS",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "AKDSL": {
+      "symbol": "AKDSL",
+      "company_name": "AKD Securities Limited",
+      "sector": "INV. BANKS / INV. COS. / SECURITIES COS.",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "AKGL": {
+      "symbol": "AKGL",
+      "company_name": "Al-Khair Gadoon Limited",
+      "sector": "MISCELLANEOUS",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "ALAC": {
+      "symbol": "ALAC",
+      "company_name": "Askari Life Assurance Company Limited",
+      "sector": "INSURANCE",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "ALIFE": {
+      "symbol": "ALIFE",
+      "company_name": "Adamjee Life Assurance Company Limited",
+      "sector": "INSURANCE",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "ALNRS": {
+      "symbol": "ALNRS",
+      "company_name": "Al-Noor Sugar Mills Limited",
+      "sector": "SUGAR & ALLIED INDUSTRIES",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "ALTN": {
+      "symbol": "ALTN",
+      "company_name": "Altern Energy Limited",
+      "sector": "POWER GENERATION & DISTRIBUTION",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "AMBL": {
+      "symbol": "AMBL",
+      "company_name": "Apna Microfinance Bank Limited",
+      "sector": "INV. BANKS / INV. COS. / SECURITIES COS.",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "AMTEX": {
+      "symbol": "AMTEX",
+      "company_name": "Amtex Limited",
+      "sector": "TEXTILE SPINNING",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "ANL": {
+      "symbol": "ANL",
+      "company_name": "Azgard Nine Limited",
+      "sector": "TEXTILE COMPOSITE",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "ANLNV": {
+      "symbol": "ANLNV",
+      "company_name": "Azgard Nine Non-Voting Ordinary Shares",
+      "sector": "0829",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "ANSM": {
+      "symbol": "ANSM",
+      "company_name": "Ansari Sugar Mills Limited",
+      "sector": "SUGAR & ALLIED INDUSTRIES",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "ANTM": {
+      "symbol": "ANTM",
+      "company_name": "AN Textile Mills Limited",
+      "sector": "TEXTILE COMPOSITE",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "APL": {
+      "symbol": "APL",
+      "company_name": "Attock Petroleum Limited",
+      "sector": "OIL & GAS MARKETING COMPANIES",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "ARCTM": {
+      "symbol": "ARCTM",
+      "company_name": "Arctic Textile Mills Limited",
+      "sector": "TEXTILE SPINNING",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "ARMG": {
+      "symbol": "ARMG",
+      "company_name": "ARM Green Industries Limited",
+      "sector": "INV. BANKS / INV. COS. / SECURITIES COS.",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "ARPAK": {
+      "symbol": "ARPAK",
+      "company_name": "Arpak International Investments Ltd.",
+      "sector": "MISCELLANEOUS",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "ARPL": {
+      "symbol": "ARPL",
+      "company_name": "Archroma Pakistan Limited",
+      "sector": "CHEMICAL",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "ARUJ": {
+      "symbol": "ARUJ",
+      "company_name": "Aruj Industries Limited",
+      "sector": "TEXTILE COMPOSITE",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "ASC": {
+      "symbol": "ASC",
+      "company_name": "Al Shaheer Corporation Limited",
+      "sector": "FOOD & PERSONAL CARE PRODUCTS",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "ASHT": {
+      "symbol": "ASHT",
+      "company_name": "Ashfaq Textile Mills Limited",
+      "sector": "TEXTILE WEAVING",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "ASIC": {
+      "symbol": "ASIC",
+      "company_name": "Asia Insurance Company Limited",
+      "sector": "INSURANCE",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "ASL": {
+      "symbol": "ASL",
+      "company_name": "Aisha Steel Mills Limited",
+      "sector": "ENGINEERING",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "ASLCPS": {
+      "symbol": "ASLCPS",
+      "company_name": "Aisha Steel Convt (Pref) Right",
+      "sector": "ENGINEERING",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "ASLPS": {
+      "symbol": "ASLPS",
+      "company_name": "Aisha Steel Convertible (Pref)",
+      "sector": "ENGINEERING",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "ASTL": {
+      "symbol": "ASTL",
+      "company_name": "Amreli Steels Limited",
+      "sector": "ENGINEERING",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "ASTM": {
+      "symbol": "ASTM",
+      "company_name": "Asim Textile Mills Limited",
+      "sector": "TEXTILE SPINNING",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "ATBA": {
+      "symbol": "ATBA",
+      "company_name": "Atlas Battery Limited",
+      "sector": "AUTOMOBILE PARTS & ACCESSORIES",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "ATIL": {
+      "symbol": "ATIL",
+      "company_name": "Atlas Insurance Limited",
+      "sector": "INSURANCE",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "ATLH": {
+      "symbol": "ATLH",
+      "company_name": "Atlas Honda Limited",
+      "sector": "AUTOMOBILE ASSEMBLER",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "ATRL": {
+      "symbol": "ATRL",
+      "company_name": "Attock Refinery Limited",
+      "sector": "REFINERY",
+      "is_kmi30": true,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI30_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "AVN": {
+      "symbol": "AVN",
+      "company_name": "Avanceon Limited",
+      "sector": "TECHNOLOGY & COMMUNICATION",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "BAFL": {
+      "symbol": "BAFL",
+      "company_name": "Bank Alfalah Limited",
+      "sector": "COMMERCIAL BANKS",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "BAFS": {
+      "symbol": "BAFS",
+      "company_name": "Baba Farid Sugar Mills Limited",
+      "sector": "SUGAR & ALLIED INDUSTRIES",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "BAHL": {
+      "symbol": "BAHL",
+      "company_name": "Bank AL Habib Limited",
+      "sector": "COMMERCIAL BANKS",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "BAPL": {
+      "symbol": "BAPL",
+      "company_name": "Bawany Air Products Limited",
+      "sector": "CHEMICAL",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "BATA": {
+      "symbol": "BATA",
+      "company_name": "Bata Pakistan Limited",
+      "sector": "LEATHER & TANNERIES",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "BBFL": {
+      "symbol": "BBFL",
+      "company_name": "Big Bird Foods Limited",
+      "sector": "FOOD & PERSONAL CARE PRODUCTS",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "BCL": {
+      "symbol": "BCL",
+      "company_name": "Bolan Castings Limited",
+      "sector": "ENGINEERING",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "BECO": {
+      "symbol": "BECO",
+      "company_name": "Beco Steel Limited",
+      "sector": "ENGINEERING",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "BELA": {
+      "symbol": "BELA",
+      "company_name": "Bela Automotives Limited",
+      "sector": "AUTOMOBILE PARTS & ACCESSORIES",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "BERG": {
+      "symbol": "BERG",
+      "company_name": "Berger Paints Pakistan Limited",
+      "sector": "CHEMICAL",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "BFAGRO": {
+      "symbol": "BFAGRO",
+      "company_name": "Barkat Frisian Agro Limited",
+      "sector": "FOOD & PERSONAL CARE PRODUCTS",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "BFBIO": {
+      "symbol": "BFBIO",
+      "company_name": "BF Biosciences Limited",
+      "sector": "PHARMACEUTICALS",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "BFMOD": {
+      "symbol": "BFMOD",
+      "company_name": "B.F. Modaraba",
+      "sector": "MODARABAS",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "BGL": {
+      "symbol": "BGL",
+      "company_name": "Baluchistan Glass Limited",
+      "sector": "GLASS & CERAMICS",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "BHAT": {
+      "symbol": "BHAT",
+      "company_name": "Bhanero Textile Mills Limited",
+      "sector": "TEXTILE COMPOSITE",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "BIFO": {
+      "symbol": "BIFO",
+      "company_name": "Biafo Industries Limited",
+      "sector": "CHEMICAL",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "BIPL": {
+      "symbol": "BIPL",
+      "company_name": "BankIslami Pakistan Limited",
+      "sector": "COMMERCIAL BANKS",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "BLUEX": {
+      "symbol": "BLUEX",
+      "company_name": "Blue-Ex Limited",
+      "sector": "TRANSPORT",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "BML": {
+      "symbol": "BML",
+      "company_name": "Bank Makramah Limited",
+      "sector": "COMMERCIAL BANKS",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "BNL": {
+      "symbol": "BNL",
+      "company_name": "Bunnys Limited",
+      "sector": "FOOD & PERSONAL CARE PRODUCTS",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "BNWM": {
+      "symbol": "BNWM",
+      "company_name": "Bannu Woollen Mills Limited",
+      "sector": "WOOLLEN",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "BOK": {
+      "symbol": "BOK",
+      "company_name": "The Bank of Khyber",
+      "sector": "COMMERCIAL BANKS",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "BOP": {
+      "symbol": "BOP",
+      "company_name": "The Bank of Punjab",
+      "sector": "COMMERCIAL BANKS",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "BPL": {
+      "symbol": "BPL",
+      "company_name": "Burshane LPG (Pakistan) Limited",
+      "sector": "OIL & GAS MARKETING COMPANIES",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "BRRG": {
+      "symbol": "BRRG",
+      "company_name": "B.R.R Guardian Limited",
+      "sector": "PROPERTY",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "BTL": {
+      "symbol": "BTL",
+      "company_name": "Blessed Textiles Limited",
+      "sector": "TEXTILE COMPOSITE",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "BUXL": {
+      "symbol": "BUXL",
+      "company_name": "Buxly Paints Limited",
+      "sector": "CHEMICAL",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "BWCL": {
+      "symbol": "BWCL",
+      "company_name": "Bestway Cement Limited",
+      "sector": "CEMENT",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "BWHL": {
+      "symbol": "BWHL",
+      "company_name": "Baluchistan Wheels Limited",
+      "sector": "AUTOMOBILE PARTS & ACCESSORIES",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "CCM": {
+      "symbol": "CCM",
+      "company_name": "Crescent Cotton Mills Limited",
+      "sector": "TEXTILE SPINNING",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "CENI": {
+      "symbol": "CENI",
+      "company_name": "Century Insurance Company Limited",
+      "sector": "INSURANCE",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "CEPB": {
+      "symbol": "CEPB",
+      "company_name": "Century Paper & Board Mills Limited",
+      "sector": "PAPER, BOARD & PACKAGING",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "CFL": {
+      "symbol": "CFL",
+      "company_name": "Crescent Fibres Limited",
+      "sector": "TEXTILE SPINNING",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "CHAS": {
+      "symbol": "CHAS",
+      "company_name": "Chashma Sugar Mills Limited",
+      "sector": "SUGAR & ALLIED INDUSTRIES",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "CHBL": {
+      "symbol": "CHBL",
+      "company_name": "Chenab Limited",
+      "sector": "TEXTILE COMPOSITE",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "CHCC": {
+      "symbol": "CHCC",
+      "company_name": "Cherat Cement Company Limited",
+      "sector": "CEMENT",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "CJPL": {
+      "symbol": "CJPL",
+      "company_name": "Crescent Jute Products Limited",
+      "sector": "JUTE",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "CLCPS": {
+      "symbol": "CLCPS",
+      "company_name": "Chenab Limited (Pref)",
+      "sector": "TEXTILE COMPOSITE",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "CLOV": {
+      "symbol": "CLOV",
+      "company_name": "Clover Pakistan Limited",
+      "sector": "FOOD & PERSONAL CARE PRODUCTS",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "CLVL": {
+      "symbol": "CLVL",
+      "company_name": "Cordoba Logistics & Ventures Limited",
+      "sector": "TRANSPORT",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "CNERGY": {
+      "symbol": "CNERGY",
+      "company_name": "Cnergyico PK Limited",
+      "sector": "REFINERY",
+      "is_kmi30": true,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI30_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "COLG": {
+      "symbol": "COLG",
+      "company_name": "Colgate-Palmolive (Pakistan) Limited",
+      "sector": "FOOD & PERSONAL CARE PRODUCTS",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "CPHL": {
+      "symbol": "CPHL",
+      "company_name": "Citi Pharma Ltd.",
+      "sector": "PHARMACEUTICALS",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "CPPL": {
+      "symbol": "CPPL",
+      "company_name": "Cherat Packaging Limited",
+      "sector": "PAPER, BOARD & PACKAGING",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "CRTM": {
+      "symbol": "CRTM",
+      "company_name": "The Crescent Textile Mills Limited",
+      "sector": "TEXTILE COMPOSITE",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "CSAP": {
+      "symbol": "CSAP",
+      "company_name": "Crescent Steel & Allied Products Limited",
+      "sector": "ENGINEERING",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "CSIL": {
+      "symbol": "CSIL",
+      "company_name": "Crescent Star Insurance Limited",
+      "sector": "INSURANCE",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "CTM": {
+      "symbol": "CTM",
+      "company_name": "Colony Textile Mills Limited",
+      "sector": "TEXTILE SPINNING",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "CWHC": {
+      "symbol": "CWHC",
+      "company_name": "Crestwell Healthcare Limited",
+      "sector": "PHARMACEUTICALS",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "DAAG": {
+      "symbol": "DAAG",
+      "company_name": "Data Agro Limited",
+      "sector": "CHEMICAL",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "DADX": {
+      "symbol": "DADX",
+      "company_name": "Dadex Eternit Limited",
+      "sector": "ENGINEERING",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "DBCI": {
+      "symbol": "DBCI",
+      "company_name": "Dadabhoy Cement Industries Limited",
+      "sector": "CEMENT",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "DCL": {
+      "symbol": "DCL",
+      "company_name": "Dewan Cement Limited",
+      "sector": "CEMENT",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "DCR": {
+      "symbol": "DCR",
+      "company_name": "Dolmen City REIT",
+      "sector": "REAL ESTATE INVESTMENT TRUST",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "DEL": {
+      "symbol": "DEL",
+      "company_name": "Dawood Equities Limited",
+      "sector": "INV. BANKS / INV. COS. / SECURITIES COS.",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "DFML": {
+      "symbol": "DFML",
+      "company_name": "Dewan Farooque Motors Limited",
+      "sector": "AUTOMOBILE ASSEMBLER",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "DFSM": {
+      "symbol": "DFSM",
+      "company_name": "Dewan Farooque Spinning Mills Limited",
+      "sector": "TEXTILE SPINNING",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "DGKC": {
+      "symbol": "DGKC",
+      "company_name": "D.G. Khan Cement Company Limited",
+      "sector": "CEMENT",
+      "is_kmi30": true,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI30_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "DIIL": {
+      "symbol": "DIIL",
+      "company_name": "Diamond Industries Limited",
+      "sector": "MISCELLANEOUS",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "DINT": {
+      "symbol": "DINT",
+      "company_name": "Din Textile Mills Limited",
+      "sector": "TEXTILE SPINNING",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "DLL": {
+      "symbol": "DLL",
+      "company_name": "Dawood Lawrencepur Limited",
+      "sector": "INV. BANKS / INV. COS. / SECURITIES COS.",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "DMC": {
+      "symbol": "DMC",
+      "company_name": "D.M. Corporation Limited.",
+      "sector": "TEXTILE SPINNING",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "DNCC": {
+      "symbol": "DNCC",
+      "company_name": "Dandot Cement Company Limited",
+      "sector": "CEMENT",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "DOL": {
+      "symbol": "DOL",
+      "company_name": "Descon Oxychem Limited",
+      "sector": "CHEMICAL",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "DSIL": {
+      "symbol": "DSIL",
+      "company_name": "D.S. Industries Limited",
+      "sector": "TEXTILE SPINNING",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "DSL": {
+      "symbol": "DSL",
+      "company_name": "Dost Steels Limited",
+      "sector": "ENGINEERING",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "DWAE": {
+      "symbol": "DWAE",
+      "company_name": "Dewan Automotive Engineering Limited",
+      "sector": "AUTOMOBILE PARTS & ACCESSORIES",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "DWSM": {
+      "symbol": "DWSM",
+      "company_name": "Dewan Sugar Mills Limited",
+      "sector": "SUGAR & ALLIED INDUSTRIES",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "DWTM": {
+      "symbol": "DWTM",
+      "company_name": "Dewan Textile Mills Limited",
+      "sector": "TEXTILE SPINNING",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "DYNO": {
+      "symbol": "DYNO",
+      "company_name": "Dynea Pakistan Limited",
+      "sector": "CHEMICAL",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "ECOP": {
+      "symbol": "ECOP",
+      "company_name": "Ecopack Limited",
+      "sector": "MISCELLANEOUS",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "EFERT": {
+      "symbol": "EFERT",
+      "company_name": "Engro Fertilizers Limited",
+      "sector": "FERTILIZER",
+      "is_kmi30": true,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI30_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "EFUG": {
+      "symbol": "EFUG",
+      "company_name": "EFU General Insurance Limited",
+      "sector": "INSURANCE",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "EFUL": {
+      "symbol": "EFUL",
+      "company_name": "EFU Life Assurance Limited",
+      "sector": "INSURANCE",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "ELCM": {
+      "symbol": "ELCM",
+      "company_name": "Elahi Cotton Mills Limited",
+      "sector": "TEXTILE SPINNING",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "ELSM": {
+      "symbol": "ELSM",
+      "company_name": "Ellcot Spinning Mills Limited",
+      "sector": "TEXTILE SPINNING",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "EMCO": {
+      "symbol": "EMCO",
+      "company_name": "Emco Industries Limited",
+      "sector": "CABLE & ELECTRICAL GOODS",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "ENGROH": {
+      "symbol": "ENGROH",
+      "company_name": "Engro Holdings Limited",
+      "sector": "INV. BANKS / INV. COS. / SECURITIES COS.",
+      "is_kmi30": true,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI30_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "EPCL": {
+      "symbol": "EPCL",
+      "company_name": "Engro Polymer & Chemicals Limited",
+      "sector": "CHEMICAL",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "EPCLPS": {
+      "symbol": "EPCLPS",
+      "company_name": "Engro Poly(Pref)",
+      "sector": "CHEMICAL",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "EPQL": {
+      "symbol": "EPQL",
+      "company_name": "Engro Powergen Qadirpur Limited",
+      "sector": "POWER GENERATION & DISTRIBUTION",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "ESBL": {
+      "symbol": "ESBL",
+      "company_name": "Escorts Investment Bank Limited",
+      "sector": "INV. BANKS / INV. COS. / SECURITIES COS.",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "EWIC": {
+      "symbol": "EWIC",
+      "company_name": "East West Insurance Company Limited",
+      "sector": "INSURANCE",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "EXIDE": {
+      "symbol": "EXIDE",
+      "company_name": "Exide Pakistan Limited",
+      "sector": "AUTOMOBILE PARTS & ACCESSORIES",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "FABL": {
+      "symbol": "FABL",
+      "company_name": "Faysal Bank Limited",
+      "sector": "COMMERCIAL BANKS",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "FANM": {
+      "symbol": "FANM",
+      "company_name": "First Al-Noor Modaraba",
+      "sector": "MODARABAS",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "FASM": {
+      "symbol": "FASM",
+      "company_name": "Faisal Spinning Mills Limited",
+      "sector": "TEXTILE COMPOSITE",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "FATIMA": {
+      "symbol": "FATIMA",
+      "company_name": "Fatima Fertilizer Company Limited",
+      "sector": "FERTILIZER",
+      "is_kmi30": true,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI30_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "FCCL": {
+      "symbol": "FCCL",
+      "company_name": "Fauji Cement Company Limited",
+      "sector": "CEMENT",
+      "is_kmi30": true,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI30_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "FCEL": {
+      "symbol": "FCEL",
+      "company_name": "First Capital Equities Limited",
+      "sector": "INV. BANKS / INV. COS. / SECURITIES COS.",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "FCEPL": {
+      "symbol": "FCEPL",
+      "company_name": "Frieslandcampina Engro Pakistan Limited",
+      "sector": "FOOD & PERSONAL CARE PRODUCTS",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "FCIBL": {
+      "symbol": "FCIBL",
+      "company_name": "First Credit and Investment Bank Limited",
+      "sector": "INV. BANKS / INV. COS. / SECURITIES COS.",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "FCL": {
+      "symbol": "FCL",
+      "company_name": "Fast Cables Limited",
+      "sector": "CABLE & ELECTRICAL GOODS",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "FCSC": {
+      "symbol": "FCSC",
+      "company_name": "First Capital Securities Corporation",
+      "sector": "INV. BANKS / INV. COS. / SECURITIES COS.",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "FDPL": {
+      "symbol": "FDPL",
+      "company_name": "First Dawood Properties Limited",
+      "sector": "INV. BANKS / INV. COS. / SECURITIES COS.",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "FECM": {
+      "symbol": "FECM",
+      "company_name": "First Elite Capital Modaraba",
+      "sector": "MODARABAS",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "FECTC": {
+      "symbol": "FECTC",
+      "company_name": "Fecto Cement Limited",
+      "sector": "CEMENT",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "FEM": {
+      "symbol": "FEM",
+      "company_name": "First Equity Modaraba",
+      "sector": "MODARABAS",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "FEROZ": {
+      "symbol": "FEROZ",
+      "company_name": "Ferozsons Laboratories Limited",
+      "sector": "PHARMACEUTICALS",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "FFC": {
+      "symbol": "FFC",
+      "company_name": "Fauji Fertilizer Company Limited",
+      "sector": "FERTILIZER",
+      "is_kmi30": true,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI30_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "FFL": {
+      "symbol": "FFL",
+      "company_name": "Fauji Foods Limited",
+      "sector": "FOOD & PERSONAL CARE PRODUCTS",
+      "is_kmi30": true,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI30_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "FFLM": {
+      "symbol": "FFLM",
+      "company_name": "First Fidelity Leasing Modaraba",
+      "sector": "MODARABAS",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "FHAM": {
+      "symbol": "FHAM",
+      "company_name": "First Habib Modaraba",
+      "sector": "MODARABAS",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "FIBLM": {
+      "symbol": "FIBLM",
+      "company_name": "First IBL Modaraba",
+      "sector": "MODARABAS",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "FIL": {
+      "symbol": "FIL",
+      "company_name": "Fateh Industries Limited",
+      "sector": "LEATHER & TANNERIES",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "FIMM": {
+      "symbol": "FIMM",
+      "company_name": "First Imrooz Modaraba",
+      "sector": "MODARABAS",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "FLYNG": {
+      "symbol": "FLYNG",
+      "company_name": "Flying Cement Company Limited",
+      "sector": "CEMENT",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "FML": {
+      "symbol": "FML",
+      "company_name": "Feroze1888 Mills Limited",
+      "sector": "TEXTILE COMPOSITE",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "FNEL": {
+      "symbol": "FNEL",
+      "company_name": "First National Equities Limited",
+      "sector": "INV. BANKS / INV. COS. / SECURITIES COS.",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "FPJM": {
+      "symbol": "FPJM",
+      "company_name": "First Punjab Modaraba",
+      "sector": "MODARABAS",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "FPRM": {
+      "symbol": "FPRM",
+      "company_name": "First Paramount Modaraba",
+      "sector": "MODARABAS",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "FRCL": {
+      "symbol": "FRCL",
+      "company_name": "Frontier Ceramics Limited",
+      "sector": "GLASS & CERAMICS",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "FRSM": {
+      "symbol": "FRSM",
+      "company_name": "Faran Sugar Mills Limited",
+      "sector": "SUGAR & ALLIED INDUSTRIES",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "FSWL": {
+      "symbol": "FSWL",
+      "company_name": "Fateh Sports Wear Limited",
+      "sector": "TEXTILE COMPOSITE",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "FTMM": {
+      "symbol": "FTMM",
+      "company_name": "First Treet Manufacturing Modaraba",
+      "sector": "MODARABAS",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "FTSM": {
+      "symbol": "FTSM",
+      "company_name": "First Tri-Star Modaraba",
+      "sector": "MODARABAS",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "FZCM": {
+      "symbol": "FZCM",
+      "company_name": "Fazal Cloth Mills Limited",
+      "sector": "TEXTILE COMPOSITE",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "GADT": {
+      "symbol": "GADT",
+      "company_name": "Gadoon Textile Mills Limited",
+      "sector": "TEXTILE SPINNING",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "GAL": {
+      "symbol": "GAL",
+      "company_name": "Ghandhara Automobiles Limited",
+      "sector": "AUTOMOBILE ASSEMBLER",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "GAMON": {
+      "symbol": "GAMON",
+      "company_name": "Gammon Pakistan Limited",
+      "sector": "MISCELLANEOUS",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "GATI": {
+      "symbol": "GATI",
+      "company_name": "Gatron (Industries) Limited",
+      "sector": "SYNTHETIC & RAYON",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "GATM": {
+      "symbol": "GATM",
+      "company_name": "Gul Ahmed Textile Mills Limited",
+      "sector": "TEXTILE COMPOSITE",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "GCIL": {
+      "symbol": "GCIL",
+      "company_name": "Ghani Chemical Industries Limited",
+      "sector": "CHEMICAL",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "GCWL": {
+      "symbol": "GCWL",
+      "company_name": "Ghani Chemworld Limited",
+      "sector": "CHEMICAL",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "GDL": {
+      "symbol": "GDL",
+      "company_name": "Ghani Dairies Limited",
+      "sector": "FOOD & PERSONAL CARE PRODUCTS",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "GEMMEL": {
+      "symbol": "GEMMEL",
+      "company_name": "Mughal Energy Limited(GEM)",
+      "sector": "POWER GENERATION & DISTRIBUTION",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "GEMPACRA": {
+      "symbol": "GEMPACRA",
+      "company_name": "The Pakistan Credit Rating Agency Ltd",
+      "sector": "MISCELLANEOUS",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "GFIL": {
+      "symbol": "GFIL",
+      "company_name": "Ghazi Fabrics International Limited",
+      "sector": "TEXTILE COMPOSITE",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "GGGL": {
+      "symbol": "GGGL",
+      "company_name": "Ghani Global Glass Limited",
+      "sector": "GLASS & CERAMICS",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "GGL": {
+      "symbol": "GGL",
+      "company_name": "Ghani Global Holdings Limited",
+      "sector": "CHEMICAL",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "GHGL": {
+      "symbol": "GHGL",
+      "company_name": "Ghani Glass Limited",
+      "sector": "GLASS & CERAMICS",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "GHNI": {
+      "symbol": "GHNI",
+      "company_name": "Ghandhara Industries Limited",
+      "sector": "AUTOMOBILE ASSEMBLER",
+      "is_kmi30": true,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI30_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "GLAXO": {
+      "symbol": "GLAXO",
+      "company_name": "GlaxoSmithKline Pakistan Limited",
+      "sector": "PHARMACEUTICALS",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "GOC": {
+      "symbol": "GOC",
+      "company_name": "GOC (Pak) Limited.",
+      "sector": "MISCELLANEOUS",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "GRR": {
+      "symbol": "GRR",
+      "company_name": "Globe Residency REIT",
+      "sector": "REAL ESTATE INVESTMENT TRUST",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "GRYL": {
+      "symbol": "GRYL",
+      "company_name": "Grays Leasing Limited",
+      "sector": "LEASING COMPANIES",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "GSPM": {
+      "symbol": "GSPM",
+      "company_name": "Gulshan Spinning Mills Limited",
+      "sector": "TEXTILE SPINNING",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "GTYR": {
+      "symbol": "GTYR",
+      "company_name": "Ghandhara Tyre & Rubber Company Limited",
+      "sector": "AUTOMOBILE PARTS & ACCESSORIES",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "GUSM": {
+      "symbol": "GUSM",
+      "company_name": "Gulistan Spinning Mills Limited",
+      "sector": "TEXTILE SPINNING",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "GVGL": {
+      "symbol": "GVGL",
+      "company_name": "Ghani Value Glass Limited",
+      "sector": "GLASS & CERAMICS",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "GWLC": {
+      "symbol": "GWLC",
+      "company_name": "Gharibwal Cement Limited",
+      "sector": "CEMENT",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "HABSM": {
+      "symbol": "HABSM",
+      "company_name": "Habib Sugar Mills Limited",
+      "sector": "SUGAR & ALLIED INDUSTRIES",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "HAEL": {
+      "symbol": "HAEL",
+      "company_name": "Hala Enterprises Limited",
+      "sector": "TEXTILE COMPOSITE",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "HAFL": {
+      "symbol": "HAFL",
+      "company_name": "Hafiz Limited",
+      "sector": "TEXTILE COMPOSITE",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "HALEON": {
+      "symbol": "HALEON",
+      "company_name": "Haleon Pakistan Limited",
+      "sector": "PHARMACEUTICALS",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "HASCOL": {
+      "symbol": "HASCOL",
+      "company_name": "Hascol Petroleum Limited",
+      "sector": "OIL & GAS MARKETING COMPANIES",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "HBL": {
+      "symbol": "HBL",
+      "company_name": "Habib Bank Limited",
+      "sector": "COMMERCIAL BANKS",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "HBLTETF": {
+      "symbol": "HBLTETF",
+      "company_name": "HBL Total Treasury ETF",
+      "sector": "EXCHANGE TRADED FUNDS",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "HCAR": {
+      "symbol": "HCAR",
+      "company_name": "Honda Atlas Cars (Pakistan) Limited",
+      "sector": "AUTOMOBILE ASSEMBLER",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "HGFA": {
+      "symbol": "HGFA",
+      "company_name": "HBL Growth Fund",
+      "sector": "CLOSE - END MUTUAL FUND",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "HICL": {
+      "symbol": "HICL",
+      "company_name": "Habib Insurance Company Limited",
+      "sector": "INSURANCE",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "HIFA": {
+      "symbol": "HIFA",
+      "company_name": "HBL Investment Fund",
+      "sector": "CLOSE - END MUTUAL FUND",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "HINO": {
+      "symbol": "HINO",
+      "company_name": "Hinopak Motors Limited",
+      "sector": "AUTOMOBILE ASSEMBLER",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "HINOON": {
+      "symbol": "HINOON",
+      "company_name": "Highnoon Laboratories Limited",
+      "sector": "PHARMACEUTICALS",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "HMB": {
+      "symbol": "HMB",
+      "company_name": "Habib Metropolitan Bank Limited",
+      "sector": "COMMERCIAL BANKS",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "HPL": {
+      "symbol": "HPL",
+      "company_name": "Hoechst Pakistan Limited",
+      "sector": "PHARMACEUTICALS",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "HRPL": {
+      "symbol": "HRPL",
+      "company_name": "Habib Rice Product Limited.",
+      "sector": "SUGAR & ALLIED INDUSTRIES",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "HTL": {
+      "symbol": "HTL",
+      "company_name": "Hi-Tech Lubricants Limited",
+      "sector": "OIL & GAS MARKETING COMPANIES",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "HUBC": {
+      "symbol": "HUBC",
+      "company_name": "The Hub Power Company Limited",
+      "sector": "POWER GENERATION & DISTRIBUTION",
+      "is_kmi30": true,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI30_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "HUMNL": {
+      "symbol": "HUMNL",
+      "company_name": "Hum Network Limited",
+      "sector": "TECHNOLOGY & COMMUNICATION",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "HUSI": {
+      "symbol": "HUSI",
+      "company_name": "Husein Industries Limited",
+      "sector": "PROPERTY",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "HWQS": {
+      "symbol": "HWQS",
+      "company_name": "Haseeb Waqas Sugar Mills Limited",
+      "sector": "SUGAR & ALLIED INDUSTRIES",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "IBFL": {
+      "symbol": "IBFL",
+      "company_name": "Ibrahim Fibres Limited",
+      "sector": "SYNTHETIC & RAYON",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "IBLHL": {
+      "symbol": "IBLHL",
+      "company_name": "IBL HealthCare Limited",
+      "sector": "PHARMACEUTICALS",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "ICCI": {
+      "symbol": "ICCI",
+      "company_name": "ICC Industries Limited",
+      "sector": "TEXTILE WEAVING",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "ICIBL": {
+      "symbol": "ICIBL",
+      "company_name": "Invest Capital Investment Bank Limited",
+      "sector": "INV. BANKS / INV. COS. / SECURITIES COS.",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "ICL": {
+      "symbol": "ICL",
+      "company_name": "Ittehad Chemicals Limted",
+      "sector": "CHEMICAL",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "IDEAL": {
+      "symbol": "IDEAL",
+      "company_name": "Ideal Dynamics Limited",
+      "sector": "TEXTILE SPINNING",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "IDRT": {
+      "symbol": "IDRT",
+      "company_name": "Idrees Textile Mills Limited",
+      "sector": "TEXTILE SPINNING",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "IDYM": {
+      "symbol": "IDYM",
+      "company_name": "Indus Dyeing & Manufacturing Co. Limited",
+      "sector": "TEXTILE SPINNING",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "IGIHL": {
+      "symbol": "IGIHL",
+      "company_name": "IGI Holdings Limited",
+      "sector": "INSURANCE",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "IGIL": {
+      "symbol": "IGIL",
+      "company_name": "IGI Life Insurance Limited",
+      "sector": "INSURANCE",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "ILP": {
+      "symbol": "ILP",
+      "company_name": "Interloop Limited",
+      "sector": "TEXTILE COMPOSITE",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "IMAGE": {
+      "symbol": "IMAGE",
+      "company_name": "Image Pakistan Limited",
+      "sector": "APPAREL",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "IML": {
+      "symbol": "IML",
+      "company_name": "Imperial Limited",
+      "sector": "INV. BANKS / INV. COS. / SECURITIES COS.",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "IMS": {
+      "symbol": "IMS",
+      "company_name": "Intermarket Securities Limited",
+      "sector": "INV. BANKS / INV. COS. / SECURITIES COS.",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "INDU": {
+      "symbol": "INDU",
+      "company_name": "Indus Motor Company Limited",
+      "sector": "AUTOMOBILE ASSEMBLER",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "INIL": {
+      "symbol": "INIL",
+      "company_name": "International Industries Limited",
+      "sector": "ENGINEERING",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "INKL": {
+      "symbol": "INKL",
+      "company_name": "International Knitwear Limited",
+      "sector": "APPAREL",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "IPAK": {
+      "symbol": "IPAK",
+      "company_name": "International Packaging Films Limited",
+      "sector": "PAPER, BOARD & PACKAGING",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "IREIT": {
+      "symbol": "IREIT",
+      "company_name": "Image REIT",
+      "sector": "REAL ESTATE INVESTMENT TRUST",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "ISIL": {
+      "symbol": "ISIL",
+      "company_name": "Ismail Industries Limited",
+      "sector": "FOOD & PERSONAL CARE PRODUCTS",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "ISL": {
+      "symbol": "ISL",
+      "company_name": "International Steels Limited",
+      "sector": "ENGINEERING",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "ITANZ": {
+      "symbol": "ITANZ",
+      "company_name": "iTANZ Technologies Limited",
+      "sector": "TECHNOLOGY & COMMUNICATION",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "ITTEFAQ": {
+      "symbol": "ITTEFAQ",
+      "company_name": "Ittefaq Iron Industries Limited",
+      "sector": "ENGINEERING",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "JATM": {
+      "symbol": "JATM",
+      "company_name": "J.A. Textile Mills Limited",
+      "sector": "TEXTILE SPINNING",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "JAZZSURE": {
+      "symbol": "JAZZSURE",
+      "company_name": "JazzSure Insurance Limited",
+      "sector": "INSURANCE",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "JDMT": {
+      "symbol": "JDMT",
+      "company_name": "Janana De Malucho Textile Mills Limited",
+      "sector": "TEXTILE SPINNING",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "JDWS": {
+      "symbol": "JDWS",
+      "company_name": "JDW Sugar Mills Limited",
+      "sector": "SUGAR & ALLIED INDUSTRIES",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "JGICL": {
+      "symbol": "JGICL",
+      "company_name": "Jubilee General Insurance Company Ltd.",
+      "sector": "INSURANCE",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "JKSM": {
+      "symbol": "JKSM",
+      "company_name": "J.K. Spinning Mills Limited",
+      "sector": "TEXTILE SPINNING",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "JLICL": {
+      "symbol": "JLICL",
+      "company_name": "Jubilee Life Insurance Company Limited",
+      "sector": "INSURANCE",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "JSBL": {
+      "symbol": "JSBL",
+      "company_name": "JS Bank Limited",
+      "sector": "COMMERCIAL BANKS",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "JSCL": {
+      "symbol": "JSCL",
+      "company_name": "Jahangir Siddiqui & Co. Ltd.",
+      "sector": "INV. BANKS / INV. COS. / SECURITIES COS.",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "JSGBETF": {
+      "symbol": "JSGBETF",
+      "company_name": "JS Global Banking Sector(ETF)",
+      "sector": "EXCHANGE TRADED FUNDS",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "JSGCL": {
+      "symbol": "JSGCL",
+      "company_name": "JS Global Capital Limited",
+      "sector": "INV. BANKS / INV. COS. / SECURITIES COS.",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "JSIL": {
+      "symbol": "JSIL",
+      "company_name": "JS Investments Limited",
+      "sector": "INV. BANKS / INV. COS. / SECURITIES COS.",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "JSKSE100ETF": {
+      "symbol": "JSKSE100ETF",
+      "company_name": "JS KSE100 Exchange Traded Fund",
+      "sector": "EXCHANGE TRADED FUNDS",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "JSMFETF": {
+      "symbol": "JSMFETF",
+      "company_name": "JS Momentum Factor Exchange Traded Fund",
+      "sector": "EXCHANGE TRADED FUNDS",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "JSML": {
+      "symbol": "JSML",
+      "company_name": "Jauharabad Sugar Mills Limited",
+      "sector": "SUGAR & ALLIED INDUSTRIES",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "JSRR": {
+      "symbol": "JSRR",
+      "company_name": "JS Rental REIT",
+      "sector": "REAL ESTATE INVESTMENT TRUST",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "JUBS": {
+      "symbol": "JUBS",
+      "company_name": "Jubilee Spinning & Weaving Mills Ltd.",
+      "sector": "TEXTILE COMPOSITE",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "JVDC": {
+      "symbol": "JVDC",
+      "company_name": "Javedan Corporation Limited",
+      "sector": "PROPERTY",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "JVDCPS": {
+      "symbol": "JVDCPS",
+      "company_name": "Javedan Corporation (Pref)",
+      "sector": "PROPERTY",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "KAPCO": {
+      "symbol": "KAPCO",
+      "company_name": "Kot Addu Power Company Limited",
+      "sector": "POWER GENERATION & DISTRIBUTION",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "KCL": {
+      "symbol": "KCL",
+      "company_name": "Karam Ceramics Limited",
+      "sector": "GLASS & CERAMICS",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "KEL": {
+      "symbol": "KEL",
+      "company_name": "K-Electric Limited",
+      "sector": "POWER GENERATION & DISTRIBUTION",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "KHTC": {
+      "symbol": "KHTC",
+      "company_name": "Khyber Tobacco Company Limited",
+      "sector": "TOBACCO",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "KHYT": {
+      "symbol": "KHYT",
+      "company_name": "Khyber Textile Mills Limited",
+      "sector": "TEXTILE COMPOSITE",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "KML": {
+      "symbol": "KML",
+      "company_name": "Kohinoor Mills Limited",
+      "sector": "TEXTILE COMPOSITE",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "KOHC": {
+      "symbol": "KOHC",
+      "company_name": "Kohat Cement Company Limited",
+      "sector": "CEMENT",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "KOHE": {
+      "symbol": "KOHE",
+      "company_name": "Kohinoor Energy Limited",
+      "sector": "POWER GENERATION & DISTRIBUTION",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "KOHP": {
+      "symbol": "KOHP",
+      "company_name": "Kohinoor Power Company Limited",
+      "sector": "POWER GENERATION & DISTRIBUTION",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "KOHTM": {
+      "symbol": "KOHTM",
+      "company_name": "Kohat Textile Mills Limited",
+      "sector": "TEXTILE SPINNING",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "KOIL": {
+      "symbol": "KOIL",
+      "company_name": "Kohinoor Industries Limited",
+      "sector": "TEXTILE COMPOSITE",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "KOSM": {
+      "symbol": "KOSM",
+      "company_name": "Kohinoor Spinning Mills Limited",
+      "sector": "TEXTILE SPINNING",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "KPUS": {
+      "symbol": "KPUS",
+      "company_name": "Khairpur Sugar Mills Limited",
+      "sector": "SUGAR & ALLIED INDUSTRIES",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "KSBP": {
+      "symbol": "KSBP",
+      "company_name": "KSB Pumps Company Limited",
+      "sector": "ENGINEERING",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "KSTM": {
+      "symbol": "KSTM",
+      "company_name": "Khalid Siraj Textile Mills Limited",
+      "sector": "TEXTILE SPINNING",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "KTML": {
+      "symbol": "KTML",
+      "company_name": "Kohinoor Textile Mills Limited",
+      "sector": "TEXTILE COMPOSITE",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "LCI": {
+      "symbol": "LCI",
+      "company_name": "Lucky Core Industries Limited",
+      "sector": "CHEMICAL",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "LEUL": {
+      "symbol": "LEUL",
+      "company_name": "Leather Up Limited",
+      "sector": "LEATHER & TANNERIES",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "LIVEN": {
+      "symbol": "LIVEN",
+      "company_name": "Liven Pharma Limited",
+      "sector": "PHARMACEUTICALS",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "LOADS": {
+      "symbol": "LOADS",
+      "company_name": "Loads Limited",
+      "sector": "AUTOMOBILE PARTS & ACCESSORIES",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "LPGL": {
+      "symbol": "LPGL",
+      "company_name": "Leiner Pak Gelatine Limited",
+      "sector": "CHEMICAL",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "LPL": {
+      "symbol": "LPL",
+      "company_name": "Lalpir Power Limited",
+      "sector": "POWER GENERATION & DISTRIBUTION",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "LSECL": {
+      "symbol": "LSECL",
+      "company_name": "LSE Capital Limited.",
+      "sector": "INV. BANKS / INV. COS. / SECURITIES COS.",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "LSEFSL": {
+      "symbol": "LSEFSL",
+      "company_name": "LSE Financial Services Limited.",
+      "sector": "INV. BANKS / INV. COS. / SECURITIES COS.",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "LSEVL": {
+      "symbol": "LSEVL",
+      "company_name": "LSE Ventures Limited",
+      "sector": "INV. BANKS / INV. COS. / SECURITIES COS.",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "LUCK": {
+      "symbol": "LUCK",
+      "company_name": "Lucky Cement Limited",
+      "sector": "CEMENT",
+      "is_kmi30": true,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI30_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "MACFL": {
+      "symbol": "MACFL",
+      "company_name": "MACPAC Films Limited",
+      "sector": "PAPER, BOARD & PACKAGING",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "MACTER": {
+      "symbol": "MACTER",
+      "company_name": "Macter International Limited",
+      "sector": "PHARMACEUTICALS",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "MARI": {
+      "symbol": "MARI",
+      "company_name": "Mari Energies Limited",
+      "sector": "OIL & GAS EXPLORATION COMPANIES",
+      "is_kmi30": true,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI30_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "MCB": {
+      "symbol": "MCB",
+      "company_name": "MCB Bank Limited",
+      "sector": "COMMERCIAL BANKS",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "MCBIM": {
+      "symbol": "MCBIM",
+      "company_name": "MCB Investment Management Limited.",
+      "sector": "INV. BANKS / INV. COS. / SECURITIES COS.",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "MDTL": {
+      "symbol": "MDTL",
+      "company_name": "Media Times Limited",
+      "sector": "TECHNOLOGY & COMMUNICATION",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "MEBL": {
+      "symbol": "MEBL",
+      "company_name": "Meezan Bank Limited",
+      "sector": "COMMERCIAL BANKS",
+      "is_kmi30": true,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI30_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "MEHT": {
+      "symbol": "MEHT",
+      "company_name": "Mehmood Textile Mills Limited",
+      "sector": "TEXTILE COMPOSITE",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "MERIT": {
+      "symbol": "MERIT",
+      "company_name": "Merit Packaging Limited",
+      "sector": "PAPER, BOARD & PACKAGING",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "MFFL": {
+      "symbol": "MFFL",
+      "company_name": "Mitchells Fruit Farms Limited",
+      "sector": "FOOD & PERSONAL CARE PRODUCTS",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "MFL": {
+      "symbol": "MFL",
+      "company_name": "Matco Foods Limited",
+      "sector": "FOOD & PERSONAL CARE PRODUCTS",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "MIIETF": {
+      "symbol": "MIIETF",
+      "company_name": "Mahaana Islamic Index ETF",
+      "sector": "EXCHANGE TRADED FUNDS",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "MIRKS": {
+      "symbol": "MIRKS",
+      "company_name": "Mirpurkhas Sugar Mills Limited",
+      "sector": "SUGAR & ALLIED INDUSTRIES",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "MLCF": {
+      "symbol": "MLCF",
+      "company_name": "Maple Leaf Cement Factory Limited",
+      "sector": "CEMENT",
+      "is_kmi30": true,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI30_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "MQTM": {
+      "symbol": "MQTM",
+      "company_name": "Maqbool Textile Mills Limited",
+      "sector": "TEXTILE SPINNING",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "MRNS": {
+      "symbol": "MRNS",
+      "company_name": "Mehran Sugar Mills Limited",
+      "sector": "SUGAR & ALLIED INDUSTRIES",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "MSCL": {
+      "symbol": "MSCL",
+      "company_name": "Metropolitan Steel Corporation Limited",
+      "sector": "ENGINEERING",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "MSOT": {
+      "symbol": "MSOT",
+      "company_name": "Masood Textile Mills Limited",
+      "sector": "APPAREL",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "MTL": {
+      "symbol": "MTL",
+      "company_name": "Millat Tractors Limited",
+      "sector": "AUTOMOBILE ASSEMBLER",
+      "is_kmi30": true,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI30_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "MUGHAL": {
+      "symbol": "MUGHAL",
+      "company_name": "Mughal Iron & Steel Industries Limited",
+      "sector": "ENGINEERING",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "MUGHALC": {
+      "symbol": "MUGHALC",
+      "company_name": "Mughal Iron & Steel Industries Ltd(C)",
+      "sector": "ENGINEERING",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "MUREB": {
+      "symbol": "MUREB",
+      "company_name": "Murree Brewery Company Limited",
+      "sector": "FOOD & PERSONAL CARE PRODUCTS",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "MWMP": {
+      "symbol": "MWMP",
+      "company_name": "Mandviwala Mauser Plastic Industries",
+      "sector": "MISCELLANEOUS",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "MZNPETF": {
+      "symbol": "MZNPETF",
+      "company_name": "Meezan Pakistan ETF",
+      "sector": "EXCHANGE TRADED FUNDS",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "NAGC": {
+      "symbol": "NAGC",
+      "company_name": "Nagina Cotton Mills Limited",
+      "sector": "TEXTILE SPINNING",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "NATF": {
+      "symbol": "NATF",
+      "company_name": "National Foods Limited",
+      "sector": "FOOD & PERSONAL CARE PRODUCTS",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "NATM": {
+      "symbol": "NATM",
+      "company_name": "Nadeem Textile Mills Limited",
+      "sector": "TEXTILE SPINNING",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "NBP": {
+      "symbol": "NBP",
+      "company_name": "National Bank of Pakistan",
+      "sector": "COMMERCIAL BANKS",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "NBPGETF": {
+      "symbol": "NBPGETF",
+      "company_name": "NBP Pakistan Growth ETF",
+      "sector": "EXCHANGE TRADED FUNDS",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "NCL": {
+      "symbol": "NCL",
+      "company_name": "Nishat Chunian Limited",
+      "sector": "TEXTILE COMPOSITE",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "NCML": {
+      "symbol": "NCML",
+      "company_name": "Nazir Cotton Mills Limited",
+      "sector": "TEXTILE SPINNING",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "NCPL": {
+      "symbol": "NCPL",
+      "company_name": "Nishat Chunian Power Limited",
+      "sector": "POWER GENERATION & DISTRIBUTION",
+      "is_kmi30": true,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI30_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "NESTLE": {
+      "symbol": "NESTLE",
+      "company_name": "Nestle Pakistan Limited",
+      "sector": "FOOD & PERSONAL CARE PRODUCTS",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "NETSOL": {
+      "symbol": "NETSOL",
+      "company_name": "NetSol Technologies Limited",
+      "sector": "TECHNOLOGY & COMMUNICATION",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "NEXT": {
+      "symbol": "NEXT",
+      "company_name": "Next Capital Limited",
+      "sector": "INV. BANKS / INV. COS. / SECURITIES COS.",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "NGLEL": {
+      "symbol": "NGLEL",
+      "company_name": "Ningbo Green Light Energy Limited",
+      "sector": "POWER GENERATION & DISTRIBUTION",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "NICL": {
+      "symbol": "NICL",
+      "company_name": "Nimir Industrial Chemicals Limited",
+      "sector": "CHEMICAL",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "NITGETF": {
+      "symbol": "NITGETF",
+      "company_name": "NIT Pakistan Gateway ETF",
+      "sector": "EXCHANGE TRADED FUNDS",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "NML": {
+      "symbol": "NML",
+      "company_name": "Nishat Mills Limited",
+      "sector": "TEXTILE COMPOSITE",
+      "is_kmi30": true,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI30_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "NNAR": {
+      "symbol": "NNAR",
+      "company_name": "Naya Nazimabad Apartment REIT",
+      "sector": "REAL ESTATE INVESTMENT TRUST",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "NONS": {
+      "symbol": "NONS",
+      "company_name": "Noon Sugar Mills Limited",
+      "sector": "SUGAR & ALLIED INDUSTRIES",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "NOVENTRA": {
+      "symbol": "NOVENTRA",
+      "company_name": "Noventra Limited",
+      "sector": "CHEMICAL",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "NPL": {
+      "symbol": "NPL",
+      "company_name": "Nishat Power Limited",
+      "sector": "POWER GENERATION & DISTRIBUTION",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "NRL": {
+      "symbol": "NRL",
+      "company_name": "National Refinery Limited",
+      "sector": "REFINERY",
+      "is_kmi30": true,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI30_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "NRSL": {
+      "symbol": "NRSL",
+      "company_name": "Nimir Resins Limited",
+      "sector": "CHEMICAL",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "NSRM": {
+      "symbol": "NSRM",
+      "company_name": "The National Silk & Rayon Mills Limited",
+      "sector": "SYNTHETIC & RAYON",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "OBOY": {
+      "symbol": "OBOY",
+      "company_name": "Oilboy Energy Limited",
+      "sector": "OIL & GAS MARKETING COMPANIES",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "OCTOPUS": {
+      "symbol": "OCTOPUS",
+      "company_name": "Octopus Digital Limited",
+      "sector": "TECHNOLOGY & COMMUNICATION",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "OGDC": {
+      "symbol": "OGDC",
+      "company_name": "Oil & Gas Development Company Limited",
+      "sector": "OIL & GAS EXPLORATION COMPANIES",
+      "is_kmi30": true,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI30_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "OLPL": {
+      "symbol": "OLPL",
+      "company_name": "OLP Financial Services Pakistan Limited",
+      "sector": "INV. BANKS / INV. COS. / SECURITIES COS.",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "OLPM": {
+      "symbol": "OLPM",
+      "company_name": "OLP Modaraba",
+      "sector": "MODARABAS",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "OML": {
+      "symbol": "OML",
+      "company_name": "Olympia Mills Limited",
+      "sector": "MISCELLANEOUS",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "ORM": {
+      "symbol": "ORM",
+      "company_name": "Orient Rental Mod",
+      "sector": "MODARABAS",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "OTSU": {
+      "symbol": "OTSU",
+      "company_name": "Otsuka Pakistan Limited",
+      "sector": "PHARMACEUTICALS",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "PABC": {
+      "symbol": "PABC",
+      "company_name": "Pakistan Aluminium Beverage Cans Limited",
+      "sector": "MISCELLANEOUS",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "PACE": {
+      "symbol": "PACE",
+      "company_name": "Pace (Pakistan) Limited",
+      "sector": "PROPERTY",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "PAEL": {
+      "symbol": "PAEL",
+      "company_name": "Pak Elektron Limited",
+      "sector": "CABLE & ELECTRICAL GOODS",
+      "is_kmi30": true,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI30_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "PAKD": {
+      "symbol": "PAKD",
+      "company_name": "Pak Datacom Limited",
+      "sector": "TECHNOLOGY & COMMUNICATION",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "PAKL": {
+      "symbol": "PAKL",
+      "company_name": "Pak Leather Crafts Limited",
+      "sector": "LEATHER & TANNERIES",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "PAKOXY": {
+      "symbol": "PAKOXY",
+      "company_name": "Pakistan Oxygen Limited",
+      "sector": "CHEMICAL",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "PAKQATAR": {
+      "symbol": "PAKQATAR",
+      "company_name": "Pak Qatar Family Takaful Limited",
+      "sector": "INSURANCE",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "PAKRI": {
+      "symbol": "PAKRI",
+      "company_name": "Pakistan Reinsurance Company Limited",
+      "sector": "INSURANCE",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "PAKT": {
+      "symbol": "PAKT",
+      "company_name": "Pakistan Tobacco Company Limited",
+      "sector": "TOBACCO",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "PASL": {
+      "symbol": "PASL",
+      "company_name": "Pervez Ahmed Consultancy Services Ltd.",
+      "sector": "INV. BANKS / INV. COS. / SECURITIES COS.",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "PASM": {
+      "symbol": "PASM",
+      "company_name": "Paramount Spinning Mills Limited",
+      "sector": "TEXTILE COMPOSITE",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "PCAL": {
+      "symbol": "PCAL",
+      "company_name": "Pakistan Cables Limited",
+      "sector": "CABLE & ELECTRICAL GOODS",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "PECO": {
+      "symbol": "PECO",
+      "company_name": "Pakistan Engineering Company Limited",
+      "sector": "ENGINEERING",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "PGLC": {
+      "symbol": "PGLC",
+      "company_name": "Pak-Gulf Leasing Company Limited",
+      "sector": "LEASING COMPANIES",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "PIAHCLA": {
+      "symbol": "PIAHCLA",
+      "company_name": "PIA Holding Company Limited",
+      "sector": "INV. BANKS / INV. COS. / SECURITIES COS.",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "PIAHCLB": {
+      "symbol": "PIAHCLB",
+      "company_name": "PIA Holding Company LimitedB",
+      "sector": "INV. BANKS / INV. COS. / SECURITIES COS.",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "PIBTL": {
+      "symbol": "PIBTL",
+      "company_name": "Pakistan International Bulk Terminal",
+      "sector": "TRANSPORT",
+      "is_kmi30": true,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI30_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "PICT": {
+      "symbol": "PICT",
+      "company_name": "Pakistan International Container",
+      "sector": "TRANSPORT",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "PIL": {
+      "symbol": "PIL",
+      "company_name": "PICIC Insurance Limited",
+      "sector": "INSURANCE",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "PIM": {
+      "symbol": "PIM",
+      "company_name": "Popular Islamic Modaraba",
+      "sector": "MODARABAS",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "PINL": {
+      "symbol": "PINL",
+      "company_name": "Premier Insurance Limited",
+      "sector": "INSURANCE",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "PIOC": {
+      "symbol": "PIOC",
+      "company_name": "Pioneer Cement Limited",
+      "sector": "CEMENT",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "PKGI": {
+      "symbol": "PKGI",
+      "company_name": "The Pakistan General Insurance Co. Ltd.",
+      "sector": "INSURANCE",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "PKGP": {
+      "symbol": "PKGP",
+      "company_name": "Pakgen Power Limited",
+      "sector": "POWER GENERATION & DISTRIBUTION",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "PKGS": {
+      "symbol": "PKGS",
+      "company_name": "Packages Limited",
+      "sector": "PAPER, BOARD & PACKAGING",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "PMRS": {
+      "symbol": "PMRS",
+      "company_name": "The Premier Sugar Mills",
+      "sector": "SUGAR & ALLIED INDUSTRIES",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "PNSC": {
+      "symbol": "PNSC",
+      "company_name": "Pakistan National Shipping Corporation",
+      "sector": "TRANSPORT",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "POL": {
+      "symbol": "POL",
+      "company_name": "Pakistan Oilfields Limited",
+      "sector": "OIL & GAS EXPLORATION COMPANIES",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "POML": {
+      "symbol": "POML",
+      "company_name": "Punjab Oil Mills Limited",
+      "sector": "VANASPATI & ALLIED INDUSTRIES",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "POWER": {
+      "symbol": "POWER",
+      "company_name": "Power Cement Limited",
+      "sector": "CEMENT",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "PPL": {
+      "symbol": "PPL",
+      "company_name": "Pakistan Petroleum Limited",
+      "sector": "OIL & GAS EXPLORATION COMPANIES",
+      "is_kmi30": true,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI30_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "PPP": {
+      "symbol": "PPP",
+      "company_name": "Pakistan Paper Products Limited",
+      "sector": "PAPER, BOARD & PACKAGING",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "PPVC": {
+      "symbol": "PPVC",
+      "company_name": "Pakistan PVC Limited",
+      "sector": "CHEMICAL",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "PQGTL": {
+      "symbol": "PQGTL",
+      "company_name": "Pak Qatar General Takaful Limited",
+      "sector": "INSURANCE",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "PREMA": {
+      "symbol": "PREMA",
+      "company_name": "At-Tahur Limited",
+      "sector": "FOOD & PERSONAL CARE PRODUCTS",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "PRET": {
+      "symbol": "PRET",
+      "company_name": "Premium Textile Mills Limited",
+      "sector": "TEXTILE SPINNING",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "PRL": {
+      "symbol": "PRL",
+      "company_name": "Pakistan Refinery Limited",
+      "sector": "REFINERY",
+      "is_kmi30": true,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI30_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "PRWM": {
+      "symbol": "PRWM",
+      "company_name": "Prosperity Weaving Mills Limited",
+      "sector": "TEXTILE WEAVING",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "PSEL": {
+      "symbol": "PSEL",
+      "company_name": "Pakistan Services Limited",
+      "sector": "MISCELLANEOUS",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "PSO": {
+      "symbol": "PSO",
+      "company_name": "Pakistan State Oil Company Limited",
+      "sector": "OIL & GAS MARKETING COMPANIES",
+      "is_kmi30": true,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI30_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "PSX": {
+      "symbol": "PSX",
+      "company_name": "Pakistan Stock Exchange Limited",
+      "sector": "INV. BANKS / INV. COS. / SECURITIES COS.",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "PSYL": {
+      "symbol": "PSYL",
+      "company_name": "Pakistan Synthetics Limited",
+      "sector": "SYNTHETIC & RAYON",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "PTC": {
+      "symbol": "PTC",
+      "company_name": "Pakistan Telecommunication Company Ltd",
+      "sector": "TECHNOLOGY & COMMUNICATION",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "PTL": {
+      "symbol": "PTL",
+      "company_name": "Panther Tyres Ltd.",
+      "sector": "AUTOMOBILE PARTS & ACCESSORIES",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "QTECH": {
+      "symbol": "QTECH",
+      "company_name": "Quantum Data Technologies Limited",
+      "sector": "TECHNOLOGY & COMMUNICATION",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "QUET": {
+      "symbol": "QUET",
+      "company_name": "Quetta Textile Mills Limited",
+      "sector": "TEXTILE COMPOSITE",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "QUICE": {
+      "symbol": "QUICE",
+      "company_name": "Quice Food Industries Limited",
+      "sector": "FOOD & PERSONAL CARE PRODUCTS",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "REDCO": {
+      "symbol": "REDCO",
+      "company_name": "Redco Textiles Limited",
+      "sector": "TEXTILE COMPOSITE",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "RICL": {
+      "symbol": "RICL",
+      "company_name": "Reliance Insurance Company Limited",
+      "sector": "INSURANCE",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "RMPL": {
+      "symbol": "RMPL",
+      "company_name": "Rafhan Maize Products Company Limited",
+      "sector": "FOOD & PERSONAL CARE PRODUCTS",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "RPL": {
+      "symbol": "RPL",
+      "company_name": "Roshan Packages Limited",
+      "sector": "PAPER, BOARD & PACKAGING",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "RUBY": {
+      "symbol": "RUBY",
+      "company_name": "Ruby Textile Mills Limited",
+      "sector": "TEXTILE SPINNING",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "RUPL": {
+      "symbol": "RUPL",
+      "company_name": "Rupali Polyester Limited",
+      "sector": "SYNTHETIC & RAYON",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "SAIF": {
+      "symbol": "SAIF",
+      "company_name": "Saif Textile Mills Limited",
+      "sector": "TEXTILE SPINNING",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "SANSM": {
+      "symbol": "SANSM",
+      "company_name": "Sanghar Sugar Mills Limited",
+      "sector": "SUGAR & ALLIED INDUSTRIES",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "SAPT": {
+      "symbol": "SAPT",
+      "company_name": "Sapphire Textile Mills Limited",
+      "sector": "TEXTILE COMPOSITE",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "SARC": {
+      "symbol": "SARC",
+      "company_name": "Sardar Chemical Industries Limited",
+      "sector": "CHEMICAL",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "SASML": {
+      "symbol": "SASML",
+      "company_name": "Sindh Abadgars Sugar Mills Limited",
+      "sector": "SUGAR & ALLIED INDUSTRIES",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "SAZEW": {
+      "symbol": "SAZEW",
+      "company_name": "Sazgar Engineering Works Limited",
+      "sector": "AUTOMOBILE ASSEMBLER",
+      "is_kmi30": true,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI30_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "SBL": {
+      "symbol": "SBL",
+      "company_name": "Samba Bank Limited",
+      "sector": "COMMERCIAL BANKS",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "SCBPL": {
+      "symbol": "SCBPL",
+      "company_name": "Standard Chartered Bank (Pak) Ltd",
+      "sector": "COMMERCIAL BANKS",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "SEARL": {
+      "symbol": "SEARL",
+      "company_name": "The Searle Company Limited",
+      "sector": "PHARMACEUTICALS",
+      "is_kmi30": true,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI30_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "SEL": {
+      "symbol": "SEL",
+      "company_name": "Sitara Energy Limited",
+      "sector": "POWER GENERATION & DISTRIBUTION",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "SELECT": {
+      "symbol": "SELECT",
+      "company_name": "Select Technologies Limited",
+      "sector": "TECHNOLOGY & COMMUNICATION",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "SEPL": {
+      "symbol": "SEPL",
+      "company_name": "Security Papers Limited",
+      "sector": "PAPER, BOARD & PACKAGING",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "SERT": {
+      "symbol": "SERT",
+      "company_name": "Service Industries Textiles Limited",
+      "sector": "TEXTILE SPINNING",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "SFL": {
+      "symbol": "SFL",
+      "company_name": "Sapphire Fibres Limited",
+      "sector": "TEXTILE COMPOSITE",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "SGF": {
+      "symbol": "SGF",
+      "company_name": "Service GlobalFootwear Limited",
+      "sector": "LEATHER & TANNERIES",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "SHCM": {
+      "symbol": "SHCM",
+      "company_name": "Shadman Cotton Mills Limited",
+      "sector": "TEXTILE SPINNING",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "SHDT": {
+      "symbol": "SHDT",
+      "company_name": "Shadab Textile Mills Limited",
+      "sector": "TEXTILE SPINNING",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "SHEZ": {
+      "symbol": "SHEZ",
+      "company_name": "Shezan International Limited",
+      "sector": "FOOD & PERSONAL CARE PRODUCTS",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "SHFA": {
+      "symbol": "SHFA",
+      "company_name": "Shifa International Hospitals Limited",
+      "sector": "MISCELLANEOUS",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "SHJS": {
+      "symbol": "SHJS",
+      "company_name": "Shahtaj Sugar Mills Limited",
+      "sector": "SUGAR & ALLIED INDUSTRIES",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "SHNI": {
+      "symbol": "SHNI",
+      "company_name": "Shaheen Insurance Company Limited",
+      "sector": "INSURANCE",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "SHSML": {
+      "symbol": "SHSML",
+      "company_name": "Shahmurad Sugar Mills Limited",
+      "sector": "SUGAR & ALLIED INDUSTRIES",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "SIBL": {
+      "symbol": "SIBL",
+      "company_name": "Security Investment Bank Limited",
+      "sector": "INV. BANKS / INV. COS. / SECURITIES COS.",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "SIEM": {
+      "symbol": "SIEM",
+      "company_name": "Siemens (Pakistan) Engineering",
+      "sector": "CABLE & ELECTRICAL GOODS",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "SINDM": {
+      "symbol": "SINDM",
+      "company_name": "Sindh Modaraba",
+      "sector": "MODARABAS",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "SITC": {
+      "symbol": "SITC",
+      "company_name": "Sitara Chemical Industries Limited",
+      "sector": "CHEMICAL",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "SKRS": {
+      "symbol": "SKRS",
+      "company_name": "Sakrand Sugar Mills Limited",
+      "sector": "SUGAR & ALLIED INDUSTRIES",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "SLGL": {
+      "symbol": "SLGL",
+      "company_name": "Secure Logistics-Trax Group Limited",
+      "sector": "TRANSPORT",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "SLM": {
+      "symbol": "SLM",
+      "company_name": "Service Long March Tyres Limited",
+      "sector": "AUTOMOBILE PARTS & ACCESSORIES",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "SLYT": {
+      "symbol": "SLYT",
+      "company_name": "Sally Textile Mills Limited",
+      "sector": "TEXTILE SPINNING",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "SMCPL": {
+      "symbol": "SMCPL",
+      "company_name": "Safe Mix Concrete Limited",
+      "sector": "CEMENT",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "SNAI": {
+      "symbol": "SNAI",
+      "company_name": "Sana Industries Limited",
+      "sector": "TEXTILE SPINNING",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "SNBL": {
+      "symbol": "SNBL",
+      "company_name": "Soneri Bank Limited",
+      "sector": "COMMERCIAL BANKS",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "SNGP": {
+      "symbol": "SNGP",
+      "company_name": "Sui Northern Gas Pipelines Limited",
+      "sector": "OIL & GAS MARKETING COMPANIES",
+      "is_kmi30": true,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI30_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "SOYASUP": {
+      "symbol": "SOYASUP",
+      "company_name": "Agro Processors & Atmospheric Gases Ltd",
+      "sector": "FOOD & PERSONAL CARE PRODUCTS",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "SPAC2": {
+      "symbol": "SPAC2",
+      "company_name": "LSE SPAC-II Limited",
+      "sector": "INV. BANKS / INV. COS. / SECURITIES COS.",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "SPEL": {
+      "symbol": "SPEL",
+      "company_name": "SPEL Limited",
+      "sector": "PAPER, BOARD & PACKAGING",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "SPL": {
+      "symbol": "SPL",
+      "company_name": "Sitara Peroxide Limited",
+      "sector": "CHEMICAL",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "SPSL": {
+      "symbol": "SPSL",
+      "company_name": "Sitara Petroleum Service Limited",
+      "sector": "OIL & GAS MARKETING COMPANIES",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "SPWL": {
+      "symbol": "SPWL",
+      "company_name": "Saif Power Limited",
+      "sector": "POWER GENERATION & DISTRIBUTION",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "SRR": {
+      "symbol": "SRR",
+      "company_name": "Signature Residency REIT",
+      "sector": "REAL ESTATE INVESTMENT TRUST",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "SRVI": {
+      "symbol": "SRVI",
+      "company_name": "Service Industries Limited",
+      "sector": "LEATHER & TANNERIES",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "SSGC": {
+      "symbol": "SSGC",
+      "company_name": "Sui Southern Gas Company Limited",
+      "sector": "OIL & GAS MARKETING COMPANIES",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "SSML": {
+      "symbol": "SSML",
+      "company_name": "Saritow Spinning Mills Limited",
+      "sector": "TEXTILE SPINNING",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "SSOM": {
+      "symbol": "SSOM",
+      "company_name": "S.S.Oil Mills Limited",
+      "sector": "VANASPATI & ALLIED INDUSTRIES",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "STCL": {
+      "symbol": "STCL",
+      "company_name": "Shabbir Tiles & Ceramics Limited",
+      "sector": "GLASS & CERAMICS",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "STJT": {
+      "symbol": "STJT",
+      "company_name": "Shahtaj Textile Limited",
+      "sector": "TEXTILE WEAVING",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "STL": {
+      "symbol": "STL",
+      "company_name": "Supernet Technologies Limited",
+      "sector": "TECHNOLOGY & COMMUNICATION",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "STML": {
+      "symbol": "STML",
+      "company_name": "Shams Textile Mills Limited",
+      "sector": "TEXTILE COMPOSITE",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "STPL": {
+      "symbol": "STPL",
+      "company_name": "Siddiqsons Tin Plate Limited",
+      "sector": "MISCELLANEOUS",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "STYLERS": {
+      "symbol": "STYLERS",
+      "company_name": "Stylers International Limited",
+      "sector": "APPAREL",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "SUHJ": {
+      "symbol": "SUHJ",
+      "company_name": "Suhail Jute Mills Limited",
+      "sector": "JUTE",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "SURC": {
+      "symbol": "SURC",
+      "company_name": "Suraj Cotton Mills Limited",
+      "sector": "TEXTILE COMPOSITE",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "SUTM": {
+      "symbol": "SUTM",
+      "company_name": "Sunrays Textile Mills Limited",
+      "sector": "TEXTILE SPINNING",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "SYM": {
+      "symbol": "SYM",
+      "company_name": "Symmetry Group Limited",
+      "sector": "TECHNOLOGY & COMMUNICATION",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "SYS": {
+      "symbol": "SYS",
+      "company_name": "Systems Limited",
+      "sector": "TECHNOLOGY & COMMUNICATION",
+      "is_kmi30": true,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI30_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "SZTM": {
+      "symbol": "SZTM",
+      "company_name": "Shahzad Textile Mills Limited",
+      "sector": "TEXTILE SPINNING",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "TATM": {
+      "symbol": "TATM",
+      "company_name": "Tata Textile Mills Limited",
+      "sector": "TEXTILE SPINNING",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "TBL": {
+      "symbol": "TBL",
+      "company_name": "Treet Battery Limited.",
+      "sector": "AUTOMOBILE PARTS & ACCESSORIES",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "TCORP": {
+      "symbol": "TCORP",
+      "company_name": "Tariq Corporation Limited",
+      "sector": "SUGAR & ALLIED INDUSTRIES",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "TELE": {
+      "symbol": "TELE",
+      "company_name": "Telecard Limited",
+      "sector": "TECHNOLOGY & COMMUNICATION",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "TGL": {
+      "symbol": "TGL",
+      "company_name": "Tariq Glass Industries Limited",
+      "sector": "GLASS & CERAMICS",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "THALL": {
+      "symbol": "THALL",
+      "company_name": "Thal Limited",
+      "sector": "AUTOMOBILE PARTS & ACCESSORIES",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "THCCL": {
+      "symbol": "THCCL",
+      "company_name": "Thatta Cement Company Limited",
+      "sector": "CEMENT",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "TICL": {
+      "symbol": "TICL",
+      "company_name": "The Thal Industries Corporation Limited",
+      "sector": "SUGAR & ALLIED INDUSTRIES",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "TISL": {
+      "symbol": "TISL",
+      "company_name": "Tasdeeq Information Services Limited",
+      "sector": "MISCELLANEOUS",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "TOMCL": {
+      "symbol": "TOMCL",
+      "company_name": "The Organic Meat Company Limited",
+      "sector": "FOOD & PERSONAL CARE PRODUCTS",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "TOWL": {
+      "symbol": "TOWL",
+      "company_name": "Towellers Limited",
+      "sector": "TEXTILE COMPOSITE",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "TPL": {
+      "symbol": "TPL",
+      "company_name": "TPL Corp Limited",
+      "sector": "TECHNOLOGY & COMMUNICATION",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "TPLL": {
+      "symbol": "TPLL",
+      "company_name": "TPL Life Insurance Limited",
+      "sector": "INSURANCE",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "TPLP": {
+      "symbol": "TPLP",
+      "company_name": "TPL Properties Limited",
+      "sector": "PROPERTY",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "TPLRF1": {
+      "symbol": "TPLRF1",
+      "company_name": "TPL REIT Fund I",
+      "sector": "REAL ESTATE INVESTMENT TRUST",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "TPLT": {
+      "symbol": "TPLT",
+      "company_name": "TPL Trakker Limited",
+      "sector": "TECHNOLOGY & COMMUNICATION",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "TREET": {
+      "symbol": "TREET",
+      "company_name": "Treet Corporation Limited",
+      "sector": "FOOD & PERSONAL CARE PRODUCTS",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "TRG": {
+      "symbol": "TRG",
+      "company_name": "TRG Pakistan Limited",
+      "sector": "TECHNOLOGY & COMMUNICATION",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "TRIPF": {
+      "symbol": "TRIPF",
+      "company_name": "Tri-Pack Films Limited",
+      "sector": "MISCELLANEOUS",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "TRSM": {
+      "symbol": "TRSM",
+      "company_name": "Trust Modaraba",
+      "sector": "MODARABAS",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "TSBL": {
+      "symbol": "TSBL",
+      "company_name": "Trust Securities & Brokerage Limited",
+      "sector": "INV. BANKS / INV. COS. / SECURITIES COS.",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "TSMF": {
+      "symbol": "TSMF",
+      "company_name": "Tri-Star Mutual Fund Limited",
+      "sector": "CLOSE - END MUTUAL FUND",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "TSML": {
+      "symbol": "TSML",
+      "company_name": "Tandlianwala Sugar Mills Limited",
+      "sector": "SUGAR & ALLIED INDUSTRIES",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "TSPL": {
+      "symbol": "TSPL",
+      "company_name": "Tri-Star Power Limited",
+      "sector": "POWER GENERATION & DISTRIBUTION",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "UBDL": {
+      "symbol": "UBDL",
+      "company_name": "United Brands Limited",
+      "sector": "MISCELLANEOUS",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "UBL": {
+      "symbol": "UBL",
+      "company_name": "United Bank Limited",
+      "sector": "COMMERCIAL BANKS",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "UBLPETF": {
+      "symbol": "UBLPETF",
+      "company_name": "UBLPakistan Enterprise ETF",
+      "sector": "EXCHANGE TRADED FUNDS",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "UCAPM": {
+      "symbol": "UCAPM",
+      "company_name": "Unicap Modaraba",
+      "sector": "MODARABAS",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "UDLI": {
+      "symbol": "UDLI",
+      "company_name": "UDL International Limited",
+      "sector": "MISCELLANEOUS",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "UDPL": {
+      "symbol": "UDPL",
+      "company_name": "United Distributors Pakistan Limited",
+      "sector": "MISCELLANEOUS",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "UNIC": {
+      "symbol": "UNIC",
+      "company_name": "The United Insurance Company",
+      "sector": "INSURANCE",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "UNITY": {
+      "symbol": "UNITY",
+      "company_name": "Unity Foods Limited",
+      "sector": "FOOD & PERSONAL CARE PRODUCTS",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "UPFL": {
+      "symbol": "UPFL",
+      "company_name": "Unilever Pakistan Foods Limited",
+      "sector": "FOOD & PERSONAL CARE PRODUCTS",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "UVIC": {
+      "symbol": "UVIC",
+      "company_name": "The Universal Insurance Company Limited",
+      "sector": "INSURANCE",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "WAFI": {
+      "symbol": "WAFI",
+      "company_name": "Wafi Energy Pakistan Limited",
+      "sector": "OIL & GAS MARKETING COMPANIES",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "WAHDAT": {
+      "symbol": "WAHDAT",
+      "company_name": "Wahdat Poultry Farm Limited",
+      "sector": "FOOD & PERSONAL CARE PRODUCTS",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "WAHN": {
+      "symbol": "WAHN",
+      "company_name": "Wah Noble Chemicals Limited",
+      "sector": "CHEMICAL",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "WASL": {
+      "symbol": "WASL",
+      "company_name": "Wasl Mobility Modaraba",
+      "sector": "MODARABAS",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "WAVES": {
+      "symbol": "WAVES",
+      "company_name": "Waves Corporation Limited",
+      "sector": "CABLE & ELECTRICAL GOODS",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "WAVESAPP": {
+      "symbol": "WAVESAPP",
+      "company_name": "Waves Home Appliances Limited",
+      "sector": "CABLE & ELECTRICAL GOODS",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "WTL": {
+      "symbol": "WTL",
+      "company_name": "Worldcall Telecom Limited",
+      "sector": "TECHNOLOGY & COMMUNICATION",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "YOUW": {
+      "symbol": "YOUW",
+      "company_name": "Yousaf Weaving Mills Limited",
+      "sector": "TEXTILE WEAVING",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "ZAHID": {
+      "symbol": "ZAHID",
+      "company_name": "Zahidjee Textile Mills Limited",
+      "sector": "TEXTILE COMPOSITE",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "ZAL": {
+      "symbol": "ZAL",
+      "company_name": "Zarea Limited",
+      "sector": "TECHNOLOGY & COMMUNICATION",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "ZIL": {
+      "symbol": "ZIL",
+      "company_name": "ZIL Limited",
+      "sector": "FOOD & PERSONAL CARE PRODUCTS",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "ZTL": {
+      "symbol": "ZTL",
+      "company_name": "Zephyr Textiles Limited",
+      "sector": "TEXTILE WEAVING",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "ZUMA": {
+      "symbol": "ZUMA",
+      "company_name": "Zuma Resources Limited",
+      "sector": "TECHNOLOGY & COMMUNICATION",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    }
+  }
+}

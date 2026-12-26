@@ -1,0 +1,250 @@
+{
+  "updated_at_utc": "2026-12-26T19:59:01.980059+00:00",
+  "data_mode": "VERIFIED_FLAGSHIP_BENCHMARK",
+  "total_funds": 22,
+  "shariah_funds_count": 8,
+  "category_benchmarks": {
+    "Equity": {
+      "fund_count": 9,
+      "avg_ytd_pct": 45.5,
+      "avg_1y_pct": 72.56
+    },
+    "Money Market": {
+      "fund_count": 5,
+      "avg_ytd_pct": 15.2,
+      "avg_1y_pct": 19.52
+    },
+    "Shariah Compliant Equity": {
+      "fund_count": 5,
+      "avg_ytd_pct": 43.94,
+      "avg_1y_pct": 70.46
+    },
+    "Shariah Compliant Money Market": {
+      "fund_count": 3,
+      "avg_ytd_pct": 14.43,
+      "avg_1y_pct": 18.87
+    }
+  },
+  "funds": [
+    {
+      "fund_name": "MCB Pakistan Stock Market Fund",
+      "amc": "MCB Investment Management",
+      "category": "Equity",
+      "shariah": false,
+      "nav_pkr": 182.9,
+      "return_ytd_pct": 48.2,
+      "return_1y_pct": 76.5,
+      "ter_pct": 3.25
+    },
+    {
+      "fund_name": "Atlas Stock Market Fund",
+      "amc": "Atlas Asset Management",
+      "category": "Equity",
+      "shariah": false,
+      "nav_pkr": 1290.0,
+      "return_ytd_pct": 47.4,
+      "return_1y_pct": 75.2,
+      "ter_pct": 3.08
+    },
+    {
+      "fund_name": "NBP Stock Fund",
+      "amc": "NBP Fund Management",
+      "category": "Equity",
+      "shariah": false,
+      "nav_pkr": 29.1,
+      "return_ytd_pct": 46.5,
+      "return_1y_pct": 74.8,
+      "ter_pct": 3.2
+    },
+    {
+      "fund_name": "JS Large Cap Fund",
+      "amc": "JS Investments",
+      "category": "Equity",
+      "shariah": false,
+      "nav_pkr": 248.3,
+      "return_ytd_pct": 46.1,
+      "return_1y_pct": 73.6,
+      "ter_pct": 3.2
+    },
+    {
+      "fund_name": "UBL Stock Advantage Fund",
+      "amc": "UBL Fund Managers",
+      "category": "Equity",
+      "shariah": false,
+      "nav_pkr": 148.6,
+      "return_ytd_pct": 45.9,
+      "return_1y_pct": 73.1,
+      "ter_pct": 3.1
+    },
+    {
+      "fund_name": "Al-Ameen Shariah Stock Fund",
+      "amc": "UBL Fund Managers",
+      "category": "Shariah Compliant Equity",
+      "shariah": true,
+      "nav_pkr": 318.4,
+      "return_ytd_pct": 45.0,
+      "return_1y_pct": 72.4,
+      "ter_pct": 3.12
+    },
+    {
+      "fund_name": "Alfalah GHP Stock Fund",
+      "amc": "Alfalah Investments",
+      "category": "Equity",
+      "shariah": false,
+      "nav_pkr": 192.4,
+      "return_ytd_pct": 45.2,
+      "return_1y_pct": 71.9,
+      "ter_pct": 3.18
+    },
+    {
+      "fund_name": "Meezan Islamic Fund",
+      "amc": "Al Meezan Investment Management",
+      "category": "Shariah Compliant Equity",
+      "shariah": true,
+      "nav_pkr": 106.2,
+      "return_ytd_pct": 44.1,
+      "return_1y_pct": 71.2,
+      "ter_pct": 3.05
+    },
+    {
+      "fund_name": "ABL Stock Fund",
+      "amc": "ABL Asset Management",
+      "category": "Equity",
+      "shariah": false,
+      "nav_pkr": 28.4,
+      "return_ytd_pct": 44.8,
+      "return_1y_pct": 71.0,
+      "ter_pct": 3.15
+    },
+    {
+      "fund_name": "Atlas Islamic Stock Fund",
+      "amc": "Atlas Asset Management",
+      "category": "Shariah Compliant Equity",
+      "shariah": true,
+      "nav_pkr": 1020.0,
+      "return_ytd_pct": 44.6,
+      "return_1y_pct": 70.8,
+      "ter_pct": 3.05
+    },
+    {
+      "fund_name": "HBL Equity Fund",
+      "amc": "HBL Asset Management",
+      "category": "Equity",
+      "shariah": false,
+      "nav_pkr": 168.5,
+      "return_ytd_pct": 43.9,
+      "return_1y_pct": 70.1,
+      "ter_pct": 3.22
+    },
+    {
+      "fund_name": "NBP Islamic Stock Fund",
+      "amc": "NBP Fund Management",
+      "category": "Shariah Compliant Equity",
+      "shariah": true,
+      "nav_pkr": 21.85,
+      "return_ytd_pct": 43.2,
+      "return_1y_pct": 69.5,
+      "ter_pct": 3.18
+    },
+    {
+      "fund_name": "Al Meezan Mutual Fund",
+      "amc": "Al Meezan Investment Management",
+      "category": "Shariah Compliant Equity",
+      "shariah": true,
+      "nav_pkr": 31.45,
+      "return_ytd_pct": 42.8,
+      "return_1y_pct": 68.4,
+      "ter_pct": 3.15
+    },
+    {
+      "fund_name": "NIT - National Investment Unit Trust",
+      "amc": "National Investment Trust",
+      "category": "Equity",
+      "shariah": false,
+      "nav_pkr": 114.8,
+      "return_ytd_pct": 41.5,
+      "return_1y_pct": 66.8,
+      "ter_pct": 2.45
+    },
+    {
+      "fund_name": "MCB Cash Management Optimizer",
+      "amc": "MCB Investment Management",
+      "category": "Money Market",
+      "shariah": false,
+      "nav_pkr": 104.2,
+      "return_ytd_pct": 15.4,
+      "return_1y_pct": 19.8,
+      "ter_pct": 0.79
+    },
+    {
+      "fund_name": "UBL Liquidity Plus Fund",
+      "amc": "UBL Fund Managers",
+      "category": "Money Market",
+      "shariah": false,
+      "nav_pkr": 103.5,
+      "return_ytd_pct": 15.3,
+      "return_1y_pct": 19.6,
+      "ter_pct": 0.82
+    },
+    {
+      "fund_name": "HBL Cash Fund",
+      "amc": "HBL Asset Management",
+      "category": "Money Market",
+      "shariah": false,
+      "nav_pkr": 105.1,
+      "return_ytd_pct": 15.2,
+      "return_1y_pct": 19.5,
+      "ter_pct": 0.81
+    },
+    {
+      "fund_name": "NBP Money Market Fund",
+      "amc": "NBP Fund Management",
+      "category": "Money Market",
+      "shariah": false,
+      "nav_pkr": 11.15,
+      "return_ytd_pct": 15.1,
+      "return_1y_pct": 19.4,
+      "ter_pct": 0.85
+    },
+    {
+      "fund_name": "ABL Cash Fund",
+      "amc": "ABL Asset Management",
+      "category": "Money Market",
+      "shariah": false,
+      "nav_pkr": 10.65,
+      "return_ytd_pct": 15.0,
+      "return_1y_pct": 19.3,
+      "ter_pct": 0.84
+    },
+    {
+      "fund_name": "Faysal Islamic Cash Fund",
+      "amc": "Faysal Asset Management",
+      "category": "Shariah Compliant Money Market",
+      "shariah": true,
+      "nav_pkr": 101.2,
+      "return_ytd_pct": 14.6,
+      "return_1y_pct": 19.1,
+      "ter_pct": 0.8
+    },
+    {
+      "fund_name": "Meezan Rozana Amdani Fund",
+      "amc": "Al Meezan Investment Management",
+      "category": "Shariah Compliant Money Market",
+      "shariah": true,
+      "nav_pkr": 50.0,
+      "return_ytd_pct": 14.5,
+      "return_1y_pct": 18.9,
+      "ter_pct": 0.78
+    },
+    {
+      "fund_name": "Meezan Cash Fund",
+      "amc": "Al Meezan Investment Management",
+      "category": "Shariah Compliant Money Market",
+      "shariah": true,
+      "nav_pkr": 54.8,
+      "return_ytd_pct": 14.2,
+      "return_1y_pct": 18.6,
+      "ter_pct": 0.92
+    }
+  ]
+}

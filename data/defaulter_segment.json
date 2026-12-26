@@ -1,0 +1,127 @@
+{
+  "updated_at_utc": "2026-12-26T19:58:50.052394+00:00",
+  "data_mode": "VERIFIED_WATCHLIST",
+  "total_flagged": 15,
+  "flagged_stocks": {
+    "ANL": {
+      "symbol": "ANL",
+      "company_name": "Azgard Nine Limited",
+      "clause": "5.11.1.(i)",
+      "reason": "Restructuring & debt servicing monitor",
+      "severity": "LOW",
+      "source": "PSX Non-Compliant Watchlist"
+    },
+    "DCL": {
+      "symbol": "DCL",
+      "company_name": "Dewan Cement Limited",
+      "clause": "5.11.1.(i)",
+      "reason": "Audit emphasis / restructuring watch",
+      "severity": "LOW",
+      "source": "PSX Non-Compliant Watchlist"
+    },
+    "DEWAN": {
+      "symbol": "DEWAN",
+      "company_name": "DEWAN",
+      "clause": "5.11.1.(b)(c)",
+      "reason": "Non-compliance with listing regulations",
+      "severity": "MEDIUM",
+      "source": "PSX Non-Compliant Watchlist"
+    },
+    "DFML": {
+      "symbol": "DFML",
+      "company_name": "Dewan Farooque Motors Limited",
+      "clause": "5.11.1.(b)(i)",
+      "reason": "Suspended operations / going-concern uncertainty",
+      "severity": "MEDIUM",
+      "source": "PSX Non-Compliant Watchlist"
+    },
+    "DFSM": {
+      "symbol": "DFSM",
+      "company_name": "Dewan Farooque Spinning Mills Limited",
+      "clause": "5.11.1.(b)(i)",
+      "reason": "Suspended commercial production & winding-up risk",
+      "severity": "HIGH",
+      "source": "PSX Non-Compliant Watchlist"
+    },
+    "DSIL": {
+      "symbol": "DSIL",
+      "company_name": "D.S. Industries Limited",
+      "clause": "5.11.1.(b)(i)",
+      "reason": "Suspended commercial production / going-concern uncertainty",
+      "severity": "HIGH",
+      "source": "PSX Non-Compliant Watchlist"
+    },
+    "HASCOL": {
+      "symbol": "HASCOL",
+      "company_name": "Hascol Petroleum Limited",
+      "clause": "5.11.1.(c)(d)(e)",
+      "reason": "Delayed AGM / financial statements & restructuring",
+      "severity": "HIGH",
+      "source": "PSX Non-Compliant Watchlist"
+    },
+    "HUSE": {
+      "symbol": "HUSE",
+      "company_name": "HUSE",
+      "clause": "5.11.1.(b)",
+      "reason": "Suspended commercial production",
+      "severity": "HIGH",
+      "source": "PSX Non-Compliant Watchlist"
+    },
+    "KOSM": {
+      "symbol": "KOSM",
+      "company_name": "Kohinoor Spinning Mills Limited",
+      "clause": "5.11.1.(i)",
+      "reason": "Going-concern emphasis & accumulated losses",
+      "severity": "MEDIUM",
+      "source": "PSX Non-Compliant Watchlist"
+    },
+    "PASL": {
+      "symbol": "PASL",
+      "company_name": "Pervez Ahmed Consultancy Services Ltd.",
+      "clause": "5.11.1.(b)(i)",
+      "reason": "Suspended operations / adverse audit opinion",
+      "severity": "HIGH",
+      "source": "PSX Non-Compliant Watchlist"
+    },
+    "PIAA": {
+      "symbol": "PIAA",
+      "company_name": "PIAA",
+      "clause": "5.11.1.(c)(d)(i)",
+      "reason": "Restructuring / privatization transition",
+      "severity": "HIGH",
+      "source": "PSX Non-Compliant Watchlist"
+    },
+    "QUICE": {
+      "symbol": "QUICE",
+      "company_name": "Quice Food Industries Limited",
+      "clause": "5.11.1.(i)",
+      "reason": "Accumulated losses / audit note",
+      "severity": "LOW",
+      "source": "PSX Non-Compliant Watchlist"
+    },
+    "SSGC": {
+      "symbol": "SSGC",
+      "company_name": "Sui Southern Gas Company Limited",
+      "clause": "5.11.1.(c)(d)",
+      "reason": "Delayed audited accounts due to circular debt",
+      "severity": "MEDIUM",
+      "source": "PSX Non-Compliant Watchlist"
+    },
+    "TELE": {
+      "symbol": "TELE",
+      "company_name": "Telecard Limited",
+      "clause": "5.11.1.(i)",
+      "reason": "Restructuring / debt covenant monitoring",
+      "severity": "LOW",
+      "source": "PSX Non-Compliant Watchlist"
+    },
+    "WTL": {
+      "symbol": "WTL",
+      "company_name": "Worldcall Telecom Limited",
+      "clause": "5.11.1.(i)",
+      "reason": "Going-concern emphasis / financial stress",
+      "severity": "MEDIUM",
+      "source": "PSX Non-Compliant Watchlist"
+    }
+  }
+}
