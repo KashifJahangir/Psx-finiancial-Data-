@@ -1893,6 +1893,10 @@ def main() -> None:
 
     consensus_feed = load_feed("consensus_estimates.json") or {}
     consensus_map = {str(k).upper(): v for k, v in (consensus_feed.get("estimates") or {}).items()}
+    forecast_feed = load_feed("forecast_summaries.json") or {}
+    forecast_summaries_map = {str(k).upper(): v for k, v in (forecast_feed.get("summaries") or {}).items()}
+    if forecast_summaries_map:
+        print(f"[top-picks] loaded canonical ForecastEngine summaries for {len(forecast_summaries_map)} stocks")
 
     macro_cal = load_feed("macro_calendar.json") or {}
     insiders_feed = load_feed("insider_and_shareholding.json") or {}
@@ -2029,7 +2033,16 @@ def main() -> None:
 
         snap = snapshots.get(sym)
         bench = sector_benchmarks.get(sector)
-        f_up, f_tp, f_conf = compute_intrinsic_forecast_upside(snap, price, (bench or {}).get("median_pe"))
+        fc_entry = forecast_summaries_map.get(sym)
+        if fc_entry and not fc_entry.get("isForecastUnusable"):
+            f_up = to_float(fc_entry.get("upsidePct"))
+            f_tp = to_float(fc_entry.get("targetPriceP50"))
+            f_conf = int(to_float(fc_entry.get("confidenceScore")) or 75)
+            fwd_div = to_float(fc_entry.get("forwardDividendYieldPct"))
+            if snap is not None and snap.get("dividend_yield") is None and fwd_div is not None and 0.0 <= fwd_div <= 45.0:
+                snap["dividend_yield"] = fwd_div
+        else:
+            f_up, f_tp, f_conf = compute_intrinsic_forecast_upside(snap, price, (bench or {}).get("median_pe"))
 
         cons = consensus_map.get(sym) or {}
         c_tp = to_float(cons.get("target_price_pkr"))

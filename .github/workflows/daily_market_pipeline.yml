@@ -48,6 +48,12 @@ jobs:
           python-version: '3.12'
           cache: 'pip'
 
+      - name: Set up Java 17 (for Canonical ForecastEngine CLI)
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '17'
+
       - name: Install core dependencies
         run: |
           python -m pip install --upgrade pip
@@ -109,8 +115,13 @@ jobs:
           python scripts/macro/scrape_sbp_auctions_and_omo.py || FAIL=1
           exit $FAIL
 
-      - name: Stage 5 — Compute Multi-Horizon Top Picks, Screener Summaries & Run Watchdog + QA Gate
+      - name: Stage 5 — Compute Canonical Forecasts, Multi-Horizon Top Picks, Screener Summaries & Run Watchdog + QA Gate
         run: |
+          java -Xmx1g -jar scripts/forecast/pakx-forecast-cli.jar \
+            --fundamentals PSX_All_Fundamentals.json \
+            --prices data/psx_daily_prices.json \
+            --yields yields.json \
+            --out-dir data || true
           python scripts/market/top_picks_engine.py --assets-dir data --max-eod 160 || true
           python scripts/ops/build_screener_summaries.py
           python scripts/ops/data_freshness_watchdog.py --assets-dir data
@@ -155,6 +166,8 @@ jobs:
             data/kmi_shariah_directory.json \
             data/mufap_funds_directory.json \
             data/sbp_auctions_and_omo.json \
+            data/forecast_summaries.json \
+            data/forecasts_full.json.gz \
             data/top_picks.json \
             data/pipeline_health.json \
             data/summaries/investment_book_summary.json \
