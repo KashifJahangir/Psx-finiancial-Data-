@@ -1,73 +1,58 @@
 {
-  "updated_at_utc": "2026-12-26T18:41:21.210598+00:00",
+  "updated_at_utc": "2026-12-27T13:52:28.076993+00:00",
   "anchor_6m_kibor_pct": 12.51,
   "gop_ijara_sukuk_curve": [
     {
-      "instrument": "1Y GoP Ijara Sukuk (Discounted)",
-      "tenor": "1Y",
-      "type": "Fixed/Discounted",
-      "benchmark_yield_pct": 12.3,
-      "spread_vs_pkrv_bps": -22
+      "tenor": "1Y GIS (Discounted)",
+      "type": "Fixed / Zero-Coupon",
+      "yield_pct": 11.96,
+      "shariah_compliant": true
     },
     {
-      "instrument": "3Y GoP Ijara Sukuk (FRR)",
-      "tenor": "3Y",
+      "tenor": "3Y GIS (Fixed Rental)",
       "type": "Fixed Rental Rate",
-      "benchmark_yield_pct": 12.38,
-      "spread_vs_pkrv_bps": -18
+      "yield_pct": 12.21,
+      "shariah_compliant": true
     },
     {
-      "instrument": "5Y GoP Ijara Sukuk (FRR)",
-      "tenor": "5Y",
+      "tenor": "5Y GIS (Fixed Rental)",
       "type": "Fixed Rental Rate",
-      "benchmark_yield_pct": 12.59,
-      "spread_vs_pkrv_bps": -15
+      "yield_pct": 12.41,
+      "shariah_compliant": true
     },
     {
-      "instrument": "10Y GoP Ijara Sukuk (FRR)",
-      "tenor": "10Y",
+      "tenor": "5Y GIS (Variable Rate)",
+      "type": "6M T-Bill Benchmark",
+      "yield_pct": 12.16,
+      "shariah_compliant": true
+    },
+    {
+      "tenor": "10Y GIS (Fixed Rental)",
       "type": "Fixed Rental Rate",
-      "benchmark_yield_pct": 12.68,
-      "spread_vs_pkrv_bps": -12
+      "yield_pct": 12.86,
+      "shariah_compliant": true
     },
     {
-      "instrument": "3Y GoP Ijara Sukuk (VRR)",
-      "tenor": "3Y",
-      "type": "Variable Rental Rate",
-      "benchmark_yield_pct": 12.42,
-      "spread_vs_tbill_bps": -10
-    },
-    {
-      "instrument": "5Y GoP Ijara Sukuk (VRR)",
-      "tenor": "5Y",
-      "type": "Variable Rental Rate",
-      "benchmark_yield_pct": 12.47,
-      "spread_vs_tbill_bps": -5
+      "tenor": "10Y GIS (Variable Rate)",
+      "type": "6M T-Bill Benchmark",
+      "yield_pct": 12.31,
+      "shariah_compliant": true
     }
   ],
   "corporate_tfc_sukuk": [
     {
-      "symbol": "KELSC6",
+      "symbol": "KELSC5",
       "issuer": "K-Electric Limited",
       "instrument_type": "Sukuk",
-      "rating": "AA",
+      "rating": "AA+",
       "base_rate": "3M KIBOR",
       "spread_bps": 170,
-      "indicative_yield_pct": 14.06
+      "indicative_yield_pct": 14.21
     },
     {
-      "symbol": "HUBCSC4",
-      "issuer": "The Hub Power Company Limited",
-      "instrument_type": "Sukuk",
-      "rating": "AA+",
-      "base_rate": "1Y KIBOR",
-      "spread_bps": 190,
-      "indicative_yield_pct": 14.51
-    },
-    {
-      "symbol": "MEBLTFC2",
+      "symbol": "MEBLSC2",
       "issuer": "Meezan Bank Limited",
-      "instrument_type": "Tier-II Mudarabah Sukuk",
+      "instrument_type": "Tier-II Sukuk",
       "rating": "AAA",
       "base_rate": "6M KIBOR",
       "spread_bps": 90,
