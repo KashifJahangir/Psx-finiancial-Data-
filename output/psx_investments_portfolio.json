@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-26T14:59:38",
+  "updated_at": "2026-12-27T13:58:51",
   "summary": {
-    "total_stocks": 391,
-    "completed": 278,
-    "failed_or_pending": 113
+    "total_stocks": 450,
+    "completed": 309,
+    "failed_or_pending": 141
   },
   "stocks": {
     "AASM": {
@@ -25872,7 +25872,7 @@
         "posting_date": "2025-10-03",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-26T14:58:29",
+      "updated_at": "2026-12-27T13:55:07",
       "data": null
     },
     "META": {
@@ -26611,6 +26611,4269 @@
           50,
           51,
           52
+        ]
+      }
+    },
+    "MSOT": {
+      "status": "scanned_pdf",
+      "message": "Skipped: scanned_pdf",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261699",
+        "period": "2025",
+        "posting_date": "2025-10-07",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-27T13:55:07",
+      "data": null
+    },
+    "MSOTPS": {
+      "status": "scanned_pdf",
+      "message": "Skipped: scanned_pdf",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=MSOTPS_Q4_2017",
+        "period": "2017",
+        "posting_date": "2018-01-22",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-27T13:55:11",
+      "data": null
+    },
+    "MTIL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=169414",
+        "period": "2021",
+        "posting_date": "2021-07-14",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-27T13:55:11",
+      "data": {
+        "symbol": "MTIL",
+        "company_name": "Mian Textile Industries Limited",
+        "as_of_date": "2021-06-30",
+        "period_label": "FY2021",
+        "currency_unit": "PKR",
+        "long_term_investments": [],
+        "short_term_investments": [],
+        "total_long_term_value": 0,
+        "total_short_term_value": 0,
+        "extraction_notes": "The annual report mentions that the company acquired an equity stake in Trukkr (Pvt.) Ltd under its new line of business, and mentions 'Investments: 13,515,060' in the credit risk note, but specific breakdown, shares, or valuation details for individual short-term/long-term investments were not disclosed in the provided pages.",
+        "source_pages": [
+          8,
+          10,
+          17,
+          18,
+          19,
+          23,
+          24
+        ]
+      }
+    },
+    "MTL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=260894",
+        "period": "2025",
+        "posting_date": "2025-10-03",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-27T13:55:12",
+      "data": {
+        "symbol": "MTL",
+        "company_name": "Millat Tractors Limited",
+        "as_of_date": "2025-06-30",
+        "period_label": "FY2025",
+        "currency_unit": "Rupees in thousand",
+        "long_term_investments": [
+          {
+            "investee_name": "Arabian Sea Country Club Limited",
+            "psx_symbol": null,
+            "category": "unlisted_equity",
+            "classification": "FVOCI",
+            "shares_or_units": 500000,
+            "cost_value": 5000,
+            "carrying_or_market_value": 0,
+            "ownership_pct": 6.45
+          },
+          {
+            "investee_name": "Hyundai Nishat Motors (Private) Limited",
+            "psx_symbol": null,
+            "category": "unlisted_equity",
+            "classification": "FVOCI",
+            "shares_or_units": 310302936,
+            "cost_value": 3103029,
+            "carrying_or_market_value": 5650615,
+            "ownership_pct": 15.86
+          },
+          {
+            "investee_name": "Baluchistan Wheels Limited",
+            "psx_symbol": "BWHL",
+            "category": "listed_equity",
+            "classification": "FVOCI",
+            "shares_or_units": 1570325,
+            "cost_value": 24364,
+            "carrying_or_market_value": 223237,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "TCC Management Services (Private) Limited",
+            "psx_symbol": null,
+            "category": "unlisted_equity",
+            "classification": "FVOCI",
+            "shares_or_units": 40000,
+            "cost_value": 400,
+            "carrying_or_market_value": 400,
+            "ownership_pct": null
+          }
+        ],
+        "short_term_investments": [],
+        "total_long_term_value": 5874252,
+        "total_short_term_value": 63856,
+        "extraction_notes": "Extracted from Consolidated Financial Statements Notes 22 (Long term investments) and Note 32 / Segment Note disclosures for short-term investments as of June 30, 2025.",
+        "source_pages": [
+          90,
+          92,
+          112,
+          169,
+          174,
+          181,
+          195,
+          248,
+          267,
+          272,
+          275,
+          279
+        ]
+      }
+    },
+    "MUBT": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261282",
+        "period": "2025",
+        "posting_date": "2025-10-06",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-27T13:55:17",
+      "data": {
+        "symbol": "MUBT",
+        "company_name": "MUBT",
+        "as_of_date": "2025-06-30",
+        "period_label": "FY2025",
+        "currency_unit": "Rupees",
+        "long_term_investments": [],
+        "short_term_investments": [],
+        "total_long_term_value": 0,
+        "total_short_term_value": 0,
+        "extraction_notes": "Reviewed the provided financial statement excerpts (Notes 6 through 24.3, including fair value measurements). The company explicitly states in Note 24.3: 'As at June 30, 2025 the Company did not hold any financial instruments carried at fair value.' No long-term or short-term investments in equities, mutual funds, or debt securities were disclosed in the provided pages.",
+        "source_pages": [
+          31,
+          33,
+          36,
+          39
+        ]
+      }
+    },
+    "MUGHAL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261170",
+        "period": "2025",
+        "posting_date": "2025-10-06",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-27T13:55:20",
+      "data": {
+        "symbol": "MUGHAL",
+        "company_name": "Mughal Iron & Steel Industries Limited",
+        "as_of_date": "2025-06-30",
+        "period_label": "FY2025",
+        "currency_unit": "Rupees",
+        "long_term_investments": [
+          {
+            "investee_name": "Mughal Energy Limited",
+            "psx_symbol": "GEMMEL",
+            "category": "listed_equity",
+            "classification": "subsidiary",
+            "shares_or_units": 197262000,
+            "cost_value": 3150000000,
+            "carrying_or_market_value": 3150000000,
+            "ownership_pct": 99.21
+          }
+        ],
+        "short_term_investments": [],
+        "total_long_term_value": 3150000000,
+        "total_short_term_value": 0,
+        "extraction_notes": "Extracted from Note 7 (Long-term investments) and Note 7.2 of the financial statements for the year ended June 30, 2025. Shares represent 174.692 million ordinary shares and 22.570 million Class-B shares.",
+        "source_pages": [
+          66,
+          83,
+          95,
+          107,
+          114,
+          115,
+          143,
+          167,
+          186,
+          187,
+          221,
+          223
+        ]
+      }
+    },
+    "MUGHALSC": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=216700",
+        "period": "2023",
+        "posting_date": "2023-10-05",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-27T13:55:23",
+      "data": {
+        "symbol": "MUGHALSC",
+        "company_name": "Mughal Iron & Steel Industries Limited",
+        "as_of_date": "2023-06-30",
+        "period_label": "FY2023",
+        "currency_unit": "Rupees",
+        "long_term_investments": [
+          {
+            "investee_name": "Soneri Bank Limited",
+            "psx_symbol": null,
+            "category": "sukuk_tfc",
+            "classification": "amortized_cost",
+            "shares_or_units": null,
+            "cost_value": 50153187,
+            "carrying_or_market_value": 50153187,
+            "ownership_pct": null
+          }
+        ],
+        "short_term_investments": [],
+        "total_long_term_value": 50153187,
+        "total_short_term_value": 0,
+        "extraction_notes": "Extracted from Note 8 'LONG-TERM INVESTMENT IN FINANCIAL ASSETS' of the financial statements for the year ended June 30, 2023.",
+        "source_pages": [
+          68,
+          94,
+          95,
+          102,
+          103,
+          105,
+          106,
+          111,
+          112,
+          140,
+          141
+        ]
+      }
+    },
+    "MUKT": {
+      "status": "scanned_pdf",
+      "message": "Skipped: scanned_pdf",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=MUKT_Q4_2017",
+        "period": "2017",
+        "posting_date": "2018-01-22",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-27T13:55:32",
+      "data": null
+    },
+    "MWMP": {
+      "status": "scanned_pdf",
+      "message": "Skipped: scanned_pdf",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=265322",
+        "period": "2025",
+        "posting_date": "2025-11-07",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-27T13:55:40",
+      "data": null
+    },
+    "MZNPETF": {
+      "status": "no_annual_pdf_found",
+      "message": "No Annual Report PDF URL found",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-27T13:55:45",
+      "data": null
+    },
+    "MZSM": {
+      "status": "scanned_pdf",
+      "message": "Skipped: scanned_pdf",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=MZSM_Q4_2015",
+        "period": "2015",
+        "posting_date": "2018-01-22",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-27T13:55:46",
+      "data": null
+    },
+    "MUREB": {
+      "status": "scanned_pdf",
+      "message": "Skipped: scanned_pdf",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=260827",
+        "period": "2025",
+        "posting_date": "2025-10-02",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-27T13:55:33",
+      "data": null
+    },
+    "NAGC": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261252",
+        "period": "2025",
+        "posting_date": "2025-10-06",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-27T13:55:48",
+      "data": {
+        "symbol": "NAGC",
+        "company_name": "Nagina Cotton Mills Limited",
+        "as_of_date": "2025-06-30",
+        "period_label": "FY2025",
+        "currency_unit": "Rupees",
+        "long_term_investments": [],
+        "short_term_investments": [
+          {
+            "investee_name": "Bank Al Habib Limited",
+            "psx_symbol": "BAHL",
+            "category": "listed_equity",
+            "classification": "FVTOCI",
+            "shares_or_units": 120000,
+            "cost_value": 5187671,
+            "carrying_or_market_value": 18933600,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "NBP Money Market Fund - 57261",
+            "psx_symbol": null,
+            "category": "mutual_fund",
+            "classification": "FVTPL",
+            "shares_or_units": 74766,
+            "cost_value": null,
+            "carrying_or_market_value": 750114,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Term Deposits with banks having maturity of more than three months",
+            "psx_symbol": null,
+            "category": "term_deposit",
+            "classification": "amortized_cost",
+            "shares_or_units": null,
+            "cost_value": 70100000,
+            "carrying_or_market_value": 70100000,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Term Deposits with banks having maturity of three months or less",
+            "psx_symbol": null,
+            "category": "term_deposit",
+            "classification": "amortized_cost",
+            "shares_or_units": null,
+            "cost_value": 76903615,
+            "carrying_or_market_value": 76903615,
+            "ownership_pct": null
+          }
+        ],
+        "total_long_term_value": 0,
+        "total_short_term_value": 166687329,
+        "extraction_notes": "Extracted from Note 25 (Other Financial Assets) of the financial statements for the year ended June 30, 2025.",
+        "source_pages": [
+          35,
+          37,
+          51,
+          52,
+          53,
+          56,
+          73,
+          74,
+          78,
+          79,
+          83,
+          84
+        ]
+      }
+    },
+    "NATM": {
+      "status": "scanned_pdf",
+      "message": "Skipped: scanned_pdf",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=265278",
+        "period": "2025",
+        "posting_date": "2025-11-07",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-27T13:55:55",
+      "data": null
+    },
+    "NATF": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=260276",
+        "period": "2025",
+        "posting_date": "2025-09-29",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-27T13:55:52",
+      "data": {
+        "symbol": "NATF",
+        "company_name": "National Foods Limited",
+        "as_of_date": "2025-06-30",
+        "period_label": "FY2025",
+        "currency_unit": "PKR in thousands",
+        "long_term_investments": [
+          {
+            "investee_name": "National Foods DMCC",
+            "psx_symbol": null,
+            "category": "unlisted_equity",
+            "classification": "subsidiary",
+            "shares_or_units": null,
+            "cost_value": 31719,
+            "carrying_or_market_value": 31719,
+            "ownership_pct": 100.0
+          },
+          {
+            "investee_name": "Naimat Collateral Management Company Limited",
+            "psx_symbol": null,
+            "category": "unlisted_equity",
+            "classification": "FVTPL",
+            "shares_or_units": null,
+            "cost_value": null,
+            "carrying_or_market_value": null,
+            "ownership_pct": null
+          }
+        ],
+        "short_term_investments": [
+          {
+            "investee_name": "ABL Cash Fund",
+            "psx_symbol": null,
+            "category": "mutual_fund",
+            "classification": "FVTPL",
+            "shares_or_units": 92070876,
+            "cost_value": null,
+            "carrying_or_market_value": 1008015,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "ABL Money Market Plan - I",
+            "psx_symbol": null,
+            "category": "mutual_fund",
+            "classification": "FVTPL",
+            "shares_or_units": 50273910,
+            "cost_value": null,
+            "carrying_or_market_value": 503242,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Faysal Money Market Fund",
+            "psx_symbol": null,
+            "category": "mutual_fund",
+            "classification": "FVTPL",
+            "shares_or_units": 914,
+            "cost_value": null,
+            "carrying_or_market_value": 1,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Faysal Islamic Cash Fund",
+            "psx_symbol": null,
+            "category": "mutual_fund",
+            "classification": "FVTPL",
+            "shares_or_units": 3704,
+            "cost_value": null,
+            "carrying_or_market_value": 409,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Alfalah Financial Sector Opportunity Fund",
+            "psx_symbol": null,
+            "category": "mutual_fund",
+            "classification": "FVTPL",
+            "shares_or_units": 249,
+            "cost_value": null,
+            "carrying_or_market_value": 29,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Alfalah Cash Fund-II",
+            "psx_symbol": null,
+            "category": "mutual_fund",
+            "classification": "FVTPL",
+            "shares_or_units": 8730536,
+            "cost_value": null,
+            "carrying_or_market_value": 2040461,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Alfalah Money Market Fund-II",
+            "psx_symbol": null,
+            "category": "mutual_fund",
+            "classification": "FVTPL",
+            "shares_or_units": 9854448,
+            "cost_value": null,
+            "carrying_or_market_value": 1016855,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Alfalah GHP Stock Fund",
+            "psx_symbol": null,
+            "category": "mutual_fund",
+            "classification": "FVTPL",
+            "shares_or_units": 10633,
+            "cost_value": null,
+            "carrying_or_market_value": 14,
+            "ownership_pct": null
+          }
+        ],
+        "total_long_term_value": 31719,
+        "total_short_term_value": 1521717,
+        "extraction_notes": "Extracted from Note 7 (Long Term Investments) and Note 13 (Short-Term Investments - At fair value through profit or loss) of the Unconsolidated Financial Statements for the year ended 30 June 2025.",
+        "source_pages": [
+          72,
+          77,
+          82,
+          84,
+          94,
+          96,
+          100,
+          101,
+          105,
+          119,
+          129,
+          135
+        ]
+      }
+    },
+    "NBP": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=272246",
+        "period": "2025",
+        "posting_date": "2026-03-09",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-27T13:55:56",
+      "data": {
+        "symbol": "NBP",
+        "company_name": "National Bank of Pakistan",
+        "as_of_date": "2025-12-31",
+        "period_label": "FY2025",
+        "currency_unit": "PKR in millions",
+        "long_term_investments": [],
+        "short_term_investments": [],
+        "total_long_term_value": 0,
+        "total_short_term_value": 0,
+        "extraction_notes": "No explicit long-term or short-term investment schedule or breakdown by specific investee names was disclosed in the provided annual report pages.",
+        "source_pages": [
+          15,
+          17,
+          29,
+          36,
+          181
+        ]
+      }
+    },
+    "NCL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=260710",
+        "period": "2025",
+        "posting_date": "2025-10-01",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-27T13:55:59",
+      "data": {
+        "symbol": "NCL",
+        "company_name": "Nishat (Chunian) Limited",
+        "as_of_date": "2025-06-30",
+        "period_label": "FY2025",
+        "currency_unit": "Rupees",
+        "long_term_investments": [],
+        "short_term_investments": [
+          {
+            "investee_name": "Adamjee Life Assurance Company Limited",
+            "psx_symbol": "ALIFE",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 956174,
+            "cost_value": 33705134,
+            "carrying_or_market_value": 26686817,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Term Deposit Receipts",
+            "psx_symbol": null,
+            "category": "term_deposit",
+            "classification": "amortized_cost",
+            "shares_or_units": null,
+            "cost_value": 415160226,
+            "carrying_or_market_value": 427687103,
+            "ownership_pct": null
+          }
+        ],
+        "total_long_term_value": 510128000,
+        "total_short_term_value": 454373920,
+        "extraction_notes": "Long term investments total 510,128,000 as per statement of financial position (Note 17 details not provided in excerpt). Short term investments are detailed in Note 25 comprising quoted equity and term deposit receipts.",
+        "source_pages": [
+          43,
+          86,
+          101,
+          105,
+          107,
+          108,
+          111,
+          171,
+          188,
+          191,
+          192,
+          195
+        ]
+      }
+    },
+    "NCML": {
+      "status": "no_investment_notes_found",
+      "message": "Skipped: no_investment_notes_found",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=262046",
+        "period": "2025",
+        "posting_date": "2025-10-13",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-27T13:56:05",
+      "data": null
+    },
+    "NCPL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261110",
+        "period": "2025",
+        "posting_date": "2025-10-06",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-27T13:56:06",
+      "data": {
+        "symbol": "NCPL",
+        "company_name": "Nishat Chunian Power Limited",
+        "as_of_date": "2025-06-30",
+        "period_label": "FY2025",
+        "currency_unit": "Rupees in thousand",
+        "long_term_investments": [],
+        "short_term_investments": [
+          {
+            "investee_name": "Government Treasury Bill",
+            "psx_symbol": null,
+            "category": "govt_securities",
+            "classification": "amortized_cost",
+            "shares_or_units": null,
+            "cost_value": 395844,
+            "carrying_or_market_value": 395844,
+            "ownership_pct": null
+          }
+        ],
+        "total_long_term_value": 0,
+        "total_short_term_value": 11806597,
+        "extraction_notes": "Extracted from Note 17 (Short Term Investments). The total short-term investments amount to 11,806,597 thousand, comprising debt instruments of 395,844 thousand and equity/mutual fund instruments of 11,410,753 thousand, though individual holdings for the equity portion are not explicitly itemized with specific names in the provided text excerpts except for credit risk note mentions.",
+        "source_pages": [
+          38,
+          42,
+          50,
+          51,
+          71,
+          75,
+          77,
+          83,
+          84,
+          86,
+          87,
+          96
+        ]
+      }
+    },
+    "NESTLE": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=272860",
+        "period": "2025",
+        "posting_date": "2026-03-24",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-27T13:56:10",
+      "data": {
+        "symbol": "NESTLE",
+        "company_name": "Nestl\u00e9 Pakistan Limited",
+        "as_of_date": "2025-12-31",
+        "period_label": "FY2025",
+        "currency_unit": "PKR in thousands",
+        "long_term_investments": [],
+        "short_term_investments": [],
+        "total_long_term_value": 0,
+        "total_short_term_value": 9588794,
+        "extraction_notes": "Note 43.1.3 mentions short term investments of 9,588,794 (Rupees in 000) under variable rate instruments as at December 31, 2025, but individual investee names and line items for long-term and short-term investments are not detailed in the provided pages.",
+        "source_pages": [
+          19,
+          21,
+          22,
+          77,
+          78,
+          82,
+          109,
+          111
+        ]
+      }
+    },
+    "NETSOL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261297",
+        "period": "2025",
+        "posting_date": "2025-10-06",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-27T13:56:15",
+      "data": {
+        "symbol": "NETSOL",
+        "company_name": "NETSOL Technologies Limited",
+        "as_of_date": "2025-06-30",
+        "period_label": "FY2025",
+        "currency_unit": "Rupees in Thousands",
+        "long_term_investments": [
+          {
+            "investee_name": "NetSol Innovation (Private) Limited",
+            "psx_symbol": null,
+            "category": "unlisted_equity",
+            "classification": "subsidiary",
+            "shares_or_units": 51500000,
+            "cost_value": 515000,
+            "carrying_or_market_value": 515000,
+            "ownership_pct": 99.999
+          },
+          {
+            "investee_name": "NetSol Ascent Middle East Computer Equipment Trading L.L.C.",
+            "psx_symbol": null,
+            "category": "unlisted_equity",
+            "classification": "subsidiary",
+            "shares_or_units": 300,
+            "cost_value": 22218,
+            "carrying_or_market_value": 22218,
+            "ownership_pct": 100.0
+          }
+        ],
+        "short_term_investments": [
+          {
+            "investee_name": "Askari Bank Limited - Term Deposit Receipt",
+            "psx_symbol": null,
+            "category": "term_deposit",
+            "classification": "amortized_cost",
+            "shares_or_units": null,
+            "cost_value": 200000,
+            "carrying_or_market_value": 200000,
+            "ownership_pct": null
+          }
+        ],
+        "total_long_term_value": 537218,
+        "total_short_term_value": 200000,
+        "extraction_notes": "Extracted long-term investments from Note 8 and short-term investments from Note 17 of the unconsolidated and consolidated financial statements for the year ended June 30, 2025.",
+        "source_pages": [
+          32,
+          68,
+          88,
+          92,
+          104,
+          110,
+          114,
+          122,
+          146,
+          159,
+          168,
+          177
+        ]
+      }
+    },
+    "NGLEL": {
+      "status": "no_annual_pdf_found",
+      "message": "No Annual Report PDF URL found",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-27T13:56:26",
+      "data": null
+    },
+    "NEXT": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261903",
+        "period": "2025",
+        "posting_date": "2025-10-09",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-27T13:56:16",
+      "data": {
+        "symbol": "NEXT",
+        "company_name": "Next Capital Limited",
+        "as_of_date": "2025-06-30",
+        "period_label": "FY2025",
+        "currency_unit": "Rupees",
+        "long_term_investments": [],
+        "short_term_investments": [
+          {
+            "investee_name": "Bank Alfalah Limited",
+            "psx_symbol": "BAFL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 1000,
+            "cost_value": null,
+            "carrying_or_market_value": 80240,
+            "ownership_pct": null
+          }
+        ],
+        "total_long_term_value": 0,
+        "total_short_term_value": 80240,
+        "extraction_notes": "Extracted from Note 11 (Short Term Investments) for listed equity securities as at June 30, 2025.",
+        "source_pages": [
+          38,
+          39,
+          41,
+          48,
+          58,
+          61,
+          64,
+          68,
+          73,
+          74,
+          75,
+          77
+        ]
+      }
+    },
+    "NIB": {
+      "status": "no_investment_notes_found",
+      "message": "Skipped: no_investment_notes_found",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=NIB_Q4_2015",
+        "period": "2015",
+        "posting_date": "2018-01-22",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-27T13:56:28",
+      "data": null
+    },
+    "NML": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261424",
+        "period": "2025",
+        "posting_date": "2025-10-06",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-27T13:56:31",
+      "data": {
+        "symbol": "NML",
+        "company_name": "Nishat Mills Limited",
+        "as_of_date": "2025-06-30",
+        "period_label": "FY2025",
+        "currency_unit": "PKR in thousands",
+        "long_term_investments": [],
+        "short_term_investments": [
+          {
+            "investee_name": "MCB Cash Management Optimizer",
+            "psx_symbol": null,
+            "category": "mutual_fund",
+            "classification": "FVTPL",
+            "shares_or_units": 38705184,
+            "cost_value": null,
+            "carrying_or_market_value": 3954815,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "MCB Pakistan Sovereign Fund",
+            "psx_symbol": null,
+            "category": "mutual_fund",
+            "classification": "FVTPL",
+            "shares_or_units": 57642941,
+            "cost_value": null,
+            "carrying_or_market_value": 3163445,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "MCB Government Securities Plan I",
+            "psx_symbol": null,
+            "category": "mutual_fund",
+            "classification": "FVTPL",
+            "shares_or_units": 65226894,
+            "cost_value": null,
+            "carrying_or_market_value": 6535493,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "MCB Investment Savings Plan I",
+            "psx_symbol": null,
+            "category": "mutual_fund",
+            "classification": "FVTPL",
+            "shares_or_units": 44173618,
+            "cost_value": null,
+            "carrying_or_market_value": 4422623,
+            "ownership_pct": null
+          }
+        ],
+        "total_long_term_value": 85408552,
+        "total_short_term_value": 18106520,
+        "extraction_notes": "Extracted short-term investments from Note 29 and balance sheet figures from financial statements. Specific individual long-term investment subsidiary/associate name breakouts were not detailed in the provided excerpt pages, but totals and short-term holdings were fully parsed.",
+        "source_pages": [
+          57,
+          123,
+          124,
+          145,
+          168,
+          169,
+          219,
+          240,
+          243,
+          244,
+          245,
+          248
+        ]
+      }
+    },
+    "NNAR": {
+      "status": "no_annual_pdf_found",
+      "message": "No Annual Report PDF URL found",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-27T13:56:37",
+      "data": null
+    },
+    "NICL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=260606",
+        "period": "2025",
+        "posting_date": "2025-10-01",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-27T13:56:30",
+      "data": {
+        "symbol": "NICL",
+        "company_name": "Nimir Industrial Chemicals Limited",
+        "as_of_date": "2025-06-30",
+        "period_label": "FY2025",
+        "currency_unit": "Rupees",
+        "long_term_investments": [],
+        "short_term_investments": [],
+        "total_long_term_value": 0,
+        "total_short_term_value": 0,
+        "extraction_notes": "No explicit long-term or short-term investment schedules (like financial asset investment notes) were present in the provided annual report pages. Bank balances and employee retirement benefit plan assets were noted separately but do not constitute direct company-held investments under the requested scope.",
+        "source_pages": [
+          15,
+          55,
+          59,
+          67,
+          68,
+          76,
+          77
+        ]
+      }
+    },
+    "NOPK": {
+      "status": "scanned_pdf",
+      "message": "Skipped: scanned_pdf",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=NOPK_Q4_2015",
+        "period": "2015",
+        "posting_date": "2018-01-22",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-27T13:56:42",
+      "data": null
+    },
+    "NONS": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=268341",
+        "period": "2025",
+        "posting_date": "2026-01-06",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-27T13:56:38",
+      "data": {
+        "symbol": "NONS",
+        "company_name": "Noon Sugar Mills Limited",
+        "as_of_date": "2025-09-30",
+        "period_label": "FY2025",
+        "currency_unit": "Rupees in '000",
+        "long_term_investments": [],
+        "short_term_investments": [],
+        "total_long_term_value": 0,
+        "total_short_term_value": 0,
+        "extraction_notes": "Reviewed the annual report pages including financial statements notes, statement of financial position categories, and disclosures. No long-term or short-term investments (such as equity or debt securities held as investments) were disclosed in the financial statements.",
+        "source_pages": [
+          24,
+          29,
+          51,
+          54,
+          55,
+          57,
+          66,
+          68,
+          74,
+          79,
+          87
+        ]
+      }
+    },
+    "NPL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261058",
+        "period": "2025",
+        "posting_date": "2025-10-03",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-27T13:56:45",
+      "data": {
+        "symbol": "NPL",
+        "company_name": "Nishat Power Limited",
+        "as_of_date": "2025-06-30",
+        "period_label": "FY2025",
+        "currency_unit": "Rupees in thousand",
+        "long_term_investments": [],
+        "short_term_investments": [
+          {
+            "investee_name": "Alhamra Daily Dividend Fund",
+            "psx_symbol": null,
+            "category": "mutual_fund",
+            "classification": "FVTPL",
+            "shares_or_units": 0,
+            "cost_value": null,
+            "carrying_or_market_value": 0,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "MCB DCF Fixed Return Plan I",
+            "psx_symbol": null,
+            "category": "mutual_fund",
+            "classification": "FVTPL",
+            "shares_or_units": 0,
+            "cost_value": null,
+            "carrying_or_market_value": 0,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "MCB Cash Management Optimizer",
+            "psx_symbol": null,
+            "category": "mutual_fund",
+            "classification": "FVTPL",
+            "shares_or_units": 38705184,
+            "cost_value": null,
+            "carrying_or_market_value": 3954815,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "MCB Pakistan Sovereign Fund",
+            "psx_symbol": null,
+            "category": "mutual_fund",
+            "classification": "FVTPL",
+            "shares_or_units": 57642941,
+            "cost_value": null,
+            "carrying_or_market_value": 3163445,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "MCB Government Securities Plan I",
+            "psx_symbol": null,
+            "category": "mutual_fund",
+            "classification": "FVTPL",
+            "shares_or_units": 65226894,
+            "cost_value": null,
+            "carrying_or_market_value": 6535493,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "MCB Investment Savings Plan I",
+            "psx_symbol": null,
+            "category": "mutual_fund",
+            "classification": "FVTPL",
+            "shares_or_units": 44173618,
+            "cost_value": null,
+            "carrying_or_market_value": 4422623,
+            "ownership_pct": null
+          }
+        ],
+        "total_long_term_value": 0,
+        "total_short_term_value": 18106521,
+        "extraction_notes": "Long term investments are nil as per Note 12 and statement of financial position. Short term investments are extracted from Note 18 and Note 18.1 for equity instruments (mutual fund units).",
+        "source_pages": [
+          48,
+          52,
+          60,
+          61,
+          86,
+          90,
+          93,
+          99,
+          101,
+          102,
+          103,
+          106
+        ]
+      }
+    },
+    "NPSM": {
+      "status": "scanned_pdf",
+      "message": "Skipped: scanned_pdf",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=NPSM-ANNUAL-2018",
+        "period": "2018",
+        "posting_date": "2018-12-27",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-27T13:56:47",
+      "data": null
+    },
+    "NRL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=258966",
+        "period": "2025",
+        "posting_date": "2025-09-08",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-27T13:56:50",
+      "data": {
+        "symbol": "NRL",
+        "company_name": "National Refinery Limited",
+        "as_of_date": "2025-06-30",
+        "period_label": "FY2025",
+        "currency_unit": "PKR in thousand",
+        "long_term_investments": [
+          {
+            "investee_name": "Anoud Power Generation Limited",
+            "psx_symbol": null,
+            "category": "unlisted_equity",
+            "classification": "FVOCI",
+            "shares_or_units": null,
+            "cost_value": null,
+            "carrying_or_market_value": 14123,
+            "ownership_pct": null
+          }
+        ],
+        "short_term_invest_ments": [
+          {
+            "investee_name": "Government Treasury Bills",
+            "psx_symbol": null,
+            "category": "govt_securities",
+            "classification": "amortized_cost",
+            "shares_or_units": null,
+            "cost_value": null,
+            "carrying_or_market_value": 173607,
+            "ownership_pct": null
+          }
+        ],
+        "total_long_term_value": 14123,
+        "total_short_term_value": 173607,
+        "extraction_notes": "Long-term investments represent holding in Anoud Power Generation Limited valued at FVOCI (Note 6 and Note 43.1). Short-term investments represent Government Treasury Bills maturing on October 31, 2025 (Note 16 and Note 43.1).",
+        "source_pages": [
+          56,
+          57,
+          70,
+          74,
+          82,
+          104,
+          105,
+          127,
+          129,
+          133,
+          137,
+          143
+        ],
+        "short_term_investments": []
+      }
+    },
+    "NSRM": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261493",
+        "period": "2025",
+        "posting_date": "2025-10-07",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-27T13:57:01",
+      "data": {
+        "symbol": "NSRM",
+        "company_name": "The National Silk & Rayon Mills Ltd.",
+        "as_of_date": "2025-06-30",
+        "period_label": "FY2025",
+        "currency_unit": "RUPEES",
+        "long_term_investments": [],
+        "short_term_investments": [
+          {
+            "investee_name": "Term Deposit Receipt - National Bank of Pakistan",
+            "psx_symbol": null,
+            "category": "term_deposit",
+            "classification": "amortized_cost",
+            "shares_or_units": null,
+            "cost_value": 305000,
+            "carrying_or_market_value": 305000,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "NBP Money Market Fund",
+            "psx_symbol": null,
+            "category": "mutual_fund",
+            "classification": "FVTPL",
+            "shares_or_units": 0,
+            "cost_value": 0,
+            "carrying_or_market_value": 0,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "NBP Income Opportunity Fund",
+            "psx_symbol": null,
+            "category": "mutual_fund",
+            "classification": "FVTPL",
+            "shares_or_units": 7950,
+            "cost_value": 79571,
+            "carrying_or_market_value": 79496,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Meezan Daily Income Fund",
+            "psx_symbol": null,
+            "category": "mutual_fund",
+            "classification": "FVTPL",
+            "shares_or_units": 8059,
+            "cost_value": 402969,
+            "carrying_or_market_value": 402969,
+            "ownership_pct": null
+          }
+        ],
+        "total_long_term_value": 0,
+        "total_short_term_value": 787465,
+        "extraction_notes": "Extracted from Note 18 (Short Term Investments) for the period ended June 30, 2025.",
+        "source_pages": [
+          18,
+          26,
+          29,
+          30,
+          33,
+          35,
+          37,
+          38,
+          41,
+          43,
+          44,
+          47
+        ]
+      }
+    },
+    "OBOY": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=268571",
+        "period": "2025",
+        "posting_date": "2026-01-12",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-27T13:57:07",
+      "data": {
+        "symbol": "OBOY",
+        "company_name": "Oilboy Energy Limited",
+        "as_of_date": "2025-06-30",
+        "period_label": "FY2025",
+        "currency_unit": "PKR",
+        "long_term_investments": [],
+        "short_term_investments": [],
+        "total_long_term_value": 0,
+        "total_short_term_value": 0,
+        "extraction_notes": "The provided pages contain the pattern of shareholding and categories of shareholders as of June 30, 2025, but do not disclose any long-term or short-term investments held by the company.",
+        "source_pages": [
+          60,
+          61
+        ]
+      }
+    },
+    "NRSL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=259886",
+        "period": "2025",
+        "posting_date": "2025-09-24",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-27T13:56:54",
+      "data": {
+        "symbol": "NRSL",
+        "company_name": "Nimir Resins Limited",
+        "as_of_date": "2025-06-30",
+        "period_label": "FY2025",
+        "currency_unit": "PKR in actual rupees (or specified in notes)",
+        "long_term_investments": [],
+        "short_term_investments": [],
+        "total_long_term_value": 0,
+        "total_short_term_value": 0,
+        "extraction_notes": "No explicit long-term or short-term investment schedules or holdings were disclosed in the provided annual report excerpts.",
+        "source_pages": [
+          9,
+          45,
+          59,
+          60,
+          65
+        ]
+      }
+    },
+    "OEFAIF": {
+      "status": "no_investment_notes_found",
+      "message": "Skipped: no_investment_notes_found",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=172830",
+        "period": "2021",
+        "posting_date": "2021-09-30",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-27T13:57:20",
+      "data": null
+    },
+    "OEFAKDAIF": {
+      "status": "no_investment_notes_found",
+      "message": "Skipped: no_investment_notes_found",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=154727",
+        "period": "2020",
+        "posting_date": "2020-10-15",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-27T13:57:23",
+      "data": null
+    },
+    "OEFAKDCF": {
+      "status": "no_investment_notes_found",
+      "message": "Skipped: no_investment_notes_found",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=154726",
+        "period": "2020",
+        "posting_date": "2020-10-15",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-27T13:57:24",
+      "data": null
+    },
+    "OEFAKDITF": {
+      "status": "no_investment_notes_found",
+      "message": "Skipped: no_investment_notes_found",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=154725",
+        "period": "2020",
+        "posting_date": "2020-10-15",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-27T13:57:25",
+      "data": null
+    },
+    "OCTOPUS": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=230219",
+        "period": "2023",
+        "posting_date": "2024-04-29",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-27T13:57:16",
+      "data": {
+        "symbol": "OCTOPUS",
+        "company_name": "Octopus Digital Limited",
+        "as_of_date": "2023-12-31",
+        "period_label": "FY2023",
+        "currency_unit": "Rupees",
+        "long_term_investments": [],
+        "short_term_investments": [
+          {
+            "investee_name": "MCB Fund",
+            "psx_symbol": null,
+            "category": "mutual_fund",
+            "classification": "FVTPL",
+            "shares_or_units": 100492,
+            "cost_value": 10000000,
+            "carrying_or_market_value": 10118841,
+            "ownership_pct": null
+          }
+        ],
+        "total_long_term_value": 0,
+        "total_short_term_value": 10118841,
+        "extraction_notes": "Short-term investment extracted from Note 15 (MCB Fund) on page 135 of the annual report. Long-term investments balance is nil as of December 31, 2023.",
+        "source_pages": [
+          49,
+          62,
+          74,
+          83,
+          84,
+          94,
+          106,
+          107,
+          125,
+          126,
+          135,
+          148
+        ]
+      }
+    },
+    "OEFAKDOF": {
+      "status": "no_investment_notes_found",
+      "message": "Skipped: no_investment_notes_found",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=154728",
+        "period": "2020",
+        "posting_date": "2020-10-15",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-27T13:57:26",
+      "data": null
+    },
+    "OEFBMACRSF": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=119202",
+        "period": "2018",
+        "posting_date": "2018-10-03",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-27T13:57:27",
+      "data": {
+        "symbol": "OEFBMACRSF",
+        "company_name": "Chundrigar Road Savings Fund",
+        "as_of_date": "2018-06-30",
+        "period_label": "FY2018",
+        "currency_unit": "PKR",
+        "long_term_investments": [],
+        "short_term_investments": [],
+        "total_long_term_value": 0,
+        "total_short_term_value": 0,
+        "extraction_notes": "The provided annual report excerpt mentions the holding of Term Finance Certificates (TFCs) and Pakistan Investment Bonds (PIBs), but specific individual holdings, quantities, costs, and market values are not explicitly disclosed in the text. Therefore, the investment lists are empty.",
+        "source_pages": [
+          33,
+          39,
+          44
+        ]
+      }
+    },
+    "OEFFBGF": {
+      "status": "no_annual_pdf_found",
+      "message": "No Annual Report PDF URL found",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-27T13:57:30",
+      "data": null
+    },
+    "OEFFFSOF": {
+      "status": "no_annual_pdf_found",
+      "message": "No Annual Report PDF URL found",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-27T13:57:30",
+      "data": null
+    },
+    "OEFFIGF": {
+      "status": "no_annual_pdf_found",
+      "message": "No Annual Report PDF URL found",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-27T13:57:31",
+      "data": null
+    },
+    "OEFFISGF": {
+      "status": "no_annual_pdf_found",
+      "message": "No Annual Report PDF URL found",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-27T13:57:31",
+      "data": null
+    },
+    "OEFBMAECF": {
+      "status": "no_investment_notes_found",
+      "message": "Skipped: no_investment_notes_found",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=119201",
+        "period": "2018",
+        "posting_date": "2018-10-03",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-27T13:57:27",
+      "data": null
+    },
+    "OEFFMMF": {
+      "status": "no_annual_pdf_found",
+      "message": "No Annual Report PDF URL found",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-27T13:57:32",
+      "data": null
+    },
+    "OEFFSGF": {
+      "status": "no_annual_pdf_found",
+      "message": "No Annual Report PDF URL found",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-27T13:57:32",
+      "data": null
+    },
+    "OEFPIEIF": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=172842",
+        "period": "2021",
+        "posting_date": "2021-09-30",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-27T13:57:34",
+      "data": {
+        "symbol": "OEFPIEIF",
+        "company_name": "Alhamra Islamic Asset Allocation Fund",
+        "as_of_date": "2021-06-30",
+        "period_label": "FY2021",
+        "currency_unit": "PKR in thousands",
+        "long_term_investments": [],
+        "short_term_investments": [
+          {
+            "investee_name": "Honda Atlas Cars (Pakistan) Limited",
+            "psx_symbol": "HCAR",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 59000,
+            "cost_value": 20780,
+            "carrying_or_market_value": 20401,
+            "ownership_pct": 0.04
+          },
+          {
+            "investee_name": "Pak Suzuki Motors Company Limited",
+            "psx_symbol": null,
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 60000,
+            "cost_value": 21314,
+            "carrying_or_market_value": 21323,
+            "ownership_pct": 0.07
+          },
+          {
+            "investee_name": "Agriauto Industries Limited",
+            "psx_symbol": "AGIL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 80000,
+            "cost_value": 16200,
+            "carrying_or_market_value": 21951,
+            "ownership_pct": 0.28
+          },
+          {
+            "investee_name": "Panther Tyres Limited",
+            "psx_symbol": "PTL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 481420,
+            "cost_value": 31678,
+            "carrying_or_market_value": 33281,
+            "ownership_pct": 0.34
+          },
+          {
+            "investee_name": "Thal Limited",
+            "psx_symbol": "THALL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 100000,
+            "cost_value": 43861,
+            "carrying_or_market_value": 42278,
+            "ownership_pct": 0.12
+          },
+          {
+            "investee_name": "Lucky Cement Limited",
+            "psx_symbol": "LUCK",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 245000,
+            "cost_value": 146598,
+            "carrying_or_market_value": 211543,
+            "ownership_pct": 0.08
+          },
+          {
+            "investee_name": "Kohat Cement Limited",
+            "psx_symbol": "KOHC",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 350200,
+            "cost_value": 61692,
+            "carrying_or_market_value": 72313,
+            "ownership_pct": 0.17
+          },
+          {
+            "investee_name": "Fauji Cement Company Limited",
+            "psx_symbol": "FCCL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 1350000,
+            "cost_value": 30600,
+            "carrying_or_market_value": 31050,
+            "ownership_pct": 0.1
+          },
+          {
+            "investee_name": "Maple Leaf Cement Factory Limited",
+            "psx_symbol": "MLCF",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 2200000,
+            "cost_value": 95612,
+            "carrying_or_market_value": 103356,
+            "ownership_pct": 0.2
+          },
+          {
+            "investee_name": "D.G. Khan Cement Company Limited",
+            "psx_symbol": "DGKC",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 355000,
+            "cost_value": 44284,
+            "carrying_or_market_value": 41862,
+            "ownership_pct": 0.08
+          },
+          {
+            "investee_name": "Engro Polymer and Chemicals Limited",
+            "psx_symbol": "EPCL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 675248,
+            "cost_value": 27200,
+            "carrying_or_market_value": 31899,
+            "ownership_pct": 0.07
+          },
+          {
+            "investee_name": "Archroma Pakistan Limited",
+            "psx_symbol": "ARPL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 21150,
+            "cost_value": 12748,
+            "carrying_or_market_value": 12108,
+            "ownership_pct": 0.06
+          },
+          {
+            "investee_name": "Meezan Bank Limited",
+            "psx_symbol": "MEBL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 1252000,
+            "cost_value": 111980,
+            "carrying_or_market_value": 144493,
+            "ownership_pct": 0.09
+          },
+          {
+            "investee_name": "Agha Steel Industries Limited",
+            "psx_symbol": "AGHA",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 265000,
+            "cost_value": 9140,
+            "carrying_or_market_value": 8938,
+            "ownership_pct": 0.0
+          },
+          {
+            "investee_name": "Mughal Iron & Steel Industries Limited",
+            "psx_symbol": "MUGHAL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 100000,
+            "cost_value": 11360,
+            "carrying_or_market_value": 10440,
+            "ownership_pct": 0.0
+          },
+          {
+            "investee_name": "International Industries Limited",
+            "psx_symbol": "INIL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 98000,
+            "cost_value": 22194,
+            "carrying_or_market_value": 20680,
+            "ownership_pct": 0.0
+          },
+          {
+            "investee_name": "Engro Corporation Limited",
+            "psx_symbol": "ENGRO",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 323000,
+            "cost_value": 95722,
+            "carrying_or_market_value": 95159,
+            "ownership_pct": 0.06
+          },
+          {
+            "investee_name": "Fauji Fertilizer Bin Qasim Limited",
+            "psx_symbol": "FFC",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 700000,
+            "cost_value": 18010,
+            "carrying_or_market_value": 18487,
+            "ownership_pct": 0.05
+          },
+          {
+            "investee_name": "The Organic Meat Company Limited",
+            "psx_symbol": "TOMCL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 460000,
+            "cost_value": 16470,
+            "carrying_or_market_value": 16900,
+            "ownership_pct": 0.41
+          },
+          {
+            "investee_name": "Al-Shaheer Corporation Limited",
+            "psx_symbol": "ASC",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 575000,
+            "cost_value": 10603,
+            "carrying_or_market_value": 11460,
+            "ownership_pct": 0.19
+          },
+          {
+            "investee_name": "Pakistan Petroleum Limited",
+            "psx_symbol": "PPL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 1289367,
+            "cost_value": 118987,
+            "carrying_or_market_value": 111956,
+            "ownership_pct": 0.05
+          },
+          {
+            "investee_name": "Oil & Gas Development Company Limited",
+            "psx_symbol": "OGDC",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 1337781,
+            "cost_value": 138033,
+            "carrying_or_market_value": 127129,
+            "ownership_pct": 0.03
+          },
+          {
+            "investee_name": "Pakistan Oilfields Limited",
+            "psx_symbol": "POL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 216000,
+            "cost_value": 85433,
+            "carrying_or_market_value": 85074,
+            "ownership_pct": 0.08
+          },
+          {
+            "investee_name": "Shell (Pakistan) Limited",
+            "psx_symbol": "SHEL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 110000,
+            "cost_value": 20584,
+            "carrying_or_market_value": 19272,
+            "ownership_pct": 0.05
+          },
+          {
+            "investee_name": "Mari Petroleum Company Limited",
+            "psx_symbol": "MARI",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 95008,
+            "cost_value": 131544,
+            "carrying_or_market_value": 144829,
+            "ownership_pct": 0.07
+          },
+          {
+            "investee_name": "Attock Petroleum Limited",
+            "psx_symbol": "APL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 98900,
+            "cost_value": 33080,
+            "carrying_or_market_value": 31750,
+            "ownership_pct": 0.1
+          },
+          {
+            "investee_name": "Sui Northern Gas Pipelines Limited",
+            "psx_symbol": "SNGP",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 225000,
+            "cost_value": 10728,
+            "carrying_or_market_value": 10931,
+            "ownership_pct": 0.04
+          },
+          {
+            "investee_name": "Hi-Tech Lubricants Limited",
+            "psx_symbol": "HTL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 250000,
+            "cost_value": 19107,
+            "carrying_or_market_value": 17728,
+            "ownership_pct": 0.22
+          },
+          {
+            "investee_name": "Pakistan State Oil Company Limited",
+            "psx_symbol": "PSO",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 283000,
+            "cost_value": 62189,
+            "carrying_or_market_value": 63462,
+            "ownership_pct": 0.06
+          },
+          {
+            "investee_name": "The Searle Company Limited",
+            "psx_symbol": "SEARL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 84000,
+            "cost_value": 21335,
+            "carrying_or_market_value": 20380,
+            "ownership_pct": 0.03
+          },
+          {
+            "investee_name": "IBL Healthcare Limited",
+            "psx_symbol": "IBLHL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 175000,
+            "cost_value": 20979,
+            "carrying_or_market_value": 19448,
+            "ownership_pct": 0.32
+          },
+          {
+            "investee_name": "Highnoon Laboratories Limited",
+            "psx_symbol": "HINOON",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 37000,
+            "cost_value": 21628,
+            "carrying_or_market_value": 22200,
+            "ownership_pct": 0.1
+          },
+          {
+            "investee_name": "Abbott Laboratories (Pakistan) Limited",
+            "psx_symbol": "ABOT",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 70000,
+            "cost_value": 45367,
+            "carrying_or_market_value": 55465,
+            "ownership_pct": 0.07
+          },
+          {
+            "investee_name": "Attock Refinery Limited",
+            "psx_symbol": "ATRL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 74000,
+            "cost_value": 17876,
+            "carrying_or_market_value": 18977,
+            "ownership_pct": 0.07
+          },
+          {
+            "investee_name": "The Hub Power Company Limited",
+            "psx_symbol": "HUBC",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 1000000,
+            "cost_value": 75991,
+            "carrying_or_market_value": 79670,
+            "ownership_pct": 0.08
+          },
+          {
+            "investee_name": "K-Electric Limited",
+            "psx_symbol": "KEL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 4500000,
+            "cost_value": 17694,
+            "carrying_or_market_value": 18810,
+            "ownership_pct": 0.02
+          },
+          {
+            "investee_name": "Systems Limited",
+            "psx_symbol": "SYS",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 42000,
+            "cost_value": 18839,
+            "carrying_or_market_value": 23529,
+            "ownership_pct": 0.03
+          },
+          {
+            "investee_name": "Trg Pakistan Limited",
+            "psx_symbol": "TRG",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 125000,
+            "cost_value": 20910,
+            "carrying_or_market_value": 20791,
+            "ownership_pct": 0.02
+          },
+          {
+            "investee_name": "Kohinoor Textile Mills Limited",
+            "psx_symbol": "KTML",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 270650,
+            "cost_value": 19266,
+            "carrying_or_market_value": 20353,
+            "ownership_pct": 0.09
+          },
+          {
+            "investee_name": "Interloop Limited",
+            "psx_symbol": "ILP",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 450020,
+            "cost_value": 28514,
+            "carrying_or_market_value": 31515,
+            "ownership_pct": 0.05
+          },
+          {
+            "investee_name": "Packages Limited",
+            "psx_symbol": "PKGS",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 122994,
+            "cost_value": 60535,
+            "carrying_or_market_value": 67057,
+            "ownership_pct": 0.14
+          },
+          {
+            "investee_name": "Shifa International Hospitals",
+            "psx_symbol": "SHFA",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 100000,
+            "cost_value": 22500,
+            "carrying_or_market_value": 21915,
+            "ownership_pct": 0.16
+          },
+          {
+            "investee_name": "Synthetic Products Limited",
+            "psx_symbol": null,
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 268500,
+            "cost_value": 135,
+            "carrying_or_market_value": 138,
+            "ownership_pct": null
+          }
+        ],
+        "total_long_term_value": 0,
+        "total_short_term_value": 2002301,
+        "extraction_notes": "Extracted from Note 6 (Investments) and Note 6.1.1 (Listed equity securities) for the year ended June 30, 2021. Sukuk certificates balance is 0 for 2021.",
+        "source_pages": [
+          24,
+          27,
+          30,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          48
+        ]
+      }
+    },
+    "OEFPIF": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=172837",
+        "period": "2021",
+        "posting_date": "2021-09-30",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-27T13:57:47",
+      "data": {
+        "symbol": "OEFPIF",
+        "company_name": "Pakistan Income Fund",
+        "as_of_date": "2021-06-30",
+        "period_label": "FY2021",
+        "currency_unit": "PKR in thousands",
+        "long_term_investments": [],
+        "short_term_investments": [
+          {
+            "investee_name": "Pakistan Investment Bond - 3 years",
+            "psx_symbol": null,
+            "category": "govt_securities",
+            "classification": "FVTPL",
+            "shares_or_units": 100000,
+            "cost_value": 96717,
+            "carrying_or_market_value": 96803,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Pakistan Investment Bond - 5 years",
+            "psx_symbol": null,
+            "category": "govt_securities",
+            "classification": "FVTPL",
+            "shares_or_units": 650000,
+            "cost_value": 641058,
+            "carrying_or_market_value": 642581,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Pakistan Investment Bond - 5 years",
+            "psx_symbol": null,
+            "category": "govt_securities",
+            "classification": "FVTPL",
+            "shares_or_units": 50000,
+            "cost_value": 47040,
+            "carrying_or_market_value": 46758,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Pakistan Investment Bond - 2 years",
+            "psx_symbol": null,
+            "category": "govt_securities",
+            "classification": "FVTPL",
+            "shares_or_units": 550000,
+            "cost_value": 548117,
+            "carrying_or_market_value": 548075,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Pakistan Investment Bond - 3 years",
+            "psx_symbol": null,
+            "category": "govt_securities",
+            "classification": "FVTPL",
+            "shares_or_units": 300000,
+            "cost_value": 297150,
+            "carrying_or_market_value": 297150,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Pakistan Investment Bond - 3 years",
+            "psx_symbol": null,
+            "category": "govt_securities",
+            "classification": "FVTPL",
+            "shares_or_units": 650000,
+            "cost_value": 650715,
+            "carrying_or_market_value": 650780,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Trust Investment Bank Limited",
+            "psx_symbol": null,
+            "category": "sukuk_tfc",
+            "classification": "FVTPL",
+            "shares_or_units": 10000,
+            "cost_value": 18743,
+            "carrying_or_market_value": 18743,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Pace Pakistan Limited",
+            "psx_symbol": null,
+            "category": "sukuk_tfc",
+            "classification": "FVTPL",
+            "shares_or_units": 10000,
+            "cost_value": 49940,
+            "carrying_or_market_value": 49940,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Telecard Limited",
+            "psx_symbol": null,
+            "category": "sukuk_tfc",
+            "classification": "FVTPL",
+            "shares_or_units": 19975,
+            "cost_value": 31088,
+            "carrying_or_market_value": 31088,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Askari Bank Limited - VII",
+            "psx_symbol": null,
+            "category": "sukuk_tfc",
+            "classification": "FVTPL",
+            "shares_or_units": 30,
+            "cost_value": 30000,
+            "carrying_or_market_value": 29693,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "The Bank of Punjab",
+            "psx_symbol": null,
+            "category": "sukuk_tfc",
+            "classification": "FVTPL",
+            "shares_or_units": 880,
+            "cost_value": 86874,
+            "carrying_or_market_value": 87872,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Jahangir Siddiqui & Company Limited",
+            "psx_symbol": null,
+            "category": "sukuk_tfc",
+            "classification": "FVTPL",
+            "shares_or_units": 22000,
+            "cost_value": 87289,
+            "carrying_or_market_value": 87427,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Ghani Gases Limited",
+            "psx_symbol": null,
+            "category": "sukuk_tfc",
+            "classification": "FVTPL",
+            "shares_or_units": 480,
+            "cost_value": 18576,
+            "carrying_or_market_value": 19165,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Byco Petroleum Pakistan Limited",
+            "psx_symbol": null,
+            "category": "sukuk_tfc",
+            "classification": "FVTPL",
+            "shares_or_units": 10,
+            "cost_value": 585,
+            "carrying_or_market_value": 584,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "International Brands Limited",
+            "psx_symbol": null,
+            "category": "sukuk_tfc",
+            "classification": "FVTPL",
+            "shares_or_units": 500,
+            "cost_value": 20313,
+            "carrying_or_market_value": 20469,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Pak Suzuki Motor Company Limited",
+            "psx_symbol": "PSMC",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 18000,
+            "cost_value": 5715,
+            "carrying_or_market_value": 6398,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Sazgar Engineering Works Limited",
+            "psx_symbol": "SAZEW",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 71000,
+            "cost_value": 12593,
+            "carrying_or_market_value": 11943,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Pak Elektron Limited",
+            "psx_symbol": "PAEL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 2192500,
+            "cost_value": 76845,
+            "carrying_or_market_value": 76869,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Waves Singer Pakistan Limited",
+            "psx_symbol": "WAVES",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 201500,
+            "cost_value": 5073,
+            "carrying_or_market_value": 5493,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Cherat Cement Company Limited",
+            "psx_symbol": "CHCC",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 1000000,
+            "cost_value": 184399,
+            "carrying_or_market_value": 177380,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "D.G. Khan Cement Company Limited",
+            "psx_symbol": "DGKC",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 341500,
+            "cost_value": 42955,
+            "carrying_or_market_value": 40270,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Fauji Cement Company Limited",
+            "psx_symbol": "FCCL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 79500,
+            "cost_value": 1910,
+            "carrying_or_market_value": 1828,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Lucky Cement Limited",
+            "psx_symbol": "LUCK",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 102500,
+            "cost_value": 93389,
+            "carrying_or_market_value": 88503,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Maple Leaf Cement Factory Limited",
+            "psx_symbol": "MLCF",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 589000,
+            "cost_value": 27689,
+            "carrying_or_market_value": 27671,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Pioneer Cement Limited",
+            "psx_symbol": "PIOC",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 26000,
+            "cost_value": 3359,
+            "carrying_or_market_value": 3408,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Power Cement Limited",
+            "psx_symbol": "POWER",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 454000,
+            "cost_value": 4457,
+            "carrying_or_market_value": 4363,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Engro Polymer and Chemicals Limited",
+            "psx_symbol": "EPCL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 1466000,
+            "cost_value": 73053,
+            "carrying_or_market_value": 69254,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Ghani Global Holdings Limited",
+            "psx_symbol": "GGL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 3939500,
+            "cost_value": 178649,
+            "carrying_or_market_value": 195556,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Lotte Chemical Pakistan Limited",
+            "psx_symbol": "LOTCHEM",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 202000,
+            "cost_value": 3107,
+            "carrying_or_market_value": 3119,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Aisha Steel Mills Limited",
+            "psx_symbol": "ASL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 4971000,
+            "cost_value": 125929,
+            "carrying_or_market_value": 123828,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Amreli Steels Ltd.",
+            "psx_symbol": "ASTL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 267500,
+            "cost_value": 11615,
+            "carrying_or_market_value": 11620,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "International Industries Limited",
+            "psx_symbol": "INIL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 828000,
+            "cost_value": 177174,
+            "carrying_or_market_value": 174724,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "International Steels Limited",
+            "psx_symbol": "ISL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 1181500,
+            "cost_value": 112222,
+            "carrying_or_market_value": 110364,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Mughal Iron and Steel Industries Limited",
+            "psx_symbol": "MUGHAL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 604500,
+            "cost_value": 66725,
+            "carrying_or_market_value": 63110,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Engro Corporation Limited",
+            "psx_symbol": "ENGRO",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 1000,
+            "cost_value": 308,
+            "carrying_or_market_value": 295,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Fauji Fertilizer Bin Qasim Limited",
+            "psx_symbol": "FFC",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 2200500,
+            "cost_value": 59275,
+            "carrying_or_market_value": 58115,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Tariq Glass Industries Limited",
+            "psx_symbol": "TGL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 3000,
+            "cost_value": 332,
+            "carrying_or_market_value": 319,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Oil and Gas Development Company Limited",
+            "psx_symbol": "OGDC",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 665000,
+            "cost_value": 62979,
+            "carrying_or_market_value": 63195,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Pakistan Petroleum Limited",
+            "psx_symbol": "PPL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 151500,
+            "cost_value": 13680,
+            "carrying_or_market_value": 13155,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Pakistan State Oil Company Limited",
+            "psx_symbol": "PSO",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 258500,
+            "cost_value": 60227,
+            "carrying_or_market_value": 57968,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Sui Northern Gas Pipelines Limited",
+            "psx_symbol": "SNGP",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 1233500,
+            "cost_value": 58376,
+            "carrying_or_market_value": 59923,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Sui Southern Gas Company Limited",
+            "psx_symbol": "SSGC",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 40500,
+            "cost_value": 556,
+            "carrying_or_market_value": 539,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "The Searle Company Limited",
+            "psx_symbol": "SEARL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 36000,
+            "cost_value": 8914,
+            "carrying_or_market_value": 8734,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Hub Power Company Limited",
+            "psx_symbol": "HUBC",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 173500,
+            "cost_value": 14103,
+            "carrying_or_market_value": 13822,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "K-Electric Limited",
+            "psx_symbol": "KEL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 3905500,
+            "cost_value": 16217,
+            "carrying_or_market_value": 16325,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Kot Addu Power Company Limited",
+            "psx_symbol": "KAPCO",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 405500,
+            "cost_value": 17733,
+            "carrying_or_market_value": 17984,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Attock Refinery Limited",
+            "psx_symbol": "ATRL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 1170500,
+            "cost_value": 308048,
+            "carrying_or_market_value": 300175,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Byco Petroleum Pakistan Limited",
+            "psx_symbol": "BYCO",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 11563500,
+            "cost_value": 132221,
+            "carrying_or_market_value": 134252,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "National Refinery Limited",
+            "psx_symbol": "NRL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 350000,
+            "cost_value": 191170,
+            "carrying_or_market_value": 183116,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Avanceon Limited",
+            "psx_symbol": "AVN",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 485000,
+            "cost_value": 42502,
+            "carrying_or_market_value": 44464,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Hum Network Limited",
+            "psx_symbol": "HUMNL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 31160000,
+            "cost_value": 254530,
+            "carrying_or_market_value": 249903,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "NetSol Technologies Limited",
+            "psx_symbol": "NETSOL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 854500,
+            "cost_value": 151918,
+            "carrying_or_market_value": 145248,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Pakistan Telecommunication Company Limited",
+            "psx_symbol": "PTC",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 338500,
+            "cost_value": 3838,
+            "carrying_or_market_value": 4008,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "TRG Pakistan Limited",
+            "psx_symbol": "TRG",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 1633000,
+            "cost_value": 275393,
+            "carrying_or_market_value": 271617,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Gul Ahmed Textile Mills Limited",
+            "psx_symbol": "GATM",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 133000,
+            "cost_value": 6689,
+            "carrying_or_market_value": 6747,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Nishat (Chunian) Limited",
+            "psx_symbol": "NCPL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 3500,
+            "cost_value": 178,
+            "carrying_or_market_value": 176,
+            "ownership_pct": null
+          }
+        ],
+        "total_long_term_value": 0,
+        "total_short_term_value": 5983085,
+        "extraction_notes": "Extracted from Notes 5, 5.1.1, 5.1.2, 5.1.3, 5.1.4, 5.1.5, and 5.1.7 for the year ended June 30, 2021. All investments are classified under short term / financial assets at FVTPL.",
+        "source_pages": [
+          31,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          50,
+          52
+        ]
+      }
+    },
+    "OEFPCMF": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=172835",
+        "period": "2021",
+        "posting_date": "2021-09-30",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-27T13:57:32",
+      "data": {
+        "symbol": "OEFPCMF",
+        "company_name": "Pakistan Capital Market Fund",
+        "as_of_date": "2021-06-30",
+        "period_label": "FY2021",
+        "currency_unit": "PKR in thousands",
+        "long_term_investments": [],
+        "short_term_investments": [
+          {
+            "investee_name": "Thal Limited",
+            "psx_symbol": "THALL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 28600,
+            "cost_value": 9293,
+            "carrying_or_market_value": 12092,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Panther Tyres Limited",
+            "psx_symbol": "PTL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 90266,
+            "cost_value": 5940,
+            "carrying_or_market_value": 6240,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Agriauto Industries Limited",
+            "psx_symbol": "AGIL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 40000,
+            "cost_value": 10000,
+            "carrying_or_market_value": 10976,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "D.G. Khan Cement Company Limited",
+            "psx_symbol": "DGKC",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 38000,
+            "cost_value": 4598,
+            "carrying_or_market_value": 4481,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Power Cement Limited",
+            "psx_symbol": "POWER",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 450000,
+            "cost_value": 4815,
+            "carrying_or_market_value": 4325,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Lucky Cement Limited",
+            "psx_symbol": "LUCK",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 38968,
+            "cost_value": 24537,
+            "carrying_or_market_value": 33647,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Maple Leaf Cement Factory Limited",
+            "psx_symbol": "MLCF",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 400000,
+            "cost_value": 17445,
+            "carrying_or_market_value": 18792,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Pioneer Cement Limited",
+            "psx_symbol": "PIOC",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 69000,
+            "cost_value": 9284,
+            "carrying_or_market_value": 9044,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Archroma Pakistan Limited",
+            "psx_symbol": "ARPL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 8150,
+            "cost_value": 5177,
+            "carrying_or_market_value": 4666,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Bank Al Falah Limited",
+            "psx_symbol": null,
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 300000,
+            "cost_value": 11068,
+            "carrying_or_market_value": 9654,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Bank Al Habib Limited",
+            "psx_symbol": "BAHL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 140131,
+            "cost_value": 8580,
+            "carrying_or_market_value": 9826,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Habib Bank Limited",
+            "psx_symbol": "HBL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 139000,
+            "cost_value": 16522,
+            "carrying_or_market_value": 17009,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Meezan Bank Limited",
+            "psx_symbol": "MEBL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 85000,
+            "cost_value": 9333,
+            "carrying_or_market_value": 9810,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Samba Bank Limited",
+            "psx_symbol": "SBL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 92500,
+            "cost_value": 708,
+            "carrying_or_market_value": 618,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "United Bank Limited",
+            "psx_symbol": "UBL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 165702,
+            "cost_value": 20868,
+            "carrying_or_market_value": 20249,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Murree Brewery Company Limited",
+            "psx_symbol": "MUREB",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 6700,
+            "cost_value": 3920,
+            "carrying_or_market_value": 3898,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "The Organic Meat Company Limited",
+            "psx_symbol": "TOMCL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 150000,
+            "cost_value": 4562,
+            "carrying_or_market_value": 5511,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Shezan International Limited",
+            "psx_symbol": "SHEZ",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 9960,
+            "cost_value": 2849,
+            "carrying_or_market_value": 3300,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Service Global Footwear Limited",
+            "psx_symbol": "SGF",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 426,
+            "cost_value": 23,
+            "carrying_or_market_value": 25,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Service Industries Limited",
+            "psx_symbol": "SRVI",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 7233,
+            "cost_value": 13,
+            "carrying_or_market_value": 4,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Mari Petroleum Company Limited",
+            "psx_symbol": "MARI",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 10240,
+            "cost_value": 14801,
+            "carrying_or_market_value": 15610,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Pakistan Oilfields Limited",
+            "psx_symbol": "POL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 28924,
+            "cost_value": 11402,
+            "carrying_or_market_value": 11392,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Attock Petroleum Limited",
+            "psx_symbol": "APL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 24800,
+            "cost_value": 8289,
+            "carrying_or_market_value": 7962,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Pakistan State Oil Company Limited",
+            "psx_symbol": "PSO",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 38700,
+            "cost_value": 8676,
+            "carrying_or_market_value": 8678,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Abbott Laboratories (Pakistan) Limited",
+            "psx_symbol": "ABOT",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 11750,
+            "cost_value": 7790,
+            "carrying_or_market_value": 9310,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Highnoon Laboratories Limited",
+            "psx_symbol": "HINOON",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 1600,
+            "cost_value": 952,
+            "carrying_or_market_value": 960,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "The Searle Company Limited",
+            "psx_symbol": "SEARL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 17682,
+            "cost_value": 4732,
+            "carrying_or_market_value": 4290,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Packages Limited",
+            "psx_symbol": "PKGS",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 32500,
+            "cost_value": 17063,
+            "carrying_or_market_value": 17719,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Synthetic Products Limited",
+            "psx_symbol": null,
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 431,
+            "cost_value": 14,
+            "carrying_or_market_value": 19,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Hub Power Company Limited",
+            "psx_symbol": "HUBC",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 35000,
+            "cost_value": 2613,
+            "carrying_or_market_value": 2788,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Dolmen City REIT",
+            "psx_symbol": "DCR",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 423500,
+            "cost_value": 4612,
+            "carrying_or_market_value": 4664,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Kohinoor Textile Mills Limited",
+            "psx_symbol": "KTML",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 41,
+            "cost_value": 1,
+            "carrying_or_market_value": 3,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Byco Petroleum Pakistan Limited - Sukuk",
+            "psx_symbol": null,
+            "category": "sukuk_tfc",
+            "classification": "FVTPL",
+            "shares_or_units": 10,
+            "cost_value": 584,
+            "carrying_or_market_value": 584,
+            "ownership_pct": null
+          }
+        ],
+        "total_long_term_value": 0,
+        "total_short_term_value": 273292,
+        "extraction_notes": "Extracted from Note 5 (Investments) of the financial statements for the year ended June 30, 2021. All investments are classified under fair value through profit or loss (FVTPL).",
+        "source_pages": [
+          23,
+          26,
+          29,
+          30,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          45,
+          46
+        ]
+      }
+    },
+    "OEFPSAF": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=172844",
+        "period": "2021",
+        "posting_date": "2021-09-30",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-27T13:58:03",
+      "data": {
+        "symbol": "OEFPSAF",
+        "company_name": "Alhamra Islamic Stock Fund",
+        "as_of_date": "2021-06-30",
+        "period_label": "FY2021",
+        "currency_unit": "PKR in thousands",
+        "long_term_investments": [],
+        "short_term_investments": [
+          {
+            "investee_name": "Mari Petroleum Company Limited",
+            "psx_symbol": "MARI",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 146500,
+            "cost_value": 189415,
+            "carrying_or_market_value": 223323,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Oil and Gas Development Company Limited",
+            "psx_symbol": "OGDC",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 2265000,
+            "cost_value": 231777,
+            "carrying_or_market_value": 215243,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Pakistan Oilfields Limited",
+            "psx_symbol": "POL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 345000,
+            "cost_value": 135349,
+            "carrying_or_market_value": 135882,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Pakistan Petroleum Limited",
+            "psx_symbol": "PPL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 2500000,
+            "cost_value": 226569,
+            "carrying_or_market_value": 217075,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Attock Petroleum Limited",
+            "psx_symbol": "APL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 160000,
+            "cost_value": 52070,
+            "carrying_or_market_value": 51365,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Hi-Tech Lubricants Limited",
+            "psx_symbol": "HTL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 479195,
+            "cost_value": 37699,
+            "carrying_or_market_value": 33980,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Pakistan State Oil Company limited",
+            "psx_symbol": "PSO",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 460000,
+            "cost_value": 101170,
+            "carrying_or_market_value": 103155,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Shell (Pakistan) Limited",
+            "psx_symbol": "SHEL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 190000,
+            "cost_value": 35638,
+            "carrying_or_market_value": 33288,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Sui Northern Gas Pipelines Limited",
+            "psx_symbol": "SNGP",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 685000,
+            "cost_value": 32990,
+            "carrying_or_market_value": 33277,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "International Industries Limited",
+            "psx_symbol": "INIL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 238400,
+            "cost_value": 53427,
+            "carrying_or_market_value": 50307,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Mughal Iron & Steel Industries Limited",
+            "psx_symbol": "MUGHAL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 300000,
+            "cost_value": 34876,
+            "carrying_or_market_value": 31320,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Abbott Laboratories (Pakistan) Limited",
+            "psx_symbol": "ABOT",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 86450,
+            "cost_value": 57316,
+            "carrying_or_market_value": 68500,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Highnoon Laboratories Limited",
+            "psx_symbol": "HINOON",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 57400,
+            "cost_value": 33597,
+            "carrying_or_market_value": 34440,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "The Searle Company Limited",
+            "psx_symbol": "SEARL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 123000,
+            "cost_value": 31868,
+            "carrying_or_market_value": 29842,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Interloop Limited",
+            "psx_symbol": "ILP",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 900172,
+            "cost_value": 53564,
+            "carrying_or_market_value": 63039,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Kohinoor Textile Mills Limited",
+            "psx_symbol": "KTML",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 450300,
+            "cost_value": 15990,
+            "carrying_or_market_value": 33862,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Attock Refinery Limited",
+            "psx_symbol": "ATRL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 130000,
+            "cost_value": 32324,
+            "carrying_or_market_value": 33339,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Pakistan International Bulk Terminal Limited",
+            "psx_symbol": "PIBTL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 2850000,
+            "cost_value": 31415,
+            "carrying_or_market_value": 32433,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Shabbir Tiles and Ceramics Limited",
+            "psx_symbol": "STCL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 328000,
+            "cost_value": 10360,
+            "carrying_or_market_value": 10939,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Engro Corporation Limited",
+            "psx_symbol": "ENGRO",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 460000,
+            "cost_value": 138007,
+            "carrying_or_market_value": 135521,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Fauji Fertilizer Bin Qasim Limited",
+            "psx_symbol": "FFC",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 1000000,
+            "cost_value": 25903,
+            "carrying_or_market_value": 26410,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "D.G. Khan Cement Company Limited",
+            "psx_symbol": "DGKC",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 573616,
+            "cost_value": 71694,
+            "carrying_or_market_value": 67641,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Fauji Cement Company Limited",
+            "psx_symbol": "FCCL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 2160000,
+            "cost_value": 47205,
+            "carrying_or_market_value": 49680,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Kohat Cement Limited",
+            "psx_symbol": "KOHC",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 668250,
+            "cost_value": 129623,
+            "carrying_or_market_value": 137986,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Lucky Cement Limited",
+            "psx_symbol": "LUCK",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 375000,
+            "cost_value": 223061,
+            "carrying_or_market_value": 323790,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Maple Leaf Cement Factory Limited",
+            "psx_symbol": "MLCF",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 4000000,
+            "cost_value": 173947,
+            "carrying_or_market_value": 187920,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Engro Polymer & Chemicals Limited",
+            "psx_symbol": "EPCL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 1075000,
+            "cost_value": 48482,
+            "carrying_or_market_value": 50783,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Packages Limited",
+            "psx_symbol": "PKGS",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 130250,
+            "cost_value": 61641,
+            "carrying_or_market_value": 71012,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Al-Shaheer Corporation",
+            "psx_symbol": "ASC",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 850000,
+            "cost_value": 15916,
+            "carrying_or_market_value": 16941,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "The Organic Meat Company Limited",
+            "psx_symbol": "TOMCL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 755000,
+            "cost_value": 26844,
+            "carrying_or_market_value": 27739,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Unity Foods Limited",
+            "psx_symbol": "UNITY",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": null,
+            "cost_value": 42760,
+            "carrying_or_market_value": 44680,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Systems Limited",
+            "psx_symbol": "SYS",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 115000,
+            "cost_value": 56551,
+            "carrying_or_market_value": 64425,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Trg Pakistan",
+            "psx_symbol": "TRG",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 200000,
+            "cost_value": 33576,
+            "carrying_or_market_value": 33266,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Hub Power Company Limited",
+            "psx_symbol": "HUBC",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 1607193,
+            "cost_value": 122328,
+            "carrying_or_market_value": 128045,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "K-Electric Limited",
+            "psx_symbol": "KEL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 7000000,
+            "cost_value": 24944,
+            "carrying_or_market_value": 29260,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Meezan Bank Limited",
+            "psx_symbol": "MEBL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 2100000,
+            "cost_value": 201891,
+            "carrying_or_market_value": 242361,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Honda Atlas Cars (Pakistan) Limited",
+            "psx_symbol": "HCAR",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 125000,
+            "cost_value": 44966,
+            "carrying_or_market_value": 43223,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Millat tractors Limited",
+            "psx_symbol": "MTL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 30000,
+            "cost_value": 32761,
+            "carrying_or_market_value": 32388,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Pak Suzuki Motors Company Limited",
+            "psx_symbol": null,
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 156000,
+            "cost_value": 55196,
+            "carrying_or_market_value": 55449,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Agriauto Industries Limited",
+            "psx_symbol": "AGIL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 124800,
+            "cost_value": 24316,
+            "carrying_or_market_value": 34244,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Panther Tyres Limited",
+            "psx_symbol": "PTL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 483452,
+            "cost_value": 31811,
+            "carrying_or_market_value": 33421,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Thal Limited",
+            "psx_symbol": "THALL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 126000,
+            "cost_value": 48920,
+            "carrying_or_market_value": 53270,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Shifa International Hospitals Limited",
+            "psx_symbol": "SHFA",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 158600,
+            "cost_value": 35719,
+            "carrying_or_market_value": 34756,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Synthetic Products Enterprises Limited",
+            "psx_symbol": "SPEL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 380164,
+            "cost_value": 16018,
+            "carrying_or_market_value": 16351,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Tri-Pak Films",
+            "psx_symbol": "TRIPF",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 70200,
+            "cost_value": 13273,
+            "carrying_or_market_value": 12882,
+            "ownership_pct": null
+          }
+        ],
+        "total_long_term_value": 0,
+        "total_short_term_value": 3343373,
+        "extraction_notes": "Extracted from Note 5.1 (Ordinary shares - listed - at fair value through profit or loss) for the year ended June 30, 2021.",
+        "source_pages": [
+          26,
+          29,
+          34,
+          35,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          50
+        ]
+      }
+    },
+    "OEFPSMF": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=153230",
+        "period": "2020",
+        "posting_date": "2020-09-30",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-27T13:58:12",
+      "data": {
+        "symbol": "OEFPSMF",
+        "company_name": "MCB Pakistan Stock Market Fund",
+        "as_of_date": "2020-06-30",
+        "period_label": "FY2020",
+        "currency_unit": "Rupees in '000",
+        "long_term_investments": [],
+        "short_term_investments": [
+          {
+            "investee_name": "Millat Tractors Limited",
+            "psx_symbol": "MTL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 136750,
+            "cost_value": 97587,
+            "carrying_or_market_value": 96567,
+            "ownership_pct": 0.27
+          },
+          {
+            "investee_name": "Thal Limited",
+            "psx_symbol": "THALL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 714800,
+            "cost_value": 243505,
+            "carrying_or_market_value": 232267,
+            "ownership_pct": 0.88
+          },
+          {
+            "investee_name": "Pak Elektron Limited",
+            "psx_symbol": "PAEL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 900000,
+            "cost_value": 20460,
+            "carrying_or_market_value": 20637,
+            "ownership_pct": 0.18
+          },
+          {
+            "investee_name": "Kohat Cement Company Limited",
+            "psx_symbol": "KOHC",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 434670,
+            "cost_value": 22833,
+            "carrying_or_market_value": 59745,
+            "ownership_pct": 0.22
+          },
+          {
+            "investee_name": "Lucky Cement Limited",
+            "psx_symbol": "LUCK",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 1531600,
+            "cost_value": 649306,
+            "carrying_or_market_value": 706956,
+            "ownership_pct": 4.74
+          },
+          {
+            "investee_name": "Maple Leaf Cement Factory Limited",
+            "psx_symbol": "MLCF",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 2500000,
+            "cost_value": 65395,
+            "carrying_or_market_value": 64950,
+            "ownership_pct": 0.23
+          },
+          {
+            "investee_name": "Fauji Cement Company Limited",
+            "psx_symbol": "FCCL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 13638500,
+            "cost_value": 234865,
+            "carrying_or_market_value": 230218,
+            "ownership_pct": 0.99
+          },
+          {
+            "investee_name": "Engro Polymer and Chemicals Limited",
+            "psx_symbol": "EPCL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 11356655,
+            "cost_value": 317981,
+            "carrying_or_market_value": 283689,
+            "ownership_pct": 1.25
+          },
+          {
+            "investee_name": "Archroma Pakistan Limited",
+            "psx_symbol": "ARPL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 30850,
+            "cost_value": 14658,
+            "carrying_or_market_value": 18183,
+            "ownership_pct": 0.09
+          },
+          {
+            "investee_name": "Bank AL Habib Limited",
+            "psx_symbol": "BAHL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 7055277,
+            "cost_value": 508463,
+            "carrying_or_market_value": 368991,
+            "ownership_pct": 0.63
+          },
+          {
+            "investee_name": "The Bank of Punjab Limited",
+            "psx_symbol": "BOP",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 11629500,
+            "cost_value": 143620,
+            "carrying_or_market_value": 97688,
+            "ownership_pct": 0.44
+          },
+          {
+            "investee_name": "Faysal Bank Limited",
+            "psx_symbol": "FABL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 103225,
+            "cost_value": 2221,
+            "carrying_or_market_value": 1438,
+            "ownership_pct": 0.01
+          },
+          {
+            "investee_name": "Habib Bank Limited",
+            "psx_symbol": "HBL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 4798309,
+            "cost_value": 609354,
+            "carrying_or_market_value": 464812,
+            "ownership_pct": 0.33
+          },
+          {
+            "investee_name": "Bank Alfalah Limited",
+            "psx_symbol": "BAFL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 408981,
+            "cost_value": 16137,
+            "carrying_or_market_value": 13730,
+            "ownership_pct": 0.02
+          },
+          {
+            "investee_name": "MCB Bank Limited",
+            "psx_symbol": "MCB",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 2831142,
+            "cost_value": 410689,
+            "carrying_or_market_value": 458843,
+            "ownership_pct": 0.24
+          },
+          {
+            "investee_name": "Allied Bank Limited",
+            "psx_symbol": "ABL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 1869100,
+            "cost_value": 182184,
+            "carrying_or_market_value": 143136,
+            "ownership_pct": 0.16
+          },
+          {
+            "investee_name": "United Bank Limited",
+            "psx_symbol": "UBL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 4885508,
+            "cost_value": 604687,
+            "carrying_or_market_value": 504966,
+            "ownership_pct": 0.4
+          },
+          {
+            "investee_name": "Habib Metropolitan Bank Limited",
+            "psx_symbol": "HMB",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 2699500,
+            "cost_value": 101458,
+            "carrying_or_market_value": 75073,
+            "ownership_pct": 0.26
+          },
+          {
+            "investee_name": "International Industries Limited",
+            "psx_symbol": "INIL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 63880,
+            "cost_value": 6804,
+            "carrying_or_market_value": 5860,
+            "ownership_pct": 0.03
+          },
+          {
+            "investee_name": "Mughal Iron & Steel Industries Limited",
+            "psx_symbol": "MUGHAL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 11760,
+            "cost_value": 447,
+            "carrying_or_market_value": 469,
+            "ownership_pct": 0.0
+          },
+          {
+            "investee_name": "Engro Corporation Limited",
+            "psx_symbol": "ENGRO",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 1383947,
+            "cost_value": 417809,
+            "carrying_or_market_value": 405386,
+            "ownership_pct": 0.24
+          },
+          {
+            "investee_name": "Engro Fertilizer Limited",
+            "psx_symbol": "EFERT",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 2393,
+            "cost_value": 137,
+            "carrying_or_market_value": 144,
+            "ownership_pct": 0.0
+          },
+          {
+            "investee_name": "Fatima Fertilizer Company Limited",
+            "psx_symbol": "FATIMA",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 4141500,
+            "cost_value": 123624,
+            "carrying_or_market_value": 110702,
+            "ownership_pct": 0.2
+          },
+          {
+            "investee_name": "Fauji Fertilizer Company Limited",
+            "psx_symbol": "FFC",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 3473180,
+            "cost_value": 324452,
+            "carrying_or_market_value": 382015,
+            "ownership_pct": 0.37
+          },
+          {
+            "investee_name": "Al Shaheer Corporation Limited",
+            "psx_symbol": "ASC",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 10455,
+            "cost_value": 132,
+            "carrying_or_market_value": 120,
+            "ownership_pct": 0.01
+          },
+          {
+            "investee_name": "AT-Tahur Limited",
+            "psx_symbol": "PREMA",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 1712000,
+            "cost_value": 24995,
+            "carrying_or_market_value": 29498,
+            "ownership_pct": 1.06
+          },
+          {
+            "investee_name": "National Foods Limited",
+            "psx_symbol": "NATF",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 495500,
+            "cost_value": 93375,
+            "carrying_or_market_value": 124098,
+            "ownership_pct": 0.2
+          },
+          {
+            "investee_name": "Nestle Pakistan Limited",
+            "psx_symbol": "NESTLE",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 20221,
+            "cost_value": 20221,
+            "carrying_or_market_value": 20427,
+            "ownership_pct": 0.01
+          },
+          {
+            "investee_name": "Tariq Glass Industries Limited",
+            "psx_symbol": "TGL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 1740300,
+            "cost_value": 92123,
+            "carrying_or_market_value": 112284,
+            "ownership_pct": 1.58
+          },
+          {
+            "investee_name": "Pakistan Reinsurance Company Limited",
+            "psx_symbol": "PAKRI",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 2146000,
+            "cost_value": 53564,
+            "carrying_or_market_value": 48821,
+            "ownership_pct": 0.72
+          },
+          {
+            "investee_name": "Adamjee Insurance Company Limited",
+            "psx_symbol": "AICL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 3755000,
+            "cost_value": 146022,
+            "carrying_or_market_value": 124328,
+            "ownership_pct": 1.07
+          },
+          {
+            "investee_name": "Service Industries Limited",
+            "psx_symbol": "SRVI",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 86443,
+            "cost_value": 49675,
+            "carrying_or_market_value": 70515,
+            "ownership_pct": 0.46
+          },
+          {
+            "investee_name": "Shifa International Hospitals Limited",
+            "psx_symbol": "SHFA",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 133000,
+            "cost_value": 30058,
+            "carrying_or_market_value": 31037,
+            "ownership_pct": 0.2
+          },
+          {
+            "investee_name": "Synthetic Products Enterprises Limited",
+            "psx_symbol": "SPEL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 510140,
+            "cost_value": 10885,
+            "carrying_or_market_value": 21212,
+            "ownership_pct": 0.6
+          },
+          {
+            "investee_name": "Mari Petroleum Company Limited",
+            "psx_symbol": "MARI",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 253020,
+            "cost_value": 322050,
+            "carrying_or_market_value": 312897,
+            "ownership_pct": 0.19
+          },
+          {
+            "investee_name": "Oil & Gas Development Company Limited",
+            "psx_symbol": "OGDC",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 5898610,
+            "cost_value": 666368,
+            "carrying_or_market_value": 642949,
+            "ownership_pct": 0.14
+          },
+          {
+            "investee_name": "Pakistan Oilfields Limited",
+            "psx_symbol": "POL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 687093,
+            "cost_value": 230481,
+            "carrying_or_market_value": 240916,
+            "ownership_pct": 0.24
+          },
+          {
+            "investee_name": "Pakistan Petroleum Limited",
+            "psx_symbol": "PPL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 4475434,
+            "cost_value": 518137,
+            "carrying_or_market_value": 388378,
+            "ownership_pct": 0.16
+          },
+          {
+            "investee_name": "Attock Petroleum Limited",
+            "psx_symbol": "APL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 207000,
+            "cost_value": 75321,
+            "carrying_or_market_value": 63176,
+            "ownership_pct": 0.21
+          },
+          {
+            "investee_name": "Hi-Tech Lubricants Limited",
+            "psx_symbol": "HTL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 100,
+            "cost_value": 3,
+            "carrying_or_market_value": 3,
+            "ownership_pct": 0.0
+          },
+          {
+            "investee_name": "Shell Pakistan Limited",
+            "psx_symbol": "SHEL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 327600,
+            "cost_value": 59021,
+            "carrying_or_market_value": 59813,
+            "ownership_pct": 0.31
+          },
+          {
+            "investee_name": "Sui Northern Gas Pipelines Limited",
+            "psx_symbol": "SNGP",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 4184300,
+            "cost_value": 299478,
+            "carrying_or_market_value": 228463,
+            "ownership_pct": 0.66
+          },
+          {
+            "investee_name": "AGP Limited",
+            "psx_symbol": "AGP",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 940000,
+            "cost_value": 98836,
+            "carrying_or_market_value": 103156,
+            "ownership_pct": 0.34
+          },
+          {
+            "investee_name": "Abbott Laboratories (Pakistan) Limited",
+            "psx_symbol": "ABOT",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 676700,
+            "cost_value": 274466,
+            "carrying_or_market_value": 448652,
+            "ownership_pct": 0.69
+          },
+          {
+            "investee_name": "The Searle Company Limited",
+            "psx_symbol": "SEARL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 5849,
+            "cost_value": 1112,
+            "carrying_or_market_value": 1166,
+            "ownership_pct": 0.0
+          },
+          {
+            "investee_name": "Altern Energy Limited",
+            "psx_symbol": "ALTN",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 327000,
+            "cost_value": 10902,
+            "carrying_or_market_value": 7930,
+            "ownership_pct": 0.09
+          },
+          {
+            "investee_name": "Hub Power Company Limited",
+            "psx_symbol": "HUBC",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 5867729,
+            "cost_value": 499093,
+            "carrying_or_market_value": 425411,
+            "ownership_pct": 0.16
+          },
+          {
+            "investee_name": "Lalpir Power Limited",
+            "psx_symbol": "LPL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 4100000,
+            "cost_value": 55616,
+            "carrying_or_market_value": 47847,
+            "ownership_pct": 1.08
+          },
+          {
+            "investee_name": "Kot Addu Power Company Limited",
+            "psx_symbol": "KAPCO",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 187500,
+            "cost_value": 5480,
+            "carrying_or_market_value": 3778,
+            "ownership_pct": 0.02
+          },
+          {
+            "investee_name": "K-Electric Limited",
+            "psx_symbol": "KEL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 10142000,
+            "cost_value": 50332,
+            "carrying_or_market_value": 30527,
+            "ownership_pct": 0.1
+          },
+          {
+            "investee_name": "Avanza Technologies Limited",
+            "psx_symbol": null,
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 20000,
+            "cost_value": 620,
+            "carrying_or_market_value": 707,
+            "ownership_pct": 0.01
+          },
+          {
+            "investee_name": "Gul Ahmed Textile Mills Limited",
+            "psx_symbol": "GATM",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 4894880,
+            "cost_value": 192130,
+            "carrying_or_market_value": 140141,
+            "ownership_pct": 1.14
+          },
+          {
+            "investee_name": "Kohinoor Textile Mills Limited",
+            "psx_symbol": "KTML",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 1836718,
+            "cost_value": 46011,
+            "carrying_or_market_value": 65220,
+            "ownership_pct": 3.61
+          },
+          {
+            "investee_name": "Interloop Limited",
+            "psx_symbol": "ILP",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 2890610,
+            "cost_value": 130289,
+            "carrying_or_market_value": 126956,
+            "ownership_pct": 0.33
+          }
+        ],
+        "total_long_term_value": 0,
+        "total_short_term_value": 8666891,
+        "extraction_notes": "Extracted from Notes 6.1 (Listed equity securities) and 6.2 (Government securities) of the annual financial statements for the year ended June 30, 2020.",
+        "source_pages": [
+          23,
+          26,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          37,
+          42,
+          48
+        ]
+      }
+    },
+    "OLPL": {
+      "status": "scanned_pdf",
+      "message": "Skipped: scanned_pdf",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=260778",
+        "period": "2025",
+        "posting_date": "2025-10-02",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-27T13:58:38",
+      "data": null
+    },
+    "OLPM": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261357",
+        "period": "2025",
+        "posting_date": "2025-10-06",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-27T13:58:43",
+      "data": {
+        "symbol": "OLPM",
+        "company_name": "OLP Modaraba",
+        "as_of_date": "2025-06-30",
+        "period_label": "FY2025",
+        "currency_unit": "Rupees",
+        "long_term_investments": [],
+        "short_term_investments": [
+          {
+            "investee_name": "NBP Funds Management Limited",
+            "psx_symbol": null,
+            "category": "mutual_fund",
+            "classification": "FVTPL",
+            "shares_or_units": 10852568,
+            "cost_value": 108525676,
+            "carrying_or_market_value": 108525676,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "UBL Fund Managers Limited",
+            "psx_symbol": null,
+            "category": "mutual_fund",
+            "classification": "FVTPL",
+            "shares_or_units": 57194,
+            "cost_value": 5724580,
+            "carrying_or_market_value": 5724580,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Alfalah Asset Management Limited",
+            "psx_symbol": null,
+            "category": "mutual_fund",
+            "classification": "FVTPL",
+            "shares_or_units": 1278294,
+            "cost_value": 127829380,
+            "carrying_or_market_value": 127829380,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "MCB Investment Management Limited",
+            "psx_symbol": null,
+            "category": "mutual_fund",
+            "classification": "FVTPL",
+            "shares_or_units": 1092179,
+            "cost_value": 6660809,
+            "carrying_or_market_value": 6660809,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "MCB Investment Management Limited",
+            "psx_symbol": null,
+            "category": "mutual_fund",
+            "classification": "FVTPL",
+            "shares_or_units": 1559,
+            "cost_value": 171752,
+            "carrying_or_market_value": 171752,
+            "ownership_pct": null
+          }
+        ],
+        "total_long_term_value": 0,
+        "total_short_term_value": 159735406,
+        "extraction_notes": "Extracted short-term investments from Note 12 and Note 12.1. No long-term investments were disclosed in the provided pages.",
+        "source_pages": [
+          143,
+          170,
+          172,
+          180,
+          181,
+          202,
+          203,
+          214,
+          215,
+          216,
+          222,
+          223
+        ]
+      }
+    },
+    "OLSM": {
+      "status": "scanned_pdf",
+      "message": "Skipped: scanned_pdf",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=OLSM_Q4_2017",
+        "period": "2017",
+        "posting_date": "2018-01-22",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-27T13:58:47",
+      "data": null
+    },
+    "OLTM": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=OLTM_Q4_2015",
+        "period": "2015",
+        "posting_date": "2018-01-22",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-27T13:58:48",
+      "data": {
+        "symbol": "OLTM",
+        "company_name": "Omer Jilani Textile Mills Limited",
+        "as_of_date": "2015-06-30",
+        "period_label": "FY2015",
+        "currency_unit": "Rupees",
+        "long_term_investments": [],
+        "short_term_investments": [],
+        "total_long_term_value": 0,
+        "total_short_term_value": 0,
+        "extraction_notes": "Reviewed provided pages 34 and 38 from the Annual Report 2015. No long-term or short-term investments schedules or disclosures were found on these pages. Page 34 covers financial assets, remuneration, and plant capacity. Page 38 covers categories of shareholding under the Code of Corporate Governance.",
+        "source_pages": [
+          34,
+          38
+        ]
+      }
+    },
+    "OGDC": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261312",
+        "period": "2025",
+        "posting_date": "2025-10-06",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-27T13:58:19",
+      "data": {
+        "symbol": "OGDC",
+        "company_name": "Oil & Gas Development Company Limited",
+        "as_of_date": "2025-06-30",
+        "period_label": "FY2025",
+        "currency_unit": "PKR in thousands",
+        "long_term_investments": [
+          {
+            "investee_name": "OGDC Renewable Energy (Private) Limited",
+            "psx_symbol": null,
+            "category": "unlisted_equity",
+            "classification": "subsidiary",
+            "shares_or_units": null,
+            "cost_value": null,
+            "carrying_or_market_value": 100,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Mari Energies Limited",
+            "psx_symbol": "MARI",
+            "category": "listed_equity",
+            "classification": "associate",
+            "shares_or_units": null,
+            "cost_value": null,
+            "carrying_or_market_value": 54525502,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Pakistan International Oil Limited",
+            "psx_symbol": null,
+            "category": "unlisted_equity",
+            "classification": "associate",
+            "shares_or_units": null,
+            "cost_value": null,
+            "carrying_or_market_value": 19929016,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Pakistan Minerals (Private) Limited",
+            "psx_symbol": null,
+            "category": "unlisted_equity",
+            "classification": "associate",
+            "shares_or_units": null,
+            "cost_value": null,
+            "carrying_or_market_value": 63185617,
+            "ownership_pct": 33.33
+          },
+          {
+            "investee_name": "Pakistan Investment Bonds (PIBs)",
+            "psx_symbol": null,
+            "category": "govt_securities",
+            "classification": "amortized_cost",
+            "shares_or_units": null,
+            "cost_value": null,
+            "carrying_or_market_value": 20285645,
+            "ownership_pct": null
+          }
+        ],
+        "short_term_investments": [],
+        "total_long_term_value": 157925880,
+        "total_short_term_value": 0,
+        "extraction_notes": "Extracted from Note 16 (Long Term Investments) of the Financial Statements for the year ended 30 June 2025.",
+        "source_pages": [
+          66,
+          69,
+          165,
+          207,
+          212,
+          230,
+          239,
+          271,
+          273,
+          314,
+          319,
+          348
         ]
       }
     }
