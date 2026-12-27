@@ -1,0 +1,309 @@
+{
+  "updated_at_utc": "2026-12-27T14:05:37.050644+00:00",
+  "schema_version": "1.0",
+  "model": "gemini-3.5-flash-lite",
+  "companies": {
+    "786": {
+      "symbol": "786",
+      "status": "no_annual_pdf_found",
+      "updated_at_utc": "2026-12-27T14:04:52.557842+00:00"
+    },
+    "786R": {
+      "symbol": "786R",
+      "status": "no_annual_pdf_found",
+      "updated_at_utc": "2026-12-27T14:04:52.558207+00:00"
+    },
+    "AABS": {
+      "symbol": "AABS",
+      "status": "no_annual_pdf_found",
+      "updated_at_utc": "2026-12-27T14:04:53.968137+00:00"
+    },
+    "AAL": {
+      "symbol": "AAL",
+      "status": "no_annual_pdf_found",
+      "updated_at_utc": "2026-12-27T14:04:54.485786+00:00"
+    },
+    "AASM": {
+      "symbol": "AASM",
+      "status": "no_annual_pdf_found",
+      "updated_at_utc": "2026-12-27T14:04:55.371497+00:00"
+    },
+    "AATM": {
+      "symbol": "AATM",
+      "status": "no_annual_pdf_found",
+      "updated_at_utc": "2026-12-27T14:04:55.983524+00:00"
+    },
+    "ABL": {
+      "symbol": "ABL",
+      "status": "no_annual_pdf_found",
+      "updated_at_utc": "2026-12-27T14:04:56.637549+00:00"
+    },
+    "ABOT": {
+      "symbol": "ABOT",
+      "status": "no_annual_pdf_found",
+      "updated_at_utc": "2026-12-27T14:04:57.240077+00:00"
+    },
+    "ABSON": {
+      "symbol": "ABSON",
+      "status": "no_annual_pdf_found",
+      "updated_at_utc": "2026-12-27T14:04:57.915437+00:00"
+    },
+    "ACIETF": {
+      "symbol": "ACIETF",
+      "status": "no_annual_pdf_found",
+      "updated_at_utc": "2026-12-27T14:04:58.502018+00:00"
+    },
+    "ACPL": {
+      "symbol": "ACPL",
+      "status": "no_annual_pdf_found",
+      "updated_at_utc": "2026-12-27T14:04:59.166372+00:00"
+    },
+    "ADAMS": {
+      "symbol": "ADAMS",
+      "status": "no_annual_pdf_found",
+      "updated_at_utc": "2026-12-27T14:04:59.777850+00:00"
+    },
+    "AGHA": {
+      "symbol": "AGHA",
+      "status": "no_annual_pdf_found",
+      "updated_at_utc": "2026-12-27T14:05:01.477921+00:00"
+    },
+    "ADMM": {
+      "symbol": "ADMM",
+      "status": "no_annual_pdf_found",
+      "updated_at_utc": "2026-12-27T14:05:01.031766+00:00"
+    },
+    "AGICR2": {
+      "symbol": "AGICR2",
+      "status": "no_annual_pdf_found",
+      "updated_at_utc": "2026-12-27T14:05:02.823848+00:00"
+    },
+    "AGIC": {
+      "symbol": "AGIC",
+      "status": "no_annual_pdf_found",
+      "updated_at_utc": "2026-12-27T14:05:02.773358+00:00"
+    },
+    "AGL": {
+      "symbol": "AGL",
+      "status": "no_annual_pdf_found",
+      "updated_at_utc": "2026-12-27T14:05:04.130446+00:00"
+    },
+    "AGIL": {
+      "symbol": "AGIL",
+      "status": "no_annual_pdf_found",
+      "updated_at_utc": "2026-12-27T14:05:04.128487+00:00"
+    },
+    "AGLNCPS": {
+      "symbol": "AGLNCPS",
+      "status": "no_annual_pdf_found",
+      "updated_at_utc": "2026-12-27T14:05:05.371114+00:00"
+    },
+    "AGP": {
+      "symbol": "AGP",
+      "status": "no_annual_pdf_found",
+      "updated_at_utc": "2026-12-27T14:05:05.372807+00:00"
+    },
+    "AGSML": {
+      "symbol": "AGSML",
+      "status": "no_annual_pdf_found",
+      "updated_at_utc": "2026-12-27T14:05:06.755554+00:00"
+    },
+    "AHCL": {
+      "symbol": "AHCL",
+      "status": "no_annual_pdf_found",
+      "updated_at_utc": "2026-12-27T14:05:08.374609+00:00"
+    },
+    "AHL": {
+      "symbol": "AHL",
+      "status": "no_annual_pdf_found",
+      "updated_at_utc": "2026-12-27T14:05:10.236914+00:00"
+    },
+    "AGTL": {
+      "symbol": "AGTL",
+      "status": "no_annual_pdf_found",
+      "updated_at_utc": "2026-12-27T14:05:06.757413+00:00"
+    },
+    "AICL": {
+      "symbol": "AICL",
+      "status": "no_annual_pdf_found",
+      "updated_at_utc": "2026-12-27T14:05:11.269829+00:00"
+    },
+    "AHTM": {
+      "symbol": "AHTM",
+      "status": "no_annual_pdf_found",
+      "updated_at_utc": "2026-12-27T14:05:11.267471+00:00"
+    },
+    "AIRLINK": {
+      "symbol": "AIRLINK",
+      "status": "no_annual_pdf_found",
+      "updated_at_utc": "2026-12-27T14:05:12.597624+00:00"
+    },
+    "AKBL": {
+      "symbol": "AKBL",
+      "status": "no_annual_pdf_found",
+      "updated_at_utc": "2026-12-27T14:05:13.130787+00:00"
+    },
+    "AKDSL": {
+      "symbol": "AKDSL",
+      "status": "no_annual_pdf_found",
+      "updated_at_utc": "2026-12-27T14:05:14.400799+00:00"
+    },
+    "AKDHL": {
+      "symbol": "AKDHL",
+      "status": "no_annual_pdf_found",
+      "updated_at_utc": "2026-12-27T14:05:13.994088+00:00"
+    },
+    "ALAC": {
+      "symbol": "ALAC",
+      "status": "no_annual_pdf_found",
+      "updated_at_utc": "2026-12-27T14:05:15.435718+00:00"
+    },
+    "AKGL": {
+      "symbol": "AKGL",
+      "status": "no_annual_pdf_found",
+      "updated_at_utc": "2026-12-27T14:05:15.433735+00:00"
+    },
+    "ALNRS": {
+      "symbol": "ALNRS",
+      "status": "no_annual_pdf_found",
+      "updated_at_utc": "2026-12-27T14:05:16.750927+00:00"
+    },
+    "ALIFE": {
+      "symbol": "ALIFE",
+      "status": "no_annual_pdf_found",
+      "updated_at_utc": "2026-12-27T14:05:16.747821+00:00"
+    },
+    "AMBL": {
+      "symbol": "AMBL",
+      "status": "no_annual_pdf_found",
+      "updated_at_utc": "2026-12-27T14:05:18.595895+00:00"
+    },
+    "ALTN": {
+      "symbol": "ALTN",
+      "status": "no_annual_pdf_found",
+      "updated_at_utc": "2026-12-27T14:05:17.989460+00:00"
+    },
+    "AMSL": {
+      "symbol": "AMSL",
+      "status": "no_annual_pdf_found",
+      "updated_at_utc": "2026-12-27T14:05:20.170828+00:00"
+    },
+    "AMTEX": {
+      "symbol": "AMTEX",
+      "status": "no_annual_pdf_found",
+      "updated_at_utc": "2026-12-27T14:05:20.184752+00:00"
+    },
+    "ANL": {
+      "symbol": "ANL",
+      "status": "no_annual_pdf_found",
+      "updated_at_utc": "2026-12-27T14:05:21.157871+00:00"
+    },
+    "ANLNV": {
+      "symbol": "ANLNV",
+      "status": "no_annual_pdf_found",
+      "updated_at_utc": "2026-12-27T14:05:21.426699+00:00"
+    },
+    "ANLPS": {
+      "symbol": "ANLPS",
+      "status": "no_annual_pdf_found",
+      "updated_at_utc": "2026-12-27T14:05:22.381064+00:00"
+    },
+    "ANNT": {
+      "symbol": "ANNT",
+      "status": "no_annual_pdf_found",
+      "updated_at_utc": "2026-12-27T14:05:23.237886+00:00"
+    },
+    "ANSM": {
+      "symbol": "ANSM",
+      "status": "no_annual_pdf_found",
+      "updated_at_utc": "2026-12-27T14:05:23.680803+00:00"
+    },
+    "ANTM": {
+      "symbol": "ANTM",
+      "status": "no_annual_pdf_found",
+      "updated_at_utc": "2026-12-27T14:05:24.517257+00:00"
+    },
+    "APL": {
+      "symbol": "APL",
+      "status": "no_annual_pdf_found",
+      "updated_at_utc": "2026-12-27T14:05:24.946829+00:00"
+    },
+    "APOT": {
+      "symbol": "APOT",
+      "status": "no_annual_pdf_found",
+      "updated_at_utc": "2026-12-27T14:05:25.770289+00:00"
+    },
+    "ARCTM": {
+      "symbol": "ARCTM",
+      "status": "no_annual_pdf_found",
+      "updated_at_utc": "2026-12-27T14:05:26.189920+00:00"
+    },
+    "ARMG": {
+      "symbol": "ARMG",
+      "status": "no_annual_pdf_found",
+      "updated_at_utc": "2026-12-27T14:05:27.143917+00:00"
+    },
+    "ARPAK": {
+      "symbol": "ARPAK",
+      "status": "no_annual_pdf_found",
+      "updated_at_utc": "2026-12-27T14:05:27.431127+00:00"
+    },
+    "ARUJ": {
+      "symbol": "ARUJ",
+      "status": "no_annual_pdf_found",
+      "updated_at_utc": "2026-12-27T14:05:28.739011+00:00"
+    },
+    "ARPL": {
+      "symbol": "ARPL",
+      "status": "no_annual_pdf_found",
+      "updated_at_utc": "2026-12-27T14:05:28.411031+00:00"
+    },
+    "ASHT": {
+      "symbol": "ASHT",
+      "status": "no_annual_pdf_found",
+      "updated_at_utc": "2026-12-27T14:05:29.867836+00:00"
+    },
+    "ASC": {
+      "symbol": "ASC",
+      "status": "no_annual_pdf_found",
+      "updated_at_utc": "2026-12-27T14:05:29.865660+00:00"
+    },
+    "ASL": {
+      "symbol": "ASL",
+      "status": "no_annual_pdf_found",
+      "updated_at_utc": "2026-12-27T14:05:31.357098+00:00"
+    },
+    "ASIC": {
+      "symbol": "ASIC",
+      "status": "no_annual_pdf_found",
+      "updated_at_utc": "2026-12-27T14:05:31.355308+00:00"
+    },
+    "ASLCPS": {
+      "symbol": "ASLCPS",
+      "status": "no_annual_pdf_found",
+      "updated_at_utc": "2026-12-27T14:05:32.636026+00:00"
+    },
+    "ASLPS": {
+      "symbol": "ASLPS",
+      "status": "no_annual_pdf_found",
+      "updated_at_utc": "2026-12-27T14:05:33.162688+00:00"
+    },
+    "ASTL": {
+      "symbol": "ASTL",
+      "status": "no_annual_pdf_found",
+      "updated_at_utc": "2026-12-27T14:05:34.566288+00:00"
+    },
+    "ASTM": {
+      "symbol": "ASTM",
+      "status": "no_annual_pdf_found",
+      "updated_at_utc": "2026-12-27T14:05:34.964672+00:00"
+    },
+    "ATBA": {
+      "symbol": "ATBA",
+      "status": "no_annual_pdf_found",
+      "updated_at_utc": "2026-12-27T14:05:35.819259+00:00"
+    }
+  },
+  "completed_count": 0,
+  "total_tracked": 60
+}
