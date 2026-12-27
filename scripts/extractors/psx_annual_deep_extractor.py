@@ -356,42 +356,78 @@ def fetch_latest_annual_pdf_url(symbol: str, timeout: int = 25) -> Optional[Tupl
 def download_and_extract_targeted_excerpts(
     pdf_url: str,
     max_pages_total: int = 24,
-    timeout: int = 180,
+    timeout: int = 360,
+    max_mb: int = 60,
+    symbol: str = "",
 ) -> Tuple[str, int, str]:
-    """Downloads PDF in-memory with retry + wall-time guard and selects highest-scoring pages across 10 modules."""
+    """Downloads PDF in-memory using DPS + Financials mirrors with retry and selects top-scoring pages across 10 modules."""
+    urls_to_try = [pdf_url]
+    m_id = re.search(r"id=(\d+)", pdf_url)
+    if m_id:
+        dps_url = f"https://dps.psx.com.pk/download/document/{m_id.group(1)}.pdf"
+        if dps_url not in urls_to_try:
+            # Prefer DPS mirror first (same strategy as psx_corporate_graph_extractor.py)
+            urls_to_try.insert(0, dps_url)
+
     pdf_bytes = b""
     last_status = "download_failed"
-    for attempt in range(1, 4):
-        try:
-            t0 = time.time()
-            with requests.get(pdf_url, headers=HTTP_HEADERS, timeout=(15, 45), stream=True) as resp:
-                if resp.status_code in (502, 503, 504):
-                    last_status = f"http_{resp.status_code}"
-                    time.sleep(2 * attempt)
-                    continue
-                if resp.status_code != 200:
-                    return "", 0, f"http_{resp.status_code}"
-                chunks_buf: List[bytes] = []
-                for chunk in resp.iter_content(chunk_size=131072):
-                    if chunk:
-                        chunks_buf.append(chunk)
-                    if (time.time() - t0) > timeout:
-                        last_status = "download_timeout"
-                        chunks_buf = []
+    for try_url in urls_to_try:
+        for attempt in range(1, 3):
+            try:
+                t0 = time.time()
+                req_headers = {**HTTP_HEADERS, "Referer": f"{FIN_BASE}/", "Connection": "close"}
+                with requests.get(try_url, headers=req_headers, timeout=(15, 35), stream=True) as resp:
+                    if resp.status_code in (502, 503, 504):
+                        last_status = f"http_{resp.status_code}"
+                        time.sleep(2 * attempt)
+                        continue
+                    if resp.status_code != 200:
+                        last_status = f"http_{resp.status_code}"
                         break
-                pdf_bytes = b"".join(chunks_buf)
-                if pdf_bytes.startswith(b"%PDF"):
-                    break
-                last_status = "not_a_pdf"
-        except Exception as exc:
-            last_status = f"download_err_{type(exc).__name__}"
-            if attempt < 3:
-                time.sleep(2 * attempt)
+                    cl = resp.headers.get("Content-Length")
+                    if cl and cl.isdigit() and (int(cl) / (1024 * 1024)) > max_mb:
+                        return "", 0, f"pdf_too_large_{int(cl) // (1024 * 1024)}mb"
+
+                    chunks_buf: List[bytes] = []
+                    total_bytes = 0
+                    first = True
+                    aborted = False
+                    for chunk in resp.iter_content(chunk_size=131072):
+                        if not chunk:
+                            continue
+                        if first:
+                            first = False
+                            if not chunk.lstrip().startswith(b"%PDF"):
+                                last_status = "not_a_pdf"
+                                aborted = True
+                                break
+                        chunks_buf.append(chunk)
+                        total_bytes += len(chunk)
+                        if total_bytes > max_mb * 1024 * 1024:
+                            return "", 0, f"pdf_too_large_gt_{max_mb}mb"
+                        if (time.time() - t0) > timeout:
+                            last_status = "download_timeout"
+                            aborted = True
+                            break
+                    if not aborted and chunks_buf:
+                        pdf_bytes = b"".join(chunks_buf)
+                        mb = total_bytes / (1024 * 1024)
+                        print(f"    [{symbol}] Downloaded {mb:.1f} MB in {time.time() - t0:.1f}s")
+                        break
+            except Exception as exc:
+                last_status = f"download_err_{type(exc).__name__}"
+                if attempt < 2:
+                    time.sleep(2 * attempt)
+        if pdf_bytes.startswith(b"%PDF"):
+            break
 
     if not pdf_bytes.startswith(b"%PDF"):
         return "", 0, last_status
 
-    doc = pymupdf.open(stream=pdf_bytes, filetype="pdf")
+    try:
+        doc = pymupdf.open(stream=pdf_bytes, filetype="pdf")
+    except Exception as exc:
+        return "", 0, f"pymupdf_open_err_{type(exc).__name__}"
     total_pages = len(doc)
     page_texts: List[str] = []
     non_empty_pages = 0
@@ -528,14 +564,14 @@ def call_gemini_extract(prompt: str, api_keys: List[str], key_idx: int) -> Tuple
                 if CONSECUTIVE_429 >= MAX_CONSECUTIVE_429 * max(1, len(api_keys)):
                     QUOTA_EXHAUSTED_EVENT.set()
                     return None, idx
-                time.sleep(4)
+                time.sleep(12)
             else:
                 print(f"[Gemini] Error on key #{idx + 1}: {exc}")
                 return None, idx
     return None, key_idx
 
 
-def process_symbol(meta: Dict[str, str], api_keys: List[str], key_idx: int) -> Dict[str, Any]:
+def process_symbol(meta: Dict[str, str], api_keys: List[str], key_idx: int, dl_timeout: int = 360) -> Dict[str, Any]:
     sym = meta["symbol"]
     now_iso = datetime.now(timezone.utc).isoformat()
     found = fetch_latest_annual_pdf_url(sym)
@@ -543,7 +579,7 @@ def process_symbol(meta: Dict[str, str], api_keys: List[str], key_idx: int) -> D
         return {"symbol": sym, "status": "no_annual_pdf_found", "updated_at_utc": now_iso}
 
     period, pdf_url = found
-    excerpts, total_pages, st = download_and_extract_targeted_excerpts(pdf_url)
+    excerpts, total_pages, st = download_and_extract_targeted_excerpts(pdf_url, timeout=dl_timeout, symbol=sym)
     if st != "ok" or not excerpts:
         return {
             "symbol": sym,
@@ -608,7 +644,8 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="Extract 10 deep institutional modules from PSX Annual Reports")
     parser.add_argument("--symbols", type=str, default="", help="Comma-separated PSX symbols")
     parser.add_argument("--limit", type=int, default=40, help="Max pending stocks to process in this run")
-    parser.add_argument("--workers", type=int, default=2, help="Parallel workers")
+    parser.add_argument("--workers", type=int, default=3, help="Parallel workers")
+    parser.add_argument("--dl-timeout", type=int, default=360, help="Max download seconds per PDF mirror")
     parser.add_argument("--force", action="store_true", help="Re-process already completed symbols")
     args = parser.parse_args()
 
@@ -652,11 +689,11 @@ def main() -> None:
 
     print(
         f"[AnnualDeep] Processing {len(targets)} symbols "
-        f"(cached_pdf_urls={len(CACHED_PDF_METAS)}, keys={len(api_keys)}, model={GEMINI_MODEL})"
+        f"(cached_pdf_urls={len(CACHED_PDF_METAS)}, workers={args.workers}, dl_timeout={args.dl_timeout}s, keys={len(api_keys)}, model={GEMINI_MODEL})"
     )
     completed_this_run = 0
     with ThreadPoolExecutor(max_workers=max(1, args.workers)) as pool:
-        futs = {pool.submit(process_symbol, meta, api_keys, i % len(api_keys)): meta["symbol"] for i, meta in enumerate(targets)}
+        futs = {pool.submit(process_symbol, meta, api_keys, i % len(api_keys), args.dl_timeout): meta["symbol"] for i, meta in enumerate(targets)}
         for fut in as_completed(futs):
             sym = futs[fut]
             try:

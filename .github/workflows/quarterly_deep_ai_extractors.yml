@@ -146,7 +146,8 @@ jobs:
           python scripts/extractors/psx_annual_deep_extractor.py \
             --symbols "${{ inputs.symbols || '' }}" \
             --limit "${{ inputs.limit || '40' }}" \
-            --workers "${{ inputs.workers || '2' }}" \
+            --workers "${{ inputs.workers || '3' }}" \
+            --dl-timeout 360 \
             $FORCE_FLAG
 
       - name: Rebuild Lightweight Mobile Screener Summaries & Validate QA Gate
