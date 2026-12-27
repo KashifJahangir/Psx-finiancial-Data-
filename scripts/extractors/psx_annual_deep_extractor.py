@@ -268,54 +268,130 @@ def load_master_universe() -> Dict[str, Dict[str, str]]:
     return universe
 
 
+def load_cached_pdf_metas() -> Dict[str, Tuple[str, str]]:
+    """Reuses already-verified PSX Annual Report PDF URLs from corporate graph / revenue / investments JSONs."""
+    cached: Dict[str, Tuple[str, str]] = {}
+    for src_rel in (
+        "output/psx_corporate_graph.json",
+        "output/psx_revenue_breakdowns.json",
+        "output/psx_investments_portfolio.json",
+    ):
+        p = Path(src_rel)
+        if not p.exists():
+            continue
+        try:
+            doc = json.loads(p.read_text(encoding="utf-8"))
+            for sym, entry in (doc.get("stocks") or {}).items():
+                if not isinstance(entry, dict):
+                    continue
+                meta = entry.get("psx_report_meta")
+                if isinstance(meta, dict) and meta.get("pdf_url"):
+                    sym_u = sym.upper().strip()
+                    period = str(meta.get("period") or "")
+                    url = str(meta["pdf_url"]).strip()
+                    if sym_u not in cached or period > cached[sym_u][0]:
+                        cached[sym_u] = (period, url)
+        except Exception:
+            pass
+    return cached
+
+
+CACHED_PDF_METAS: Dict[str, Tuple[str, str]] = {}
+
+
 def fetch_latest_annual_pdf_url(symbol: str, timeout: int = 25) -> Optional[Tuple[str, str]]:
-    """Queries financials.psx.com.pk for the latest Annual Report PDF URL."""
-    url = f"{FIN_BASE}/lib/DownloadPDF.php"
+    """Fetches latest Annual Report PDF URL via cached PSX metas or live financials.psx.com.pk/annQtrStmts.php."""
+    sym_u = symbol.upper().strip()
+    if sym_u in CACHED_PDF_METAS:
+        return CACHED_PDF_METAS[sym_u]
+
+    url = f"{FIN_BASE}/annQtrStmts.php"
+    headers = {
+        **HTTP_HEADERS,
+        "Referer": f"{FIN_BASE}/",
+        "Origin": FIN_BASE,
+        "X-Requested-With": "XMLHttpRequest",
+    }
     for attempt in range(3):
         try:
             r = requests.post(
-                f"{FIN_BASE}/action.php",
-                data={"name": "get_comp_data", "company_id": symbol},
-                headers=HTTP_HEADERS,
-                timeout=timeout,
+                url,
+                data={"name": "get_comp_data", "smbCode": sym_u},
+                headers=headers,
+                timeout=(10, timeout),
             )
-            if r.status_code in (502, 503, 504):
+            if r.status_code in (429, 500, 502, 503, 504):
                 time.sleep(2 * (attempt + 1))
                 continue
-            if r.status_code != 200:
+            if r.status_code != 200 or not r.text.strip():
                 return None
             rows = r.json()
             if not isinstance(rows, list):
                 return None
-            annual_candidates = []
+            candidates: List[Tuple[str, str]] = []
             for row in rows:
                 if not isinstance(row, dict):
                     continue
-                rep_type = str(row.get("report_type") or row.get("type") or "").lower()
-                if "annual" not in rep_type:
+                rep_html = str(row.get("Reports", ""))
+                soup = BeautifulSoup(rep_html, "html.parser")
+                a = soup.find("a", href=True)
+                if not a:
                     continue
-                period = str(row.get("period_ended") or row.get("year") or "")
-                pdf_id = row.get("id") or row.get("pdf_id")
-                href = row.get("url") or (f"{url}?id={pdf_id}" if pdf_id else "")
-                if href:
-                    annual_candidates.append((period, urljoin(FIN_BASE + "/", str(href))))
-            if annual_candidates:
-                annual_candidates.sort(key=lambda x: x[0], reverse=True)
-                return annual_candidates[0]
+                link_text = a.get_text(" ", strip=True).lower()
+                href = a["href"].strip()
+                if "annual" not in link_text and "annual" not in href.lower():
+                    continue
+                period = str(row.get("period_ended", "")).strip()
+                candidates.append((period, urljoin(f"{FIN_BASE}/", href)))
+            if candidates:
+                candidates.sort(key=lambda x: x[0], reverse=True)
+                return candidates[0]
             return None
         except Exception as exc:
-            print(f"[{symbol}] PSX financials lookup warning (attempt {attempt + 1}): {exc}")
+            print(f"[{sym_u}] PSX financials lookup warning (attempt {attempt + 1}): {exc}")
             time.sleep(1.5)
     return None
 
 
-def download_and_extract_targeted_excerpts(pdf_url: str, max_pages_total: int = 24, timeout: int = 90) -> Tuple[str, int, str]:
-    """Downloads PDF in-memory and selects the highest-scoring pages across all 10 modules."""
-    resp = requests.get(pdf_url, headers=HTTP_HEADERS, timeout=timeout)
-    if resp.status_code != 200 or not resp.content.startswith(b"%PDF"):
-        return "", 0, f"http_{resp.status_code}"
+def download_and_extract_targeted_excerpts(
+    pdf_url: str,
+    max_pages_total: int = 24,
+    timeout: int = 180,
+) -> Tuple[str, int, str]:
+    """Downloads PDF in-memory with retry + wall-time guard and selects highest-scoring pages across 10 modules."""
+    pdf_bytes = b""
+    last_status = "download_failed"
+    for attempt in range(1, 4):
+        try:
+            t0 = time.time()
+            with requests.get(pdf_url, headers=HTTP_HEADERS, timeout=(15, 45), stream=True) as resp:
+                if resp.status_code in (502, 503, 504):
+                    last_status = f"http_{resp.status_code}"
+                    time.sleep(2 * attempt)
+                    continue
+                if resp.status_code != 200:
+                    return "", 0, f"http_{resp.status_code}"
+                chunks_buf: List[bytes] = []
+                for chunk in resp.iter_content(chunk_size=131072):
+                    if chunk:
+                        chunks_buf.append(chunk)
+                    if (time.time() - t0) > timeout:
+                        last_status = "download_timeout"
+                        chunks_buf = []
+                        break
+                pdf_bytes = b"".join(chunks_buf)
+                if pdf_bytes.startswith(b"%PDF"):
+                    break
+                last_status = "not_a_pdf"
+        except Exception as exc:
+            last_status = f"download_err_{type(exc).__name__}"
+            if attempt < 3:
+                time.sleep(2 * attempt)
 
-    doc = pymupdf.open(stream=resp.content, filetype="pdf")
+    if not pdf_bytes.startswith(b"%PDF"):
+        return "", 0, last_status
+
+    doc = pymupdf.open(stream=pdf_bytes, filetype="pdf")
     total_pages = len(doc)
     page_texts: List[str] = []
     non_empty_pages = 0
@@ -508,7 +584,27 @@ def process_symbol(meta: Dict[str, str], api_keys: List[str], key_idx: int) -> D
     }
 
 
+def load_priority_symbols() -> List[str]:
+    """Prioritize KSE-100 & KMI-30 flagship stocks before smaller tickers."""
+    dp_path = Path("data/psx_daily_prices.json")
+    if not dp_path.exists():
+        return []
+    try:
+        dp = json.loads(dp_path.read_text(encoding="utf-8"))
+        kmi30, kse100 = [], []
+        for sym, info in (dp.get("stocks") or {}).items():
+            listed = [str(x).upper() for x in (info.get("listed_in") or [])]
+            if "KMI30" in listed:
+                kmi30.append(sym.upper())
+            elif "KSE100" in listed:
+                kse100.append(sym.upper())
+        return sorted(kmi30) + sorted(kse100)
+    except Exception:
+        return []
+
+
 def main() -> None:
+    global CACHED_PDF_METAS
     parser = argparse.ArgumentParser(description="Extract 10 deep institutional modules from PSX Annual Reports")
     parser.add_argument("--symbols", type=str, default="", help="Comma-separated PSX symbols")
     parser.add_argument("--limit", type=int, default=40, help="Max pending stocks to process in this run")
@@ -520,6 +616,7 @@ def main() -> None:
     if not api_keys:
         raise SystemExit("ERROR: GEMINI_API_KEYS or GEMINI_API_KEY environment variable is required.")
 
+    CACHED_PDF_METAS = load_cached_pdf_metas()
     universe = load_master_universe()
     db: Dict[str, Any] = {
         "updated_at_utc": datetime.now(timezone.utc).isoformat(),
@@ -536,18 +633,27 @@ def main() -> None:
             print(f"Warning loading existing {OUTPUT_JSON}: {exc}")
 
     companies: Dict[str, Any] = db.setdefault("companies", {})
-    skip_statuses = {"completed", "scanned_pdf", "no_annual_pdf_found"}
+    skip_statuses = {"completed", "scanned_pdf"}
 
     requested = [s.strip().upper() for s in args.symbols.split(",") if s.strip()]
     if requested:
         targets = [universe.get(s, {"symbol": s, "name": s, "sector": "Unknown"}) for s in requested]
     else:
+        prio = load_priority_symbols()
+        prio_rank = {s: i for i, s in enumerate(prio)}
+        ordered_universe = sorted(
+            universe.items(),
+            key=lambda kv: (prio_rank.get(kv[0], 99999), kv[0]),
+        )
         targets = [
-            meta for sym, meta in sorted(universe.items())
+            meta for sym, meta in ordered_universe
             if args.force or companies.get(sym, {}).get("status") not in skip_statuses
         ][: args.limit]
 
-    print(f"[AnnualDeep] Processing {len(targets)} symbols (keys={len(api_keys)}, model={GEMINI_MODEL})")
+    print(
+        f"[AnnualDeep] Processing {len(targets)} symbols "
+        f"(cached_pdf_urls={len(CACHED_PDF_METAS)}, keys={len(api_keys)}, model={GEMINI_MODEL})"
+    )
     completed_this_run = 0
     with ThreadPoolExecutor(max_workers=max(1, args.workers)) as pool:
         futs = {pool.submit(process_symbol, meta, api_keys, i % len(api_keys)): meta["symbol"] for i, meta in enumerate(targets)}
