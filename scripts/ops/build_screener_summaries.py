@@ -339,17 +339,95 @@ def build_conglomerate_groups(root: Path, market_meta: dict[str, dict[str, Any]]
     return payload
 
 
+def build_annual_deep_summary(root: Path, market_meta: dict[str, dict[str, Any]]) -> dict[str, Any]:
+    src = root / "output/psx_annual_deep_intelligence.json"
+    if not src.exists():
+        return {}
+    doc = json.loads(src.read_text(encoding="utf-8"))
+    companies = doc.get("companies") or {}
+
+    items: list[dict[str, Any]] = []
+    for sym, rec in sorted(companies.items()):
+        if not isinstance(rec, dict) or rec.get("status") != "completed":
+            continue
+        intel = rec.get("intelligence")
+        if not isinstance(intel, dict):
+            continue
+        sh = intel.get("pattern_of_shareholding") or {}
+        en = intel.get("energy_and_cost_structure") or {}
+        ag = intel.get("auditor_governance") or {}
+        cc = intel.get("contingencies_commitments") or {}
+        mo = intel.get("management_outlook") or {}
+        kmi = ((intel.get("shariah_compliance") or {}).get("computed_kmi_screening")) or {}
+        caps = intel.get("capacity_utilization") or []
+
+        valid_utils = [
+            float(c["utilization_pct"])
+            for c in caps
+            if isinstance(c, dict) and isinstance(c.get("utilization_pct"), (int, float))
+        ]
+        avg_util = round(sum(valid_utils) / len(valid_utils), 1) if valid_utils else None
+        solar_mw = en.get("captive_solar_wind_mw")
+        foreign_pct = sh.get("foreign_investors_pct")
+        funds_pct = sh.get("mutual_funds_pct")
+        smart_money_pct = (
+            round(float(foreign_pct or 0.0) + float(funds_pct or 0.0), 2)
+            if (foreign_pct is not None or funds_pct is not None)
+            else None
+        )
+        op = ag.get("opinion_type")
+        gc = bool(ag.get("going_concern_warning"))
+        is_flagged = gc or op in ("QUALIFIED", "ADVERSE", "DISCLAIMER") or bool(ag.get("emphasis_of_matter"))
+
+        m = market_meta.get(sym.upper(), {})
+        items.append({
+            "symbol": sym.upper(),
+            "company_name": rec.get("company_name") or m.get("name") or sym.upper(),
+            "sector": rec.get("sector") or m.get("sector") or "",
+            "fiscal_year": intel.get("fiscal_year") or rec.get("period_ended") or "",
+            "tone": mo.get("tone") or "NEUTRAL",
+            "is_big4": bool(ag.get("is_big4")),
+            "auditor_opinion": op or "UNKNOWN",
+            "going_concern_warning": gc,
+            "audit_risk_flag": is_flagged,
+            "captive_solar_wind_mw": round(float(solar_mw), 2) if isinstance(solar_mw, (int, float)) else None,
+            "avg_utilization_pct": avg_util,
+            "is_turnaround_capacity": bool(avg_util is not None and 20.0 <= avg_util < 70.0),
+            "foreign_investors_pct": foreign_pct,
+            "mutual_funds_pct": funds_pct,
+            "smart_money_pct": smart_money_pct,
+            "dividend_purification_pct": kmi.get("dividend_purification_pct"),
+            "tax_gidc_disputes_pkr_mln": cc.get("tax_gidc_disputes_pkr_mln"),
+            "contingency_kind": cc.get("contingency_kind"),
+            "expansions_count": len(mo.get("expansion_projects") or []),
+            "kams_count": len(ag.get("key_audit_matters") or []),
+        })
+
+    payload = {
+        "updated_at_utc": datetime.now(timezone.utc).isoformat(),
+        "total_companies": len(items),
+        "solar_leaders_count": sum(1 for x in items if (x["captive_solar_wind_mw"] or 0.0) > 0),
+        "capacity_turnaround_count": sum(1 for x in items if x["is_turnaround_capacity"]),
+        "audit_flags_count": sum(1 for x in items if x["audit_risk_flag"]),
+        "items": items,
+    }
+    atomic_write_json(root / "data/summaries/annual_deep_summary.json", payload)
+    return payload
+
+
 def main() -> None:
     root = Path(".")
     market_meta = load_market_meta(root)
     inv = build_investment_book_summary(root, market_meta)
     rev = build_revenue_mix_summary(root, market_meta)
     grp = build_conglomerate_groups(root, market_meta)
+    ann = build_annual_deep_summary(root, market_meta)
     print(
         f"Built summaries: investments={inv.get('total_companies', 0)} "
         f"(hidden_assets={inv.get('hidden_asset_candidates', 0)}), "
         f"revenue_mix={rev.get('total_companies', 0)} (exporters={rev.get('exporter_count', 0)}), "
-        f"conglomerates={grp.get('total_groups', 0)}"
+        f"conglomerates={grp.get('total_groups', 0)}, "
+        f"annual_deep={ann.get('total_companies', 0)} (solar={ann.get('solar_leaders_count', 0)})"
     )
 
 

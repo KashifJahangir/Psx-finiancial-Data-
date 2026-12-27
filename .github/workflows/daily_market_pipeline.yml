@@ -157,7 +157,8 @@ jobs:
             data/pipeline_health.json \
             data/summaries/investment_book_summary.json \
             data/summaries/revenue_mix_summary.json \
-            data/summaries/conglomerate_groups.json
+            data/summaries/conglomerate_groups.json \
+            data/summaries/annual_deep_summary.json
           if git diff --staged --quiet; then
             echo "No changes to commit."
           else

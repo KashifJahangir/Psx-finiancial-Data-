@@ -104,6 +104,7 @@ def main() -> None:
         "data/summaries/investment_book_summary.json",
         "data/summaries/revenue_mix_summary.json",
         "data/summaries/conglomerate_groups.json",
+        "data/summaries/annual_deep_summary.json",
     ):
         sp = root / summary_rel
         if sp.exists():
