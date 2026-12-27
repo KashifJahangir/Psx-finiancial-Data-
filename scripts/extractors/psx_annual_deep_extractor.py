@@ -95,17 +95,32 @@ MODULE_KEYWORDS: Dict[str, List[Tuple[str, int]]] = {
         ("actual production", 8),
         ("reason for shortfall", 8),
     ],
-    "debt_shariah": [
-        ("long term financing", 8),
-        ("long-term financing", 8),
-        ("short term borrowings", 8),
-        ("terf", 9),
-        ("ltff", 8),
+    "debt_profile": [
+        ("long term financing", 10),
+        ("long-term financing", 10),
+        ("short term borrowings", 10),
+        ("short-term borrowings", 10),
+        ("terf", 12),
+        ("ltff", 10),
+        ("kibor", 9),
+        ("maturity analysis", 9),
+        ("lease liabilities", 6),
+        ("borrowings", 6),
+    ],
+    "shariah": [
+        ("shariah compliance", 14),
+        ("shariah screening", 14),
+        ("islamic mode", 12),
+        ("conventional loan", 12),
+        ("non-compliant", 14),
+        ("non compliant", 14),
         ("shariah", 9),
-        ("conventional", 6),
-        ("islamic mode", 8),
-        ("markup", 5),
-        ("maturity analysis", 7),
+        ("sukuk", 7),
+        ("musharakah", 8),
+        ("diminishing musharakah", 10),
+        ("ijarah", 7),
+        ("interest income", 8),
+        ("markup income", 8),
     ],
     "contingencies_rpt": [
         ("contingencies and commitments", 14),
@@ -441,9 +456,11 @@ def download_and_extract_targeted_excerpts(
     if non_empty_pages < 3:
         return "", total_pages, "scanned_pdf"
 
-    # Pick top 3–4 pages per module so no single section crowds out the others
-    selected_indices: set[int] = set()
-    per_module_cap = 4
+    # Balanced round-robin selection across ALL modules so no rear-of-report section gets truncated
+    selected_by_mod: List[Tuple[str, int]] = []
+    seen_pages: set[int] = set()
+    per_module_cap = 3
+    mod_ranked: Dict[str, List[int]] = {}
     for mod_name, kw_weights in MODULE_KEYWORDS.items():
         scored: List[Tuple[int, int]] = []
         for idx, txt in enumerate(page_texts):
@@ -454,21 +471,43 @@ def download_and_extract_targeted_excerpts(
             if score > 0:
                 scored.append((score, idx))
         scored.sort(key=lambda x: (-x[0], x[1]))
-        for _, idx in scored[:per_module_cap]:
-            selected_indices.add(idx)
+        mod_ranked[mod_name] = [idx for _, idx in scored[:per_module_cap]]
 
-    ordered = sorted(selected_indices)[:max_pages_total]
-    if not ordered:
-        ordered = list(range(min(15, total_pages)))
+    # Round-robin pick: rank 0 of every module, then rank 1, then rank 2
+    for rank in range(per_module_cap):
+        for mod_name in MODULE_KEYWORDS.keys():
+            cands = mod_ranked.get(mod_name) or []
+            if rank < len(cands) and cands[rank] not in seen_pages:
+                seen_pages.add(cands[rank])
+                selected_by_mod.append((mod_name, cands[rank]))
+                if len(selected_by_mod) >= max_pages_total:
+                    break
+        if len(selected_by_mod) >= max_pages_total:
+            break
 
+    if not selected_by_mod:
+        selected_by_mod = [("general", i) for i in range(min(15, total_pages))]
+
+    # Guarantee per-module representation within total character budget (~112,000 chars)
+    max_total_chars = 112000
+    per_page_cap = max(3200, min(5200, max_total_chars // max(1, len(selected_by_mod))))
     chunks = []
-    for idx in ordered:
-        chunks.append(f"\n--- PAGE {idx + 1} OF {total_pages} ---\n{page_texts[idx][:4500]}")
+    used = 0
+    for mod_name, idx in sorted(selected_by_mod, key=lambda pair: pair[1]):
+        snippet = page_texts[idx][:per_page_cap]
+        block = f"\n--- [{mod_name.upper()}] PAGE {idx + 1} OF {total_pages} ---\n{snippet}"
+        if used + len(block) > max_total_chars:
+            break
+        chunks.append(block)
+        used += len(block)
     return "\n".join(chunks), total_pages, "ok"
 
 
-def enrich_computed_fields(data: Dict[str, Any]) -> Dict[str, Any]:
-    """Deterministically computes KMI-30 Shariah ratios, purification %, Big-4 flag, and contingency %."""
+BANK_SECTOR_RE = re.compile(r"\b(bank|banking|islamic bank|dfi)\b", re.I)
+
+
+def enrich_computed_fields(data: Dict[str, Any], sector: str = "") -> Dict[str, Any]:
+    """Deterministically computes KMI-30 Shariah ratios, purification %, Big-4 flag, and sector-aware contingency %."""
     sh = data.get("shariah_compliance") or {}
     if isinstance(sh, dict):
         assets = sh.get("total_assets_pkr_mln")
@@ -516,9 +555,17 @@ def enrich_computed_fields(data: Dict[str, Any]) -> Dict[str, Any]:
 
     cc = data.get("contingencies_commitments") or {}
     if isinstance(cc, dict):
+        sk = data.get("sector_kpis") or {}
+        is_bank = bool(BANK_SECTOR_RE.search(sector or "")) or (
+            isinstance(sk, dict) and (sk.get("bank_car_pct") is not None or sk.get("bank_adr_pct") is not None)
+        )
+        cc["contingency_kind"] = "BANK_OFF_BALANCE_SHEET" if is_bank else "CORPORATE_LITIGATION"
         cont = cc.get("total_contingencies_pkr_mln")
         eq = cc.get("total_equity_pkr_mln")
-        if isinstance(cont, (int, float)) and isinstance(eq, (int, float)) and eq > 0:
+        if is_bank:
+            # Banks report LCs & guarantees under contingencies; omit corporate litigation % red flag
+            cc["contingencies_to_equity_pct"] = None
+        elif isinstance(cont, (int, float)) and isinstance(eq, (int, float)) and eq > 0:
             cc["contingencies_to_equity_pct"] = round((cont / eq) * 100.0, 2)
         data["contingencies_commitments"] = cc
 
@@ -594,7 +641,7 @@ def process_symbol(meta: Dict[str, str], api_keys: List[str], key_idx: int, dl_t
         symbol=sym,
         company_name=meta["name"],
         sector=meta["sector"],
-        excerpts=excerpts[:90000],
+        excerpts=excerpts[:112000],
     )
     extracted, _ = call_gemini_extract(prompt, api_keys, key_idx)
     if not extracted:
@@ -606,7 +653,7 @@ def process_symbol(meta: Dict[str, str], api_keys: List[str], key_idx: int, dl_t
             "updated_at_utc": now_iso,
         }
 
-    enriched = enrich_computed_fields(extracted)
+    enriched = enrich_computed_fields(extracted, sector=meta["sector"])
     return {
         "symbol": sym,
         "company_name": meta["name"],

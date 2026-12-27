@@ -81,7 +81,8 @@
           "tax_gidc_disputes_pkr_mln": null,
           "total_equity_pkr_mln": 175910.4,
           "capital_commitments_pkr_mln": null,
-          "key_litigation_note": "Sales tax exemption dispute regarding Pezu plant involving claim of PKR 1,693.61 million along with 14% return per annum."
+          "key_litigation_note": "Sales tax exemption dispute regarding Pezu plant involving claim of PKR 1,693.61 million along with 14% return per annum.",
+          "contingency_kind": "CORPORATE_LITIGATION"
         },
         "related_party_transactions": {
           "sales_pkr_mln": 333.558637,
@@ -244,7 +245,8 @@
           "tax_gidc_disputes_pkr_mln": null,
           "total_equity_pkr_mln": 1348238,
           "capital_commitments_pkr_mln": null,
-          "key_litigation_note": "Claims against the Company not acknowledged as debts amounted to Rs 126 million at year end."
+          "key_litigation_note": "Claims against the Company not acknowledged as debts amounted to Rs 126 million at year end.",
+          "contingency_kind": "CORPORATE_LITIGATION"
         },
         "related_party_transactions": {
           "sales_pkr_mln": null,
@@ -369,7 +371,8 @@
           "total_equity_pkr_mln": 279257.123,
           "capital_commitments_pkr_mln": 2697.03,
           "key_litigation_note": "The Income Tax Department amended deemed assessment orders for prior years including tax year 2025 regarding allocation of expenses, provisions, and super tax. Cases are pending before the High Court of Sindh.",
-          "contingencies_to_equity_pct": 657.53
+          "contingencies_to_equity_pct": null,
+          "contingency_kind": "BANK_OFF_BALANCE_SHEET"
         },
         "related_party_transactions": {
           "sales_pkr_mln": null,
