@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-27T16:06:13.855695+00:00",
+  "updated_at_utc": "2026-12-27T16:34:55.197433+00:00",
   "schema_version": "1.0",
   "model": "gemini-3.5-flash-lite",
   "companies": {
@@ -6081,7 +6081,7 @@
     "HGFA": {
       "symbol": "HGFA",
       "status": "no_annual_pdf_found",
-      "updated_at_utc": "2026-12-27T16:02:23.075910+00:00"
+      "updated_at_utc": "2026-12-27T16:31:26.107681+00:00"
     },
     "HCAR": {
       "symbol": "HCAR",
@@ -11828,7 +11828,7 @@
     "786R": {
       "symbol": "786R",
       "status": "no_annual_pdf_found",
-      "updated_at_utc": "2026-12-27T16:05:44.361337+00:00"
+      "updated_at_utc": "2026-12-27T16:32:03.681047+00:00"
     },
     "786": {
       "symbol": "786",
@@ -12250,12 +12250,12 @@
     "ABSON": {
       "symbol": "ABSON",
       "status": "no_annual_pdf_found",
-      "updated_at_utc": "2026-12-27T16:06:03.897084+00:00"
+      "updated_at_utc": "2026-12-27T16:32:05.704235+00:00"
     },
     "ACIETF": {
       "symbol": "ACIETF",
       "status": "no_annual_pdf_found",
-      "updated_at_utc": "2026-12-27T16:06:05.102486+00:00"
+      "updated_at_utc": "2026-12-27T16:32:06.986888+00:00"
     },
     "AATM": {
       "symbol": "AATM",
@@ -12398,8 +12398,3860 @@
           "power_ppa_expiry_year": null
         }
       }
+    },
+    "FHAM": {
+      "symbol": "FHAM",
+      "company_name": "First Habib Modaraba",
+      "sector": "Financials",
+      "status": "completed",
+      "period_ended": "2025",
+      "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=259313",
+      "total_pages": 279,
+      "updated_at_utc": "2026-12-27T16:31:26.106988+00:00",
+      "intelligence": {
+        "fiscal_year": "2025-06-30",
+        "reporting_currency": "PKR",
+        "shariah_compliance": {
+          "conventional_debt_pkr_mln": null,
+          "islamic_debt_pkr_mln": 27068.5,
+          "total_assets_pkr_mln": 34749.38,
+          "non_compliant_investments_pkr_mln": null,
+          "non_compliant_income_pkr_mln": null,
+          "total_revenue_pkr_mln": null,
+          "illiquid_assets_pkr_mln": null,
+          "shariah_disclosed_in_report": true,
+          "computed_kmi_screening": {}
+        },
+        "pattern_of_shareholding": {
+          "sponsors_directors_pct": null,
+          "associated_companies_pct": 5.43,
+          "banks_dfis_pct": 0.0,
+          "mutual_funds_pct": 0.61,
+          "insurance_companies_pct": 1.81,
+          "foreign_investors_pct": 0.96,
+          "general_public_pct": 24.28,
+          "major_shareholders_5pct_plus": [
+            {
+              "name": "HABIB METROPOLITAN BANK LIMITED",
+              "holding_pct": 5.43
+            },
+            {
+              "name": "HABIB METROPOLITAN MODARABA MANAGEMENT COMPANY (PVT.) LTD",
+              "holding_pct": 10.0
+            },
+            {
+              "name": "H4 MANAGEMENT (PRIVATE) LIMITED",
+              "holding_pct": 53.45
+            }
+          ]
+        },
+        "capacity_utilization": [
+          {
+            "product": "Not Applicable",
+            "unit": "Not Applicable",
+            "installed_capacity": null,
+            "actual_production": null,
+            "prior_year_production": null,
+            "utilization_pct": null,
+            "shortfall_reason": "Not Applicable"
+          }
+        ],
+        "debt_profile": {
+          "floating_kibor_pct": 100.0,
+          "fixed_subsidized_terf_pct": null,
+          "avg_borrowing_rate_pct": null,
+          "maturity_lt_1y_pkr_mln": 27068.5,
+          "maturity_1_to_3y_pkr_mln": null,
+          "maturity_3_to_5y_pkr_mln": null,
+          "maturity_gt_5y_pkr_mln": null
+        },
+        "auditor_governance": {
+          "auditor_firm": "BDO Ebrahim & Co. Chartered Accountants",
+          "opinion_type": "UNQUALIFIED",
+          "going_concern_warning": false,
+          "emphasis_of_matter": null,
+          "key_audit_matters": [
+            "Existence & Valuation of Diminishing Musharaka Financing",
+            "Income from Diminishing Musharaka"
+          ],
+          "is_big4": false
+        },
+        "contingencies_commitments": {
+          "total_contingencies_pkr_mln": 916.39,
+          "tax_gidc_disputes_pkr_mln": 916.39,
+          "total_equity_pkr_mln": 5738.89,
+          "capital_commitments_pkr_mln": 1209.0,
+          "key_litigation_note": "Sindh Revenue Board (SRB) demanded sales tax on lease rentals / lease financing transactions amounting to Rs. 916.393 million. A stay order was granted by the High Court of Sindh.",
+          "contingency_kind": "BANK_OFF_BALANCE_SHEET",
+          "contingencies_to_equity_pct": null
+        },
+        "related_party_transactions": {
+          "sales_pkr_mln": null,
+          "purchases_pkr_mln": null,
+          "loans_advances_to_associates_pkr_mln": null,
+          "management_royalty_fees_pkr_mln": null
+        },
+        "energy_and_cost_structure": {
+          "power_fuel_pct_of_cogs": null,
+          "captive_solar_wind_mw": null,
+          "captive_thermal_mw": null,
+          "imported_raw_material_pct": null
+        },
+        "management_outlook": {
+          "tone": "BULLISH",
+          "executive_summary": "First Habib Modaraba achieved exceptional operational performance in FY2025 with strong growth in financing portfolio, disbursements, and profitability. Going forward, the Modaraba expects positive economic activities subject to domestic political stability and prudent monetary policies.",
+          "expansion_projects": [],
+          "growth_catalysts": [
+            "Monetary easing and reduction in SBP policy rates",
+            "Expansion of market share and induction of sound customer base in new markets",
+            "Digitization and technological advancement"
+          ],
+          "key_risks": [
+            "High debt levels and fiscal deficits",
+            "Global tariff uncertainties and geopolitical tensions",
+            "Inflationary pressures from energy price adjustments"
+          ]
+        },
+        "sector_kpis": {
+          "bank_car_pct": 20.0,
+          "bank_adr_pct": null,
+          "bank_casa_pct": null,
+          "bank_npl_infection_pct": 4.18,
+          "bank_coverage_pct": null,
+          "ep_reserves_2p_mmboe": null,
+          "ep_reserve_life_years": null,
+          "circular_debt_receivables_pkr_mln": null,
+          "power_ppa_expiry_year": null
+        }
+      }
+    },
+    "LCI": {
+      "symbol": "LCI",
+      "company_name": "Lucky Core Industries Ltd.",
+      "sector": "Materials",
+      "status": "completed",
+      "period_ended": "2025",
+      "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=258822",
+      "total_pages": 376,
+      "updated_at_utc": "2026-12-27T16:31:27.401285+00:00",
+      "intelligence": {
+        "fiscal_year": "2025-06-30",
+        "reporting_currency": "PKR",
+        "shariah_compliance": {
+          "conventional_debt_pkr_mln": 2878.16,
+          "islamic_debt_pkr_mln": 8285.653,
+          "total_assets_pkr_mln": 95078.62,
+          "non_compliant_investments_pkr_mln": null,
+          "non_compliant_income_pkr_mln": null,
+          "total_revenue_pkr_mln": 120013.16,
+          "illiquid_assets_pkr_mln": null,
+          "shariah_disclosed_in_report": true,
+          "computed_kmi_screening": {
+            "debt_to_assets_pct": 3.03,
+            "debt_pass_lt_37": true,
+            "kmi_ratios_passed": 1,
+            "kmi_ratios_evaluated": 1,
+            "shariah_compliant_estimate": true
+          }
+        },
+        "pattern_of_shareholding": {
+          "sponsors_directors_pct": 0.8,
+          "associated_companies_pct": 81.6,
+          "banks_dfis_pct": 1.57,
+          "mutual_funds_pct": 1.01,
+          "insurance_companies_pct": 5.91,
+          "foreign_investors_pct": null,
+          "general_public_pct": 7.66,
+          "major_shareholders_5pct_plus": [
+            {
+              "name": "LUCKY CEMENT LIMITED",
+              "holding_pct": 55.0
+            },
+            {
+              "name": "YUNUS TEXTILE MILLS LIMITED",
+              "holding_pct": 12.01
+            },
+            {
+              "name": "GADOON TEXTILE MILLS LIMITED",
+              "holding_pct": 7.21
+            },
+            {
+              "name": "LUCKY TEXTILE MILLS LIMITED",
+              "holding_pct": 6.23
+            },
+            {
+              "name": "STATE LIFE INSURANCE CORP. OF PAKISTAN",
+              "holding_pct": 5.36
+            }
+          ]
+        },
+        "capacity_utilization": [],
+        "debt_profile": {
+          "floating_kibor_pct": null,
+          "fixed_subsidized_terf_pct": null,
+          "avg_borrowing_rate_pct": null,
+          "maturity_lt_1y_pkr_mln": 1573.868,
+          "maturity_1_to_3y_pkr_mln": null,
+          "maturity_3_to_5y_pkr_mln": null,
+          "maturity_gt_5y_pkr_mln": null
+        },
+        "auditor_governance": {
+          "auditor_firm": "A.F. Ferguson & Co. Chartered Accountants",
+          "opinion_type": "UNQUALIFIED",
+          "going_concern_warning": false,
+          "emphasis_of_matter": null,
+          "key_audit_matters": [],
+          "is_big4": true
+        },
+        "contingencies_commitments": {
+          "total_contingencies_pkr_mln": null,
+          "tax_gidc_disputes_pkr_mln": null,
+          "total_equity_pkr_mln": 48992.09,
+          "capital_commitments_pkr_mln": null,
+          "key_litigation_note": null,
+          "contingency_kind": "CORPORATE_LITIGATION"
+        },
+        "related_party_transactions": {
+          "sales_pkr_mln": null,
+          "purchases_pkr_mln": null,
+          "loans_advances_to_associates_pkr_mln": null,
+          "management_royalty_fees_pkr_mln": null
+        },
+        "energy_and_cost_structure": {
+          "power_fuel_pct_of_cogs": null,
+          "captive_solar_wind_mw": null,
+          "captive_thermal_mw": null,
+          "imported_raw_material_pct": null
+        },
+        "management_outlook": {
+          "tone": "CAUTIOUS",
+          "executive_summary": "Net turnover for the year stood at PKR 120,013 million, remaining in line with the same period last year, while Profit After Tax increased by 4% to PKR 11,638 million driven by operational efficiencies and cost optimization. Looking ahead, the Company anticipates a challenging operating environment shaped by macroeconomic pressures, suppressed consumer purchasing power, and global supply surpluses.",
+          "expansion_projects": [
+            {
+              "project": "Greenfield medicine manufacturing facility",
+              "expected_year": "2025-26",
+              "capex_pkr_mln": null
+            }
+          ],
+          "growth_catalysts": [
+            "Product portfolio expansion through acquisitions and new launches",
+            "Operational efficiencies and cost optimization initiatives"
+          ],
+          "key_risks": [
+            "Softening commodity prices and increased competition",
+            "Macroeconomic pressures and suppressed consumer purchasing power"
+          ]
+        },
+        "sector_kpis": {
+          "bank_car_pct": null,
+          "bank_adr_pct": null,
+          "bank_casa_pct": null,
+          "bank_npl_infection_pct": null,
+          "bank_coverage_pct": null,
+          "ep_reserves_2p_mmboe": null,
+          "ep_reserve_life_years": null,
+          "circular_debt_receivables_pkr_mln": null,
+          "power_ppa_expiry_year": null
+        }
+      }
+    },
+    "NESTLE": {
+      "symbol": "NESTLE",
+      "company_name": "Nestle Pakistan Ltd.",
+      "sector": "Consumer Non-Cyclicals",
+      "status": "completed",
+      "period_ended": "2025",
+      "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=272860",
+      "total_pages": 124,
+      "updated_at_utc": "2026-12-27T16:31:35.862975+00:00",
+      "intelligence": {
+        "fiscal_year": "2025-12-31",
+        "reporting_currency": "PKR",
+        "shariah_compliance": {
+          "conventional_debt_pkr_mln": null,
+          "islamic_debt_pkr_mln": 0.0,
+          "total_assets_pkr_mln": 93893.396,
+          "non_compliant_investments_pkr_mln": null,
+          "non_compliant_income_pkr_mln": 670.504,
+          "total_revenue_pkr_mln": 199069.166,
+          "illiquid_assets_pkr_mln": null,
+          "shariah_disclosed_in_report": true,
+          "computed_kmi_screening": {
+            "non_compliant_income_to_rev_pct": 0.34,
+            "income_pass_lt_5": true,
+            "dividend_purification_pct": 0.34,
+            "kmi_ratios_passed": 1,
+            "kmi_ratios_evaluated": 1,
+            "shariah_compliant_estimate": true
+          }
+        },
+        "pattern_of_shareholding": {
+          "sponsors_directors_pct": 3.28,
+          "associated_companies_pct": 81.58,
+          "banks_dfis_pct": 1.14,
+          "mutual_funds_pct": 0.23,
+          "insurance_companies_pct": 0.01,
+          "foreign_investors_pct": 0.05,
+          "general_public_pct": 13.52,
+          "major_shareholders_5pct_plus": [
+            {
+              "name": "SOCIÉTÉ DES PRODUITS NESTLÉ S.A.",
+              "holding_pct": 61.6
+            },
+            {
+              "name": "IGI INVESTMENTS (PVT) LIMITED",
+              "holding_pct": 9.78
+            },
+            {
+              "name": "PACKAGES LIMITED",
+              "holding_pct": 8.05
+            }
+          ]
+        },
+        "capacity_utilization": [
+          {
+            "product": "Sheikhupura & Kabirwala factory (liquid & non-liquid products)",
+            "unit": "Kgs in 000",
+            "installed_capacity": 1131501.0,
+            "actual_production": 571604.0,
+            "prior_year_production": 555806.0,
+            "utilization_pct": 50.52,
+            "shortfall_reason": "Utilization of capacity is in line with seasonal impact of products and demand conditions arising from overall economic environment."
+          },
+          {
+            "product": "Port Qasim & Islamabad factory (liquid products)",
+            "unit": "Kgs in 000",
+            "installed_capacity": 593545.0,
+            "actual_production": 234463.0,
+            "prior_year_production": 234031.0,
+            "utilization_pct": 39.5,
+            "shortfall_reason": "Utilization of capacity is in line with seasonal impact of products and demand conditions arising from overall economic environment."
+          }
+        ],
+        "debt_profile": {
+          "floating_kibor_pct": null,
+          "fixed_subsidized_terf_pct": null,
+          "avg_borrowing_rate_pct": null,
+          "maturity_lt_1y_pkr_mln": 1907.694,
+          "maturity_1_to_3y_pkr_mln": null,
+          "maturity_3_to_5y_pkr_mln": null,
+          "maturity_gt_5y_pkr_mln": null
+        },
+        "auditor_governance": {
+          "auditor_firm": "Ernst & Young Ford Rhodes",
+          "opinion_type": "UNQUALIFIED",
+          "going_concern_warning": false,
+          "emphasis_of_matter": null,
+          "key_audit_matters": [
+            "Revenue Recognition"
+          ],
+          "is_big4": true
+        },
+        "contingencies_commitments": {
+          "total_contingencies_pkr_mln": null,
+          "tax_gidc_disputes_pkr_mln": null,
+          "total_equity_pkr_mln": 21268.115,
+          "capital_commitments_pkr_mln": 330.955,
+          "key_litigation_note": "Potential water charge of PKR 1/- per liter on water extraction subject to Supreme Court proceedings, with an interim collection rate of PKR 0.25/- per liter.",
+          "contingency_kind": "CORPORATE_LITIGATION"
+        },
+        "related_party_transactions": {
+          "sales_pkr_mln": null,
+          "purchases_pkr_mln": null,
+          "loans_advances_to_associates_pkr_mln": null,
+          "management_royalty_fees_pkr_mln": null
+        },
+        "energy_and_cost_structure": {
+          "power_fuel_pct_of_cogs": null,
+          "captive_solar_wind_mw": 9.58,
+          "captive_thermal_mw": null,
+          "imported_raw_material_pct": null
+        },
+        "management_outlook": {
+          "tone": "NEUTRAL",
+          "executive_summary": "The Company delivered a stable performance in 2025 amidst persistent inflationary pressures and economic challenges. For 2026, the outlook remains relatively stable with continued investments in core brands and operational excellence.",
+          "expansion_projects": [],
+          "growth_catalysts": [
+            "Core brand investments",
+            "Operational excellence initiatives",
+            "Sustainability agenda advancement"
+          ],
+          "key_risks": [
+            "Supply chain disruptions from climate-related events",
+            "Rising input costs due to persistent inflation",
+            "Tariff-related challenges and geo-political tensions",
+            "Macroeconomic instability and tax legislative changes"
+          ]
+        },
+        "sector_kpis": {
+          "bank_car_pct": null,
+          "bank_adr_pct": null,
+          "bank_casa_pct": null,
+          "bank_npl_infection_pct": null,
+          "bank_coverage_pct": null,
+          "ep_reserves_2p_mmboe": null,
+          "ep_reserve_life_years": null,
+          "circular_debt_receivables_pkr_mln": null,
+          "power_ppa_expiry_year": null
+        }
+      }
+    },
+    "PGLC": {
+      "symbol": "PGLC",
+      "company_name": "Pak-Gulf Leasing Company Ltd.",
+      "sector": "Financials",
+      "status": "completed",
+      "period_ended": "2025",
+      "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=260858",
+      "total_pages": 93,
+      "updated_at_utc": "2026-12-27T16:31:41.667638+00:00",
+      "intelligence": {
+        "fiscal_year": "2025-06-30",
+        "reporting_currency": "PKR",
+        "shariah_compliance": {
+          "conventional_debt_pkr_mln": null,
+          "islamic_debt_pkr_mln": null,
+          "total_assets_pkr_mln": 1446.32614,
+          "non_compliant_investments_pkr_mln": null,
+          "non_compliant_income_pkr_mln": null,
+          "total_revenue_pkr_mln": 281.355563,
+          "illiquid_assets_pkr_mln": null,
+          "shariah_disclosed_in_report": true,
+          "computed_kmi_screening": {}
+        },
+        "pattern_of_shareholding": {
+          "sponsors_directors_pct": 77.04,
+          "associated_companies_pct": null,
+          "banks_dfis_pct": 3.15,
+          "mutual_funds_pct": null,
+          "insurance_companies_pct": null,
+          "foreign_investors_pct": null,
+          "general_public_pct": 56.3,
+          "major_shareholders_5pct_plus": [
+            {
+              "name": "Mr. Sohail Inam Ellahi",
+              "holding_pct": 15.68
+            },
+            {
+              "name": "Mr. Pervez Inam",
+              "holding_pct": 14.26
+            },
+            {
+              "name": "Mr. Yousuf Jan Muhammad",
+              "holding_pct": 14.26
+            },
+            {
+              "name": "Mr. Ismail H. Ahmed",
+              "holding_pct": 9.78
+            },
+            {
+              "name": "Brig. Naveed Nasar Khan (Retd)",
+              "holding_pct": 6.76
+            },
+            {
+              "name": "Mr. Naeem Ali Muhammad Munshi",
+              "holding_pct": 5.91
+            },
+            {
+              "name": "Mr. Jan Ali Khan Junejo",
+              "holding_pct": 5.32
+            },
+            {
+              "name": "Ms. Naueen Ahmed",
+              "holding_pct": 5.07
+            }
+          ]
+        },
+        "capacity_utilization": [],
+        "debt_profile": {
+          "floating_kibor_pct": null,
+          "fixed_subsidized_terf_pct": null,
+          "avg_borrowing_rate_pct": null,
+          "maturity_lt_1y_pkr_mln": null,
+          "maturity_1_to_3y_pkr_mln": null,
+          "maturity_3_to_5y_pkr_mln": null,
+          "maturity_gt_5y_pkr_mln": null
+        },
+        "auditor_governance": {
+          "auditor_firm": null,
+          "opinion_type": "UNQUALIFIED",
+          "going_concern_warning": false,
+          "emphasis_of_matter": null,
+          "key_audit_matters": [],
+          "is_big4": false
+        },
+        "contingencies_commitments": {
+          "total_contingencies_pkr_mln": null,
+          "tax_gidc_disputes_pkr_mln": 155.475,
+          "total_equity_pkr_mln": 790.9618,
+          "capital_commitments_pkr_mln": null,
+          "key_litigation_note": "Alternate Corporate Tax charge (ACT) for the tax years 2014 through 2025 amounting Rs. 155.475 million.",
+          "contingency_kind": "CORPORATE_LITIGATION"
+        },
+        "related_party_transactions": {
+          "sales_pkr_mln": null,
+          "purchases_pkr_mln": null,
+          "loans_advances_to_associates_pkr_mln": null,
+          "management_royalty_fees_pkr_mln": null
+        },
+        "energy_and_cost_structure": {
+          "power_fuel_pct_of_cogs": null,
+          "captive_solar_wind_mw": null,
+          "captive_thermal_mw": null,
+          "imported_raw_material_pct": null
+        },
+        "management_outlook": {
+          "tone": "NEUTRAL",
+          "executive_summary": "The Company maintained a stable operational performance despite challenging economic conditions and continued support from the SECP and stakeholders. Financial statements present a fair view of the state of affairs with no significant doubt on going concern.",
+          "expansion_projects": [],
+          "growth_catalysts": [],
+          "key_risks": []
+        },
+        "sector_kpis": {
+          "bank_car_pct": null,
+          "bank_adr_pct": null,
+          "bank_casa_pct": null,
+          "bank_npl_infection_pct": null,
+          "bank_coverage_pct": null,
+          "ep_reserves_2p_mmboe": null,
+          "ep_reserve_life_years": null,
+          "circular_debt_receivables_pkr_mln": null,
+          "power_ppa_expiry_year": null
+        }
+      }
+    },
+    "POL": {
+      "symbol": "POL",
+      "company_name": "Pakistan Oilfields Ltd.",
+      "sector": "Energy",
+      "status": "completed",
+      "period_ended": "2025",
+      "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261117",
+      "total_pages": 295,
+      "updated_at_utc": "2026-12-27T16:31:44.583845+00:00",
+      "intelligence": {
+        "fiscal_year": "2025-06-30",
+        "reporting_currency": "PKR",
+        "shariah_compliance": {
+          "conventional_debt_pkr_mln": null,
+          "islamic_debt_pkr_mln": null,
+          "total_assets_pkr_mln": null,
+          "non_compliant_investments_pkr_mln": null,
+          "non_compliant_income_pkr_mln": null,
+          "total_revenue_pkr_mln": null,
+          "illiquid_assets_pkr_mln": null,
+          "shariah_disclosed_in_report": true,
+          "computed_kmi_screening": {}
+        },
+        "pattern_of_shareholding": {
+          "sponsors_directors_pct": 1.2,
+          "associated_companies_pct": 52.84,
+          "banks_dfis_pct": 3.44,
+          "mutual_funds_pct": 0.64,
+          "insurance_companies_pct": 12.05,
+          "foreign_investors_pct": 1.74,
+          "general_public_pct": 21.91,
+          "major_shareholders_5pct_plus": [
+            {
+              "name": "The Attock Oil Company Limited",
+              "holding_pct": 52.77
+            }
+          ]
+        },
+        "capacity_utilization": [
+          {
+            "product": "Crude Oil",
+            "unit": "US Barrels",
+            "installed_capacity": null,
+            "actual_production": 1622327,
+            "prior_year_production": 1730118,
+            "utilization_pct": null,
+            "shortfall_reason": null
+          },
+          {
+            "product": "Gas",
+            "unit": "Million Cubic Feet",
+            "installed_capacity": null,
+            "actual_production": 19362,
+            "prior_year_production": 22548,
+            "utilization_pct": null,
+            "shortfall_reason": null
+          },
+          {
+            "product": "LPG",
+            "unit": "Metric Tonnes",
+            "installed_capacity": null,
+            "actual_production": 48607,
+            "prior_year_production": 50280,
+            "utilization_pct": null,
+            "shortfall_reason": null
+          },
+          {
+            "product": "Sulphur",
+            "unit": "Metric Tonnes",
+            "installed_capacity": null,
+            "actual_production": 560,
+            "prior_year_production": 614,
+            "utilization_pct": null,
+            "shortfall_reason": null
+          },
+          {
+            "product": "Solvent Oil",
+            "unit": "US Barrels",
+            "installed_capacity": null,
+            "actual_production": 19530,
+            "prior_year_production": 18647,
+            "utilization_pct": null,
+            "shortfall_reason": null
+          }
+        ],
+        "debt_profile": {
+          "floating_kibor_pct": null,
+          "fixed_subsidized_terf_pct": null,
+          "avg_borrowing_rate_pct": null,
+          "maturity_lt_1y_pkr_mln": null,
+          "maturity_1_to_3y_pkr_mln": null,
+          "maturity_3_to_5y_pkr_mln": null,
+          "maturity_gt_5y_pkr_mln": null
+        },
+        "auditor_governance": {
+          "auditor_firm": "A.F. Ferguson & Co., Chartered Accountants",
+          "opinion_type": "UNQUALIFIED",
+          "going_concern_warning": false,
+          "emphasis_of_matter": null,
+          "key_audit_matters": [],
+          "is_big4": true
+        },
+        "contingencies_commitments": {
+          "total_contingencies_pkr_mln": 177003.225,
+          "tax_gidc_disputes_pkr_mln": null,
+          "total_equity_pkr_mln": 80094.317,
+          "capital_commitments_pkr_mln": 23398.725,
+          "key_litigation_note": null,
+          "contingency_kind": "CORPORATE_LITIGATION",
+          "contingencies_to_equity_pct": 220.99
+        },
+        "related_party_transactions": {
+          "sales_pkr_mln": null,
+          "purchases_pkr_mln": null,
+          "loans_advances_to_associates_pkr_mln": null,
+          "management_royalty_fees_pkr_mln": null
+        },
+        "energy_and_cost_structure": {
+          "power_fuel_pct_of_cogs": null,
+          "captive_solar_wind_mw": null,
+          "captive_thermal_mw": null,
+          "imported_raw_material_pct": null
+        },
+        "management_outlook": {
+          "tone": "CAUTIOUS",
+          "executive_summary": "POL remains steadfast in its commitment to operational excellence and disciplined growth looking ahead to FY 2025-26. Performance will be closely tied to exploration success and reserve replacement initiatives to offset natural decline from mature fields.",
+          "expansion_projects": [],
+          "growth_catalysts": [
+            "Exploration activities and reserve replacement initiatives",
+            "Robust drilling program including development and exploratory wells"
+          ],
+          "key_risks": [
+            "Natural production decline from mature fields",
+            "Uncertain returns on exploration and drilling"
+          ]
+        },
+        "sector_kpis": {
+          "bank_car_pct": null,
+          "bank_adr_pct": null,
+          "bank_casa_pct": null,
+          "bank_npl_infection_pct": null,
+          "bank_coverage_pct": null,
+          "ep_reserves_2p_mmboe": null,
+          "ep_reserve_life_years": null,
+          "circular_debt_receivables_pkr_mln": null,
+          "power_ppa_expiry_year": null
+        }
+      }
+    },
+    "SSOM": {
+      "symbol": "SSOM",
+      "company_name": "S.S. Oil Mills Ltd.",
+      "sector": "Consumer Non-Cyclicals",
+      "status": "completed",
+      "period_ended": "2025",
+      "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261639",
+      "total_pages": 62,
+      "updated_at_utc": "2026-12-27T16:31:49.102651+00:00",
+      "intelligence": {
+        "fiscal_year": "2025-06-30",
+        "reporting_currency": "PKR",
+        "shariah_compliance": {
+          "conventional_debt_pkr_mln": null,
+          "islamic_debt_pkr_mln": null,
+          "total_assets_pkr_mln": null,
+          "non_compliant_investments_pkr_mln": null,
+          "non_compliant_income_pkr_mln": null,
+          "total_revenue_pkr_mln": null,
+          "illiquid_assets_pkr_mln": null,
+          "shariah_disclosed_in_report": false,
+          "computed_kmi_screening": {}
+        },
+        "pattern_of_shareholding": {
+          "sponsors_directors_pct": 52.7181,
+          "associated_companies_pct": 14.6066,
+          "banks_dfis_pct": 0.3199,
+          "mutual_funds_pct": 1.1182,
+          "insurance_companies_pct": 0.0,
+          "foreign_investors_pct": 1.1258,
+          "general_public_pct": 26.5491,
+          "major_shareholders_5pct_plus": [
+            {
+              "name": "NAWABZADA SHAHZAD ALI KHAN",
+              "holding_pct": 26.5411
+            },
+            {
+              "name": "NAWABZADA SHAHARYAR ALI KHAN",
+              "holding_pct": 25.9649
+            },
+            {
+              "name": "SIKANDAR COMMODITIES (PVT) LIMITED",
+              "holding_pct": 14.6066
+            },
+            {
+              "name": "MR. NABI BUKSH (CDC)",
+              "holding_pct": 8.9301
+            }
+          ]
+        },
+        "capacity_utilization": [
+          {
+            "product": "Seed Crushing",
+            "unit": "M. Tons",
+            "installed_capacity": 120000,
+            "actual_production": 42108,
+            "prior_year_production": 20469,
+            "utilization_pct": null,
+            "shortfall_reason": "Under utilization of capacity is mostly attributable to over all economic recession in country."
+          }
+        ],
+        "debt_profile": {
+          "floating_kibor_pct": null,
+          "fixed_subsidized_terf_pct": null,
+          "avg_borrowing_rate_pct": null,
+          "maturity_lt_1y_pkr_mln": null,
+          "maturity_1_to_3y_pkr_mln": null,
+          "maturity_3_to_5y_pkr_mln": null,
+          "maturity_gt_5y_pkr_mln": null
+        },
+        "auditor_governance": {
+          "auditor_firm": null,
+          "opinion_type": "UNQUALIFIED",
+          "going_concern_warning": false,
+          "emphasis_of_matter": null,
+          "key_audit_matters": [
+            "Revaluation of Fixed Assets"
+          ],
+          "is_big4": false
+        },
+        "contingencies_commitments": {
+          "total_contingencies_pkr_mln": null,
+          "tax_gidc_disputes_pkr_mln": null,
+          "total_equity_pkr_mln": 2172.424664,
+          "capital_commitments_pkr_mln": null,
+          "key_litigation_note": null,
+          "contingency_kind": "CORPORATE_LITIGATION"
+        },
+        "related_party_transactions": {
+          "sales_pkr_mln": 1648.029745,
+          "purchases_pkr_mln": null,
+          "loans_advances_to_associates_pkr_mln": 15.0,
+          "management_royalty_fees_pkr_mln": null
+        },
+        "energy_and_cost_structure": {
+          "power_fuel_pct_of_cogs": null,
+          "captive_solar_wind_mw": null,
+          "captive_thermal_mw": null,
+          "imported_raw_material_pct": null
+        },
+        "management_outlook": {
+          "tone": "CAUTIOUS",
+          "executive_summary": "The Company experienced capacity under-utilization primarily due to the overall economic recession in the country. Current assets exceeded current liabilities with a positive equity base.",
+          "expansion_projects": [],
+          "growth_catalysts": [],
+          "key_risks": [
+            "Overall economic recession in the country"
+          ]
+        },
+        "sector_kpis": {
+          "bank_car_pct": null,
+          "bank_adr_pct": null,
+          "bank_casa_pct": null,
+          "bank_npl_infection_pct": null,
+          "bank_coverage_pct": null,
+          "ep_reserves_2p_mmboe": null,
+          "ep_reserve_life_years": null,
+          "circular_debt_receivables_pkr_mln": null,
+          "power_ppa_expiry_year": null
+        }
+      }
+    },
+    "THCCL": {
+      "symbol": "THCCL",
+      "company_name": "Thatta Cement Company Ltd.",
+      "sector": "Materials",
+      "status": "completed",
+      "period_ended": "2025",
+      "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=259404",
+      "total_pages": 152,
+      "updated_at_utc": "2026-12-27T16:31:56.503338+00:00",
+      "intelligence": {
+        "fiscal_year": "2025-06-30",
+        "reporting_currency": "PKR",
+        "shariah_compliance": {
+          "conventional_debt_pkr_mln": null,
+          "islamic_debt_pkr_mln": null,
+          "total_assets_pkr_mln": null,
+          "non_compliant_investments_pkr_mln": null,
+          "non_compliant_income_pkr_mln": null,
+          "total_revenue_pkr_mln": null,
+          "illiquid_assets_pkr_mln": null,
+          "shariah_disclosed_in_report": false,
+          "computed_kmi_screening": {}
+        },
+        "pattern_of_shareholding": {
+          "sponsors_directors_pct": null,
+          "associated_companies_pct": null,
+          "banks_dfis_pct": null,
+          "mutual_funds_pct": null,
+          "insurance_companies_pct": null,
+          "foreign_investors_pct": null,
+          "general_public_pct": null,
+          "major_shareholders_5pct_plus": []
+        },
+        "capacity_utilization": [],
+        "debt_profile": {
+          "floating_kibor_pct": null,
+          "fixed_subsidized_terf_pct": null,
+          "avg_borrowing_rate_pct": null,
+          "maturity_lt_1y_pkr_mln": null,
+          "maturity_1_to_3y_pkr_mln": null,
+          "maturity_3_to_5y_pkr_mln": null,
+          "maturity_gt_5y_pkr_mln": null
+        },
+        "auditor_governance": {
+          "auditor_firm": null,
+          "opinion_type": "UNKNOWN",
+          "going_concern_warning": false,
+          "emphasis_of_matter": null,
+          "key_audit_matters": [],
+          "is_big4": false
+        },
+        "contingencies_commitments": {
+          "total_contingencies_pkr_mln": null,
+          "tax_gidc_disputes_pkr_mln": null,
+          "total_equity_pkr_mln": null,
+          "capital_commitments_pkr_mln": null,
+          "key_litigation_note": null,
+          "contingency_kind": "CORPORATE_LITIGATION"
+        },
+        "related_party_transactions": {
+          "sales_pkr_mln": null,
+          "purchases_pkr_mln": null,
+          "loans_advances_to_associates_pkr_mln": null,
+          "management_royalty_fees_pkr_mln": null
+        },
+        "energy_and_cost_structure": {
+          "power_fuel_pct_of_cogs": null,
+          "captive_solar_wind_mw": 9.8,
+          "captive_thermal_mw": null,
+          "imported_raw_material_pct": null
+        },
+        "management_outlook": {
+          "tone": "CAUTIOUS",
+          "executive_summary": "The company achieved an 11.67% rise in revenue and robust profit before tax driven by cement retention prices and cost-effective domestic coal, alongside new renewable energy projects. Looking ahead, management remains cautious due to macroeconomic challenges while adapting strategies to navigate market uncertainties.",
+          "expansion_projects": [],
+          "growth_catalysts": [
+            "Increase in cement retention prices",
+            "Cost-effective domestic coal utilization",
+            "5 MW solar power plant and 4.8 MW wind power plant commissioning",
+            "CE Certification opening new export opportunities in Europe and developed markets"
+          ],
+          "key_risks": [
+            "Global economic downturn and high inflation rates",
+            "Constrained financial resources and environmental disasters",
+            "Particulate matter and fugitive dust emissions causing Silicosis"
+          ]
+        },
+        "sector_kpis": {
+          "bank_car_pct": null,
+          "bank_adr_pct": null,
+          "bank_casa_pct": null,
+          "bank_npl_infection_pct": null,
+          "bank_coverage_pct": null,
+          "ep_reserves_2p_mmboe": null,
+          "ep_reserve_life_years": null,
+          "circular_debt_receivables_pkr_mln": null,
+          "power_ppa_expiry_year": null
+        }
+      }
+    },
+    "UPFL": {
+      "symbol": "UPFL",
+      "company_name": "Unilever Pakistan Foods Ltd.",
+      "sector": "Consumer Non-Cyclicals",
+      "status": "completed",
+      "period_ended": "2025",
+      "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=273235",
+      "total_pages": 98,
+      "updated_at_utc": "2026-12-27T16:32:00.122229+00:00",
+      "intelligence": {
+        "fiscal_year": "2025-12-31",
+        "reporting_currency": "PKR",
+        "shariah_compliance": {
+          "conventional_debt_pkr_mln": null,
+          "islamic_debt_pkr_mln": null,
+          "total_assets_pkr_mln": 27988.333,
+          "non_compliant_investments_pkr_mln": null,
+          "non_compliant_income_pkr_mln": null,
+          "total_revenue_pkr_mln": 40572.673,
+          "illiquid_assets_pkr_mln": null,
+          "shariah_disclosed_in_report": true,
+          "computed_kmi_screening": {}
+        },
+        "pattern_of_shareholding": {
+          "sponsors_directors_pct": 6.74,
+          "associated_companies_pct": 76.55,
+          "banks_dfis_pct": 0.02,
+          "mutual_funds_pct": null,
+          "insurance_companies_pct": null,
+          "foreign_investors_pct": 0.04,
+          "general_public_pct": 16.62,
+          "major_shareholders_5pct_plus": [
+            {
+              "name": "CONOPCO, INC.",
+              "holding_pct": 76.55
+            }
+          ]
+        },
+        "capacity_utilization": [
+          {
+            "product": "Consumer and commercial food products",
+            "unit": "Metric Tons",
+            "installed_capacity": null,
+            "actual_production": 45054.0,
+            "prior_year_production": 54281.0,
+            "utilization_pct": null,
+            "shortfall_reason": null
+          }
+        ],
+        "debt_profile": {
+          "floating_kibor_pct": null,
+          "fixed_subsidized_terf_pct": null,
+          "avg_borrowing_rate_pct": null,
+          "maturity_lt_1y_pkr_mln": 124.607,
+          "maturity_1_to_3y_pkr_mln": 496.089,
+          "maturity_3_to_5y_pkr_mln": null,
+          "maturity_gt_5y_pkr_mln": null
+        },
+        "auditor_governance": {
+          "auditor_firm": "KPMG Taseer Hadi & Co.",
+          "opinion_type": "UNQUALIFIED",
+          "going_concern_warning": false,
+          "emphasis_of_matter": null,
+          "key_audit_matters": [
+            "Revenue Recognition"
+          ],
+          "is_big4": true
+        },
+        "contingencies_commitments": {
+          "total_contingencies_pkr_mln": 0.0,
+          "tax_gidc_disputes_pkr_mln": null,
+          "total_equity_pkr_mln": 13380.423,
+          "capital_commitments_pkr_mln": 199.2,
+          "key_litigation_note": "There were no contingencies as at December 31, 2025 and 2024.",
+          "contingency_kind": "CORPORATE_LITIGATION",
+          "contingencies_to_equity_pct": 0.0
+        },
+        "related_party_transactions": {
+          "sales_pkr_mln": null,
+          "purchases_pkr_mln": null,
+          "loans_advances_to_associates_pkr_mln": null,
+          "management_royalty_fees_pkr_mln": 1868.441
+        },
+        "energy_and_cost_structure": {
+          "power_fuel_pct_of_cogs": null,
+          "captive_solar_wind_mw": null,
+          "captive_thermal_mw": null,
+          "imported_raw_material_pct": null
+        },
+        "management_outlook": {
+          "tone": "CAUTIOUS",
+          "executive_summary": "While Pakistan’s macroeconomic environment shows signs of stabilization supported by fiscal discipline and IMF engagement, the operating landscape remains delicate with persistent inflationary pressures. The company remains focused on navigating this environment through brand equity, relevant innovation, and disciplined cost efficiencies.",
+          "expansion_projects": [],
+          "growth_catalysts": [
+            "Strong brand equity",
+            "Relevant innovation pipelines",
+            "Value-for-money offerings",
+            "Disciplined cost efficiencies"
+          ],
+          "key_risks": [
+            "Re-emergence of inflationary pressures",
+            "Currency stability risks"
+          ]
+        },
+        "sector_kpis": {
+          "bank_car_pct": null,
+          "bank_adr_pct": null,
+          "bank_casa_pct": null,
+          "bank_npl_infection_pct": null,
+          "bank_coverage_pct": null,
+          "ep_reserves_2p_mmboe": null,
+          "ep_reserve_life_years": null,
+          "circular_debt_receivables_pkr_mln": null,
+          "power_ppa_expiry_year": null
+        }
+      }
+    },
+    "ADMM": {
+      "symbol": "ADMM",
+      "company_name": "Artistic Denim Mills Limited",
+      "sector": "Consumer Discretionary",
+      "status": "completed",
+      "period_ended": "2025",
+      "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=260937",
+      "total_pages": 104,
+      "updated_at_utc": "2026-12-27T16:32:08.465415+00:00",
+      "intelligence": {
+        "fiscal_year": "2025",
+        "reporting_currency": "PKR",
+        "shariah_compliance": {
+          "conventional_debt_pkr_mln": null,
+          "islamic_debt_pkr_mln": null,
+          "total_assets_pkr_mln": null,
+          "non_compliant_investments_pkr_mln": null,
+          "non_compliant_income_pkr_mln": null,
+          "total_revenue_pkr_mln": null,
+          "illiquid_assets_pkr_mln": null,
+          "shariah_disclosed_in_report": false,
+          "computed_kmi_screening": {}
+        },
+        "pattern_of_shareholding": {
+          "sponsors_directors_pct": null,
+          "associated_companies_pct": null,
+          "banks_dfis_pct": null,
+          "mutual_funds_pct": null,
+          "insurance_companies_pct": null,
+          "foreign_investors_pct": null,
+          "general_public_pct": null,
+          "major_shareholders_5pct_plus": []
+        },
+        "capacity_utilization": [],
+        "debt_profile": {
+          "floating_kibor_pct": null,
+          "fixed_subsidized_terf_pct": null,
+          "avg_borrowing_rate_pct": null,
+          "maturity_lt_1y_pkr_mln": null,
+          "maturity_1_to_3y_pkr_mln": null,
+          "maturity_3_to_5y_pkr_mln": null,
+          "maturity_gt_5y_pkr_mln": null
+        },
+        "auditor_governance": {
+          "auditor_firm": null,
+          "opinion_type": "UNKNOWN",
+          "going_concern_warning": false,
+          "emphasis_of_matter": null,
+          "key_audit_matters": [],
+          "is_big4": false
+        },
+        "contingencies_commitments": {
+          "total_contingencies_pkr_mln": null,
+          "tax_gidc_disputes_pkr_mln": null,
+          "total_equity_pkr_mln": null,
+          "capital_commitments_pkr_mln": null,
+          "key_litigation_note": null,
+          "contingency_kind": "CORPORATE_LITIGATION"
+        },
+        "related_party_transactions": {
+          "sales_pkr_mln": null,
+          "purchases_pkr_mln": null,
+          "loans_advances_to_associates_pkr_mln": null,
+          "management_royalty_fees_pkr_mln": null
+        },
+        "energy_and_cost_structure": {
+          "power_fuel_pct_of_cogs": null,
+          "captive_solar_wind_mw": null,
+          "captive_thermal_mw": null,
+          "imported_raw_material_pct": null
+        },
+        "management_outlook": {
+          "tone": "NEUTRAL",
+          "executive_summary": "The annual report excerpts outline general operational discussions and strategic overviews for Artistic Denim Mills Limited. Management continues to monitor market conditions and operational efficiencies.",
+          "expansion_projects": [],
+          "growth_catalysts": [],
+          "key_risks": []
+        },
+        "sector_kpis": {
+          "bank_car_pct": null,
+          "bank_adr_pct": null,
+          "bank_casa_pct": null,
+          "bank_npl_infection_pct": null,
+          "bank_coverage_pct": null,
+          "ep_reserves_2p_mmboe": null,
+          "ep_reserve_life_years": null,
+          "circular_debt_receivables_pkr_mln": null,
+          "power_ppa_expiry_year": null
+        }
+      }
+    },
+    "AGHA": {
+      "symbol": "AGHA",
+      "company_name": "Agha Steel Ind.Ltd",
+      "sector": "Materials",
+      "status": "completed",
+      "period_ended": "2025",
+      "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261077",
+      "total_pages": 92,
+      "updated_at_utc": "2026-12-27T16:32:11.012649+00:00",
+      "intelligence": {
+        "fiscal_year": "2025-06-30",
+        "reporting_currency": "PKR",
+        "shariah_compliance": {
+          "conventional_debt_pkr_mln": null,
+          "islamic_debt_pkr_mln": 5596.085,
+          "total_assets_pkr_mln": 55707.652,
+          "non_compliant_investments_pkr_mln": null,
+          "non_compliant_income_pkr_mln": 40.04,
+          "total_revenue_pkr_mln": 10674.618,
+          "illiquid_assets_pkr_mln": null,
+          "shariah_disclosed_in_report": true,
+          "computed_kmi_screening": {
+            "non_compliant_income_to_rev_pct": 0.38,
+            "income_pass_lt_5": true,
+            "dividend_purification_pct": 0.38,
+            "kmi_ratios_passed": 1,
+            "kmi_ratios_evaluated": 1,
+            "shariah_compliant_estimate": true
+          }
+        },
+        "pattern_of_shareholding": {
+          "sponsors_directors_pct": 52.26,
+          "associated_companies_pct": null,
+          "banks_dfis_pct": null,
+          "mutual_funds_pct": 1.68,
+          "insurance_companies_pct": 0.02,
+          "foreign_investors_pct": 0.43,
+          "general_public_pct": 42.1,
+          "major_shareholders_5pct_plus": [
+            {
+              "name": "HUSSAIN IQBAL AGHA",
+              "holding_pct": 25.12
+            },
+            {
+              "name": "RAZA IQBAL AGHA",
+              "holding_pct": 20.56
+            }
+          ]
+        },
+        "capacity_utilization": [
+          {
+            "product": "Billets",
+            "unit": "M. Tons",
+            "installed_capacity": 450000.0,
+            "actual_production": 2038.0,
+            "prior_year_production": 37008.0,
+            "utilization_pct": 0.45,
+            "shortfall_reason": "Ongoing economic recession, fire incident, working capital issues and management's intent to operate lean."
+          },
+          {
+            "product": "Bars",
+            "unit": "M. Tons",
+            "installed_capacity": 250000.0,
+            "actual_production": 45525.0,
+            "prior_year_production": 50477.0,
+            "utilization_pct": 18.21,
+            "shortfall_reason": "Ongoing economic recession, fire incident, working capital issues and management's intent to operate lean."
+          },
+          {
+            "product": "Liquid gases",
+            "unit": "cubic meters",
+            "installed_capacity": 16800000.0,
+            "actual_production": 6416598.0,
+            "prior_year_production": 10343091.0,
+            "utilization_pct": 38.19,
+            "shortfall_reason": "Ongoing economic recession, fire incident, working capital issues and management's intent to operate lean."
+          }
+        ],
+        "debt_profile": {
+          "floating_kibor_pct": null,
+          "fixed_subsidized_terf_pct": null,
+          "avg_borrowing_rate_pct": null,
+          "maturity_lt_1y_pkr_mln": 30669.464,
+          "maturity_1_to_3y_pkr_mln": null,
+          "maturity_3_to_5y_pkr_mln": null,
+          "maturity_gt_5y_pkr_mln": null
+        },
+        "auditor_governance": {
+          "auditor_firm": "Reanda Haroon Zakaria & Company, Chartered Accountants",
+          "opinion_type": "UNKNOWN",
+          "going_concern_warning": true,
+          "emphasis_of_matter": null,
+          "key_audit_matters": [],
+          "is_big4": false
+        },
+        "contingencies_commitments": {
+          "total_contingencies_pkr_mln": null,
+          "tax_gidc_disputes_pkr_mln": 156.539,
+          "total_equity_pkr_mln": 20926.822,
+          "capital_commitments_pkr_mln": null,
+          "key_litigation_note": "Constitutional petition filed challenging ISPA adjustment charges and sales tax refund disputes.",
+          "contingency_kind": "CORPORATE_LITIGATION"
+        },
+        "related_party_transactions": {
+          "sales_pkr_mln": 322.555,
+          "purchases_pkr_mln": null,
+          "loans_advances_to_associates_pkr_mln": 159.294,
+          "management_royalty_fees_pkr_mln": null
+        },
+        "energy_and_cost_structure": {
+          "power_fuel_pct_of_cogs": null,
+          "captive_solar_wind_mw": 2.25,
+          "captive_thermal_mw": null,
+          "imported_raw_material_pct": null
+        },
+        "management_outlook": {
+          "tone": "CAUTIOUS",
+          "executive_summary": "The operating environment is projected to gradually improve in FY2026 with the stabilization of macro indicators and easing of interest rates. Strategic focus includes completion of debt reprofiling, operational efficiency, and gradual expansion into value-added products.",
+          "expansion_projects": [
+            {
+              "project": "Mi. Da. Rolling Mill",
+              "expected_year": "2026",
+              "capex_pkr_mln": null
+            }
+          ],
+          "growth_catalysts": [
+            "Stabilization of macro indicators",
+            "Easing of interest rates under IMF-backed reforms",
+            "Debt reprofiling and restructuring plan"
+          ],
+          "key_risks": [
+            "Breach of loan covenants and demand status of borrowings",
+            "Macroeconomic instability including foreign exchange and interest rates",
+            "Operational disruptions from past fire incident and working capital constraints"
+          ]
+        },
+        "sector_kpis": {
+          "bank_car_pct": null,
+          "bank_adr_pct": null,
+          "bank_casa_pct": null,
+          "bank_npl_infection_pct": null,
+          "bank_coverage_pct": null,
+          "ep_reserves_2p_mmboe": null,
+          "ep_reserve_life_years": null,
+          "circular_debt_receivables_pkr_mln": null,
+          "power_ppa_expiry_year": null
+        }
+      }
+    },
+    "AGICR2": {
+      "symbol": "AGICR2",
+      "status": "no_annual_pdf_found",
+      "updated_at_utc": "2026-12-27T16:32:20.388653+00:00"
+    },
+    "AGIC": {
+      "symbol": "AGIC",
+      "company_name": "Askari General Insurance Company Limited",
+      "sector": "Financials",
+      "status": "completed",
+      "period_ended": "2025",
+      "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=273662",
+      "total_pages": 300,
+      "updated_at_utc": "2026-12-27T16:32:16.956497+00:00",
+      "intelligence": {
+        "fiscal_year": "2025-12-31",
+        "reporting_currency": "PKR",
+        "shariah_compliance": {
+          "conventional_debt_pkr_mln": null,
+          "islamic_debt_pkr_mln": null,
+          "total_assets_pkr_mln": null,
+          "non_compliant_investments_pkr_mln": null,
+          "non_compliant_income_pkr_mln": null,
+          "total_revenue_pkr_mln": null,
+          "illiquid_assets_pkr_mln": null,
+          "shariah_disclosed_in_report": true,
+          "computed_kmi_screening": {}
+        },
+        "pattern_of_shareholding": {
+          "sponsors_directors_pct": 60.97,
+          "associated_companies_pct": null,
+          "banks_dfis_pct": 0.0,
+          "mutual_funds_pct": 0.97,
+          "insurance_companies_pct": null,
+          "foreign_investors_pct": 2.69,
+          "general_public_pct": 18.35,
+          "major_shareholders_5pct_plus": [
+            {
+              "name": "Army Welfare Trust",
+              "holding_pct": 60.23
+            },
+            {
+              "name": "Muhammad Iqbal",
+              "holding_pct": 8.06
+            }
+          ]
+        },
+        "capacity_utilization": [],
+        "debt_profile": {
+          "floating_kibor_pct": null,
+          "fixed_subsidized_terf_pct": null,
+          "avg_borrowing_rate_pct": null,
+          "maturity_lt_1y_pkr_mln": null,
+          "maturity_1_to_3y_pkr_mln": null,
+          "maturity_3_to_5y_pkr_mln": null,
+          "maturity_gt_5y_pkr_mln": null
+        },
+        "auditor_governance": {
+          "auditor_firm": "Yousuf Adil Chartered Accountants",
+          "opinion_type": "UNQUALIFIED",
+          "going_concern_warning": false,
+          "emphasis_of_matter": null,
+          "key_audit_matters": [
+            "Revenue Recognition",
+            "Valuation of Claims Liabilities including Provision for Incurred but Not Reported (IBNR) Claims Reserves"
+          ],
+          "is_big4": true
+        },
+        "contingencies_commitments": {
+          "total_contingencies_pkr_mln": null,
+          "tax_gidc_disputes_pkr_mln": null,
+          "total_equity_pkr_mln": null,
+          "capital_commitments_pkr_mln": null,
+          "key_litigation_note": null,
+          "contingency_kind": "CORPORATE_LITIGATION"
+        },
+        "related_party_transactions": {
+          "sales_pkr_mln": null,
+          "purchases_pkr_mln": 32.404,
+          "loans_advances_to_associates_pkr_mln": null,
+          "management_royalty_fees_pkr_mln": null
+        },
+        "energy_and_cost_structure": {
+          "power_fuel_pct_of_cogs": null,
+          "captive_solar_wind_mw": null,
+          "captive_thermal_mw": null,
+          "imported_raw_material_pct": null
+        },
+        "management_outlook": {
+          "tone": "CAUTIOUS",
+          "executive_summary": "In 2025, the Company achieved a record Gross Premium Written of Rs. 7.6 billion and a Profit Before Tax of Rs. 1.14 billion, supported by disciplined underwriting and a successful right issue. The Board remains cautiously optimistic for 2026 amidst heightened geopolitical uncertainties and energy market volatility.",
+          "expansion_projects": [],
+          "growth_catalysts": [
+            "Enhanced underwriting capacity from capital strengthening",
+            "Expansion of health segment and digital initiatives",
+            "Growth in Window Takaful Operations"
+          ],
+          "key_risks": [
+            "Claims volatility from unexpected weather events such as hailstorms and floods",
+            "Geopolitical uncertainties impacting energy markets and supply chains"
+          ]
+        },
+        "sector_kpis": {
+          "bank_car_pct": null,
+          "bank_adr_pct": null,
+          "bank_casa_pct": null,
+          "bank_npl_infection_pct": null,
+          "bank_coverage_pct": null,
+          "ep_reserves_2p_mmboe": null,
+          "ep_reserve_life_years": null,
+          "circular_debt_receivables_pkr_mln": null,
+          "power_ppa_expiry_year": null
+        }
+      }
+    },
+    "AGIL": {
+      "symbol": "AGIL",
+      "company_name": "Agriauto Industries Limited",
+      "sector": "Consumer Discretionary",
+      "status": "completed",
+      "period_ended": "2025",
+      "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=259686",
+      "total_pages": 96,
+      "updated_at_utc": "2026-12-27T16:32:21.745859+00:00",
+      "intelligence": {
+        "fiscal_year": "2025-06-30",
+        "reporting_currency": "PKR",
+        "shariah_compliance": {
+          "conventional_debt_pkr_mln": 873.358,
+          "islamic_debt_pkr_mln": 235.301,
+          "total_assets_pkr_mln": 7096.134,
+          "non_compliant_investments_pkr_mln": null,
+          "non_compliant_income_pkr_mln": null,
+          "total_revenue_pkr_mln": 7762.17,
+          "illiquid_assets_pkr_mln": null,
+          "shariah_disclosed_in_report": true,
+          "computed_kmi_screening": {
+            "debt_to_assets_pct": 12.31,
+            "debt_pass_lt_37": true,
+            "kmi_ratios_passed": 1,
+            "kmi_ratios_evaluated": 1,
+            "shariah_compliant_estimate": true
+          }
+        },
+        "pattern_of_shareholding": {
+          "sponsors_directors_pct": 0.02,
+          "associated_companies_pct": 7.35,
+          "banks_dfis_pct": null,
+          "mutual_funds_pct": 3.59,
+          "insurance_companies_pct": 7.2,
+          "foreign_investors_pct": 35.0,
+          "general_public_pct": 42.24,
+          "major_shareholders_5pct_plus": [
+            {
+              "name": "Thal Limited",
+              "holding_pct": 7.35
+            },
+            {
+              "name": "National Bank of Pakistan",
+              "holding_pct": 5.94
+            },
+            {
+              "name": "Robert Finance Corporation, AG.",
+              "holding_pct": 24.9
+            }
+          ]
+        },
+        "capacity_utilization": [],
+        "debt_profile": {
+          "floating_kibor_pct": null,
+          "fixed_subsidized_terf_pct": null,
+          "avg_borrowing_rate_pct": null,
+          "maturity_lt_1y_pkr_mln": 971.69,
+          "maturity_1_to_3y_pkr_mln": null,
+          "maturity_3_to_5y_pkr_mln": null,
+          "maturity_gt_5y_pkr_mln": null
+        },
+        "auditor_governance": {
+          "auditor_firm": "A.F. Ferguson & Co.",
+          "opinion_type": "UNQUALIFIED",
+          "going_concern_warning": false,
+          "emphasis_of_matter": null,
+          "key_audit_matters": [
+            "Revenue from contracts with customers"
+          ],
+          "is_big4": true
+        },
+        "contingencies_commitments": {
+          "total_contingencies_pkr_mln": null,
+          "tax_gidc_disputes_pkr_mln": null,
+          "total_equity_pkr_mln": 4300.181,
+          "capital_commitments_pkr_mln": 33.65,
+          "key_litigation_note": null,
+          "contingency_kind": "CORPORATE_LITIGATION"
+        },
+        "related_party_transactions": {
+          "sales_pkr_mln": null,
+          "purchases_pkr_mln": null,
+          "loans_advances_to_associates_pkr_mln": null,
+          "management_royalty_fees_pkr_mln": null
+        },
+        "energy_and_cost_structure": {
+          "power_fuel_pct_of_cogs": null,
+          "captive_solar_wind_mw": 2.5,
+          "captive_thermal_mw": null,
+          "imported_raw_material_pct": null
+        },
+        "management_outlook": {
+          "tone": "CAUTIOUS",
+          "executive_summary": "Standalone sales for FY2025 grew by 31% to Rs. 7.76 billion, driven by improved automotive demand and declining interest rates, resulting in a profit after tax of Rs. 95.41 million compared to a loss in the previous year. However, management anticipates significant headwinds ahead due to potential liberalization of imported used vehicles, prompting diversification efforts.",
+          "expansion_projects": [],
+          "growth_catalysts": [
+            "Penetration into the Power Distribution Sector",
+            "Export Orders and Diversification",
+            "Aftermarket segment"
+          ],
+          "key_risks": [
+            "Liberalization of used vehicle imports",
+            "Exchange risk",
+            "Operational and concentration risks"
+          ]
+        },
+        "sector_kpis": {
+          "bank_car_pct": null,
+          "bank_adr_pct": null,
+          "bank_casa_pct": null,
+          "bank_npl_infection_pct": null,
+          "bank_coverage_pct": null,
+          "ep_reserves_2p_mmboe": null,
+          "ep_reserve_life_years": null,
+          "circular_debt_receivables_pkr_mln": null,
+          "power_ppa_expiry_year": null
+        }
+      }
+    },
+    "AGLNCPS": {
+      "symbol": "AGLNCPS",
+      "status": "no_annual_pdf_found",
+      "updated_at_utc": "2026-12-27T16:32:31.026814+00:00"
+    },
+    "AGL": {
+      "symbol": "AGL",
+      "company_name": "Agritech Limited",
+      "sector": "Materials",
+      "status": "completed",
+      "period_ended": "2025",
+      "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=270733",
+      "total_pages": 242,
+      "updated_at_utc": "2026-12-27T16:32:25.611657+00:00",
+      "intelligence": {
+        "fiscal_year": "2025",
+        "reporting_currency": "PKR",
+        "shariah_compliance": {
+          "conventional_debt_pkr_mln": null,
+          "islamic_debt_pkr_mln": null,
+          "total_assets_pkr_mln": null,
+          "non_compliant_investments_pkr_mln": null,
+          "non_compliant_income_pkr_mln": null,
+          "total_revenue_pkr_mln": null,
+          "illiquid_assets_pkr_mln": null,
+          "shariah_disclosed_in_report": true,
+          "computed_kmi_screening": {}
+        },
+        "pattern_of_shareholding": {
+          "sponsors_directors_pct": null,
+          "associated_companies_pct": null,
+          "banks_dfis_pct": null,
+          "mutual_funds_pct": null,
+          "insurance_companies_pct": null,
+          "foreign_investors_pct": null,
+          "general_public_pct": null,
+          "major_shareholders_5pct_plus": []
+        },
+        "capacity_utilization": [
+          {
+            "product": "Urea",
+            "unit": "Metric Tons",
+            "installed_capacity": null,
+            "actual_production": null,
+            "prior_year_production": null,
+            "utilization_pct": null,
+            "shortfall_reason": null
+          },
+          {
+            "product": "SSP",
+            "unit": "Metric Tons",
+            "installed_capacity": null,
+            "actual_production": null,
+            "prior_year_production": null,
+            "utilization_pct": null,
+            "shortfall_reason": null
+          }
+        ],
+        "debt_profile": {
+          "floating_kibor_pct": null,
+          "fixed_subsidized_terf_pct": null,
+          "avg_borrowing_rate_pct": null,
+          "maturity_lt_1y_pkr_mln": null,
+          "maturity_1_to_3y_pkr_mln": null,
+          "maturity_3_to_5y_pkr_mln": null,
+          "maturity_gt_5y_pkr_mln": null
+        },
+        "auditor_governance": {
+          "auditor_firm": "Grant Thornton Anjum Rahman",
+          "opinion_type": "UNKNOWN",
+          "going_concern_warning": false,
+          "emphasis_of_matter": null,
+          "key_audit_matters": [],
+          "is_big4": false
+        },
+        "contingencies_commitments": {
+          "total_contingencies_pkr_mln": null,
+          "tax_gidc_disputes_pkr_mln": null,
+          "total_equity_pkr_mln": null,
+          "capital_commitments_pkr_mln": null,
+          "key_litigation_note": null,
+          "contingency_kind": "CORPORATE_LITIGATION"
+        },
+        "related_party_transactions": {
+          "sales_pkr_mln": null,
+          "purchases_pkr_mln": null,
+          "loans_advances_to_associates_pkr_mln": null,
+          "management_royalty_fees_pkr_mln": null
+        },
+        "energy_and_cost_structure": {
+          "power_fuel_pct_of_cogs": null,
+          "captive_solar_wind_mw": null,
+          "captive_thermal_mw": null,
+          "imported_raw_material_pct": null
+        },
+        "management_outlook": {
+          "tone": "NEUTRAL",
+          "executive_summary": "Agritech Limited continues its transformation journey as a diversified fertilizer manufacturer focusing on operational enhancements and sustainability. Plant revamps and efficiency initiatives are underway to optimize production and support national food security.",
+          "expansion_projects": [
+            {
+              "project": "Ammonia revamps feasibility (KBR) and Urea capacity energy efficiency revamps (Stamicarbon)",
+              "expected_year": null,
+              "capex_pkr_mln": null
+            }
+          ],
+          "growth_catalysts": [
+            "Ammonia and Urea capacity/energy efficiency revamps",
+            "Strategic coordination with FFC for distribution efficiencies"
+          ],
+          "key_risks": [
+            "Market competition and external macroeconomic pressures"
+          ]
+        },
+        "sector_kpis": {
+          "bank_car_pct": null,
+          "bank_adr_pct": null,
+          "bank_casa_pct": null,
+          "bank_npl_infection_pct": null,
+          "bank_coverage_pct": null,
+          "ep_reserves_2p_mmboe": null,
+          "ep_reserve_life_years": null,
+          "circular_debt_receivables_pkr_mln": null,
+          "power_ppa_expiry_year": null
+        }
+      }
+    },
+    "AGSML": {
+      "symbol": "AGSML",
+      "status": "scanned_pdf",
+      "period_ended": "2025",
+      "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=268366",
+      "total_pages": 56,
+      "updated_at_utc": "2026-12-27T16:32:32.968406+00:00"
+    },
+    "AGTL": {
+      "symbol": "AGTL",
+      "company_name": "Al-Ghazi Tractors Limited",
+      "sector": "Industrials",
+      "status": "completed",
+      "period_ended": "2025",
+      "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=273411",
+      "total_pages": 144,
+      "updated_at_utc": "2026-12-27T16:32:35.708146+00:00",
+      "intelligence": {
+        "fiscal_year": "2025-12-31",
+        "reporting_currency": "PKR",
+        "shariah_compliance": {
+          "conventional_debt_pkr_mln": 0.0,
+          "islamic_debt_pkr_mln": 0.0,
+          "total_assets_pkr_mln": 18894.282,
+          "non_compliant_investments_pkr_mln": null,
+          "non_compliant_income_pkr_mln": 16.442,
+          "total_revenue_pkr_mln": 20371.056,
+          "illiquid_assets_pkr_mln": null,
+          "shariah_disclosed_in_report": true,
+          "computed_kmi_screening": {
+            "debt_to_assets_pct": 0.0,
+            "debt_pass_lt_37": true,
+            "non_compliant_income_to_rev_pct": 0.08,
+            "income_pass_lt_5": true,
+            "dividend_purification_pct": 0.08,
+            "kmi_ratios_passed": 2,
+            "kmi_ratios_evaluated": 2,
+            "shariah_compliant_estimate": true
+          }
+        },
+        "pattern_of_shareholding": {
+          "sponsors_directors_pct": 0.01,
+          "associated_companies_pct": 93.19,
+          "banks_dfis_pct": 0.01,
+          "mutual_funds_pct": 0.0,
+          "insurance_companies_pct": 0.08,
+          "foreign_investors_pct": null,
+          "general_public_pct": 5.28,
+          "major_shareholders_5pct_plus": [
+            {
+              "name": "Al-Futtaim Industries Company (LLC)",
+              "holding_pct": 50.02
+            },
+            {
+              "name": "CNH Industrial N.V.",
+              "holding_pct": 43.17
+            }
+          ]
+        },
+        "capacity_utilization": [
+          {
+            "product": "Tractors",
+            "unit": "units",
+            "installed_capacity": 30000,
+            "actual_production": 8277,
+            "prior_year_production": 14069,
+            "utilization_pct": 27.59,
+            "shortfall_reason": "Actual production of tractors varies in line with the market demand."
+          }
+        ],
+        "debt_profile": {
+          "floating_kibor_pct": null,
+          "fixed_subsidized_terf_pct": null,
+          "avg_borrowing_rate_pct": null,
+          "maturity_lt_1y_pkr_mln": 0.0,
+          "maturity_1_to_3y_pkr_mln": 0.0,
+          "maturity_3_to_5y_pkr_mln": 0.0,
+          "maturity_gt_5y_pkr_mln": 0.0
+        },
+        "auditor_governance": {
+          "auditor_firm": null,
+          "opinion_type": "UNKNOWN",
+          "going_concern_warning": false,
+          "emphasis_of_matter": null,
+          "key_audit_matters": [],
+          "is_big4": false
+        },
+        "contingencies_commitments": {
+          "total_contingencies_pkr_mln": null,
+          "tax_gidc_disputes_pkr_mln": null,
+          "total_equity_pkr_mln": 10534.738,
+          "capital_commitments_pkr_mln": 40.17,
+          "key_litigation_note": "Competition Commission of Pakistan proceedings and show cause notices regarding competition act and customs duty disputes.",
+          "contingency_kind": "CORPORATE_LITIGATION"
+        },
+        "related_party_transactions": {
+          "sales_pkr_mln": null,
+          "purchases_pkr_mln": null,
+          "loans_advances_to_associates_pkr_mln": null,
+          "management_royalty_fees_pkr_mln": 174.019
+        },
+        "energy_and_cost_structure": {
+          "power_fuel_pct_of_cogs": 0.58,
+          "captive_solar_wind_mw": null,
+          "captive_thermal_mw": null,
+          "imported_raw_material_pct": null
+        },
+        "management_outlook": {
+          "tone": "CAUTIOUS",
+          "executive_summary": "Revenues and operations remain aligned with market demand, agricultural policies, and government support like the Green Tractor Program. The company maintains adequate liquidity and focuses on operational efficiency, inventory planning, and cost optimization.",
+          "expansion_projects": [],
+          "growth_catalysts": [
+            "Farm mechanization trends",
+            "Replacement demand",
+            "Government agricultural policies and support programs"
+          ],
+          "key_risks": [
+            "Input cost volatility",
+            "Interest rate movements",
+            "Exchange rate fluctuations",
+            "Supply chain stability"
+          ]
+        },
+        "sector_kpis": {
+          "bank_car_pct": null,
+          "bank_adr_pct": null,
+          "bank_casa_pct": null,
+          "bank_npl_infection_pct": null,
+          "bank_coverage_pct": null,
+          "ep_reserves_2p_mmboe": null,
+          "ep_reserve_life_years": null,
+          "circular_debt_receivables_pkr_mln": null,
+          "power_ppa_expiry_year": null
+        }
+      }
+    },
+    "AHL": {
+      "symbol": "AHL",
+      "company_name": "Arif Habib Limited",
+      "sector": "Financials",
+      "status": "completed",
+      "period_ended": "2025",
+      "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=260582",
+      "total_pages": 265,
+      "updated_at_utc": "2026-12-27T16:32:38.493361+00:00",
+      "intelligence": {
+        "fiscal_year": "2025-06-30",
+        "reporting_currency": "PKR",
+        "shariah_compliance": {
+          "conventional_debt_pkr_mln": null,
+          "islamic_debt_pkr_mln": null,
+          "total_assets_pkr_mln": 7177.154031,
+          "non_compliant_investments_pkr_mln": null,
+          "non_compliant_income_pkr_mln": null,
+          "total_revenue_pkr_mln": 1537.003012,
+          "illiquid_assets_pkr_mln": null,
+          "shariah_disclosed_in_report": true,
+          "computed_kmi_screening": {}
+        },
+        "pattern_of_shareholding": {
+          "sponsors_directors_pct": 3.93,
+          "associated_companies_pct": 74.32,
+          "banks_dfis_pct": 0.08,
+          "mutual_funds_pct": null,
+          "insurance_companies_pct": 0.05,
+          "foreign_investors_pct": null,
+          "general_public_pct": 19.88,
+          "major_shareholders_5pct_plus": [
+            {
+              "name": "ARIF HABIB CORPORATION LIMITED",
+              "holding_pct": 74.32
+            }
+          ]
+        },
+        "capacity_utilization": [],
+        "debt_profile": {
+          "floating_kibor_pct": 100.0,
+          "fixed_subsidized_terf_pct": null,
+          "avg_borrowing_rate_pct": null,
+          "maturity_lt_1y_pkr_mln": 861.773903,
+          "maturity_1_to_3y_pkr_mln": null,
+          "maturity_3_to_5y_pkr_mln": null,
+          "maturity_gt_5y_pkr_mln": null
+        },
+        "auditor_governance": {
+          "auditor_firm": "RAHMAN SARFARAZ RAHIM IQBAL RAFIQ",
+          "opinion_type": "UNQUALIFIED",
+          "going_concern_warning": false,
+          "emphasis_of_matter": null,
+          "key_audit_matters": [],
+          "is_big4": false
+        },
+        "contingencies_commitments": {
+          "total_contingencies_pkr_mln": 49.988,
+          "tax_gidc_disputes_pkr_mln": 49.988,
+          "total_equity_pkr_mln": 1925.743728,
+          "capital_commitments_pkr_mln": null,
+          "key_litigation_note": "The Company has been contesting a demand of Rs. 49.988 million raised against its non-taxable services vide order issued on September 12, 2014 by the Assistant Commissioner, Sindh Revenue Board.",
+          "contingency_kind": "CORPORATE_LITIGATION",
+          "contingencies_to_equity_pct": 2.6
+        },
+        "related_party_transactions": {
+          "sales_pkr_mln": null,
+          "purchases_pkr_mln": null,
+          "loans_advances_to_associates_pkr_mln": null,
+          "management_royalty_fees_pkr_mln": null
+        },
+        "energy_and_cost_structure": {
+          "power_fuel_pct_of_cogs": null,
+          "captive_solar_wind_mw": null,
+          "captive_thermal_mw": null,
+          "imported_raw_material_pct": null
+        },
+        "management_outlook": {
+          "tone": "CAUTIOUS",
+          "executive_summary": "Arif Habib Limited navigated macroeconomic challenges including inflation, currency volatility, and high interest rates during the year. The company remains focused on leveraging capital market reforms and expanding its advisory, wealth management, and fintech-driven solutions.",
+          "expansion_projects": [],
+          "growth_catalysts": [
+            "Growing investor base in Pakistan with increasing interest in capital markets",
+            "Expansion potential in advisory, wealth management and fintech-driven solutions",
+            "Government focus on privatization and capital market reforms",
+            "Rising demand for Shariah-compliant financial products"
+          ],
+          "key_risks": [
+            "Macro economic challenges including inflation, currency volatility and high interest rates",
+            "Regulatory changes and compliance costs impacting operations",
+            "Political and economic instability affecting investor confidence",
+            "Cybersecurity risks associated with digitization of financial services"
+          ]
+        },
+        "sector_kpis": {
+          "bank_car_pct": null,
+          "bank_adr_pct": null,
+          "bank_casa_pct": null,
+          "bank_npl_infection_pct": null,
+          "bank_coverage_pct": null,
+          "ep_reserves_2p_mmboe": null,
+          "ep_reserve_life_years": null,
+          "circular_debt_receivables_pkr_mln": null,
+          "power_ppa_expiry_year": null
+        }
+      }
+    },
+    "AHTM": {
+      "symbol": "AHTM",
+      "company_name": "Ahmad Hassan Textile Mills Limited",
+      "sector": "Unknown",
+      "status": "completed",
+      "period_ended": "2025",
+      "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261885",
+      "total_pages": 70,
+      "updated_at_utc": "2026-12-27T16:32:44.291317+00:00",
+      "intelligence": {
+        "fiscal_year": "2025-06-30",
+        "reporting_currency": "PKR",
+        "shariah_compliance": {
+          "conventional_debt_pkr_mln": null,
+          "islamic_debt_pkr_mln": null,
+          "total_assets_pkr_mln": 4455.886,
+          "non_compliant_investments_pkr_mln": null,
+          "non_compliant_income_pkr_mln": null,
+          "total_revenue_pkr_mln": 5626.432,
+          "illiquid_assets_pkr_mln": null,
+          "shariah_disclosed_in_report": true,
+          "computed_kmi_screening": {}
+        },
+        "pattern_of_shareholding": {
+          "sponsors_directors_pct": null,
+          "associated_companies_pct": null,
+          "banks_dfis_pct": null,
+          "mutual_funds_pct": null,
+          "insurance_companies_pct": null,
+          "foreign_investors_pct": null,
+          "general_public_pct": 31.0641,
+          "major_shareholders_5pct_plus": [
+            {
+              "name": "MUHAMMAD HARIS",
+              "holding_pct": 30.3666
+            },
+            {
+              "name": "TRUSTEE NATIONAL BANK OF PAKISTAN EMPLOYEES PENSION FUND",
+              "holding_pct": 10.7774
+            },
+            {
+              "name": "MR. HASEEB HARIS MUGHAL",
+              "holding_pct": 6.8733
+            },
+            {
+              "name": "MIAN MUHAMMAD JAVED",
+              "holding_pct": 6.1547
+            }
+          ]
+        },
+        "capacity_utilization": [
+          {
+            "product": "Fabric",
+            "unit": "Sq Mtrs (000)",
+            "installed_capacity": 59824.309,
+            "actual_production": 46386.677,
+            "prior_year_production": 33644.08,
+            "utilization_pct": null,
+            "shortfall_reason": "Under utilization of capacities is due to various factors including availability of raw material and stoppages due to repair and maintenance."
+          }
+        ],
+        "debt_profile": {
+          "floating_kibor_pct": null,
+          "fixed_subsidized_terf_pct": null,
+          "avg_borrowing_rate_pct": null,
+          "maturity_lt_1y_pkr_mln": 129.667,
+          "maturity_1_to_3y_pkr_mln": null,
+          "maturity_3_to_5y_pkr_mln": null,
+          "maturity_gt_5y_pkr_mln": null
+        },
+        "auditor_governance": {
+          "auditor_firm": "Crowe Hussain Chaudhry & Co.",
+          "opinion_type": "UNQUALIFIED",
+          "going_concern_warning": false,
+          "emphasis_of_matter": null,
+          "key_audit_matters": [
+            "Revenue recognition"
+          ],
+          "is_big4": false
+        },
+        "contingencies_commitments": {
+          "total_contingencies_pkr_mln": null,
+          "tax_gidc_disputes_pkr_mln": null,
+          "total_equity_pkr_mln": 2392.708,
+          "capital_commitments_pkr_mln": null,
+          "key_litigation_note": "The Deputy Commissioner Inland Revenue raised a demand for tax year 2011 and sales tax matters, which are currently pending adjudication at appellate forums.",
+          "contingency_kind": "CORPORATE_LITIGATION"
+        },
+        "related_party_transactions": {
+          "sales_pkr_mln": null,
+          "purchases_pkr_mln": null,
+          "loans_advances_to_associates_pkr_mln": null,
+          "management_royalty_fees_pkr_mln": null
+        },
+        "energy_and_cost_structure": {
+          "power_fuel_pct_of_cogs": null,
+          "captive_solar_wind_mw": 2.776,
+          "captive_thermal_mw": null,
+          "imported_raw_material_pct": null
+        },
+        "management_outlook": {
+          "tone": "CAUTIOUS",
+          "executive_summary": "The Company delivered a satisfactory financial performance during FY2025 with higher sales revenue and improved gross profit margins. However, future outlook remains challenging due to high public debt, volatile global energy prices, and structural shifts in power tariffs.",
+          "expansion_projects": [
+            {
+              "project": "Construction of go-down, purchase of looms, sizing unit and other machinery",
+              "expected_year": null,
+              "capex_pkr_mln": 750.0
+            }
+          ],
+          "growth_catalysts": [
+            "Commissioning of solar project to reduce electricity costs",
+            "Proposed CAPEX and BMR plan to enhance manufacturing capacity"
+          ],
+          "key_risks": [
+            "High global energy prices and interest rates",
+            "Imposition of Captive Power Levy making natural gas non-feasible",
+            "Weaker global demand and geopolitical tensions"
+          ]
+        },
+        "sector_kpis": {
+          "bank_car_pct": null,
+          "bank_adr_pct": null,
+          "bank_casa_pct": null,
+          "bank_npl_infection_pct": null,
+          "bank_coverage_pct": null,
+          "ep_reserves_2p_mmboe": null,
+          "ep_reserve_life_years": null,
+          "circular_debt_receivables_pkr_mln": null,
+          "power_ppa_expiry_year": null
+        }
+      }
+    },
+    "AKDHL": {
+      "symbol": "AKDHL",
+      "company_name": "AKD Hospitality Limited",
+      "sector": "Unknown",
+      "status": "completed",
+      "period_ended": "2025",
+      "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261602",
+      "total_pages": 122,
+      "updated_at_utc": "2026-12-27T16:32:49.415353+00:00",
+      "intelligence": {
+        "fiscal_year": "2025-06-30",
+        "reporting_currency": "PKR",
+        "shariah_compliance": {
+          "conventional_debt_pkr_mln": null,
+          "islamic_debt_pkr_mln": null,
+          "total_assets_pkr_mln": null,
+          "non_compliant_investments_pkr_mln": null,
+          "non_compliant_income_pkr_mln": null,
+          "total_revenue_pkr_mln": null,
+          "illiquid_assets_pkr_mln": null,
+          "shariah_disclosed_in_report": false,
+          "computed_kmi_screening": {}
+        },
+        "pattern_of_shareholding": {
+          "sponsors_directors_pct": 0.72,
+          "associated_companies_pct": 57.26,
+          "banks_dfis_pct": 0.02,
+          "mutual_funds_pct": null,
+          "insurance_companies_pct": 0.01,
+          "foreign_investors_pct": null,
+          "general_public_pct": 31.0,
+          "major_shareholders_5pct_plus": [
+            {
+              "name": "Aqeel Karim Dhedhi",
+              "holding_pct": 29.85
+            },
+            {
+              "name": "AKD Securities Limited",
+              "holding_pct": 12.22
+            },
+            {
+              "name": "Yasmeen Dhedhi",
+              "holding_pct": 5.21
+            },
+            {
+              "name": "Aqeel Karim Dhedhi Securities – Staff Provident Fund",
+              "holding_pct": 9.93
+            }
+          ]
+        },
+        "capacity_utilization": [],
+        "debt_profile": {
+          "floating_kibor_pct": null,
+          "fixed_subsidized_terf_pct": null,
+          "avg_borrowing_rate_pct": null,
+          "maturity_lt_1y_pkr_mln": null,
+          "maturity_1_to_3y_pkr_mln": null,
+          "maturity_3_to_5y_pkr_mln": null,
+          "maturity_gt_5y_pkr_mln": null
+        },
+        "auditor_governance": {
+          "auditor_firm": null,
+          "opinion_type": "UNKNOWN",
+          "going_concern_warning": true,
+          "emphasis_of_matter": null,
+          "key_audit_matters": [],
+          "is_big4": false
+        },
+        "contingencies_commitments": {
+          "total_contingencies_pkr_mln": null,
+          "tax_gidc_disputes_pkr_mln": null,
+          "total_equity_pkr_mln": null,
+          "capital_commitments_pkr_mln": null,
+          "key_litigation_note": null,
+          "contingency_kind": "CORPORATE_LITIGATION"
+        },
+        "related_party_transactions": {
+          "sales_pkr_mln": null,
+          "purchases_pkr_mln": null,
+          "loans_advances_to_associates_pkr_mln": null,
+          "management_royalty_fees_pkr_mln": null
+        },
+        "energy_and_cost_structure": {
+          "power_fuel_pct_of_cogs": null,
+          "captive_solar_wind_mw": null,
+          "captive_thermal_mw": null,
+          "imported_raw_material_pct": null
+        },
+        "management_outlook": {
+          "tone": "CAUTIOUS",
+          "executive_summary": "The company navigates macroeconomic uncertainties, high energy and fuel tariffs, and inflation that impact consumer purchasing power and tourism. Despite these challenges, management is exploring new tourism destinations and projects near populated cities to safeguard shareholder interests.",
+          "expansion_projects": [
+            {
+              "project": "Hotels or resorts in Northern Areas and Coastal Belt",
+              "expected_year": null,
+              "capex_pkr_mln": null
+            },
+            {
+              "project": "Large project near Karachi",
+              "expected_year": null,
+              "capex_pkr_mln": null
+            }
+          ],
+          "growth_catalysts": [
+            "Stability in policy rate by SBP",
+            "Easing inflationary pressures",
+            "IMF program support for FY-26"
+          ],
+          "key_risks": [
+            "High energy and fuel tariffs",
+            "Political polarization and law and order",
+            "Increase in cost of consumables and inflation"
+          ]
+        },
+        "sector_kpis": {
+          "bank_car_pct": null,
+          "bank_adr_pct": null,
+          "bank_casa_pct": null,
+          "bank_npl_infection_pct": null,
+          "bank_coverage_pct": null,
+          "ep_reserves_2p_mmboe": null,
+          "ep_reserve_life_years": null,
+          "circular_debt_receivables_pkr_mln": null,
+          "power_ppa_expiry_year": null
+        }
+      }
+    },
+    "AKGL": {
+      "symbol": "AKGL",
+      "status": "scanned_pdf",
+      "period_ended": "2025",
+      "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=262023",
+      "total_pages": 74,
+      "updated_at_utc": "2026-12-27T16:32:58.848124+00:00"
+    },
+    "AKDSL": {
+      "symbol": "AKDSL",
+      "company_name": "AKD Securities Limited",
+      "sector": "Financials",
+      "status": "completed",
+      "period_ended": "2025",
+      "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261327",
+      "total_pages": 96,
+      "updated_at_utc": "2026-12-27T16:32:54.476436+00:00",
+      "intelligence": {
+        "fiscal_year": "2025-06-30",
+        "reporting_currency": "PKR",
+        "shariah_compliance": {
+          "conventional_debt_pkr_mln": null,
+          "islamic_debt_pkr_mln": null,
+          "total_assets_pkr_mln": 20044.766072,
+          "non_compliant_investments_pkr_mln": null,
+          "non_compliant_income_pkr_mln": null,
+          "total_revenue_pkr_mln": 5451.928209,
+          "illiquid_assets_pkr_mln": null,
+          "shariah_disclosed_in_report": false,
+          "computed_kmi_screening": {}
+        },
+        "pattern_of_shareholding": {
+          "sponsors_directors_pct": null,
+          "associated_companies_pct": 95.8719,
+          "banks_dfis_pct": 4.1183,
+          "mutual_funds_pct": null,
+          "insurance_companies_pct": null,
+          "foreign_investors_pct": null,
+          "general_public_pct": null,
+          "major_shareholders_5pct_plus": [
+            {
+              "name": "AKD Group Holdings (Private) Limited",
+              "holding_pct": 95.8719
+            }
+          ]
+        },
+        "capacity_utilization": [],
+        "debt_profile": {
+          "floating_kibor_pct": null,
+          "fixed_subsidized_terf_pct": null,
+          "avg_borrowing_rate_pct": null,
+          "maturity_lt_1y_pkr_mln": 445.997918,
+          "maturity_1_to_3y_pkr_mln": null,
+          "maturity_3_to_5y_pkr_mln": null,
+          "maturity_gt_5y_pkr_mln": null
+        },
+        "auditor_governance": {
+          "auditor_firm": "RSM Avais Hyder Liaquat Nauman, Chartered Accountants",
+          "opinion_type": "UNQUALIFIED",
+          "going_concern_warning": false,
+          "emphasis_of_matter": null,
+          "key_audit_matters": [],
+          "is_big4": false
+        },
+        "contingencies_commitments": {
+          "total_contingencies_pkr_mln": null,
+          "tax_gidc_disputes_pkr_mln": 17.39,
+          "total_equity_pkr_mln": 11993.997365,
+          "capital_commitments_pkr_mln": null,
+          "key_litigation_note": "Tax year 2013 amended assessment order raised a demand of Rs 17.39 million, currently pending before ATIR.",
+          "contingency_kind": "CORPORATE_LITIGATION"
+        },
+        "related_party_transactions": {
+          "sales_pkr_mln": null,
+          "purchases_pkr_mln": null,
+          "loans_advances_to_associates_pkr_mln": 843.840095,
+          "management_royalty_fees_pkr_mln": null
+        },
+        "energy_and_cost_structure": {
+          "power_fuel_pct_of_cogs": null,
+          "captive_solar_wind_mw": null,
+          "captive_thermal_mw": null,
+          "imported_raw_material_pct": null
+        },
+        "management_outlook": {
+          "tone": "BULLISH",
+          "executive_summary": "Operating revenue increased by 54% YoY to PKR 1,954 million, driven by strong growth across brokerage segments, while earnings per share rose significantly to 5.66. The outlook remains positive supported by potential GDP growth, easing inflation, and anticipated single-digit interest rates in FY26.",
+          "expansion_projects": [],
+          "growth_catalysts": [
+            "Real GDP growth expected to reach true potential",
+            "Supportive SBP target range for inflation",
+            "Export diversification and IT exports growth"
+          ],
+          "key_risks": [
+            "Geopolitical tensions and tariff-related uncertainties",
+            "Inflationary trends impacting operating costs"
+          ]
+        },
+        "sector_kpis": {
+          "bank_car_pct": null,
+          "bank_adr_pct": null,
+          "bank_casa_pct": null,
+          "bank_npl_infection_pct": null,
+          "bank_coverage_pct": null,
+          "ep_reserves_2p_mmboe": null,
+          "ep_reserve_life_years": null,
+          "circular_debt_receivables_pkr_mln": null,
+          "power_ppa_expiry_year": null
+        }
+      }
+    },
+    "ALAC": {
+      "symbol": "ALAC",
+      "status": "scanned_pdf",
+      "period_ended": "2025",
+      "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=273794",
+      "total_pages": 149,
+      "updated_at_utc": "2026-12-27T16:33:02.722803+00:00"
+    },
+    "AMBL": {
+      "symbol": "AMBL",
+      "status": "scanned_pdf",
+      "period_ended": "2025",
+      "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=272063",
+      "total_pages": 86,
+      "updated_at_utc": "2026-12-27T16:33:19.935196+00:00"
+    },
+    "ALTN": {
+      "symbol": "ALTN",
+      "company_name": "Altern Energy Limited",
+      "sector": "Utilities",
+      "status": "completed",
+      "period_ended": "2025",
+      "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=260926",
+      "total_pages": 148,
+      "updated_at_utc": "2026-12-27T16:33:11.047394+00:00",
+      "intelligence": {
+        "fiscal_year": "2025-06-30",
+        "reporting_currency": "PKR",
+        "shariah_compliance": {
+          "conventional_debt_pkr_mln": null,
+          "islamic_debt_pkr_mln": null,
+          "total_assets_pkr_mln": 4476.49,
+          "non_compliant_investments_pkr_mln": null,
+          "non_compliant_income_pkr_mln": null,
+          "total_revenue_pkr_mln": null,
+          "illiquid_assets_pkr_mln": null,
+          "shariah_disclosed_in_report": false,
+          "computed_kmi_screening": {}
+        },
+        "pattern_of_shareholding": {
+          "sponsors_directors_pct": 0.0069,
+          "associated_companies_pct": 58.1835,
+          "banks_dfis_pct": 0.0,
+          "mutual_funds_pct": 0.0,
+          "insurance_companies_pct": 0.0,
+          "foreign_investors_pct": 17.2567,
+          "general_public_pct": 17.1511,
+          "major_shareholders_5pct_plus": [
+            {
+              "name": "DEL Power (Private) Limited (CDC)",
+              "holding_pct": 58.1752
+            },
+            {
+              "name": "Saudi Arabian Construction & Repair Co. Ltd.",
+              "holding_pct": 17.0535
+            },
+            {
+              "name": "Crescent Steel and Allied Products Ltd. (CDC)",
+              "holding_pct": 5.7351
+            }
+          ]
+        },
+        "capacity_utilization": [
+          {
+            "product": "Electricity",
+            "unit": "MWh",
+            "installed_capacity": 250356.0,
+            "actual_production": 0.0,
+            "prior_year_production": 0.0,
+            "utilization_pct": 0.0,
+            "shortfall_reason": "Nil dispatch demand from CPPA and RLNG supply on as-and-when available basis"
+          }
+        ],
+        "debt_profile": {
+          "floating_kibor_pct": null,
+          "fixed_subsidized_terf_pct": null,
+          "avg_borrowing_rate_pct": null,
+          "maturity_lt_1y_pkr_mln": null,
+          "maturity_1_to_3y_pkr_mln": null,
+          "maturity_3_to_5y_pkr_mln": null,
+          "maturity_gt_5y_pkr_mln": null
+        },
+        "auditor_governance": {
+          "auditor_firm": "Grant Thornton Anjum Rahman, Chartered Accountants",
+          "opinion_type": "UNQUALIFIED",
+          "going_concern_warning": true,
+          "emphasis_of_matter": null,
+          "key_audit_matters": [],
+          "is_big4": false
+        },
+        "contingencies_commitments": {
+          "total_contingencies_pkr_mln": 183.14,
+          "tax_gidc_disputes_pkr_mln": 183.14,
+          "total_equity_pkr_mln": 3867.462,
+          "capital_commitments_pkr_mln": null,
+          "key_litigation_note": "Tax authorities raised demands for input sales tax apportionment, minimum tax on capacity price, and late filing penalties, which are pending adjudication in appellate courts.",
+          "contingency_kind": "CORPORATE_LITIGATION",
+          "contingencies_to_equity_pct": 4.74
+        },
+        "related_party_transactions": {
+          "sales_pkr_mln": null,
+          "purchases_pkr_mln": null,
+          "loans_advances_to_associates_pkr_mln": null,
+          "management_royalty_fees_pkr_mln": null
+        },
+        "energy_and_cost_structure": {
+          "power_fuel_pct_of_cogs": null,
+          "captive_solar_wind_mw": null,
+          "captive_thermal_mw": 32.0,
+          "imported_raw_material_pct": null
+        },
+        "management_outlook": {
+          "tone": "CAUTIOUS",
+          "executive_summary": "The company faces continued operational and financial challenges due to nil dispatch demand and has initiated the process for early termination of its Power Purchase Agreement. Going concern status is maintained supported by expected future dividend inflows from subsidiary Rousch Power.",
+          "expansion_projects": [],
+          "growth_catalysts": [
+            "Future dividend income from subsidiary Rousch (Pakistan) Power Limited"
+          ],
+          "key_risks": [
+            "Nil dispatch demand from CPPA leading to zero operational revenue",
+            "Uncertainty regarding resolution of early PPA retirement with the Government"
+          ]
+        },
+        "sector_kpis": {
+          "bank_car_pct": null,
+          "bank_adr_pct": null,
+          "bank_casa_pct": null,
+          "bank_npl_infection_pct": null,
+          "bank_coverage_pct": null,
+          "ep_reserves_2p_mmboe": null,
+          "ep_reserve_life_years": null,
+          "circular_debt_receivables_pkr_mln": 0.0,
+          "power_ppa_expiry_year": 2031
+        }
+      }
+    },
+    "AMSL": {
+      "symbol": "AMSL",
+      "status": "no_annual_pdf_found",
+      "updated_at_utc": "2026-12-27T16:33:23.412071+00:00"
+    },
+    "AMTEX": {
+      "symbol": "AMTEX",
+      "company_name": "Amtex Limited",
+      "sector": "Unknown",
+      "status": "completed",
+      "period_ended": "2025",
+      "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261814",
+      "total_pages": 87,
+      "updated_at_utc": "2026-12-27T16:33:24.010082+00:00",
+      "intelligence": {
+        "fiscal_year": "2025-06-30",
+        "reporting_currency": "PKR",
+        "shariah_compliance": {
+          "conventional_debt_pkr_mln": null,
+          "islamic_debt_pkr_mln": null,
+          "total_assets_pkr_mln": 3540.08419,
+          "non_compliant_investments_pkr_mln": null,
+          "non_compliant_income_pkr_mln": 88.079864,
+          "total_revenue_pkr_mln": null,
+          "illiquid_assets_pkr_mln": null,
+          "shariah_disclosed_in_report": true,
+          "computed_kmi_screening": {}
+        },
+        "pattern_of_shareholding": {
+          "sponsors_directors_pct": 59.73,
+          "associated_companies_pct": 0.0,
+          "banks_dfis_pct": 8.93,
+          "mutual_funds_pct": 0.29,
+          "insurance_companies_pct": 0.0,
+          "foreign_investors_pct": 0.0,
+          "general_public_pct": 22.04,
+          "major_shareholders_5pct_plus": [
+            {
+              "name": "Mr. Khurram Iftikhar",
+              "holding_pct": 19.89
+            },
+            {
+              "name": "Mr. Shahzad Iftikhar",
+              "holding_pct": 21.24
+            },
+            {
+              "name": "Mr. Nadeem Iftikhar",
+              "holding_pct": 18.6
+            },
+            {
+              "name": "EMPLOYEES OLD-AGE BENEFITS INSTITUTION",
+              "holding_pct": 8.69
+            },
+            {
+              "name": "NATIONAL BANK OF PAKISTAN",
+              "holding_pct": 8.93
+            }
+          ]
+        },
+        "capacity_utilization": [
+          {
+            "product": "Dyeing and finishing",
+            "unit": "Mt.",
+            "installed_capacity": 43159.0,
+            "actual_production": null,
+            "prior_year_production": null,
+            "utilization_pct": null,
+            "shortfall_reason": null
+          },
+          {
+            "product": "Coating & Flocking",
+            "unit": "Mt.",
+            "installed_capacity": 960.0,
+            "actual_production": null,
+            "prior_year_production": null,
+            "utilization_pct": null,
+            "shortfall_reason": null
+          }
+        ],
+        "debt_profile": {
+          "floating_kibor_pct": null,
+          "fixed_subsidized_terf_pct": null,
+          "avg_borrowing_rate_pct": null,
+          "maturity_lt_1y_pkr_mln": null,
+          "maturity_1_to_3y_pkr_mln": null,
+          "maturity_3_to_5y_pkr_mln": null,
+          "maturity_gt_5y_pkr_mln": null
+        },
+        "auditor_governance": {
+          "auditor_firm": "M/s Zahid Jamil & Company, Chartered Accountants",
+          "opinion_type": "UNKNOWN",
+          "going_concern_warning": true,
+          "emphasis_of_matter": null,
+          "key_audit_matters": [],
+          "is_big4": false
+        },
+        "contingencies_commitments": {
+          "total_contingencies_pkr_mln": null,
+          "tax_gidc_disputes_pkr_mln": null,
+          "total_equity_pkr_mln": -8584.816531,
+          "capital_commitments_pkr_mln": null,
+          "key_litigation_note": "Company is in litigation with SNGPL and certain banks/financial institutions have filed suits against the company for recovery of financing and markup.",
+          "contingency_kind": "CORPORATE_LITIGATION"
+        },
+        "related_party_transactions": {
+          "sales_pkr_mln": 133.14067,
+          "purchases_pkr_mln": null,
+          "loans_advances_to_associates_pkr_mln": 138.0,
+          "management_royalty_fees_pkr_mln": null
+        },
+        "energy_and_cost_structure": {
+          "power_fuel_pct_of_cogs": null,
+          "captive_solar_wind_mw": null,
+          "captive_thermal_mw": null,
+          "imported_raw_material_pct": null
+        },
+        "management_outlook": {
+          "tone": "CAUTIOUS",
+          "executive_summary": "Year 2025 marked a significant rebound for Pakistan's textile exports, yet the company faced severe economic hurdles including inflation, energy constraints, and solvency pressures resulting in an after-tax loss. Management remains focused on restructuring debt, resolving litigations, and leveraging operational efficiencies to sustain its going concern status.",
+          "expansion_projects": [],
+          "growth_catalysts": [
+            "Rebound in Pakistan's textile exports",
+            "Debt restructuring and property monetization plans"
+          ],
+          "key_risks": [
+            "Strict IMF economic reforms and inflation",
+            "Shortage of power supply and adverse long-term solvency"
+          ]
+        },
+        "sector_kpis": {
+          "bank_car_pct": null,
+          "bank_adr_pct": null,
+          "bank_casa_pct": null,
+          "bank_npl_infection_pct": null,
+          "bank_coverage_pct": null,
+          "ep_reserves_2p_mmboe": null,
+          "ep_reserve_life_years": null,
+          "circular_debt_receivables_pkr_mln": null,
+          "power_ppa_expiry_year": null
+        }
+      }
+    },
+    "ANLNV": {
+      "symbol": "ANLNV",
+      "status": "no_annual_pdf_found",
+      "updated_at_utc": "2026-12-27T16:33:30.205751+00:00"
+    },
+    "ANLPS": {
+      "symbol": "ANLPS",
+      "status": "no_annual_pdf_found",
+      "updated_at_utc": "2026-12-27T16:33:31.495044+00:00"
+    },
+    "ANNT": {
+      "symbol": "ANNT",
+      "status": "no_annual_pdf_found",
+      "updated_at_utc": "2026-12-27T16:33:32.881785+00:00"
+    },
+    "ANSM": {
+      "symbol": "ANSM",
+      "company_name": "Ansari Sugar Mills Limited",
+      "sector": "Unknown",
+      "status": "completed",
+      "period_ended": "2025",
+      "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=268467",
+      "total_pages": 83,
+      "updated_at_utc": "2026-12-27T16:33:32.995253+00:00",
+      "intelligence": {
+        "fiscal_year": "2025-09-30",
+        "reporting_currency": "PKR",
+        "shariah_compliance": {
+          "conventional_debt_pkr_mln": null,
+          "islamic_debt_pkr_mln": null,
+          "total_assets_pkr_mln": 14626.136513,
+          "non_compliant_investments_pkr_mln": null,
+          "non_compliant_income_pkr_mln": null,
+          "total_revenue_pkr_mln": null,
+          "illiquid_assets_pkr_mln": null,
+          "shariah_disclosed_in_report": false,
+          "computed_kmi_screening": {}
+        },
+        "pattern_of_shareholding": {
+          "sponsors_directors_pct": null,
+          "associated_companies_pct": null,
+          "banks_dfis_pct": null,
+          "mutual_funds_pct": null,
+          "insurance_companies_pct": null,
+          "foreign_investors_pct": null,
+          "general_public_pct": null,
+          "major_shareholders_5pct_plus": []
+        },
+        "capacity_utilization": [
+          {
+            "product": "Sugarcane Crushing / Sugar",
+            "unit": "Metric Tons",
+            "installed_capacity": 864000.0,
+            "actual_production": 150684.0,
+            "prior_year_production": 75532.0,
+            "utilization_pct": 17.44,
+            "shortfall_reason": "Limited Operations"
+          }
+        ],
+        "debt_profile": {
+          "floating_kibor_pct": null,
+          "fixed_subsidized_terf_pct": null,
+          "avg_borrowing_rate_pct": null,
+          "maturity_lt_1y_pkr_mln": 4482.664412,
+          "maturity_1_to_3y_pkr_mln": 0.0,
+          "maturity_3_to_5y_pkr_mln": 0.0,
+          "maturity_gt_5y_pkr_mln": 0.0
+        },
+        "auditor_governance": {
+          "auditor_firm": "Rao & Company Chartered Accountants",
+          "opinion_type": "QUALIFIED",
+          "going_concern_warning": true,
+          "emphasis_of_matter": "The Company is subject to ongoing litigation filed against it, the ultimate outcome of which cannot presently be determined.",
+          "key_audit_matters": [
+            "Contingencies"
+          ],
+          "is_big4": false
+        },
+        "contingencies_commitments": {
+          "total_contingencies_pkr_mln": null,
+          "tax_gidc_disputes_pkr_mln": null,
+          "total_equity_pkr_mln": 2671.467188,
+          "capital_commitments_pkr_mln": null,
+          "key_litigation_note": "Various suits filed by banks (Sindh Bank, National Bank, Bank Makramah) and tax authorities against the company for recovery of outstanding amounts and markup.",
+          "contingency_kind": "CORPORATE_LITIGATION"
+        },
+        "related_party_transactions": {
+          "sales_pkr_mln": null,
+          "purchases_pkr_mln": null,
+          "loans_advances_to_associates_pkr_mln": null,
+          "management_royalty_fees_pkr_mln": null
+        },
+        "energy_and_cost_structure": {
+          "power_fuel_pct_of_cogs": null,
+          "captive_solar_wind_mw": null,
+          "captive_thermal_mw": null,
+          "imported_raw_material_pct": null
+        },
+        "management_outlook": {
+          "tone": "CAUTIOUS",
+          "executive_summary": "The company faced severe liquidity pressures and limited banking facilities resulting in constrained operations, though gross profit improved to PKR 281.36 million. Management is actively engaging in advanced restructuring discussions with bankers to resolve obligations and strengthen its liquidity position.",
+          "expansion_projects": [],
+          "growth_catalysts": [
+            "Restructuring of existing financial obligations with bankers"
+          ],
+          "key_risks": [
+            "Limited availability of banking facilities and liquidity pressures",
+            "Accumulated markup on borrowings",
+            "Ongoing litigation and legal disputes with financial institutions"
+          ]
+        },
+        "sector_kpis": {
+          "bank_car_pct": null,
+          "bank_adr_pct": null,
+          "bank_casa_pct": null,
+          "bank_npl_infection_pct": null,
+          "bank_coverage_pct": null,
+          "ep_reserves_2p_mmboe": null,
+          "ep_reserve_life_years": null,
+          "circular_debt_receivables_pkr_mln": null,
+          "power_ppa_expiry_year": null
+        }
+      }
+    },
+    "APOT": {
+      "symbol": "APOT",
+      "status": "scanned_pdf",
+      "period_ended": "2018",
+      "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=119951",
+      "total_pages": 31,
+      "updated_at_utc": "2026-12-27T16:33:41.244893+00:00"
+    },
+    "ANTM": {
+      "symbol": "ANTM",
+      "company_name": "AN Textile Mills Limited",
+      "sector": "Consumer Discretionary",
+      "status": "completed",
+      "period_ended": "2025",
+      "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261986",
+      "total_pages": 84,
+      "updated_at_utc": "2026-12-27T16:33:34.832512+00:00",
+      "intelligence": {
+        "fiscal_year": "2025-06-30",
+        "reporting_currency": "PKR",
+        "shariah_compliance": {
+          "conventional_debt_pkr_mln": null,
+          "islamic_debt_pkr_mln": null,
+          "total_assets_pkr_mln": null,
+          "non_compliant_investments_pkr_mln": null,
+          "non_compliant_income_pkr_mln": null,
+          "total_revenue_pkr_mln": null,
+          "illiquid_assets_pkr_mln": null,
+          "shariah_disclosed_in_report": false,
+          "computed_kmi_screening": {}
+        },
+        "pattern_of_shareholding": {
+          "sponsors_directors_pct": null,
+          "associated_companies_pct": null,
+          "banks_dfis_pct": null,
+          "mutual_funds_pct": null,
+          "insurance_companies_pct": null,
+          "foreign_investors_pct": null,
+          "general_public_pct": null,
+          "major_shareholders_5pct_plus": []
+        },
+        "capacity_utilization": [],
+        "debt_profile": {
+          "floating_kibor_pct": null,
+          "fixed_subsidized_terf_pct": null,
+          "avg_borrowing_rate_pct": null,
+          "maturity_lt_1y_pkr_mln": null,
+          "maturity_1_to_3y_pkr_mln": null,
+          "maturity_3_to_5y_pkr_mln": null,
+          "maturity_gt_5y_pkr_mln": null
+        },
+        "auditor_governance": {
+          "auditor_firm": "M/s Riaz Ahmad & Company, Chartered Accountants",
+          "opinion_type": "UNQUALIFIED",
+          "going_concern_warning": false,
+          "emphasis_of_matter": null,
+          "key_audit_matters": [
+            "Inventory existence and valuation"
+          ],
+          "is_big4": false
+        },
+        "contingencies_commitments": {
+          "total_contingencies_pkr_mln": null,
+          "tax_gidc_disputes_pkr_mln": null,
+          "total_equity_pkr_mln": null,
+          "capital_commitments_pkr_mln": null,
+          "key_litigation_note": null,
+          "contingency_kind": "CORPORATE_LITIGATION"
+        },
+        "related_party_transactions": {
+          "sales_pkr_mln": null,
+          "purchases_pkr_mln": null,
+          "loans_advances_to_associates_pkr_mln": null,
+          "management_royalty_fees_pkr_mln": null
+        },
+        "energy_and_cost_structure": {
+          "power_fuel_pct_of_cogs": null,
+          "captive_solar_wind_mw": null,
+          "captive_thermal_mw": null,
+          "imported_raw_material_pct": null
+        },
+        "management_outlook": {
+          "tone": "CAUTIOUS",
+          "executive_summary": "The Pakistani textile sector continues to face acute stress due to high business costs, high energy tariffs, and weaker demand, resulting in a loss per share of Rupees 10.66 for the year ended June 30, 2025. Despite these challenges, the future outlook is cautiously optimistic, supported by gradual recovery in demand and management efforts to optimize capacity and reduce operating costs.",
+          "expansion_projects": [],
+          "growth_catalysts": [
+            "Gradual recovery in domestic and global textile demand",
+            "Government focus on improving agricultural productivity and cotton seed quality",
+            "Efforts to diversify yarn exports and explore value-added segments"
+          ],
+          "key_risks": [
+            "High energy costs and tariffs",
+            "Competitive imports and disproportionate selling prices of yarn",
+            "Political instability and constant increase in minimum wages"
+          ]
+        },
+        "sector_kpis": {
+          "bank_car_pct": null,
+          "bank_adr_pct": null,
+          "bank_casa_pct": null,
+          "bank_npl_infection_pct": null,
+          "bank_coverage_pct": null,
+          "ep_reserves_2p_mmboe": null,
+          "ep_reserve_life_years": null,
+          "circular_debt_receivables_pkr_mln": null,
+          "power_ppa_expiry_year": null
+        }
+      }
+    },
+    "ARCTM": {
+      "symbol": "ARCTM",
+      "status": "scanned_pdf",
+      "period_ended": "2025",
+      "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=260968",
+      "total_pages": 65,
+      "updated_at_utc": "2026-12-27T16:33:44.722132+00:00"
+    },
+    "ARMG": {
+      "symbol": "ARMG",
+      "status": "no_annual_pdf_found",
+      "updated_at_utc": "2026-12-27T16:33:47.185188+00:00"
+    },
+    "ARPAK": {
+      "symbol": "ARPAK",
+      "company_name": "Arpak International Investments Ltd.",
+      "sector": "Unknown",
+      "status": "completed",
+      "period_ended": "2025",
+      "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261929",
+      "total_pages": 62,
+      "updated_at_utc": "2026-12-27T16:33:48.235335+00:00",
+      "intelligence": {
+        "fiscal_year": "2025-06-30",
+        "reporting_currency": "PKR",
+        "shariah_compliance": {
+          "conventional_debt_pkr_mln": null,
+          "islamic_debt_pkr_mln": null,
+          "total_assets_pkr_mln": 272.154122,
+          "non_compliant_investments_pkr_mln": null,
+          "non_compliant_income_pkr_mln": null,
+          "total_revenue_pkr_mln": null,
+          "illiquid_assets_pkr_mln": null,
+          "shariah_disclosed_in_report": false,
+          "computed_kmi_screening": {}
+        },
+        "pattern_of_shareholding": {
+          "sponsors_directors_pct": 68.14,
+          "associated_companies_pct": 20.86,
+          "banks_dfis_pct": null,
+          "mutual_funds_pct": null,
+          "insurance_companies_pct": null,
+          "foreign_investors_pct": null,
+          "general_public_pct": null,
+          "major_shareholders_5pct_plus": [
+            {
+              "name": "The Premier Sugar Mills & Distillery Co. Limited",
+              "holding_pct": 9.18
+            },
+            {
+              "name": "Azlak Enterprises (Pvt.) Limited",
+              "holding_pct": 11.67
+            }
+          ]
+        },
+        "capacity_utilization": [],
+        "debt_profile": {
+          "floating_kibor_pct": null,
+          "fixed_subsidized_terf_pct": null,
+          "avg_borrowing_rate_pct": null,
+          "maturity_lt_1y_pkr_mln": null,
+          "maturity_1_to_3y_pkr_mln": null,
+          "maturity_3_to_5y_pkr_mln": null,
+          "maturity_gt_5y_pkr_mln": null
+        },
+        "auditor_governance": {
+          "auditor_firm": "SHINEWING HAMEED CHAUDHRI & CO., CHARTERED ACCOUNTANTS",
+          "opinion_type": "UNQUALIFIED",
+          "going_concern_warning": false,
+          "emphasis_of_matter": null,
+          "key_audit_matters": [],
+          "is_big4": false
+        },
+        "contingencies_commitments": {
+          "total_contingencies_pkr_mln": null,
+          "tax_gidc_disputes_pkr_mln": null,
+          "total_equity_pkr_mln": 266.660562,
+          "capital_commitments_pkr_mln": 0.0,
+          "key_litigation_note": "The Company has filed a civil suit before the Senior Civil Judge, Swat for declaration, perpetual and mandatory injunction regarding land measuring 53 Kanals and 04 Marlas, challenging Registry No 76 and Mutation No.1117 through which the land was allegedly illegally sold.",
+          "contingency_kind": "CORPORATE_LITIGATION"
+        },
+        "related_party_transactions": {
+          "sales_pkr_mln": null,
+          "purchases_pkr_mln": null,
+          "loans_advances_to_associates_pkr_mln": 25.0,
+          "management_royalty_fees_pkr_mln": null
+        },
+        "energy_and_cost_structure": {
+          "power_fuel_pct_of_cogs": null,
+          "captive_solar_wind_mw": null,
+          "captive_thermal_mw": null,
+          "imported_raw_material_pct": null
+        },
+        "management_outlook": {
+          "tone": "CAUTIOUS",
+          "executive_summary": "Arpak International Investments Limited experienced a widened accumulated loss and operational headwinds from declining rental income and losses from associated undertakings during FY2025. Management plans to diversify revenue streams by exploring investments in low-risk sectors and securing competitive rental returns from vacant properties.",
+          "expansion_projects": [],
+          "growth_catalysts": [
+            "Diversification into low-risk sectors",
+            "Strengthening the rental income base through renovation of vacant properties"
+          ],
+          "key_risks": [
+            "Losses from associated undertakings remaining a major drag on profitability",
+            "Declining rental income and dividend receipts",
+            "Uncertainty in long-term export-oriented investments and macroeconomic volatility"
+          ]
+        },
+        "sector_kpis": {
+          "bank_car_pct": null,
+          "bank_adr_pct": null,
+          "bank_casa_pct": null,
+          "bank_npl_infection_pct": null,
+          "bank_coverage_pct": null,
+          "ep_reserves_2p_mmboe": null,
+          "ep_reserve_life_years": null,
+          "circular_debt_receivables_pkr_mln": null,
+          "power_ppa_expiry_year": null
+        }
+      }
+    },
+    "ARPL": {
+      "symbol": "ARPL",
+      "company_name": "Archroma Pakistan Limited",
+      "sector": "Materials",
+      "status": "completed",
+      "period_ended": "2025",
+      "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=266685",
+      "total_pages": 296,
+      "updated_at_utc": "2026-12-27T16:33:48.411491+00:00",
+      "intelligence": {
+        "fiscal_year": "2025-09-30",
+        "reporting_currency": "PKR",
+        "shariah_compliance": {
+          "conventional_debt_pkr_mln": null,
+          "islamic_debt_pkr_mln": 3664.97,
+          "total_assets_pkr_mln": 15727.74,
+          "non_compliant_investments_pkr_mln": null,
+          "non_compliant_income_pkr_mln": null,
+          "total_revenue_pkr_mln": 27406.657,
+          "illiquid_assets_pkr_mln": null,
+          "shariah_disclosed_in_report": true,
+          "computed_kmi_screening": {}
+        },
+        "pattern_of_shareholding": {
+          "sponsors_directors_pct": 0.0,
+          "associated_companies_pct": 75.32,
+          "banks_dfis_pct": 3.15,
+          "mutual_funds_pct": 6.61,
+          "insurance_companies_pct": 13.41,
+          "foreign_investors_pct": null,
+          "general_public_pct": null,
+          "major_shareholders_5pct_plus": [
+            {
+              "name": "ARCHROMA TEXTILES GMBH",
+              "holding_pct": 75.32
+            }
+          ]
+        },
+        "capacity_utilization": [
+          {
+            "product": "Specialty Chemicals including Dyestuffs and Coating adhesives & Sealants",
+            "unit": "Tonnes",
+            "installed_capacity": null,
+            "actual_production": 56535.0,
+            "prior_year_production": 51140.0,
+            "utilization_pct": null,
+            "shortfall_reason": null
+          }
+        ],
+        "debt_profile": {
+          "floating_kibor_pct": null,
+          "fixed_subsidized_terf_pct": null,
+          "avg_borrowing_rate_pct": null,
+          "maturity_lt_1y_pkr_mln": null,
+          "maturity_1_to_3y_pkr_mln": null,
+          "maturity_3_to_5y_pkr_mln": null,
+          "maturity_gt_5y_pkr_mln": null
+        },
+        "auditor_governance": {
+          "auditor_firm": null,
+          "opinion_type": "UNQUALIFIED",
+          "going_concern_warning": false,
+          "emphasis_of_matter": null,
+          "key_audit_matters": [],
+          "is_big4": false
+        },
+        "contingencies_commitments": {
+          "total_contingencies_pkr_mln": 50.0,
+          "tax_gidc_disputes_pkr_mln": null,
+          "total_equity_pkr_mln": 4409.978,
+          "capital_commitments_pkr_mln": null,
+          "key_litigation_note": "Damages and compensation case filed in Civil Court Lahore against the Company and one of its affiliates for claim of Rs. 50 million on account of short supplies and late shipment where the Company acted as an indenting agent.",
+          "contingency_kind": "CORPORATE_LITIGATION",
+          "contingencies_to_equity_pct": 1.13
+        },
+        "related_party_transactions": {
+          "sales_pkr_mln": null,
+          "purchases_pkr_mln": null,
+          "loans_advances_to_associates_pkr_mln": null,
+          "management_royalty_fees_pkr_mln": null
+        },
+        "energy_and_cost_structure": {
+          "power_fuel_pct_of_cogs": null,
+          "captive_solar_wind_mw": null,
+          "captive_thermal_mw": null,
+          "imported_raw_material_pct": null
+        },
+        "management_outlook": {
+          "tone": "CAUTIOUS",
+          "executive_summary": "The global business and trade environment remains complex following the imposition of US country-specific import tariffs, yet Pakistan's balance of trade and forex reserves have considerably improved. The management remains confident that operational adaptability, cost efficiency, and net working capital measures will support new business initiatives going forward.",
+          "expansion_projects": [],
+          "growth_catalysts": [
+            "Portfolio expansion following Huntsman Textile Effects' acquisition",
+            "Opportunities for Pakistan's Textiles and export businesses from recent US tariff changes"
+          ],
+          "key_risks": [
+            "Evolving global trade environment and supply chain pressures",
+            "Pakistan's short-term fiscal commitments"
+          ]
+        },
+        "sector_kpis": {
+          "bank_car_pct": null,
+          "bank_adr_pct": null,
+          "bank_casa_pct": null,
+          "bank_npl_infection_pct": null,
+          "bank_coverage_pct": null,
+          "ep_reserves_2p_mmboe": null,
+          "ep_reserve_life_years": null,
+          "circular_debt_receivables_pkr_mln": null,
+          "power_ppa_expiry_year": null
+        }
+      }
+    },
+    "ARUJ": {
+      "symbol": "ARUJ",
+      "company_name": "Aruj Industries Limited",
+      "sector": "Consumer Discretionary",
+      "status": "completed",
+      "period_ended": "2025",
+      "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=265641",
+      "total_pages": 56,
+      "updated_at_utc": "2026-12-27T16:33:54.547848+00:00",
+      "intelligence": {
+        "fiscal_year": "2025-06-30",
+        "reporting_currency": "PKR",
+        "shariah_compliance": {
+          "conventional_debt_pkr_mln": null,
+          "islamic_debt_pkr_mln": null,
+          "total_assets_pkr_mln": null,
+          "non_compliant_investments_pkr_mln": null,
+          "non_compliant_income_pkr_mln": null,
+          "total_revenue_pkr_mln": null,
+          "illiquid_assets_pkr_mln": null,
+          "shariah_disclosed_in_report": false,
+          "computed_kmi_screening": {}
+        },
+        "pattern_of_shareholding": {
+          "sponsors_directors_pct": 66.252,
+          "associated_companies_pct": 0.0,
+          "banks_dfis_pct": 0.0004,
+          "mutual_funds_pct": 0.0,
+          "insurance_companies_pct": 0.0,
+          "foreign_investors_pct": 0.0,
+          "general_public_pct": 32.629,
+          "major_shareholders_5pct_plus": []
+        },
+        "capacity_utilization": [
+          {
+            "product": "Processing",
+            "unit": "Meters",
+            "installed_capacity": 24540000,
+            "actual_production": 0,
+            "prior_year_production": 2430330,
+            "utilization_pct": 0.0,
+            "shortfall_reason": "The plant remained non-operational during the year and no production activities were carried out."
+          },
+          {
+            "product": "Garments",
+            "unit": "Pieces",
+            "installed_capacity": 1650000,
+            "actual_production": 0,
+            "prior_year_production": 563458,
+            "utilization_pct": 0.0,
+            "shortfall_reason": "The plant remained non-operational during the year and no production activities were carried out."
+          }
+        ],
+        "debt_profile": {
+          "floating_kibor_pct": null,
+          "fixed_subsidized_terf_pct": null,
+          "avg_borrowing_rate_pct": null,
+          "maturity_lt_1y_pkr_mln": 688.955027,
+          "maturity_1_to_3y_pkr_mln": null,
+          "maturity_3_to_5y_pkr_mln": null,
+          "maturity_gt_5y_pkr_mln": null
+        },
+        "auditor_governance": {
+          "auditor_firm": "M/s Qadeer & Company, Chartered Accountants",
+          "opinion_type": "DISCLAIMER",
+          "going_concern_warning": true,
+          "emphasis_of_matter": null,
+          "key_audit_matters": [
+            "Disclaimer of opinion due to non-availability of sufficient appropriate audit evidence",
+            "Material uncertainty related to going concern due to negative equity and lack of operations"
+          ],
+          "is_big4": false
+        },
+        "contingencies_commitments": {
+          "total_contingencies_pkr_mln": 37.976,
+          "tax_gidc_disputes_pkr_mln": 17.97,
+          "total_equity_pkr_mln": -110.123686,
+          "capital_commitments_pkr_mln": null,
+          "key_litigation_note": "The Company has challenged the recovery of Gas Infrastructure Development Cess (GIDC) amounting to approx Rs. 17.970 million in the High Court of Sindh.",
+          "contingency_kind": "CORPORATE_LITIGATION"
+        },
+        "related_party_transactions": {
+          "sales_pkr_mln": null,
+          "purchases_pkr_mln": null,
+          "loans_advances_to_associates_pkr_mln": 4.30621,
+          "management_royalty_fees_pkr_mln": null
+        },
+        "energy_and_cost_structure": {
+          "power_fuel_pct_of_cogs": null,
+          "captive_solar_wind_mw": null,
+          "captive_thermal_mw": null,
+          "imported_raw_material_pct": null
+        },
+        "management_outlook": {
+          "tone": "DEFENSIVE",
+          "executive_summary": "The Company remained non-operational during the year with negligible retail sales and negative equity, posing severe going concern challenges. Management has not outlined concrete plans for the resumption of manufacturing operations.",
+          "expansion_projects": [],
+          "growth_catalysts": [],
+          "key_risks": [
+            "Continued suspension of manufacturing and trading operations",
+            "Severe liquidity constraints and negative equity",
+            "Long-outstanding overdue debt facilities with expired terms"
+          ]
+        },
+        "sector_kpis": {
+          "bank_car_pct": null,
+          "bank_adr_pct": null,
+          "bank_casa_pct": null,
+          "bank_npl_infection_pct": null,
+          "bank_coverage_pct": null,
+          "ep_reserves_2p_mmboe": null,
+          "ep_reserve_life_years": null,
+          "circular_debt_receivables_pkr_mln": null,
+          "power_ppa_expiry_year": null
+        }
+      }
+    },
+    "ASHT": {
+      "symbol": "ASHT",
+      "status": "scanned_pdf",
+      "period_ended": "2025",
+      "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261320",
+      "total_pages": 58,
+      "updated_at_utc": "2026-12-27T16:34:05.232070+00:00"
+    },
+    "ASC": {
+      "symbol": "ASC",
+      "company_name": "Al Shaheer Corporation Limited",
+      "sector": "Consumer Non-Cyclicals",
+      "status": "completed",
+      "period_ended": "2109",
+      "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=139033",
+      "total_pages": 80,
+      "updated_at_utc": "2026-12-27T16:33:59.613416+00:00",
+      "intelligence": {
+        "fiscal_year": "2019-06-30",
+        "reporting_currency": "PKR",
+        "shariah_compliance": {
+          "conventional_debt_pkr_mln": null,
+          "islamic_debt_pkr_mln": null,
+          "total_assets_pkr_mln": null,
+          "non_compliant_investments_pkr_mln": null,
+          "non_compliant_income_pkr_mln": null,
+          "total_revenue_pkr_mln": null,
+          "illiquid_assets_pkr_mln": null,
+          "shariah_disclosed_in_report": true,
+          "computed_kmi_screening": {}
+        },
+        "pattern_of_shareholding": {
+          "sponsors_directors_pct": 33.35,
+          "associated_companies_pct": null,
+          "banks_dfis_pct": 3.81,
+          "mutual_funds_pct": null,
+          "insurance_companies_pct": null,
+          "foreign_investors_pct": 0.08,
+          "general_public_pct": 42.19,
+          "major_shareholders_5pct_plus": [
+            {
+              "name": "KAMRAN AHMED KHALILI",
+              "holding_pct": 24.2
+            },
+            {
+              "name": "NAVEED GODIL",
+              "holding_pct": 5.11
+            },
+            {
+              "name": "SHAIKH QAISER",
+              "holding_pct": 5.05
+            }
+          ]
+        },
+        "capacity_utilization": [
+          {
+            "product": "Meat Processing",
+            "unit": "tons per day",
+            "installed_capacity": null,
+            "actual_production": 90.0,
+            "prior_year_production": 60.0,
+            "utilization_pct": null,
+            "shortfall_reason": null
+          }
+        ],
+        "debt_profile": {
+          "floating_kibor_pct": null,
+          "fixed_subsidized_terf_pct": null,
+          "avg_borrowing_rate_pct": null,
+          "maturity_lt_1y_pkr_mln": null,
+          "maturity_1_to_3y_pkr_mln": null,
+          "maturity_3_to_5y_pkr_mln": null,
+          "maturity_gt_5y_pkr_mln": null
+        },
+        "auditor_governance": {
+          "auditor_firm": "EY Ford Rhodes Chartered Accountants",
+          "opinion_type": "UNQUALIFIED",
+          "going_concern_warning": false,
+          "emphasis_of_matter": null,
+          "key_audit_matters": [],
+          "is_big4": true
+        },
+        "contingencies_commitments": {
+          "total_contingencies_pkr_mln": null,
+          "tax_gidc_disputes_pkr_mln": null,
+          "total_equity_pkr_mln": null,
+          "capital_commitments_pkr_mln": null,
+          "key_litigation_note": null,
+          "contingency_kind": "CORPORATE_LITIGATION"
+        },
+        "related_party_transactions": {
+          "sales_pkr_mln": 0.0,
+          "purchases_pkr_mln": null,
+          "loans_advances_to_associates_pkr_mln": null,
+          "management_royalty_fees_pkr_mln": null
+        },
+        "energy_and_cost_structure": {
+          "power_fuel_pct_of_cogs": null,
+          "captive_solar_wind_mw": null,
+          "captive_thermal_mw": null,
+          "imported_raw_material_pct": null
+        },
+        "management_outlook": {
+          "tone": "BULLISH",
+          "executive_summary": "Al Shaheer Corporation has navigated through short-term margin pressures and liquidity constraints by executing rigorous cost-saving exercises and operational efficiencies, resulting in a profitable close for the year. Going forward, the company focuses on expanding its top-line and moving into higher-margin product segments like poultry and fruits/vegetables.",
+          "expansion_projects": [
+            {
+              "project": "Poultry and processed food plant in Lahore",
+              "expected_year": null,
+              "capex_pkr_mln": 334.0
+            }
+          ],
+          "growth_catalysts": [
+            "MoUs signed with Shell Pakistan Limited for Meat One shops",
+            "Expansion into higher margin poultry and IQF fruits and vegetables",
+            "Export approval from UAE government for frozen & vacuum packed meat"
+          ],
+          "key_risks": [
+            "Fluctuations in domestic and international meat market demand",
+            "Price competitive unorganized sector in B2B channel"
+          ]
+        },
+        "sector_kpis": {
+          "bank_car_pct": null,
+          "bank_adr_pct": null,
+          "bank_casa_pct": null,
+          "bank_npl_infection_pct": null,
+          "bank_coverage_pct": null,
+          "ep_reserves_2p_mmboe": null,
+          "ep_reserve_life_years": null,
+          "circular_debt_receivables_pkr_mln": null,
+          "power_ppa_expiry_year": null
+        }
+      }
+    },
+    "ASIC": {
+      "symbol": "ASIC",
+      "status": "scanned_pdf",
+      "period_ended": "2025",
+      "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=273487",
+      "total_pages": 161,
+      "updated_at_utc": "2026-12-27T16:34:09.226648+00:00"
+    },
+    "ASL": {
+      "symbol": "ASL",
+      "company_name": "Aisha Steel Mills Limited",
+      "sector": "Materials",
+      "status": "completed",
+      "period_ended": "2025",
+      "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=260195",
+      "total_pages": 143,
+      "updated_at_utc": "2026-12-27T16:34:10.027441+00:00",
+      "intelligence": {
+        "fiscal_year": "2025-06-30",
+        "reporting_currency": "PKR",
+        "shariah_compliance": {
+          "conventional_debt_pkr_mln": null,
+          "islamic_debt_pkr_mln": 5213.673,
+          "total_assets_pkr_mln": null,
+          "non_compliant_investments_pkr_mln": null,
+          "non_compliant_income_pkr_mln": null,
+          "total_revenue_pkr_mln": 33751.703,
+          "illiquid_assets_pkr_mln": null,
+          "shariah_disclosed_in_report": true,
+          "computed_kmi_screening": {}
+        },
+        "pattern_of_shareholding": {
+          "sponsors_directors_pct": 20.15,
+          "associated_companies_pct": 47.12,
+          "banks_dfis_pct": 2.96,
+          "mutual_funds_pct": 0.46,
+          "insurance_companies_pct": 0.82,
+          "foreign_investors_pct": 0.26,
+          "general_public_pct": 18.32,
+          "major_shareholders_5pct_plus": [
+            {
+              "name": "Muhammad Arif Habib",
+              "holding_pct": 20.15
+            },
+            {
+              "name": "Arif Habib Equity (Pvt) Limited",
+              "holding_pct": 33.54
+            },
+            {
+              "name": "Arif Habib Corporation Limited",
+              "holding_pct": 12.19
+            }
+          ]
+        },
+        "capacity_utilization": [
+          {
+            "product": "Rolling",
+            "unit": "Metric Tonnes",
+            "installed_capacity": 700000,
+            "actual_production": 162599,
+            "prior_year_production": 159444,
+            "utilization_pct": 23.2,
+            "shortfall_reason": "Lower demand of Company's products"
+          },
+          {
+            "product": "Galvanization",
+            "unit": "Metric Tonnes",
+            "installed_capacity": 250000,
+            "actual_production": 101127,
+            "prior_year_production": 108343,
+            "utilization_pct": 40.5,
+            "shortfall_reason": "Lower demand of Company's products"
+          }
+        ],
+        "debt_profile": {
+          "floating_kibor_pct": null,
+          "fixed_subsidized_terf_pct": null,
+          "avg_borrowing_rate_pct": null,
+          "maturity_lt_1y_pkr_mln": null,
+          "maturity_1_to_3y_pkr_mln": null,
+          "maturity_3_to_5y_pkr_mln": null,
+          "maturity_gt_5y_pkr_mln": null
+        },
+        "auditor_governance": {
+          "auditor_firm": "A. F. Ferguson & Co.",
+          "opinion_type": "UNQUALIFIED",
+          "going_concern_warning": false,
+          "emphasis_of_matter": null,
+          "key_audit_matters": [
+            "Revenue from contracts with customers"
+          ],
+          "is_big4": true
+        },
+        "contingencies_commitments": {
+          "total_contingencies_pkr_mln": null,
+          "tax_gidc_disputes_pkr_mln": null,
+          "total_equity_pkr_mln": 20616,
+          "capital_commitments_pkr_mln": null,
+          "key_litigation_note": "Tax demands and disputes including section 5A tax on profit, minimum tax credit disallowances under section 113, and various income tax assessments.",
+          "contingency_kind": "CORPORATE_LITIGATION"
+        },
+        "related_party_transactions": {
+          "sales_pkr_mln": null,
+          "purchases_pkr_mln": null,
+          "loans_advances_to_associates_pkr_mln": null,
+          "management_royalty_fees_pkr_mln": null
+        },
+        "energy_and_cost_structure": {
+          "power_fuel_pct_of_cogs": null,
+          "captive_solar_wind_mw": null,
+          "captive_thermal_mw": null,
+          "imported_raw_material_pct": null
+        },
+        "management_outlook": {
+          "tone": "CAUTIOUS",
+          "executive_summary": "The Company reported a net loss after tax of Rs. 1,352 million for FY2025 due to depressed international steel prices, lower sales volume, and stiff competition from imports. Looking ahead, capacity utilization is expected to improve driven by recovering domestic demand, changes in FATA/PATA import sales tax, and anti-circumvention duties implemented by the National Tariff Commission.",
+          "expansion_projects": [],
+          "growth_catalysts": [
+            "FATA/PATA import sales tax increase to 10%",
+            "NTC implementation of anti-dumping duties on alternate materials like ZAM and Galvalume",
+            "Stabilization and expected gradual recovery of international HRC prices"
+          ],
+          "key_risks": [
+            "Stiff competition from imports and circumvention of anti-dumping duties",
+            "Declining trend in international HRC, CRC, and GI prices",
+            "Compressed gross margins and low sales volume"
+          ]
+        },
+        "sector_kpis": {
+          "bank_car_pct": null,
+          "bank_adr_pct": null,
+          "bank_casa_pct": null,
+          "bank_npl_infection_pct": null,
+          "bank_coverage_pct": null,
+          "ep_reserves_2p_mmboe": null,
+          "ep_reserve_life_years": null,
+          "circular_debt_receivables_pkr_mln": null,
+          "power_ppa_expiry_year": null
+        }
+      }
+    },
+    "ASLPS": {
+      "symbol": "ASLPS",
+      "status": "no_annual_pdf_found",
+      "updated_at_utc": "2026-12-27T16:34:20.618857+00:00"
+    },
+    "ASTL": {
+      "symbol": "ASTL",
+      "status": "scanned_pdf",
+      "period_ended": "2025",
+      "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261704",
+      "total_pages": 180,
+      "updated_at_utc": "2026-12-27T16:34:21.107009+00:00"
+    },
+    "ASTM": {
+      "symbol": "ASTM",
+      "status": "scanned_pdf",
+      "period_ended": "2025",
+      "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261709",
+      "total_pages": 66,
+      "updated_at_utc": "2026-12-27T16:34:21.862278+00:00"
+    },
+    "ATBA": {
+      "symbol": "ATBA",
+      "company_name": "Atlas Battery Limited",
+      "sector": "Consumer Discretionary",
+      "status": "completed",
+      "period_ended": "2025",
+      "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=258999",
+      "total_pages": 205,
+      "updated_at_utc": "2026-12-27T16:34:25.011142+00:00",
+      "intelligence": {
+        "fiscal_year": "2025-06-30",
+        "reporting_currency": "PKR",
+        "shariah_compliance": {
+          "conventional_debt_pkr_mln": 1650.524,
+          "islamic_debt_pkr_mln": 2838.529,
+          "total_assets_pkr_mln": 18908.846,
+          "non_compliant_investments_pkr_mln": null,
+          "non_compliant_income_pkr_mln": 12.285,
+          "total_revenue_pkr_mln": 35201.281,
+          "illiquid_assets_pkr_mln": null,
+          "shariah_disclosed_in_report": true,
+          "computed_kmi_screening": {
+            "debt_to_assets_pct": 8.73,
+            "debt_pass_lt_37": true,
+            "non_compliant_income_to_rev_pct": 0.03,
+            "income_pass_lt_5": true,
+            "dividend_purification_pct": 0.03,
+            "kmi_ratios_passed": 2,
+            "kmi_ratios_evaluated": 2,
+            "shariah_compliant_estimate": true
+          }
+        },
+        "pattern_of_shareholding": {
+          "sponsors_directors_pct": 0.0,
+          "associated_companies_pct": 75.7,
+          "banks_dfis_pct": 0.01,
+          "mutual_funds_pct": 0.01,
+          "insurance_companies_pct": 1.12,
+          "foreign_investors_pct": 15.0,
+          "general_public_pct": null,
+          "major_shareholders_5pct_plus": [
+            {
+              "name": "Shirazi Investments (Private) Limited",
+              "holding_pct": 58.86
+            },
+            {
+              "name": "GS Yuasa International Limited - Japan",
+              "holding_pct": 15.0
+            }
+          ]
+        },
+        "capacity_utilization": [
+          {
+            "product": "Automotive and motorcycle batteries",
+            "unit": "Various",
+            "installed_capacity": null,
+            "actual_production": null,
+            "prior_year_production": null,
+            "utilization_pct": null,
+            "shortfall_reason": "The production capacity of the plant cannot be determined as this depends upon the relative proportion of various types of automotive and motorcycle batteries produced."
+          }
+        ],
+        "debt_profile": {
+          "floating_kibor_pct": null,
+          "fixed_subsidized_terf_pct": null,
+          "avg_borrowing_rate_pct": null,
+          "maturity_lt_1y_pkr_mln": null,
+          "maturity_1_to_3y_pkr_mln": null,
+          "maturity_3_to_5y_pkr_mln": null,
+          "maturity_gt_5y_pkr_mln": null
+        },
+        "auditor_governance": {
+          "auditor_firm": null,
+          "opinion_type": "UNQUALIFIED",
+          "going_concern_warning": false,
+          "emphasis_of_matter": null,
+          "key_audit_matters": [
+            "Stock-in-trade",
+            "Revenue recognition"
+          ],
+          "is_big4": false
+        },
+        "contingencies_commitments": {
+          "total_contingencies_pkr_mln": null,
+          "tax_gidc_disputes_pkr_mln": 206.534,
+          "total_equity_pkr_mln": 7896.908,
+          "capital_commitments_pkr_mln": null,
+          "key_litigation_note": "FBR alleged fake sales tax invoices and claimed input tax adjustment amounting to Rs. 44 million, which was decided in favor of the Company by the Supreme Court of Pakistan on December 4, 2024. DCIR Karachi created a demand of Rs. 206.534 million for tax year 2014 regarding non-deduction of tax on freight/forwarding charges and discounts.",
+          "contingency_kind": "CORPORATE_LITIGATION"
+        },
+        "related_party_transactions": {
+          "sales_pkr_mln": null,
+          "purchases_pkr_mln": null,
+          "loans_advances_to_associates_pkr_mln": null,
+          "management_royalty_fees_pkr_mln": null
+        },
+        "energy_and_cost_structure": {
+          "power_fuel_pct_of_cogs": null,
+          "captive_solar_wind_mw": null,
+          "captive_thermal_mw": null,
+          "imported_raw_material_pct": null
+        },
+        "management_outlook": {
+          "tone": "CAUTIOUS",
+          "executive_summary": "The Company achieved net sales of Rs. 35.2 billion during the year amidst challenging economic environments. Management remains focused on operational efficiency, expanding dealership networks, and exploring export opportunities.",
+          "expansion_projects": [],
+          "growth_catalysts": [
+            "Expansion in dealership network",
+            "Export sales growth to Yemen and Afghanistan",
+            "Technological advancements and ERP upgrades"
+          ],
+          "key_risks": [
+            "Economic volatility and inflation",
+            "Input cost fluctuations and net realizable value risks on inventory"
+          ]
+        },
+        "sector_kpis": {
+          "bank_car_pct": null,
+          "bank_adr_pct": null,
+          "bank_casa_pct": null,
+          "bank_npl_infection_pct": null,
+          "bank_coverage_pct": null,
+          "ep_reserves_2p_mmboe": null,
+          "ep_reserve_life_years": null,
+          "circular_debt_receivables_pkr_mln": null,
+          "power_ppa_expiry_year": null
+        }
+      }
+    },
+    "ATIL": {
+      "symbol": "ATIL",
+      "company_name": "Atlas Insurance Limited",
+      "sector": "Financials",
+      "status": "completed",
+      "period_ended": "2025",
+      "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=273204",
+      "total_pages": 228,
+      "updated_at_utc": "2026-12-27T16:34:25.897842+00:00",
+      "intelligence": {
+        "fiscal_year": "2025-12-31",
+        "reporting_currency": "PKR",
+        "shariah_compliance": {
+          "conventional_debt_pkr_mln": null,
+          "islamic_debt_pkr_mln": null,
+          "total_assets_pkr_mln": 24366.313,
+          "non_compliant_investments_pkr_mln": null,
+          "non_compliant_income_pkr_mln": null,
+          "total_revenue_pkr_mln": null,
+          "illiquid_assets_pkr_mln": null,
+          "shariah_disclosed_in_report": true,
+          "computed_kmi_screening": {}
+        },
+        "pattern_of_shareholding": {
+          "sponsors_directors_pct": 0.05,
+          "associated_companies_pct": 78.08,
+          "banks_dfis_pct": 0.56,
+          "mutual_funds_pct": null,
+          "insurance_companies_pct": 0.23,
+          "foreign_investors_pct": null,
+          "general_public_pct": 17.5,
+          "major_shareholders_5pct_plus": [
+            {
+              "name": "Shirazi Investments (Pvt) Limited",
+              "holding_pct": 75.33
+            }
+          ]
+        },
+        "capacity_utilization": [],
+        "debt_profile": {
+          "floating_kibor_pct": null,
+          "fixed_subsidized_terf_pct": null,
+          "avg_borrowing_rate_pct": null,
+          "maturity_lt_1y_pkr_mln": null,
+          "maturity_1_to_3y_pkr_mln": null,
+          "maturity_3_to_5y_pkr_mln": null,
+          "maturity_gt_5y_pkr_mln": null
+        },
+        "auditor_governance": {
+          "auditor_firm": "BDO Ebrahim & Co., Chartered Accountants",
+          "opinion_type": "UNQUALIFIED",
+          "going_concern_warning": false,
+          "emphasis_of_matter": null,
+          "key_audit_matters": [
+            "Outstanding claims including IBNR"
+          ],
+          "is_big4": false
+        },
+        "contingencies_commitments": {
+          "total_contingencies_pkr_mln": null,
+          "tax_gidc_disputes_pkr_mln": null,
+          "total_equity_pkr_mln": 10985.642,
+          "capital_commitments_pkr_mln": null,
+          "key_litigation_note": null,
+          "contingency_kind": "CORPORATE_LITIGATION"
+        },
+        "related_party_transactions": {
+          "sales_pkr_mln": 2590.253,
+          "purchases_pkr_mln": null,
+          "loans_advances_to_associates_pkr_mln": 4.662,
+          "management_royalty_fees_pkr_mln": null
+        },
+        "energy_and_cost_structure": {
+          "power_fuel_pct_of_cogs": null,
+          "captive_solar_wind_mw": null,
+          "captive_thermal_mw": null,
+          "imported_raw_material_pct": null
+        },
+        "management_outlook": {
+          "tone": "BULLISH",
+          "executive_summary": "The Company demonstrated continuous growth and strategic capacity building, achieving a profit after tax of PKR 2,076.79 million for the year ended December 31, 2025. Management remains committed to identifying new markets to expand and enhancing capacity to serve, ensuring sustainable returns for shareholders.",
+          "expansion_projects": [],
+          "growth_catalysts": [
+            "Expansion into new markets",
+            "Capacity building",
+            "Strategic Takaful growth"
+          ],
+          "key_risks": [
+            "Import restrictions impacting marine business",
+            "Macroeconomic volatility"
+          ]
+        },
+        "sector_kpis": {
+          "bank_car_pct": null,
+          "bank_adr_pct": null,
+          "bank_casa_pct": null,
+          "bank_npl_infection_pct": null,
+          "bank_coverage_pct": null,
+          "ep_reserves_2p_mmboe": null,
+          "ep_reserve_life_years": null,
+          "circular_debt_receivables_pkr_mln": null,
+          "power_ppa_expiry_year": null
+        }
+      }
+    },
+    "AVN": {
+      "symbol": "AVN",
+      "status": "scanned_pdf",
+      "period_ended": "2024",
+      "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=252809",
+      "total_pages": 257,
+      "updated_at_utc": "2026-12-27T16:34:33.605661+00:00"
+    },
+    "AZMT": {
+      "symbol": "AZMT",
+      "status": "no_annual_pdf_found",
+      "updated_at_utc": "2026-12-27T16:34:37.795035+00:00"
+    },
+    "AWTX": {
+      "symbol": "AWTX",
+      "company_name": "Allawasaya Tex. & Finishing Mills Ltd",
+      "sector": "Unknown",
+      "status": "completed",
+      "period_ended": "2025",
+      "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261356",
+      "total_pages": 83,
+      "updated_at_utc": "2026-12-27T16:34:37.624231+00:00",
+      "intelligence": {
+        "fiscal_year": "2025-06-30",
+        "reporting_currency": "PKR",
+        "shariah_compliance": {
+          "conventional_debt_pkr_mln": null,
+          "islamic_debt_pkr_mln": null,
+          "total_assets_pkr_mln": null,
+          "non_compliant_investments_pkr_mln": null,
+          "non_compliant_income_pkr_mln": null,
+          "total_revenue_pkr_mln": null,
+          "illiquid_assets_pkr_mln": null,
+          "shariah_disclosed_in_report": false,
+          "computed_kmi_screening": {}
+        },
+        "pattern_of_shareholding": {
+          "sponsors_directors_pct": null,
+          "associated_companies_pct": null,
+          "banks_dfis_pct": null,
+          "mutual_funds_pct": null,
+          "insurance_companies_pct": null,
+          "foreign_investors_pct": null,
+          "general_public_pct": null,
+          "major_shareholders_5pct_plus": []
+        },
+        "capacity_utilization": [
+          {
+            "product": "Polyester Viscose (PV), Pure Viscose (Staple Yarn) and Polyester-Cotton (PC) blended yarn",
+            "unit": "Kgs",
+            "installed_capacity": 12607114.59,
+            "actual_production": 7159350.24,
+            "prior_year_production": 9107154.0,
+            "utilization_pct": null,
+            "shortfall_reason": null
+          }
+        ],
+        "debt_profile": {
+          "floating_kibor_pct": null,
+          "fixed_subsidized_terf_pct": null,
+          "avg_borrowing_rate_pct": null,
+          "maturity_lt_1y_pkr_mln": null,
+          "maturity_1_to_3y_pkr_mln": null,
+          "maturity_3_to_5y_pkr_mln": null,
+          "maturity_gt_5y_pkr_mln": null
+        },
+        "auditor_governance": {
+          "auditor_firm": "Yousuf Adil Chartered Accountants",
+          "opinion_type": "UNQUALIFIED",
+          "going_concern_warning": false,
+          "emphasis_of_matter": null,
+          "key_audit_matters": [],
+          "is_big4": true
+        },
+        "contingencies_commitments": {
+          "total_contingencies_pkr_mln": null,
+          "tax_gidc_disputes_pkr_mln": null,
+          "total_equity_pkr_mln": null,
+          "capital_commitments_pkr_mln": null,
+          "key_litigation_note": null,
+          "contingency_kind": "CORPORATE_LITIGATION"
+        },
+        "related_party_transactions": {
+          "sales_pkr_mln": null,
+          "purchases_pkr_mln": null,
+          "loans_advances_to_associates_pkr_mln": null,
+          "management_royalty_fees_pkr_mln": null
+        },
+        "energy_and_cost_structure": {
+          "power_fuel_pct_of_cogs": null,
+          "captive_solar_wind_mw": 3.2,
+          "captive_thermal_mw": null,
+          "imported_raw_material_pct": null
+        },
+        "management_outlook": {
+          "tone": "CAUTIOUS",
+          "executive_summary": "The company faced a challenging year with lower revenues and a net loss due to global economic uncertainty, rising production costs, and dumping of imported yarn. Management has implemented strategic cost-control measures, including the commissioning of a 3.2 megawatt Solar Project to improve operational viability.",
+          "expansion_projects": [
+            {
+              "project": "Solar Project Addition",
+              "expected_year": null,
+              "capex_pkr_mln": null
+            }
+          ],
+          "growth_catalysts": [
+            "Commissioning of 3.2 megawatt Solar Project",
+            "Proactive reduction of controllable costs"
+          ],
+          "key_risks": [
+            "Global economic uncertainty and inflation",
+            "Rising raw material, labour, and energy pricing",
+            "Dumping of high quality imported yarn via EFS Policy"
+          ]
+        },
+        "sector_kpis": {
+          "bank_car_pct": null,
+          "bank_adr_pct": null,
+          "bank_casa_pct": null,
+          "bank_npl_infection_pct": null,
+          "bank_coverage_pct": null,
+          "ep_reserves_2p_mmboe": null,
+          "ep_reserve_life_years": null,
+          "circular_debt_receivables_pkr_mln": null,
+          "power_ppa_expiry_year": null
+        }
+      }
+    },
+    "BAPL": {
+      "symbol": "BAPL",
+      "company_name": "Bawany Air Products Limited",
+      "sector": "Materials",
+      "status": "completed",
+      "period_ended": "2025",
+      "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=266702",
+      "total_pages": 56,
+      "updated_at_utc": "2026-12-27T16:34:45.090672+00:00",
+      "intelligence": {
+        "fiscal_year": "2025-06-30",
+        "reporting_currency": "PKR",
+        "shariah_compliance": {
+          "conventional_debt_pkr_mln": null,
+          "islamic_debt_pkr_mln": null,
+          "total_assets_pkr_mln": 3184.835799,
+          "non_compliant_investments_pkr_mln": null,
+          "non_compliant_income_pkr_mln": null,
+          "total_revenue_pkr_mln": null,
+          "illiquid_assets_pkr_mln": null,
+          "shariah_disclosed_in_report": false,
+          "computed_kmi_screening": {}
+        },
+        "pattern_of_shareholding": {
+          "sponsors_directors_pct": 0.05,
+          "associated_companies_pct": 29.08,
+          "banks_dfis_pct": 42.45,
+          "mutual_funds_pct": null,
+          "insurance_companies_pct": null,
+          "foreign_investors_pct": null,
+          "general_public_pct": 56.52,
+          "major_shareholders_5pct_plus": [
+            {
+              "name": "Weavers Pakistan (Private) Limited",
+              "holding_pct": 29.08
+            }
+          ]
+        },
+        "capacity_utilization": [],
+        "debt_profile": {
+          "floating_kibor_pct": null,
+          "fixed_subsidized_terf_pct": null,
+          "avg_borrowing_rate_pct": null,
+          "maturity_lt_1y_pkr_mln": null,
+          "maturity_1_to_3y_pkr_mln": null,
+          "maturity_3_to_5y_pkr_mln": null,
+          "maturity_gt_5y_pkr_mln": null
+        },
+        "auditor_governance": {
+          "auditor_firm": "Naveed Zafar Ashfaq Jaffery & Co., Chartered Accountants",
+          "opinion_type": "QUALIFIED",
+          "going_concern_warning": true,
+          "emphasis_of_matter": null,
+          "key_audit_matters": [],
+          "is_big4": false
+        },
+        "contingencies_commitments": {
+          "total_contingencies_pkr_mln": null,
+          "tax_gidc_disputes_pkr_mln": null,
+          "total_equity_pkr_mln": -29.254312,
+          "capital_commitments_pkr_mln": null,
+          "key_litigation_note": null,
+          "contingency_kind": "CORPORATE_LITIGATION"
+        },
+        "related_party_transactions": {
+          "sales_pkr_mln": 0.35,
+          "purchases_pkr_mln": null,
+          "loans_advances_to_associates_pkr_mln": 3174.11,
+          "management_royalty_fees_pkr_mln": null
+        },
+        "energy_and_cost_structure": {
+          "power_fuel_pct_of_cogs": null,
+          "captive_solar_wind_mw": null,
+          "captive_thermal_mw": null,
+          "imported_raw_material_pct": null
+        },
+        "management_outlook": {
+          "tone": "BULLISH",
+          "executive_summary": "The Company transformed its business from gas manufacturing to investment and securities, signing an agreement to acquire 100% of Alman Seyyam Sugar Mills (ASSML). Management anticipates the acquisition of the 10,000 MT/day sugar plant will generate future dividends and significantly enhance shareholder value.",
+          "expansion_projects": [
+            {
+              "project": "Alman Seyyam Sugar Mills (ASSML) Sugar Plant at Dera Ismail Khan",
+              "expected_year": null,
+              "capex_pkr_mln": null
+            }
+          ],
+          "growth_catalysts": [
+            "Acquisition of 100% shareholding in Alman Seyyam Sugar Mills (ASSML)",
+            "Increase in authorized capital to PKR 11 billion",
+            "Removal from the PSX non-compliant counter to the normal trading counter"
+          ],
+          "key_risks": [
+            "Net losses and negative operating cash flows raising going concern doubts",
+            "Lack of formal agreement detailing repayment terms and conditions for advances made to ASSML"
+          ]
+        },
+        "sector_kpis": {
+          "bank_car_pct": null,
+          "bank_adr_pct": null,
+          "bank_casa_pct": null,
+          "bank_npl_infection_pct": null,
+          "bank_coverage_pct": null,
+          "ep_reserves_2p_mmboe": null,
+          "ep_reserve_life_years": null,
+          "circular_debt_receivables_pkr_mln": null,
+          "power_ppa_expiry_year": null
+        }
+      }
     }
   },
-  "completed_count": 93,
-  "total_tracked": 103
+  "completed_count": 124,
+  "total_tracked": 154
 }
