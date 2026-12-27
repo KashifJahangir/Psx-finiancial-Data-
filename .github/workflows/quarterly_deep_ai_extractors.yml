@@ -4,6 +4,8 @@ on:
   schedule:
     # Daily batch at 08:15 UTC (1:15 PM PKT) for pending investment portfolios until 391/391 complete
     - cron: '15 8 * * *'
+    # Daily batch at 09:45 UTC (2:45 PM PKT) for 10-module Annual Deep Intelligence (resumable, skips completed)
+    - cron: '45 9 * * *'
   workflow_dispatch:
     inputs:
       target:
@@ -81,9 +83,15 @@ jobs:
       - name: Resolve extractor target
         id: target
         run: |
-          TARGET="${{ inputs.target || 'investments' }}"
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            TARGET="${{ inputs.target || 'investments' }}"
+          elif [ "${{ github.event.schedule }}" = "45 9 * * *" ]; then
+            TARGET="annual_deep"
+          else
+            TARGET="investments"
+          fi
           echo "name=$TARGET" >> "$GITHUB_OUTPUT"
-          echo "Selected deep AI extractor: $TARGET"
+          echo "Selected deep AI extractor: $TARGET (event=${{ github.event_name }}, schedule=${{ github.event.schedule }})"
 
       - name: Run Investments Portfolio Extractor
         if: steps.target.outputs.name == 'investments'
