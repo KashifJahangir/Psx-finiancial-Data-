@@ -109,9 +109,13 @@ jobs:
             echo "No changes detected."
           else
             git commit -m "chore(fundamentals): sync PSX fundamentals & rebuild SQLite DB (${{ steps.resolve.outputs.mode }})"
-            for i in 1 2 3; do
-              git pull --rebase origin "${{ github.ref_name }}" && git push && exit 0
-              echo "Push conflict (attempt $i/3), retrying in 5s..."
+            for i in 1 2 3 4; do
+              git fetch origin "${{ github.ref_name }}"
+              if git rebase -X theirs "origin/${{ github.ref_name }}" && git push origin "HEAD:${{ github.ref_name }}"; then
+                exit 0
+              fi
+              git rebase --abort 2>/dev/null || true
+              echo "Push/rebase conflict (attempt $i/4), retrying in 5s..."
               sleep 5
             done
             exit 1
