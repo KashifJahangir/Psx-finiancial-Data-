@@ -109,8 +109,9 @@ jobs:
           python scripts/macro/scrape_sbp_auctions_and_omo.py || FAIL=1
           exit $FAIL
 
-      - name: Stage 5 — Rebuild Lightweight Mobile Screener Summaries & Run Watchdog + QA Gate
+      - name: Stage 5 — Compute Multi-Horizon Top Picks, Screener Summaries & Run Watchdog + QA Gate
         run: |
+          python scripts/market/top_picks_engine.py --assets-dir data --max-eod 160 || true
           python scripts/ops/build_screener_summaries.py
           python scripts/ops/data_freshness_watchdog.py --assets-dir data
           python scripts/ops/validate_data_quality.py --root .
@@ -154,6 +155,7 @@ jobs:
             data/kmi_shariah_directory.json \
             data/mufap_funds_directory.json \
             data/sbp_auctions_and_omo.json \
+            data/top_picks.json \
             data/pipeline_health.json \
             data/summaries/investment_book_summary.json \
             data/summaries/revenue_mix_summary.json \
