@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-27T13:52:40.570114+00:00",
-  "market_date": "2026-12-25",
+  "updated_at_utc": "2026-12-27T19:02:45.496331+00:00",
+  "market_date": "2026-12-27",
   "data_mode": "LIVE_PSX_LOCKS",
   "upper_lock_count": 9,
   "lower_lock_count": 0,
@@ -13,7 +13,7 @@
       "close": 11.63,
       "change_pct": 10.03,
       "volume": 1955868,
-      "streak_days": 1
+      "streak_days": 2
     },
     {
       "symbol": "FPJM",
@@ -22,7 +22,7 @@
       "close": 15.51,
       "change_pct": 10.0,
       "volume": 632497,
-      "streak_days": 1
+      "streak_days": 2
     },
     {
       "symbol": "FANM",
@@ -31,7 +31,7 @@
       "close": 11.91,
       "change_pct": 9.97,
       "volume": 393671,
-      "streak_days": 1
+      "streak_days": 2
     },
     {
       "symbol": "HAEL",
@@ -40,7 +40,7 @@
       "close": 28.0,
       "change_pct": 10.02,
       "volume": 183181,
-      "streak_days": 1
+      "streak_days": 2
     },
     {
       "symbol": "FTMM",
@@ -49,7 +49,7 @@
       "close": 24.71,
       "change_pct": 10.02,
       "volume": 96848,
-      "streak_days": 1
+      "streak_days": 2
     },
     {
       "symbol": "PRWM",
@@ -58,7 +58,7 @@
       "close": 120.95,
       "change_pct": 10.01,
       "volume": 39798,
-      "streak_days": 1
+      "streak_days": 2
     },
     {
       "symbol": "DMC",
@@ -67,7 +67,7 @@
       "close": 177.55,
       "change_pct": 10.0,
       "volume": 6552,
-      "streak_days": 1
+      "streak_days": 2
     },
     {
       "symbol": "BTL",
@@ -76,7 +76,7 @@
       "close": 882.61,
       "change_pct": 9.98,
       "volume": 2651,
-      "streak_days": 1
+      "streak_days": 2
     },
     {
       "symbol": "FIMM",
@@ -85,7 +85,7 @@
       "close": 246.47,
       "change_pct": 10.0,
       "volume": 2471,
-      "streak_days": 1
+      "streak_days": 2
     }
   ],
   "lower_locks": [],

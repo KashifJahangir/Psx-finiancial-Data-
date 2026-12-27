@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-27T13:52:45.939191+00:00",
-  "as_of_date": "2026-12-27",
+  "updated_at_utc": "2026-12-27T19:02:50.308192+00:00",
+  "as_of_date": "2026-12-28",
   "data_mode": "LIVE_FOREX_PK",
   "fx": {
     "interbank_usd_pkr": 278.5,
@@ -39,6 +39,13 @@
   "history_30d": [
     {
       "date": "2026-12-27",
+      "interbank_usd_pkr": 278.5,
+      "open_market_usd_pkr": 279.0,
+      "fx_spread_pct": 0.18,
+      "gold_24k_tola_pkr": 387769.0
+    },
+    {
+      "date": "2026-12-28",
       "interbank_usd_pkr": 278.5,
       "open_market_usd_pkr": 279.0,
       "fx_spread_pct": 0.18,

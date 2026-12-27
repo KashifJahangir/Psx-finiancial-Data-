@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-27T13:52:48.052941+00:00",
+  "updated_at_utc": "2026-12-27T19:02:55.127691+00:00",
   "data_mode": "LIVE_PSX_KMI_OFFICIAL",
   "total_stocks_screened": 497,
   "kmi30_count": 30,
@@ -89,7 +89,7 @@
       "is_kmi30": false,
       "is_kmi_all_share": true,
       "shariah_status": "KMI_ALL_SHARE",
-      "dividend_purification_pct": null
+      "dividend_purification_pct": 0.72
     },
     "ACIETF": {
       "symbol": "ACIETF",
@@ -107,7 +107,7 @@
       "is_kmi30": false,
       "is_kmi_all_share": true,
       "shariah_status": "KMI_ALL_SHARE",
-      "dividend_purification_pct": null
+      "dividend_purification_pct": 4.12
     },
     "ADAMS": {
       "symbol": "ADAMS",
@@ -134,7 +134,7 @@
       "is_kmi30": false,
       "is_kmi_all_share": false,
       "shariah_status": "NON_COMPLIANT",
-      "dividend_purification_pct": null
+      "dividend_purification_pct": 0.38
     },
     "AGIC": {
       "symbol": "AGIC",
@@ -197,7 +197,7 @@
       "is_kmi30": false,
       "is_kmi_all_share": true,
       "shariah_status": "KMI_ALL_SHARE",
-      "dividend_purification_pct": null
+      "dividend_purification_pct": 0.08
     },
     "AHCL": {
       "symbol": "AHCL",
@@ -503,7 +503,7 @@
       "is_kmi30": false,
       "is_kmi_all_share": true,
       "shariah_status": "KMI_ALL_SHARE",
-      "dividend_purification_pct": null
+      "dividend_purification_pct": 0.03
     },
     "ATIL": {
       "symbol": "ATIL",
@@ -521,7 +521,7 @@
       "is_kmi30": false,
       "is_kmi_all_share": false,
       "shariah_status": "NON_COMPLIANT",
-      "dividend_purification_pct": null
+      "dividend_purification_pct": 3.87
     },
     "ATRL": {
       "symbol": "ATRL",
@@ -530,7 +530,7 @@
       "is_kmi30": true,
       "is_kmi_all_share": true,
       "shariah_status": "KMI30_COMPLIANT",
-      "dividend_purification_pct": null
+      "dividend_purification_pct": 2.77
     },
     "AVN": {
       "symbol": "AVN",
@@ -584,7 +584,7 @@
       "is_kmi30": false,
       "is_kmi_all_share": false,
       "shariah_status": "NON_COMPLIANT",
-      "dividend_purification_pct": null
+      "dividend_purification_pct": 0.59
     },
     "BBFL": {
       "symbol": "BBFL",
@@ -728,7 +728,7 @@
       "is_kmi30": false,
       "is_kmi_all_share": true,
       "shariah_status": "KMI_ALL_SHARE",
-      "dividend_purification_pct": null
+      "dividend_purification_pct": 0.12
     },
     "BOK": {
       "symbol": "BOK",
@@ -791,7 +791,7 @@
       "is_kmi30": false,
       "is_kmi_all_share": false,
       "shariah_status": "NON_COMPLIANT",
-      "dividend_purification_pct": null
+      "dividend_purification_pct": 0.5
     },
     "BWHL": {
       "symbol": "BWHL",
@@ -818,7 +818,7 @@
       "is_kmi30": false,
       "is_kmi_all_share": false,
       "shariah_status": "NON_COMPLIANT",
-      "dividend_purification_pct": null
+      "dividend_purification_pct": 0.0
     },
     "CEPB": {
       "symbol": "CEPB",
@@ -917,7 +917,7 @@
       "is_kmi30": false,
       "is_kmi_all_share": true,
       "shariah_status": "KMI_ALL_SHARE",
-      "dividend_purification_pct": null
+      "dividend_purification_pct": 2.34
     },
     "CPHL": {
       "symbol": "CPHL",
@@ -944,7 +944,7 @@
       "is_kmi30": false,
       "is_kmi_all_share": true,
       "shariah_status": "KMI_ALL_SHARE",
-      "dividend_purification_pct": null
+      "dividend_purification_pct": 0.2
     },
     "CSAP": {
       "symbol": "CSAP",
@@ -953,7 +953,7 @@
       "is_kmi30": false,
       "is_kmi_all_share": true,
       "shariah_status": "KMI_ALL_SHARE",
-      "dividend_purification_pct": null
+      "dividend_purification_pct": 19.83
     },
     "CSIL": {
       "symbol": "CSIL",
@@ -1448,7 +1448,7 @@
       "is_kmi30": true,
       "is_kmi_all_share": true,
       "shariah_status": "KMI30_COMPLIANT",
-      "dividend_purification_pct": null
+      "dividend_purification_pct": 1.82
     },
     "FFLM": {
       "symbol": "FFLM",
@@ -1736,7 +1736,7 @@
       "is_kmi30": false,
       "is_kmi_all_share": true,
       "shariah_status": "KMI_ALL_SHARE",
-      "dividend_purification_pct": null
+      "dividend_purification_pct": 0.79
     },
     "GOC": {
       "symbol": "GOC",
@@ -1880,7 +1880,7 @@
       "is_kmi30": false,
       "is_kmi_all_share": true,
       "shariah_status": "KMI_ALL_SHARE",
-      "dividend_purification_pct": null
+      "dividend_purification_pct": 0.37
     },
     "HGFA": {
       "symbol": "HGFA",
@@ -1925,7 +1925,7 @@
       "is_kmi30": false,
       "is_kmi_all_share": true,
       "shariah_status": "KMI_ALL_SHARE",
-      "dividend_purification_pct": null
+      "dividend_purification_pct": 1.22
     },
     "HMB": {
       "symbol": "HMB",
@@ -2186,7 +2186,7 @@
       "is_kmi30": false,
       "is_kmi_all_share": true,
       "shariah_status": "KMI_ALL_SHARE",
-      "dividend_purification_pct": null
+      "dividend_purification_pct": 0.04
     },
     "ITANZ": {
       "symbol": "ITANZ",
@@ -2240,7 +2240,7 @@
       "is_kmi30": false,
       "is_kmi_all_share": false,
       "shariah_status": "NON_COMPLIANT",
-      "dividend_purification_pct": null
+      "dividend_purification_pct": 0.23
     },
     "JGICL": {
       "symbol": "JGICL",
@@ -2384,7 +2384,7 @@
       "is_kmi30": false,
       "is_kmi_all_share": false,
       "shariah_status": "NON_COMPLIANT",
-      "dividend_purification_pct": null
+      "dividend_purification_pct": 12.19
     },
     "KCL": {
       "symbol": "KCL",
@@ -2438,7 +2438,7 @@
       "is_kmi30": false,
       "is_kmi_all_share": false,
       "shariah_status": "NON_COMPLIANT",
-      "dividend_purification_pct": null
+      "dividend_purification_pct": 7.82
     },
     "KOHE": {
       "symbol": "KOHE",
@@ -2636,7 +2636,7 @@
       "is_kmi30": true,
       "is_kmi_all_share": true,
       "shariah_status": "KMI30_COMPLIANT",
-      "dividend_purification_pct": null
+      "dividend_purification_pct": 0.08
     },
     "MCB": {
       "symbol": "MCB",
@@ -2780,7 +2780,7 @@
       "is_kmi30": true,
       "is_kmi_all_share": true,
       "shariah_status": "KMI30_COMPLIANT",
-      "dividend_purification_pct": null
+      "dividend_purification_pct": 0.33
     },
     "MUGHAL": {
       "symbol": "MUGHAL",
@@ -2906,7 +2906,7 @@
       "is_kmi30": false,
       "is_kmi_all_share": true,
       "shariah_status": "KMI_ALL_SHARE",
-      "dividend_purification_pct": null
+      "dividend_purification_pct": 0.34
     },
     "NETSOL": {
       "symbol": "NETSOL",
@@ -2960,7 +2960,7 @@
       "is_kmi30": true,
       "is_kmi_all_share": true,
       "shariah_status": "KMI30_COMPLIANT",
-      "dividend_purification_pct": null
+      "dividend_purification_pct": 4.94
     },
     "NNAR": {
       "symbol": "NNAR",
@@ -2996,7 +2996,7 @@
       "is_kmi30": false,
       "is_kmi_all_share": false,
       "shariah_status": "NON_COMPLIANT",
-      "dividend_purification_pct": null
+      "dividend_purification_pct": 21.94
     },
     "NRL": {
       "symbol": "NRL",
@@ -3005,7 +3005,7 @@
       "is_kmi30": true,
       "is_kmi_all_share": true,
       "shariah_status": "KMI30_COMPLIANT",
-      "dividend_purification_pct": null
+      "dividend_purification_pct": 0.11
     },
     "NRSL": {
       "symbol": "NRSL",
@@ -3320,7 +3320,7 @@
       "is_kmi30": false,
       "is_kmi_all_share": true,
       "shariah_status": "KMI_ALL_SHARE",
-      "dividend_purification_pct": null
+      "dividend_purification_pct": 0.08
     },
     "PMRS": {
       "symbol": "PMRS",
@@ -3653,7 +3653,7 @@
       "is_kmi30": true,
       "is_kmi_all_share": true,
       "shariah_status": "KMI30_COMPLIANT",
-      "dividend_purification_pct": null
+      "dividend_purification_pct": 0.76
     },
     "SEL": {
       "symbol": "SEL",
@@ -3743,7 +3743,7 @@
       "is_kmi30": false,
       "is_kmi_all_share": true,
       "shariah_status": "KMI_ALL_SHARE",
-      "dividend_purification_pct": null
+      "dividend_purification_pct": 0.25
     },
     "SHJS": {
       "symbol": "SHJS",
@@ -3878,7 +3878,7 @@
       "is_kmi30": true,
       "is_kmi_all_share": true,
       "shariah_status": "KMI30_COMPLIANT",
-      "dividend_purification_pct": null
+      "dividend_purification_pct": 1.28
     },
     "SOYASUP": {
       "symbol": "SOYASUP",
@@ -4130,7 +4130,7 @@
       "is_kmi30": false,
       "is_kmi_all_share": true,
       "shariah_status": "KMI_ALL_SHARE",
-      "dividend_purification_pct": null
+      "dividend_purification_pct": 0.07
     },
     "THALL": {
       "symbol": "THALL",
