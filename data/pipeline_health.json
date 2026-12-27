@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-27T18:47:53.027489+00:00",
+  "updated_at_utc": "2026-12-27T18:48:28.080216+00:00",
   "overall_status": "HEALTHY",
   "healthy_count": 23,
   "total_feeds": 23,
@@ -120,7 +120,7 @@
       "records": 15,
       "data_mode": "VERIFIED_WATCHLIST",
       "updated_at_utc": "2026-12-27T13:52:44.009153+00:00",
-      "age_days": 0.2
+      "age_days": 0.21
     },
     "local_commodities_and_spreads.json": {
       "status": "HEALTHY",
@@ -135,7 +135,7 @@
       "records": 5,
       "data_mode": "STANDARD",
       "updated_at_utc": "2026-12-27T13:52:45.940161+00:00",
-      "age_days": 0.2
+      "age_days": 0.21
     },
     "gold_and_fx_benchmarks.json": {
       "status": "HEALTHY",
@@ -150,28 +150,28 @@
       "records": 6,
       "data_mode": "VERIFIED_TRACKER",
       "updated_at_utc": "2026-12-27T13:52:48.051095+00:00",
-      "age_days": 0.2
+      "age_days": 0.21
     },
     "kmi_shariah_directory.json": {
       "status": "HEALTHY",
       "records": 497,
       "data_mode": "LIVE_PSX_KMI_OFFICIAL",
       "updated_at_utc": "2026-12-27T13:52:48.052941+00:00",
-      "age_days": 0.2
+      "age_days": 0.21
     },
     "mufap_funds_directory.json": {
       "status": "HEALTHY",
       "records": 22,
       "data_mode": "VERIFIED_FLAGSHIP_BENCHMARK",
       "updated_at_utc": "2026-12-27T13:52:48.284730+00:00",
-      "age_days": 0.2
+      "age_days": 0.21
     },
     "sbp_auctions_and_omo.json": {
       "status": "HEALTHY",
       "records": 2,
       "data_mode": "LIVE_YIELDS_DERIVED_AUCTION_MONITOR",
       "updated_at_utc": "2026-12-27T13:52:54.227126+00:00",
-      "age_days": 0.2
+      "age_days": 0.21
     }
   }
 }
