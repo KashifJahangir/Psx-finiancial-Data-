@@ -1,8 +1,423 @@
 {
-  "updated_at_utc": "2026-12-27T14:05:37.050644+00:00",
+  "updated_at_utc": "2026-12-27T15:16:24.951281+00:00",
   "schema_version": "1.0",
   "model": "gemini-3.5-flash-lite",
-  "companies": {},
-  "completed_count": 0,
-  "total_tracked": 0
+  "companies": {
+    "LUCK": {
+      "symbol": "LUCK",
+      "company_name": "Lucky Cement Ltd.",
+      "sector": "Materials",
+      "status": "completed",
+      "period_ended": "2025",
+      "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=258917",
+      "total_pages": 430,
+      "updated_at_utc": "2026-12-27T15:16:02.084509+00:00",
+      "intelligence": {
+        "fiscal_year": "2025-06-30",
+        "reporting_currency": "PKR",
+        "shariah_compliance": {
+          "conventional_debt_pkr_mln": null,
+          "islamic_debt_pkr_mln": null,
+          "total_assets_pkr_mln": 266748.03,
+          "non_compliant_investments_pkr_mln": null,
+          "non_compliant_income_pkr_mln": null,
+          "total_revenue_pkr_mln": null,
+          "illiquid_assets_pkr_mln": null,
+          "shariah_disclosed_in_report": true,
+          "computed_kmi_screening": {}
+        },
+        "pattern_of_shareholding": {
+          "sponsors_directors_pct": null,
+          "associated_companies_pct": null,
+          "banks_dfis_pct": null,
+          "mutual_funds_pct": null,
+          "insurance_companies_pct": null,
+          "foreign_investors_pct": null,
+          "general_public_pct": null,
+          "major_shareholders_5pct_plus": []
+        },
+        "capacity_utilization": [
+          {
+            "product": "Cement",
+            "unit": "Metric Tons",
+            "installed_capacity": 15300000.0,
+            "actual_production": 7162977.0,
+            "prior_year_production": 7476465.0,
+            "utilization_pct": 46.82,
+            "shortfall_reason": null
+          },
+          {
+            "product": "Clinker",
+            "unit": "Metric Tons",
+            "installed_capacity": 14535000.0,
+            "actual_production": 7876402.0,
+            "prior_year_production": 8158114.0,
+            "utilization_pct": 54.19,
+            "shortfall_reason": null
+          }
+        ],
+        "debt_profile": {
+          "floating_kibor_pct": null,
+          "fixed_subsidized_terf_pct": null,
+          "avg_borrowing_rate_pct": null,
+          "maturity_lt_1y_pkr_mln": 1866.085,
+          "maturity_1_to_3y_pkr_mln": null,
+          "maturity_3_to_5y_pkr_mln": null,
+          "maturity_gt_5y_pkr_mln": null
+        },
+        "auditor_governance": {
+          "auditor_firm": "A.F. Ferguson & Co.",
+          "opinion_type": "UNQUALIFIED",
+          "going_concern_warning": false,
+          "emphasis_of_matter": null,
+          "key_audit_matters": [
+            "Revenue recognition",
+            "Stock in trade and stores and spares"
+          ],
+          "is_big4": true
+        },
+        "contingencies_commitments": {
+          "total_contingencies_pkr_mln": null,
+          "tax_gidc_disputes_pkr_mln": null,
+          "total_equity_pkr_mln": 175910.4,
+          "capital_commitments_pkr_mln": null,
+          "key_litigation_note": "Sales tax exemption dispute regarding Pezu plant involving claim of PKR 1,693.61 million along with 14% return per annum."
+        },
+        "related_party_transactions": {
+          "sales_pkr_mln": 333.558637,
+          "purchases_pkr_mln": 53.479,
+          "loans_advances_to_associates_pkr_mln": null,
+          "management_royalty_fees_pkr_mln": null
+        },
+        "energy_and_cost_structure": {
+          "power_fuel_pct_of_cogs": null,
+          "captive_solar_wind_mw": 103.1,
+          "captive_thermal_mw": 214.0,
+          "imported_raw_material_pct": null
+        },
+        "management_outlook": {
+          "tone": "BULLISH",
+          "executive_summary": "Lucky Cement demonstrated robust financial and operational performance, highlighted by record export volumes and successful execution of strategic renewable energy and capacity expansion projects. The company's diversified business model and strong balance sheet position it favorably to deliver sustained value and navigate evolving macroeconomic dynamics.",
+          "expansion_projects": [
+            {
+              "project": "Najmat Al Samawah Second Clinker Line",
+              "expected_year": "2025",
+              "capex_pkr_mln": null
+            },
+            {
+              "project": "Pezu Battery Energy Storage System (BESS)",
+              "expected_year": "2025",
+              "capex_pkr_mln": null
+            }
+          ],
+          "growth_catalysts": [
+            "Expansion of renewable energy portfolio covering 55% of plant requirements",
+            "Record cement and clinker export volumes by sea exceeding 3 million metric tons",
+            "Strategic diversification into minerals, automobiles, and chemicals"
+          ],
+          "key_risks": [
+            "Macroeconomic challenges and inflationary pressures",
+            "Power sector circular debt and transmission constraints",
+            "Higher taxation impacting specific sectors like mobile phones"
+          ]
+        },
+        "sector_kpis": {
+          "bank_car_pct": null,
+          "bank_adr_pct": null,
+          "bank_casa_pct": null,
+          "bank_npl_infection_pct": null,
+          "bank_coverage_pct": null,
+          "ep_reserves_2p_mmboe": null,
+          "ep_reserve_life_years": null,
+          "circular_debt_receivables_pkr_mln": null,
+          "power_ppa_expiry_year": null
+        }
+      }
+    },
+    "OGDC": {
+      "symbol": "OGDC",
+      "company_name": "Oil & Gas Development Co. Ltd.",
+      "sector": "Energy",
+      "status": "completed",
+      "period_ended": "2025",
+      "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261312",
+      "total_pages": 414,
+      "updated_at_utc": "2026-12-27T15:16:02.085034+00:00",
+      "intelligence": {
+        "fiscal_year": "2025-06-30",
+        "reporting_currency": "PKR",
+        "shariah_compliance": {
+          "conventional_debt_pkr_mln": null,
+          "islamic_debt_pkr_mln": null,
+          "total_assets_pkr_mln": 1654606,
+          "non_compliant_investments_pkr_mln": null,
+          "non_compliant_income_pkr_mln": null,
+          "total_revenue_pkr_mln": 401178,
+          "illiquid_assets_pkr_mln": null,
+          "shariah_disclosed_in_report": true,
+          "computed_kmi_screening": {}
+        },
+        "pattern_of_shareholding": {
+          "sponsors_directors_pct": 0.0,
+          "associated_companies_pct": null,
+          "banks_dfis_pct": 1.91,
+          "mutual_funds_pct": 3.5,
+          "insurance_companies_pct": 0.65,
+          "foreign_investors_pct": 1.73,
+          "general_public_pct": 4.0,
+          "major_shareholders_5pct_plus": [
+            {
+              "name": "Government of Pakistan",
+              "holding_pct": 67.48
+            },
+            {
+              "name": "OGDCL - Employees Empowerment Trust",
+              "holding_pct": 10.05
+            },
+            {
+              "name": "Privatisation Commission of Pakistan, Ministry of Privatization & Investment",
+              "holding_pct": 7.5
+            }
+          ]
+        },
+        "capacity_utilization": [
+          {
+            "product": "Crude oil /condensate (at ambient temperature)",
+            "unit": "Barrels",
+            "installed_capacity": null,
+            "actual_production": 11285327,
+            "prior_year_production": 12120663,
+            "utilization_pct": null,
+            "shortfall_reason": null
+          },
+          {
+            "product": "Natural gas",
+            "unit": "MMSCF",
+            "installed_capacity": null,
+            "actual_production": 238036,
+            "prior_year_production": 262520,
+            "utilization_pct": null,
+            "shortfall_reason": "Forced production curtailments by SNGPL and UPL"
+          },
+          {
+            "product": "Liquefied petroleum gas",
+            "unit": "M.Ton",
+            "installed_capacity": null,
+            "actual_production": 234336,
+            "prior_year_production": 262436,
+            "utilization_pct": null,
+            "shortfall_reason": null
+          },
+          {
+            "product": "Sulphur",
+            "unit": "M.Ton",
+            "installed_capacity": null,
+            "actual_production": 9121,
+            "prior_year_production": 8677,
+            "utilization_pct": null,
+            "shortfall_reason": null
+          }
+        ],
+        "debt_profile": {
+          "floating_kibor_pct": null,
+          "fixed_subsidized_terf_pct": null,
+          "avg_borrowing_rate_pct": null,
+          "maturity_lt_1y_pkr_mln": 984,
+          "maturity_1_to_3y_pkr_mln": 2056,
+          "maturity_3_to_5y_pkr_mln": null,
+          "maturity_gt_5y_pkr_mln": null
+        },
+        "auditor_governance": {
+          "auditor_firm": "A. F. Ferguson & Co.",
+          "opinion_type": "UNQUALIFIED",
+          "going_concern_warning": false,
+          "emphasis_of_matter": null,
+          "key_audit_matters": [
+            "Over due trade debts and lease receivables",
+            "Recognition of Revenue/ Income",
+            "Impairment assessment of development and production assets and related property, plant and equipment"
+          ],
+          "is_big4": true
+        },
+        "contingencies_commitments": {
+          "total_contingencies_pkr_mln": null,
+          "tax_gidc_disputes_pkr_mln": null,
+          "total_equity_pkr_mln": 1348238,
+          "capital_commitments_pkr_mln": null,
+          "key_litigation_note": "Claims against the Company not acknowledged as debts amounted to Rs 126 million at year end."
+        },
+        "related_party_transactions": {
+          "sales_pkr_mln": null,
+          "purchases_pkr_mln": null,
+          "loans_advances_to_associates_pkr_mln": null,
+          "management_royalty_fees_pkr_mln": null
+        },
+        "energy_and_cost_structure": {
+          "power_fuel_pct_of_cogs": null,
+          "captive_solar_wind_mw": null,
+          "captive_thermal_mw": null,
+          "imported_raw_material_pct": null
+        },
+        "management_outlook": {
+          "tone": "CAUTIOUS",
+          "executive_summary": "OGDCL maintained its market leadership in Pakistan's upstream oil and gas sector despite production curtailments, global economic headwinds, and security constraints. The company achieved strong financial discipline, generating a profit after tax of Rs 169.904 billion while actively pursuing exploration, development projects, and diversification into mining and renewables.",
+          "expansion_projects": [
+            {
+              "project": "Jhal Magsi development project",
+              "expected_year": "2025",
+              "capex_pkr_mln": null
+            },
+            {
+              "project": "Reko Diq Mining project",
+              "expected_year": "2028",
+              "capex_pkr_mln": 199738
+            }
+          ],
+          "growth_catalysts": [
+            "Fast-track completion of development projects and compression unit installations",
+            "Exploration and discovery potential in onshore and offshore blocks",
+            "Shale and tight gas initiatives under government policies",
+            "Diversification into mining (Reko Diq) and renewable energy (geothermal/solar)"
+          ],
+          "key_risks": [
+            "Inter-corporate circular debt and delayed collections from gas distribution companies",
+            "Forced production curtailments by SNGPL and UPL",
+            "Security-related constraints affecting seismic and exploration activities",
+            "Global crude oil price volatility and foreign exchange fluctuations"
+          ]
+        },
+        "sector_kpis": {
+          "bank_car_pct": null,
+          "bank_adr_pct": null,
+          "bank_casa_pct": null,
+          "bank_npl_infection_pct": null,
+          "bank_coverage_pct": null,
+          "ep_reserves_2p_mmboe": 1109,
+          "ep_reserve_life_years": null,
+          "circular_debt_receivables_pkr_mln": 549976,
+          "power_ppa_expiry_year": null
+        }
+      }
+    },
+    "MEBL": {
+      "symbol": "MEBL",
+      "company_name": "Meezan Bank Ltd.",
+      "sector": "Financials",
+      "status": "completed",
+      "period_ended": "2025",
+      "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=272066",
+      "total_pages": 380,
+      "updated_at_utc": "2026-12-27T15:16:13.824320+00:00",
+      "intelligence": {
+        "fiscal_year": "2025-12-31",
+        "reporting_currency": "PKR",
+        "shariah_compliance": {
+          "conventional_debt_pkr_mln": null,
+          "islamic_debt_pkr_mln": 4206880.427,
+          "total_assets_pkr_mln": 4806561.0,
+          "non_compliant_investments_pkr_mln": null,
+          "non_compliant_income_pkr_mln": null,
+          "total_revenue_pkr_mln": 285104.0,
+          "illiquid_assets_pkr_mln": null,
+          "shariah_disclosed_in_report": true,
+          "computed_kmi_screening": {}
+        },
+        "pattern_of_shareholding": {
+          "sponsors_directors_pct": 0.84,
+          "associated_companies_pct": 75.15,
+          "banks_dfis_pct": 0.61,
+          "mutual_funds_pct": 2.82,
+          "insurance_companies_pct": 4.57,
+          "foreign_investors_pct": 1.2,
+          "general_public_pct": 6.83,
+          "major_shareholders_5pct_plus": [
+            {
+              "name": "Noor Financial Investment Co.",
+              "holding_pct": 35.03
+            },
+            {
+              "name": "Pakistan Kuwait Investment Co. (Pvt.) Ltd.",
+              "holding_pct": 29.82
+            },
+            {
+              "name": "Islamic Development Bank",
+              "holding_pct": 9.27
+            }
+          ]
+        },
+        "capacity_utilization": [],
+        "debt_profile": {
+          "floating_kibor_pct": null,
+          "fixed_subsidized_terf_pct": null,
+          "avg_borrowing_rate_pct": null,
+          "maturity_lt_1y_pkr_mln": null,
+          "maturity_1_to_3y_pkr_mln": null,
+          "maturity_3_to_5y_pkr_mln": null,
+          "maturity_gt_5y_pkr_mln": null
+        },
+        "auditor_governance": {
+          "auditor_firm": "A. F. Ferguson & Co.",
+          "opinion_type": "UNQUALIFIED",
+          "going_concern_warning": false,
+          "emphasis_of_matter": null,
+          "key_audit_matters": [],
+          "is_big4": true
+        },
+        "contingencies_commitments": {
+          "total_contingencies_pkr_mln": 1836189.0,
+          "tax_gidc_disputes_pkr_mln": 1802.0,
+          "total_equity_pkr_mln": 279257.123,
+          "capital_commitments_pkr_mln": 2697.03,
+          "key_litigation_note": "The Income Tax Department amended deemed assessment orders for prior years including tax year 2025 regarding allocation of expenses, provisions, and super tax. Cases are pending before the High Court of Sindh.",
+          "contingencies_to_equity_pct": 657.53
+        },
+        "related_party_transactions": {
+          "sales_pkr_mln": null,
+          "purchases_pkr_mln": null,
+          "loans_advances_to_associates_pkr_mln": 93.66,
+          "management_royalty_fees_pkr_mln": null
+        },
+        "energy_and_cost_structure": {
+          "power_fuel_pct_of_cogs": null,
+          "captive_solar_wind_mw": 4.3,
+          "captive_thermal_mw": null,
+          "imported_raw_material_pct": null
+        },
+        "management_outlook": {
+          "tone": "BULLISH",
+          "executive_summary": "Meezan Bank demonstrated resilience in 2025 with a Profit After Tax of Rs 89 billion amidst a lower policy rate environment and new minimum deposit rate requirements. Looking ahead, the lower policy rate environment is expected to support business activity, credit demand, and sustainable banking sector profitability.",
+          "expansion_projects": [
+            {
+              "project": "Branch network expansion",
+              "expected_year": "2025",
+              "capex_pkr_mln": null
+            }
+          ],
+          "growth_catalysts": [
+            "Growing demand for Islamic banking and conversion of conventional banking",
+            "Expansion of digital and cashless banking solutions",
+            "Untapped SME, agriculture, and microfinance segments"
+          ],
+          "key_risks": [
+            "Macroeconomic volatility and regulatory pressures",
+            "Cybersecurity and technology-related risks",
+            "Intensifying competition"
+          ]
+        },
+        "sector_kpis": {
+          "bank_car_pct": 19.2,
+          "bank_adr_pct": 51.06,
+          "bank_casa_pct": null,
+          "bank_npl_infection_pct": 1.8,
+          "bank_coverage_pct": null,
+          "ep_reserves_2p_mmboe": null,
+          "ep_reserve_life_years": null,
+          "circular_debt_receivables_pkr_mln": null,
+          "power_ppa_expiry_year": null
+        }
+      }
+    }
+  },
+  "completed_count": 3,
+  "total_tracked": 3
 }
