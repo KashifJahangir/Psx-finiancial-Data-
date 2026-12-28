@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-28T19:05:13.958126+00:00",
-  "total_companies": 282,
-  "hidden_asset_candidates": 85,
+  "updated_at_utc": "2026-12-28T19:42:07.941583+00:00",
+  "total_companies": 286,
+  "hidden_asset_candidates": 87,
   "items": [
     {
       "symbol": "FNBM",
@@ -417,6 +417,22 @@
       ]
     },
     {
+      "symbol": "TPLP",
+      "company_name": "TPL Properties Limited",
+      "sector": "Real Estate",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 10.25,
+      "market_cap_pkr_mln": 7350.24,
+      "long_term_inv_pkr_mln": 10637.15,
+      "short_term_inv_pkr_mln": 0.48,
+      "total_investments_pkr_mln": 10637.63,
+      "investments_to_mcap_pct": 144.72,
+      "is_hidden_asset_candidate": true,
+      "holdings_count": 0,
+      "top_holdings": []
+    },
+    {
       "symbol": "ALTN",
       "company_name": "Altern Energy Limited",
       "sector": "Utilities",
@@ -483,6 +499,35 @@
           "psx_symbol": null,
           "category": "govt_securities",
           "value_pkr_mln": 8539.72
+        }
+      ]
+    },
+    {
+      "symbol": "TREET",
+      "company_name": "Treet Corporation Limited",
+      "sector": "Consumer Non-Cyclicals",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 23.93,
+      "market_cap_pkr_mln": 9290.56,
+      "long_term_inv_pkr_mln": 12160.6,
+      "short_term_inv_pkr_mln": 32.81,
+      "total_investments_pkr_mln": 12193.41,
+      "investments_to_mcap_pct": 131.25,
+      "is_hidden_asset_candidate": true,
+      "holdings_count": 2,
+      "top_holdings": [
+        {
+          "name": "Maqbool Textiles Mills Limited",
+          "psx_symbol": null,
+          "category": "listed_equity",
+          "value_pkr_mln": 32.44
+        },
+        {
+          "name": "Aisha Steel Mills Limited",
+          "psx_symbol": "ASL",
+          "category": "listed_equity",
+          "value_pkr_mln": 0.37
         }
       ]
     },
@@ -4319,6 +4364,22 @@
       ]
     },
     {
+      "symbol": "TRIBL",
+      "company_name": "Trust Investment Bank Limited",
+      "sector": "",
+      "is_financial_sector": false,
+      "period_label": "FY2017",
+      "spot_price_pkr": null,
+      "market_cap_pkr_mln": 116.29,
+      "long_term_inv_pkr_mln": 11.96,
+      "short_term_inv_pkr_mln": 0.0,
+      "total_investments_pkr_mln": 11.96,
+      "investments_to_mcap_pct": 10.28,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 0,
+      "top_holdings": []
+    },
+    {
       "symbol": "PRWM",
       "company_name": "Prosperity Weaving Mills Limited",
       "sector": "Consumer Discretionary",
@@ -7732,6 +7793,22 @@
           "value_pkr_mln": 144.49
         }
       ]
+    },
+    {
+      "symbol": "TPLPL",
+      "company_name": "TPL Properties Limited",
+      "sector": "",
+      "is_financial_sector": false,
+      "period_label": "FY2017",
+      "spot_price_pkr": null,
+      "market_cap_pkr_mln": null,
+      "long_term_inv_pkr_mln": 1150.32,
+      "short_term_inv_pkr_mln": 0.0,
+      "total_investments_pkr_mln": 1150.32,
+      "investments_to_mcap_pct": null,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 0,
+      "top_holdings": []
     },
     {
       "symbol": "MCBAH",

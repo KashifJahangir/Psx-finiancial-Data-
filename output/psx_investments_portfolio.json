@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-28T19:05:13",
+  "updated_at": "2026-12-28T19:42:07",
   "summary": {
-    "total_stocks": 628,
-    "completed": 425,
-    "failed_or_pending": 203
+    "total_stocks": 645,
+    "completed": 430,
+    "failed_or_pending": 215
   },
   "stocks": {
     "AASM": {
@@ -25872,7 +25872,7 @@
         "posting_date": "2025-10-03",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-28T19:00:11",
+      "updated_at": "2026-12-28T19:39:18",
       "data": null
     },
     "META": {
@@ -38635,7 +38635,7 @@
         "posting_date": "2026-02-19",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-28T19:01:14",
+      "updated_at": "2026-12-28T19:39:18",
       "data": null
     },
     "SNAI": {
@@ -39081,16 +39081,34 @@
       }
     },
     "SRSM": {
-      "status": "extraction_error",
-      "message": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+      "status": "completed",
+      "message": "OK",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=119884",
         "period": "2018",
         "posting_date": "2018-10-09",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-28T19:01:48",
-      "data": null
+      "updated_at": "2026-12-28T19:39:19",
+      "data": {
+        "symbol": "SRSM",
+        "company_name": "Sargodha Spinning Mills Limited",
+        "as_of_date": "2018-06-30",
+        "period_label": "FY2018",
+        "currency_unit": "PKR in thousands",
+        "long_term_investments": [],
+        "short_term_investments": [],
+        "total_long_term_value": null,
+        "total_short_term_value": 0,
+        "extraction_notes": "No specific long-term or short-term investment portfolio holding notes (such as detailed schedules of equity or debt securities) were disclosed in the provided annual report excerpts, although 'Long Term Investments' line items appear as zero or negligible in financial summaries.",
+        "source_pages": [
+          21,
+          43,
+          51,
+          64,
+          65
+        ]
+      }
     },
     "SSML": {
       "status": "completed",
@@ -40860,6 +40878,360 @@
         "source": "financials.psx.com.pk"
       },
       "updated_at": "2026-12-28T19:05:06",
+      "data": null
+    },
+    "TPL": {
+      "status": "no_investment_notes_found",
+      "message": "Skipped: no_investment_notes_found",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=266963",
+        "period": "2025",
+        "posting_date": "2025-12-09",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-28T19:39:22",
+      "data": null
+    },
+    "TPLI": {
+      "status": "no_investment_notes_found",
+      "message": "Skipped: no_investment_notes_found",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=273814",
+        "period": "2025",
+        "posting_date": "2026-04-08",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-28T19:39:24",
+      "data": null
+    },
+    "TPLL": {
+      "status": "no_investment_notes_found",
+      "message": "Skipped: no_investment_notes_found",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=251507",
+        "period": "2024",
+        "posting_date": "2025-04-21",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-28T19:39:26",
+      "data": null
+    },
+    "TPLP": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=266876",
+        "period": "2025",
+        "posting_date": "2025-12-08",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-28T19:39:27",
+      "data": {
+        "symbol": "TPLP",
+        "company_name": "TPL Properties Limited",
+        "as_of_date": "2025-06-30",
+        "period_label": "FY2025",
+        "currency_unit": "Rupees",
+        "long_term_investments": [],
+        "short_term_investments": [],
+        "total_long_term_value": 10637154833,
+        "total_short_term_value": 484179,
+        "extraction_notes": "Extracted from Note 8 (Long-term investments) and Statement of Financial Position for the year ended June 30, 2025. Specific investee names and share quantities for individual long-term and short-term holdings were not disclosed in detail in the provided excerpt pages.",
+        "source_pages": [
+          37,
+          47,
+          76,
+          83,
+          86,
+          96,
+          97,
+          104,
+          110,
+          112,
+          126,
+          127
+        ]
+      }
+    },
+    "TPLRF1": {
+      "status": "no_investment_notes_found",
+      "message": "Skipped: no_investment_notes_found",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=266818",
+        "period": "2025",
+        "posting_date": "2025-12-05",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-28T19:39:36",
+      "data": null
+    },
+    "TPLSC": {
+      "status": "no_investment_notes_found",
+      "message": "Skipped: no_investment_notes_found",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=249258",
+        "period": "2024",
+        "posting_date": "2025-03-06",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-28T19:39:40",
+      "data": null
+    },
+    "TPLPL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=TPLPL_Q4_2017",
+        "period": "2017",
+        "posting_date": "2018-01-22",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-28T19:39:29",
+      "data": {
+        "symbol": "TPLPL",
+        "company_name": "TPL Properties Limited",
+        "as_of_date": "2017-06-30",
+        "period_label": "FY2017",
+        "currency_unit": "PKR",
+        "long_term_investments": [],
+        "short_term_investments": [],
+        "total_long_term_value": 1150315390,
+        "total_short_term_value": 0,
+        "extraction_notes": "Long-term investments total figure of 1,150,315,390 PKR is reported on the balance sheet and financial data summary for 2017, but individual investee holdings details are not explicitly disclosed in the provided annual report excerpt pages.",
+        "source_pages": [
+          32,
+          35,
+          43,
+          45,
+          47,
+          70,
+          78,
+          84,
+          104,
+          109,
+          117
+        ]
+      }
+    },
+    "TPLTFC3": {
+      "status": "no_investment_notes_found",
+      "message": "Skipped: no_investment_notes_found",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=249260",
+        "period": "2024",
+        "posting_date": "2025-03-06",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-28T19:39:53",
+      "data": null
+    },
+    "TREET": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261311",
+        "period": "2025",
+        "posting_date": "2025-10-06",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-28T19:39:56",
+      "data": {
+        "symbol": "TREET",
+        "company_name": "Treet Corporation Limited",
+        "as_of_date": "2025-06-30",
+        "period_label": "FY2025",
+        "currency_unit": "PKR in thousands",
+        "long_term_investments": [],
+        "short_term_investments": [
+          {
+            "investee_name": "Silk Bank Limited",
+            "psx_symbol": null,
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 0,
+            "cost_value": 0,
+            "carrying_or_market_value": 0,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Sunrays Textiles Mills Limited",
+            "psx_symbol": null,
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 0,
+            "cost_value": 0,
+            "carrying_or_market_value": 0,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Maqbool Textiles Mills Limited",
+            "psx_symbol": null,
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 894500,
+            "cost_value": 27554,
+            "carrying_or_market_value": 32444,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Transmission Engineering Limited",
+            "psx_symbol": null,
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 133000,
+            "cost_value": 0,
+            "carrying_or_market_value": 0,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Aisha Steel Mills Limited",
+            "psx_symbol": "ASL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 32704,
+            "cost_value": 0,
+            "carrying_or_market_value": 367,
+            "ownership_pct": null
+          }
+        ],
+        "total_long_term_value": 12160600,
+        "total_short_term_value": 32811,
+        "extraction_notes": "Extracted from Note 9 (Long Term Investments) statement totals and Note 13 (Short Term Investments) detailed schedule in the Unconsolidated Financial Statements for the year ended June 30, 2025.",
+        "source_pages": [
+          64,
+          67,
+          96,
+          120,
+          125,
+          138,
+          139,
+          150,
+          174,
+          180,
+          187,
+          234
+        ]
+      }
+    },
+    "TPLT": {
+      "status": "extraction_error",
+      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=265202",
+        "period": "2025",
+        "posting_date": "2025-11-06",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-28T19:39:44",
+      "data": null
+    },
+    "TRIBL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=TRIBL_Q4_2017",
+        "period": "2017",
+        "posting_date": "2018-01-22",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-28T19:40:23",
+      "data": {
+        "symbol": "TRIBL",
+        "company_name": "Trust Investment Bank Limited",
+        "as_of_date": "2017-06-30",
+        "period_label": "FY2017",
+        "currency_unit": "Rupees",
+        "long_term_investments": [],
+        "short_term_investments": [],
+        "total_long_term_value": 11963894,
+        "total_short_term_value": 0,
+        "extraction_notes": "The provided excerpt contains balance sheet and financial risk note disclosures showing aggregate values for long-term investments (Note 9: Rupees 11,963,894 for 2017) and short-term investments (Note 14: Nil for 2017), but specific individual investee holdings schedules were not included in the provided pages.",
+        "source_pages": [
+          25,
+          28,
+          34,
+          60,
+          61,
+          62,
+          74,
+          77,
+          109,
+          111,
+          112,
+          113
+        ]
+      }
+    },
+    "TRG": {
+      "status": "extraction_error",
+      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=260965",
+        "period": "2025",
+        "posting_date": "2025-10-03",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-28T19:40:23",
+      "data": null
+    },
+    "TRPOL": {
+      "status": "scanned_pdf",
+      "message": "Skipped: scanned_pdf",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=154324",
+        "period": "2020",
+        "posting_date": "2020-10-07",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-28T19:41:13",
+      "data": null
+    },
+    "TRSM": {
+      "status": "scanned_pdf",
+      "message": "Skipped: scanned_pdf",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=260619",
+        "period": "2025",
+        "posting_date": "2025-10-01",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-28T19:41:16",
+      "data": null
+    },
+    "TSBL": {
+      "status": "scanned_pdf",
+      "message": "Skipped: scanned_pdf",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261577",
+        "period": "2025",
+        "posting_date": "2025-10-07",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-28T19:41:19",
+      "data": null
+    },
+    "TRIPF": {
+      "status": "extraction_error",
+      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=273306",
+        "period": "2025",
+        "posting_date": "2026-03-31",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-28T19:41:04",
+      "data": null
+    },
+    "TSMF": {
+      "status": "extraction_error",
+      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261750",
+        "period": "2025",
+        "posting_date": "2025-10-08",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-28T19:41:23",
       "data": null
     }
   }
