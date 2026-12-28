@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-28T07:43:15.129693+00:00",
-  "total_companies": 307,
+  "updated_at_utc": "2026-12-28T07:52:57.417983+00:00",
+  "total_companies": 309,
   "solar_leaders_count": 63,
-  "capacity_turnaround_count": 59,
+  "capacity_turnaround_count": 60,
   "audit_flags_count": 68,
   "items": [
     {
@@ -1170,6 +1170,28 @@
       "contingency_kind": "CORPORATE_LITIGATION",
       "expansions_count": 1,
       "kams_count": 0
+    },
+    {
+      "symbol": "BIFO",
+      "company_name": "Biafo Industries Limited",
+      "sector": "Materials",
+      "fiscal_year": "2025-06-30",
+      "tone": "NEUTRAL",
+      "is_big4": true,
+      "auditor_opinion": "UNQUALIFIED",
+      "going_concern_warning": false,
+      "audit_risk_flag": false,
+      "captive_solar_wind_mw": null,
+      "avg_utilization_pct": 37.2,
+      "is_turnaround_capacity": true,
+      "foreign_investors_pct": null,
+      "mutual_funds_pct": 2.24,
+      "smart_money_pct": 2.24,
+      "dividend_purification_pct": 0.22,
+      "tax_gidc_disputes_pkr_mln": null,
+      "contingency_kind": "CORPORATE_LITIGATION",
+      "expansions_count": 0,
+      "kams_count": 1
     },
     {
       "symbol": "BIPL",
@@ -2952,6 +2974,28 @@
       "contingency_kind": "CORPORATE_LITIGATION",
       "expansions_count": 1,
       "kams_count": 0
+    },
+    {
+      "symbol": "FNEL",
+      "company_name": "First National Equities Limited",
+      "sector": "Financials",
+      "fiscal_year": "2025-06-30",
+      "tone": "CAUTIOUS",
+      "is_big4": false,
+      "auditor_opinion": "UNQUALIFIED",
+      "going_concern_warning": false,
+      "audit_risk_flag": false,
+      "captive_solar_wind_mw": null,
+      "avg_utilization_pct": null,
+      "is_turnaround_capacity": false,
+      "foreign_investors_pct": null,
+      "mutual_funds_pct": null,
+      "smart_money_pct": null,
+      "dividend_purification_pct": null,
+      "tax_gidc_disputes_pkr_mln": 12.028,
+      "contingency_kind": "CORPORATE_LITIGATION",
+      "expansions_count": 1,
+      "kams_count": 1
     },
     {
       "symbol": "FPJM",
