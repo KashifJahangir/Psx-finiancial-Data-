@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-28T19:42:07.989678+00:00",
-  "total_companies": 338,
-  "solar_leaders_count": 70,
-  "capacity_turnaround_count": 65,
+  "updated_at_utc": "2026-12-28T20:20:22.065491+00:00",
+  "total_companies": 339,
+  "solar_leaders_count": 71,
+  "capacity_turnaround_count": 66,
   "audit_flags_count": 78,
   "items": [
     {
@@ -3611,6 +3611,28 @@
       "tax_gidc_disputes_pkr_mln": null,
       "contingency_kind": "CORPORATE_LITIGATION",
       "expansions_count": 1,
+      "kams_count": 1
+    },
+    {
+      "symbol": "GWLC",
+      "company_name": "Gharibwal Cement Limited",
+      "sector": "Materials",
+      "fiscal_year": "2025-06-30",
+      "tone": "CAUTIOUS",
+      "is_big4": false,
+      "auditor_opinion": "UNQUALIFIED",
+      "going_concern_warning": false,
+      "audit_risk_flag": false,
+      "captive_solar_wind_mw": 24.5,
+      "avg_utilization_pct": 50.5,
+      "is_turnaround_capacity": true,
+      "foreign_investors_pct": 1.0198,
+      "mutual_funds_pct": 85.0663,
+      "smart_money_pct": 86.09,
+      "dividend_purification_pct": null,
+      "tax_gidc_disputes_pkr_mln": null,
+      "contingency_kind": "CORPORATE_LITIGATION",
+      "expansions_count": 2,
       "kams_count": 1
     },
     {
