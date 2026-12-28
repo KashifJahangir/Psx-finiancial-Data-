@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
   "target_year": "2025",
-  "updated_at": "2026-12-28T04:53:04",
+  "updated_at": "2026-12-28T07:43:14",
   "summary": {
     "target_year": "2025",
-    "total_stocks": 60,
+    "total_stocks": 300,
     "completed": 0,
-    "failed_or_pending": 60
+    "failed_or_pending": 300
   },
   "stocks": {
     "786": {
@@ -15,7 +15,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-28T04:51:47",
+      "updated_at": "2026-12-28T07:35:51",
       "data": null
     },
     "AABS": {
@@ -24,7 +24,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-28T04:51:47",
+      "updated_at": "2026-12-28T07:35:51",
       "data": null
     },
     "AAL": {
@@ -33,7 +33,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-28T04:51:50",
+      "updated_at": "2026-12-28T07:35:54",
       "data": null
     },
     "AASM": {
@@ -42,7 +42,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-28T04:51:50",
+      "updated_at": "2026-12-28T07:35:54",
       "data": null
     },
     "AATM": {
@@ -51,7 +51,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-28T04:51:53",
+      "updated_at": "2026-12-28T07:35:57",
       "data": null
     },
     "ABL": {
@@ -60,7 +60,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-28T04:51:53",
+      "updated_at": "2026-12-28T07:35:57",
       "data": null
     },
     "ABOT": {
@@ -69,7 +69,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-28T04:51:55",
+      "updated_at": "2026-12-28T07:36:00",
       "data": null
     },
     "ACPL": {
@@ -78,7 +78,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-28T04:51:56",
+      "updated_at": "2026-12-28T07:36:01",
       "data": null
     },
     "ADAMS": {
@@ -87,7 +87,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-28T04:51:58",
+      "updated_at": "2026-12-28T07:36:03",
       "data": null
     },
     "ADMM": {
@@ -96,7 +96,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-28T04:51:58",
+      "updated_at": "2026-12-28T07:36:04",
       "data": null
     },
     "AEL": {
@@ -105,7 +105,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-28T04:52:00",
+      "updated_at": "2026-12-28T07:36:08",
       "data": null
     },
     "ADOS": {
@@ -114,7 +114,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-28T04:52:00",
+      "updated_at": "2026-12-28T07:36:06",
       "data": null
     },
     "AGHA": {
@@ -123,7 +123,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-28T04:52:03",
+      "updated_at": "2026-12-28T07:36:08",
       "data": null
     },
     "AGIC": {
@@ -132,7 +132,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-28T04:52:03",
+      "updated_at": "2026-12-28T07:36:12",
       "data": null
     },
     "AGIL": {
@@ -141,7 +141,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-28T04:52:05",
+      "updated_at": "2026-12-28T07:36:12",
       "data": null
     },
     "AGL": {
@@ -150,7 +150,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-28T04:52:06",
+      "updated_at": "2026-12-28T07:36:15",
       "data": null
     },
     "AGP": {
@@ -159,7 +159,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-28T04:52:07",
+      "updated_at": "2026-12-28T07:36:15",
       "data": null
     },
     "AGSML": {
@@ -168,7 +168,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-28T04:52:08",
+      "updated_at": "2026-12-28T07:36:18",
       "data": null
     },
     "AGTL": {
@@ -177,7 +177,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-28T04:52:09",
+      "updated_at": "2026-12-28T07:36:18",
       "data": null
     },
     "AHCL": {
@@ -186,7 +186,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-28T04:52:11",
+      "updated_at": "2026-12-28T07:36:21",
       "data": null
     },
     "AHL": {
@@ -195,7 +195,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-28T04:52:13",
+      "updated_at": "2026-12-28T07:36:21",
       "data": null
     },
     "AHTM": {
@@ -204,7 +204,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-28T04:52:14",
+      "updated_at": "2026-12-28T07:36:24",
       "data": null
     },
     "AICL": {
@@ -213,7 +213,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-28T04:52:15",
+      "updated_at": "2026-12-28T07:36:24",
       "data": null
     },
     "AIRLINK": {
@@ -222,7 +222,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-28T04:52:16",
+      "updated_at": "2026-12-28T07:36:26",
       "data": null
     },
     "AKBL": {
@@ -231,7 +231,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-28T04:52:18",
+      "updated_at": "2026-12-28T07:36:27",
       "data": null
     },
     "AKDCL": {
@@ -240,7 +240,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-28T04:52:20",
+      "updated_at": "2026-12-28T07:36:29",
       "data": null
     },
     "AKDHL": {
@@ -249,7 +249,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-28T04:52:20",
+      "updated_at": "2026-12-28T07:36:30",
       "data": null
     },
     "AKDSL": {
@@ -258,7 +258,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-28T04:52:22",
+      "updated_at": "2026-12-28T07:36:32",
       "data": null
     },
     "AKGL": {
@@ -267,7 +267,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-28T04:52:22",
+      "updated_at": "2026-12-28T07:36:34",
       "data": null
     },
     "AKZO": {
@@ -276,7 +276,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-28T04:52:24",
+      "updated_at": "2026-12-28T07:36:35",
       "data": null
     },
     "ALAC": {
@@ -285,7 +285,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-28T04:52:24",
+      "updated_at": "2026-12-28T07:36:36",
       "data": null
     },
     "ALIFE": {
@@ -294,7 +294,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-28T04:52:27",
+      "updated_at": "2026-12-28T07:36:38",
       "data": null
     },
     "ALNRS": {
@@ -303,7 +303,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-28T04:52:27",
+      "updated_at": "2026-12-28T07:36:39",
       "data": null
     },
     "ALQT": {
@@ -312,7 +312,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-28T04:52:30",
+      "updated_at": "2026-12-28T07:36:42",
       "data": null
     },
     "ALTN": {
@@ -321,7 +321,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-28T04:52:30",
+      "updated_at": "2026-12-28T07:36:42",
       "data": null
     },
     "AMBL": {
@@ -330,7 +330,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-28T04:52:32",
+      "updated_at": "2026-12-28T07:36:44",
       "data": null
     },
     "AMTEX": {
@@ -339,7 +339,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-28T04:52:32",
+      "updated_at": "2026-12-28T07:36:45",
       "data": null
     },
     "ANL": {
@@ -348,7 +348,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-28T04:52:34",
+      "updated_at": "2026-12-28T07:36:47",
       "data": null
     },
     "ANSM": {
@@ -357,7 +357,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-28T04:52:34",
+      "updated_at": "2026-12-28T07:36:48",
       "data": null
     },
     "ANTM": {
@@ -366,7 +366,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-28T04:52:36",
+      "updated_at": "2026-12-28T07:36:50",
       "data": null
     },
     "APL": {
@@ -375,7 +375,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-28T04:52:37",
+      "updated_at": "2026-12-28T07:36:51",
       "data": null
     },
     "APOT": {
@@ -384,7 +384,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-28T04:52:39",
+      "updated_at": "2026-12-28T07:36:54",
       "data": null
     },
     "ARCTM": {
@@ -393,7 +393,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-28T04:52:39",
+      "updated_at": "2026-12-28T07:36:54",
       "data": null
     },
     "ARM": {
@@ -402,7 +402,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-28T04:52:41",
+      "updated_at": "2026-12-28T07:36:56",
       "data": null
     },
     "ARMG": {
@@ -411,7 +411,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-28T04:52:43",
+      "updated_at": "2026-12-28T07:36:57",
       "data": null
     },
     "ARPAK": {
@@ -420,7 +420,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-28T04:52:44",
+      "updated_at": "2026-12-28T07:37:00",
       "data": null
     },
     "ARPL": {
@@ -429,7 +429,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-28T04:52:45",
+      "updated_at": "2026-12-28T07:37:01",
       "data": null
     },
     "ARUJ": {
@@ -438,7 +438,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-28T04:52:46",
+      "updated_at": "2026-12-28T07:37:02",
       "data": null
     },
     "ASC": {
@@ -447,7 +447,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-28T04:52:48",
+      "updated_at": "2026-12-28T07:37:04",
       "data": null
     },
     "ASHT": {
@@ -456,7 +456,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-28T04:52:49",
+      "updated_at": "2026-12-28T07:37:06",
       "data": null
     },
     "ASIC": {
@@ -465,7 +465,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-28T04:52:50",
+      "updated_at": "2026-12-28T07:37:07",
       "data": null
     },
     "ASLCPS": {
@@ -474,7 +474,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-28T04:52:52",
+      "updated_at": "2026-12-28T07:37:10",
       "data": null
     },
     "ASL": {
@@ -483,7 +483,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-28T04:52:52",
+      "updated_at": "2026-12-28T07:37:08",
       "data": null
     },
     "ASRL": {
@@ -492,7 +492,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-28T04:52:54",
+      "updated_at": "2026-12-28T07:37:11",
       "data": null
     },
     "ASTL": {
@@ -501,7 +501,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-28T04:52:55",
+      "updated_at": "2026-12-28T07:37:13",
       "data": null
     },
     "ATBA": {
@@ -510,7 +510,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-28T04:52:57",
+      "updated_at": "2026-12-28T07:37:16",
       "data": null
     },
     "ASTM": {
@@ -519,7 +519,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-28T04:52:57",
+      "updated_at": "2026-12-28T07:37:14",
       "data": null
     },
     "ATIL": {
@@ -528,7 +528,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-28T04:53:00",
+      "updated_at": "2026-12-28T07:37:17",
       "data": null
     },
     "ATLH": {
@@ -537,7 +537,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-28T04:53:00",
+      "updated_at": "2026-12-28T07:37:19",
       "data": null
     },
     "ATRL": {
@@ -546,7 +546,2167 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-28T04:53:02",
+      "updated_at": "2026-12-28T07:37:20",
+      "data": null
+    },
+    "AWTX": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:37:22",
+      "data": null
+    },
+    "AVN": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:37:22",
+      "data": null
+    },
+    "AWWAL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:37:26",
+      "data": null
+    },
+    "AYTM": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:37:26",
+      "data": null
+    },
+    "BAFS": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:37:30",
+      "data": null
+    },
+    "BAFL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:37:29",
+      "data": null
+    },
+    "BAHL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:37:33",
+      "data": null
+    },
+    "BAPL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:37:33",
+      "data": null
+    },
+    "BATA": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:37:36",
+      "data": null
+    },
+    "BBFL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:37:37",
+      "data": null
+    },
+    "BCL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:37:38",
+      "data": null
+    },
+    "BECO": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:37:41",
+      "data": null
+    },
+    "BCML": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:37:40",
+      "data": null
+    },
+    "BELA": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:37:43",
+      "data": null
+    },
+    "BERG": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:37:43",
+      "data": null
+    },
+    "BFAGRO": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:37:46",
+      "data": null
+    },
+    "BFBIO": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:37:47",
+      "data": null
+    },
+    "BGL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:37:49",
+      "data": null
+    },
+    "BFMOD": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:37:49",
+      "data": null
+    },
+    "BIFO": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:37:53",
+      "data": null
+    },
+    "BHAT": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:37:53",
+      "data": null
+    },
+    "BILF": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:37:56",
+      "data": null
+    },
+    "BIPL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:37:57",
+      "data": null
+    },
+    "BIPLS": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:37:59",
+      "data": null
+    },
+    "BLUEX": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:38:00",
+      "data": null
+    },
+    "BML": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:38:02",
+      "data": null
+    },
+    "BNL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:38:03",
+      "data": null
+    },
+    "BNWM": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:38:04",
+      "data": null
+    },
+    "BOK": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:38:06",
+      "data": null
+    },
+    "BOP": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:38:07",
+      "data": null
+    },
+    "BPBL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:38:09",
+      "data": null
+    },
+    "BPL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:38:10",
+      "data": null
+    },
+    "BROT": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:38:12",
+      "data": null
+    },
+    "BRR": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:38:13",
+      "data": null
+    },
+    "BRRG": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:38:15",
+      "data": null
+    },
+    "BTL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:38:16",
+      "data": null
+    },
+    "BUXL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:38:18",
+      "data": null
+    },
+    "BWCL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:38:19",
+      "data": null
+    },
+    "BWHL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:38:20",
+      "data": null
+    },
+    "BYCO": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:38:21",
+      "data": null
+    },
+    "CASH": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:38:23",
+      "data": null
+    },
+    "CCM": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:38:24",
+      "data": null
+    },
+    "CECL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:38:26",
+      "data": null
+    },
+    "CENI": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:38:27",
+      "data": null
+    },
+    "CEPB": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:38:29",
+      "data": null
+    },
+    "CFL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:38:30",
+      "data": null
+    },
+    "CHAS": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:38:31",
+      "data": null
+    },
+    "CHBL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:38:33",
+      "data": null
+    },
+    "CHCC": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:38:34",
+      "data": null
+    },
+    "CJPL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:38:37",
+      "data": null
+    },
+    "CLOV": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:38:37",
+      "data": null
+    },
+    "CLVL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:38:39",
+      "data": null
+    },
+    "CNERGY": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:38:40",
+      "data": null
+    },
+    "COLG": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:38:43",
+      "data": null
+    },
+    "CPAL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:38:43",
+      "data": null
+    },
+    "CPPL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:38:46",
+      "data": null
+    },
+    "CPHL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:38:46",
+      "data": null
+    },
+    "CRTM": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:38:49",
+      "data": null
+    },
+    "CSAP": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:38:49",
+      "data": null
+    },
+    "CSIL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:38:52",
+      "data": null
+    },
+    "CSM": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:38:52",
+      "data": null
+    },
+    "CTM": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:38:55",
+      "data": null
+    },
+    "CWHC": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:38:56",
+      "data": null
+    },
+    "CWSM": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:38:58",
+      "data": null
+    },
+    "CYAN": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:38:58",
+      "data": null
+    },
+    "DAAG": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:39:01",
+      "data": null
+    },
+    "DADX": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:39:01",
+      "data": null
+    },
+    "DATM": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:39:04",
+      "data": null
+    },
+    "DAWH": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:39:04",
+      "data": null
+    },
+    "DCH": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:39:06",
+      "data": null
+    },
+    "DCL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:39:06",
+      "data": null
+    },
+    "DCR": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:39:09",
+      "data": null
+    },
+    "DCTL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:39:09",
+      "data": null
+    },
+    "DDSL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:39:12",
+      "data": null
+    },
+    "DDCI": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:39:12",
+      "data": null
+    },
+    "DFML": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:39:16",
+      "data": null
+    },
+    "DEL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:39:16",
+      "data": null
+    },
+    "DGKC": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:39:19",
+      "data": null
+    },
+    "DFSM": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:39:19",
+      "data": null
+    },
+    "DHPL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:39:22",
+      "data": null
+    },
+    "DIIL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:39:22",
+      "data": null
+    },
+    "DINT": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:39:24",
+      "data": null
+    },
+    "DKL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:39:25",
+      "data": null
+    },
+    "DKTM": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:39:28",
+      "data": null
+    },
+    "DLL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:39:28",
+      "data": null
+    },
+    "DMC": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:39:31",
+      "data": null
+    },
+    "DMIL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:39:32",
+      "data": null
+    },
+    "DMTM": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:39:34",
+      "data": null
+    },
+    "DMTX": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:39:34",
+      "data": null
+    },
+    "DOL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:39:38",
+      "data": null
+    },
+    "DNCC": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:39:37",
+      "data": null
+    },
+    "DSFL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:39:40",
+      "data": null
+    },
+    "DSIL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:39:40",
+      "data": null
+    },
+    "DSL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:39:42",
+      "data": null
+    },
+    "DSML": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:39:43",
+      "data": null
+    },
+    "DWSM": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:39:46",
+      "data": null
+    },
+    "DWAE": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:39:45",
+      "data": null
+    },
+    "DWTM": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:39:48",
+      "data": null
+    },
+    "DYNO": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:39:48",
+      "data": null
+    },
+    "EFERT": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:39:51",
+      "data": null
+    },
+    "ECOP": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:39:51",
+      "data": null
+    },
+    "EFGH": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:39:54",
+      "data": null
+    },
+    "EFOODS": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:39:54",
+      "data": null
+    },
+    "EFUG": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:39:56",
+      "data": null
+    },
+    "EFUL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:39:56",
+      "data": null
+    },
+    "ELCM": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:39:59",
+      "data": null
+    },
+    "ELSM": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:40:00",
+      "data": null
+    },
+    "EMCO": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:40:02",
+      "data": null
+    },
+    "ENGRO": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:40:04",
+      "data": null
+    },
+    "ENGROH": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:40:05",
+      "data": null
+    },
+    "EPCL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:40:06",
+      "data": null
+    },
+    "EPQL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:40:08",
+      "data": null
+    },
+    "ESBL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:40:09",
+      "data": null
+    },
+    "EWIC": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:40:11",
+      "data": null
+    },
+    "EWLA": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:40:11",
+      "data": null
+    },
+    "EXIDE": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:40:14",
+      "data": null
+    },
+    "FABL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:40:15",
+      "data": null
+    },
+    "FANM": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:40:16",
+      "data": null
+    },
+    "FASM": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:40:18",
+      "data": null
+    },
+    "FATIMA": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:40:19",
+      "data": null
+    },
+    "FCCL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:40:21",
+      "data": null
+    },
+    "FCEL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:40:22",
+      "data": null
+    },
+    "FCEPL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:40:23",
+      "data": null
+    },
+    "FCIBL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:40:25",
+      "data": null
+    },
+    "FCL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:40:26",
+      "data": null
+    },
+    "FCSC": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:40:28",
+      "data": null
+    },
+    "FCONM": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:40:28",
+      "data": null
+    },
+    "FDIBL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:40:32",
+      "data": null
+    },
+    "FDPL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:40:32",
+      "data": null
+    },
+    "FECM": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:40:34",
+      "data": null
+    },
+    "FECTC": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:40:36",
+      "data": null
+    },
+    "FEM": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:40:37",
+      "data": null
+    },
+    "FEROZ": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:40:38",
+      "data": null
+    },
+    "FFBL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:40:40",
+      "data": null
+    },
+    "FFC": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:40:42",
+      "data": null
+    },
+    "FFL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:40:44",
+      "data": null
+    },
+    "FFLM": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:40:45",
+      "data": null
+    },
+    "FHAM": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:40:46",
+      "data": null
+    },
+    "FIBLM": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:40:47",
+      "data": null
+    },
+    "FIL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:40:49",
+      "data": null
+    },
+    "FIMM": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:40:50",
+      "data": null
+    },
+    "FML": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:40:52",
+      "data": null
+    },
+    "FLYNG": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:40:52",
+      "data": null
+    },
+    "FNBM": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:40:54",
+      "data": null
+    },
+    "FNEL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:40:55",
+      "data": null
+    },
+    "FPJM": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:40:57",
+      "data": null
+    },
+    "FPRM": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:40:58",
+      "data": null
+    },
+    "FRCL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:41:00",
+      "data": null
+    },
+    "FRSM": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:41:01",
+      "data": null
+    },
+    "FSWL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:41:02",
+      "data": null
+    },
+    "FTMM": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:41:04",
+      "data": null
+    },
+    "FTSM": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:41:05",
+      "data": null
+    },
+    "FUDLM": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:41:07",
+      "data": null
+    },
+    "FZCM": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:41:08",
+      "data": null
+    },
+    "GADT": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:41:10",
+      "data": null
+    },
+    "GAEL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:41:10",
+      "data": null
+    },
+    "GAIL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:41:13",
+      "data": null
+    },
+    "GAL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:41:13",
+      "data": null
+    },
+    "GASF": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:41:16",
+      "data": null
+    },
+    "GAMON": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:41:16",
+      "data": null
+    },
+    "GATI": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:41:18",
+      "data": null
+    },
+    "GATM": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:41:18",
+      "data": null
+    },
+    "GCWL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:41:21",
+      "data": null
+    },
+    "GCIL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:41:21",
+      "data": null
+    },
+    "GDL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:41:24",
+      "data": null
+    },
+    "GEMBCEM": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:41:24",
+      "data": null
+    },
+    "GEMMEL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:41:27",
+      "data": null
+    },
+    "GEMBLUEX": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:41:26",
+      "data": null
+    },
+    "GEMNETS": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:41:30",
+      "data": null
+    },
+    "GEMPACRA": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:41:30",
+      "data": null
+    },
+    "GEMPAPL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:41:32",
+      "data": null
+    },
+    "GEMSPNL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:41:33",
+      "data": null
+    },
+    "GEMUNSL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:41:35",
+      "data": null
+    },
+    "GFIL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:41:36",
+      "data": null
+    },
+    "GGGL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:41:38",
+      "data": null
+    },
+    "GGL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:41:39",
+      "data": null
+    },
+    "GHGL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:41:41",
+      "data": null
+    },
+    "GHNI": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:41:42",
+      "data": null
+    },
+    "GHNL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:41:44",
+      "data": null
+    },
+    "GIL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:41:45",
+      "data": null
+    },
+    "GLAT": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:41:46",
+      "data": null
+    },
+    "GLOT": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:41:48",
+      "data": null
+    },
+    "GLAXO": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:41:48",
+      "data": null
+    },
+    "GLPL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:41:52",
+      "data": null
+    },
+    "GOC": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:41:52",
+      "data": null
+    },
+    "GRR": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:41:54",
+      "data": null
+    },
+    "GRAYS": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:41:54",
+      "data": null
+    },
+    "GRYL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:41:57",
+      "data": null
+    },
+    "GSKCH": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:41:57",
+      "data": null
+    },
+    "GSPM": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:41:59",
+      "data": null
+    },
+    "GTECH": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:42:00",
+      "data": null
+    },
+    "GTYR": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:42:03",
+      "data": null
+    },
+    "GUSM": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:42:04",
+      "data": null
+    },
+    "GUTM": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:42:05",
+      "data": null
+    },
+    "GVGL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:42:06",
+      "data": null
+    },
+    "GWLC": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:42:08",
+      "data": null
+    },
+    "HABSM": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:42:09",
+      "data": null
+    },
+    "HACC": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:42:11",
+      "data": null
+    },
+    "HADC": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:42:12",
+      "data": null
+    },
+    "HAEL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:42:13",
+      "data": null
+    },
+    "HAFL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:42:15",
+      "data": null
+    },
+    "HAL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:42:16",
+      "data": null
+    },
+    "HASCOL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:42:18",
+      "data": null
+    },
+    "HALEON": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:42:18",
+      "data": null
+    },
+    "HATM": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:42:21",
+      "data": null
+    },
+    "HBL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:42:21",
+      "data": null
+    },
+    "HCAR": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:42:23",
+      "data": null
+    },
+    "HCL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:42:25",
+      "data": null
+    },
+    "HICL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:42:26",
+      "data": null
+    },
+    "HINO": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:42:28",
+      "data": null
+    },
+    "HINOON": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:42:28",
+      "data": null
+    },
+    "HIRAT": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:42:30",
+      "data": null
+    },
+    "HMB": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:42:31",
+      "data": null
+    },
+    "HMIM": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:42:34",
+      "data": null
+    },
+    "HMM": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:42:34",
+      "data": null
+    },
+    "HRPL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:42:37",
+      "data": null
+    },
+    "HPL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:42:36",
+      "data": null
+    },
+    "HSPI": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:42:40",
+      "data": null
+    },
+    "HSM": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:42:39",
+      "data": null
+    },
+    "HUBC": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:42:42",
+      "data": null
+    },
+    "HTL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:42:42",
+      "data": null
+    },
+    "HUSI": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:42:45",
+      "data": null
+    },
+    "HUMNL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:42:45",
+      "data": null
+    },
+    "HUSS": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:42:48",
+      "data": null
+    },
+    "HWQS": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:42:48",
+      "data": null
+    },
+    "IBFL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:42:50",
+      "data": null
+    },
+    "IBLHL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:42:51",
+      "data": null
+    },
+    "ICCI": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:42:53",
+      "data": null
+    },
+    "ICCT": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:42:54",
+      "data": null
+    },
+    "ICI": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:42:56",
+      "data": null
+    },
+    "ICIBL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:42:56",
+      "data": null
+    },
+    "ICL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:42:59",
+      "data": null
+    },
+    "IDEAL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:43:00",
+      "data": null
+    },
+    "IDEN": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:43:01",
+      "data": null
+    },
+    "IDRT": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:43:03",
+      "data": null
+    },
+    "IDSM": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:43:05",
+      "data": null
+    },
+    "IDYM": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:43:06",
+      "data": null
+    },
+    "IFSL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:43:07",
+      "data": null
+    },
+    "IGIBL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:43:09",
+      "data": null
+    },
+    "IGIHL": {
+      "status": "no_2025_pdf_found",
+      "message": "No 2025 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-28T07:43:10",
       "data": null
     }
   }
