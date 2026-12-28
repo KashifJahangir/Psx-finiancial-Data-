@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-27T19:02:59.418824+00:00",
+  "updated_at_utc": "2026-12-28T21:41:52.909135+00:00",
   "data_mode": "LIVE_YIELDS_DERIVED_AUCTION_MONITOR",
   "sbp_policy_rate_pct": 12.0,
-  "spread_12m_tbill_vs_policy_bps": 80,
-  "bank_positioning_signal": "HAWKISH_HIGHER_FOR_LONGER",
+  "spread_12m_tbill_vs_policy_bps": 35,
+  "bank_positioning_signal": "NEUTRAL_HOLD_PRICED",
   "total_omo_outstanding_pkr_bln": 8270.0,
   "recent_auctions": [
     {
@@ -14,9 +14,9 @@
       "bid_to_cover": 2.63,
       "realized_vs_target_pct": 109.3,
       "cutoffs": {
-        "3M": 12.4,
-        "6M": 12.59,
-        "12M": 12.8
+        "3M": 12.55,
+        "6M": 12.45,
+        "12M": 12.35
       }
     },
     {
@@ -35,7 +35,7 @@
   ],
   "omo_operations": [
     {
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "operation": "INJECTION",
       "mode": "CONVENTIONAL_REVERSE_REPO",
       "tenor_days": 7,
@@ -44,7 +44,7 @@
       "summary": "7-day Reverse Repo liquidity injection into commercial banks"
     },
     {
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "operation": "INJECTION",
       "mode": "SHARIAH_MUDARABAH",
       "tenor_days": 7,

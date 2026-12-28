@@ -1,93 +1,103 @@
 {
-  "updated_at_utc": "2026-12-27T19:02:45.496331+00:00",
-  "market_date": "2026-12-27",
+  "updated_at_utc": "2026-12-28T21:41:36.547980+00:00",
+  "market_date": "2026-12-29",
   "data_mode": "LIVE_PSX_LOCKS",
   "upper_lock_count": 9,
-  "lower_lock_count": 0,
+  "lower_lock_count": 1,
   "ndm_block_count": 0,
   "upper_locks": [
-    {
-      "symbol": "OBOY",
-      "company_name": "Oilboy Energy Limited",
-      "sector": "OIL & GAS MARKETING COMPANIES",
-      "close": 11.63,
-      "change_pct": 10.03,
-      "volume": 1955868,
-      "streak_days": 2
-    },
-    {
-      "symbol": "FPJM",
-      "company_name": "First Punjab Modaraba",
-      "sector": "MODARABAS",
-      "close": 15.51,
-      "change_pct": 10.0,
-      "volume": 632497,
-      "streak_days": 2
-    },
-    {
-      "symbol": "FANM",
-      "company_name": "First Al-Noor Modaraba",
-      "sector": "MODARABAS",
-      "close": 11.91,
-      "change_pct": 9.97,
-      "volume": 393671,
-      "streak_days": 2
-    },
-    {
-      "symbol": "HAEL",
-      "company_name": "Hala Enterprises Limited",
-      "sector": "TEXTILE COMPOSITE",
-      "close": 28.0,
-      "change_pct": 10.02,
-      "volume": 183181,
-      "streak_days": 2
-    },
-    {
-      "symbol": "FTMM",
-      "company_name": "First Treet Manufacturing Modaraba",
-      "sector": "MODARABAS",
-      "close": 24.71,
-      "change_pct": 10.02,
-      "volume": 96848,
-      "streak_days": 2
-    },
     {
       "symbol": "PRWM",
       "company_name": "Prosperity Weaving Mills Limited",
       "sector": "TEXTILE WEAVING",
-      "close": 120.95,
-      "change_pct": 10.01,
-      "volume": 39798,
-      "streak_days": 2
+      "close": 133.04,
+      "change_pct": 10.0,
+      "volume": 122868,
+      "streak_days": 3
     },
     {
       "symbol": "DMC",
       "company_name": "D.M. Corporation Limited.",
       "sector": "TEXTILE SPINNING",
-      "close": 177.55,
+      "close": 195.31,
       "change_pct": 10.0,
-      "volume": 6552,
-      "streak_days": 2
-    },
-    {
-      "symbol": "BTL",
-      "company_name": "Blessed Textiles Limited",
-      "sector": "TEXTILE COMPOSITE",
-      "close": 882.61,
-      "change_pct": 9.98,
-      "volume": 2651,
-      "streak_days": 2
+      "volume": 4354,
+      "streak_days": 3
     },
     {
       "symbol": "FIMM",
       "company_name": "First Imrooz Modaraba",
       "sector": "MODARABAS",
-      "close": 246.47,
+      "close": 271.12,
       "change_pct": 10.0,
-      "volume": 2471,
-      "streak_days": 2
+      "volume": 3830,
+      "streak_days": 3
+    },
+    {
+      "symbol": "MDTL",
+      "company_name": "Media Times Limited",
+      "sector": "TECHNOLOGY & COMMUNICATION",
+      "close": 5.99,
+      "change_pct": 9.11,
+      "volume": 8756250,
+      "streak_days": 1
+    },
+    {
+      "symbol": "UCAPM",
+      "company_name": "Unicap Modaraba",
+      "sector": "MODARABAS",
+      "close": 30.02,
+      "change_pct": 10.0,
+      "volume": 3652201,
+      "streak_days": 1
+    },
+    {
+      "symbol": "DSIL",
+      "company_name": "D.S. Industries Limited",
+      "sector": "TEXTILE SPINNING",
+      "close": 81.07,
+      "change_pct": 9.97,
+      "volume": 2967316,
+      "streak_days": 1
+    },
+    {
+      "symbol": "SAIF",
+      "company_name": "Saif Textile Mills Limited",
+      "sector": "TEXTILE SPINNING",
+      "close": 54.08,
+      "change_pct": 10.01,
+      "volume": 387034,
+      "streak_days": 1
+    },
+    {
+      "symbol": "IDYM",
+      "company_name": "Indus Dyeing & Manufacturing Co. Limited",
+      "sector": "TEXTILE SPINNING",
+      "close": 155.21,
+      "change_pct": 10.0,
+      "volume": 71224,
+      "streak_days": 1
+    },
+    {
+      "symbol": "PPVC",
+      "company_name": "Pakistan PVC Limited",
+      "sector": "CHEMICAL",
+      "close": 18.28,
+      "change_pct": 9.99,
+      "volume": 51190,
+      "streak_days": 1
     }
   ],
-  "lower_locks": [],
+  "lower_locks": [
+    {
+      "symbol": "BML",
+      "company_name": "Bank Makramah Limited",
+      "sector": "COMMERCIAL BANKS",
+      "close": 50.23,
+      "change_pct": -10.0,
+      "volume": 113538,
+      "streak_days": 1
+    }
+  ],
   "ndm_block_deals": []
 }

@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-27T19:02:50.308192+00:00",
-  "as_of_date": "2026-12-28",
+  "updated_at_utc": "2026-12-28T21:41:42.467336+00:00",
+  "as_of_date": "2026-12-29",
   "data_mode": "LIVE_FOREX_PK",
   "fx": {
     "interbank_usd_pkr": 278.5,
@@ -30,10 +30,10 @@
     }
   },
   "gold_pakistan": {
-    "global_gold_usd_oz": 3651.5,
-    "gold_24k_per_tola_pkr": 387769.0,
-    "gold_22k_per_tola_pkr": 355455.0,
-    "gold_24k_per_10g_pkr": 332455.0,
+    "global_gold_usd_oz": 3606.9,
+    "gold_24k_per_tola_pkr": 383032.0,
+    "gold_22k_per_tola_pkr": 351113.0,
+    "gold_24k_per_10g_pkr": 328394.0,
     "source": "Spot Parity (Gold oz x 0.375 x USD/PKR)"
   },
   "history_30d": [
@@ -50,6 +50,13 @@
       "open_market_usd_pkr": 279.0,
       "fx_spread_pct": 0.18,
       "gold_24k_tola_pkr": 387769.0
+    },
+    {
+      "date": "2026-12-29",
+      "interbank_usd_pkr": 278.5,
+      "open_market_usd_pkr": 279.0,
+      "fx_spread_pct": 0.18,
+      "gold_24k_tola_pkr": 383032.0
     }
   ]
 }

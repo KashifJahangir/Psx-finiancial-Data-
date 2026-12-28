@@ -1,10 +1,31 @@
 {
-  "updated_at_utc": "2026-12-27T18:59:59.483848+00:00",
-  "tbill_source": "SBP InvestPak Excel",
+  "updated_at_utc": "2026-12-28T21:40:18.105106+00:00",
+  "tbill_source": "SBP EasyData API",
   "tbills": {
-    "12M": 12.8028,
-    "6M": 12.5903,
-    "3M": 12.3971
+    "TBILL_3M_CUTOFF": {
+      "date": "2026-11-25",
+      "value": 12.12
+    },
+    "TBILL_3M_WA": {
+      "date": "2026-11-25",
+      "value": 11.91
+    },
+    "TBILL_6M_CUTOFF": {
+      "date": "2026-11-25",
+      "value": 12.3
+    },
+    "TBILL_6M_WA": {
+      "date": "2026-11-25",
+      "value": 12.3
+    },
+    "TBILL_12M_CUTOFF": {
+      "date": "2026-11-25",
+      "value": 12.52
+    },
+    "TBILL_12M_WA": {
+      "date": "2026-11-25",
+      "value": 12.5
+    }
   },
   "pib_source": "SBP InvestPak Excel",
   "pibs": {
@@ -136,10 +157,10 @@
     "industrial_electricity_pkr_kwh": 38.5
   },
   "energy": {
-    "brent_usd_bbl": 87.94,
-    "arab_light_usd_bbl": 90.2,
-    "intl_lng_jkm_usd_mmbtu": 16.66,
-    "domestic_wellhead_gas_index_yoy_pct": 5.59
+    "brent_usd_bbl": 88.12,
+    "arab_light_usd_bbl": 89.27,
+    "intl_lng_jkm_usd_mmbtu": 12.8,
+    "domestic_wellhead_gas_index_yoy_pct": 5.67
   },
   "power": {
     "ipp_capacity_factor_pct": 42.5,
@@ -148,7 +169,7 @@
     "circular_debt_pkr_bln": 1675.0
   },
   "cement": {
-    "richards_bay_coal_usd_t": 100.8,
+    "richards_bay_coal_usd_t": 96.37,
     "local_cement_bag_avg_pkr": 1420.0,
     "apcma_local_dispatches_yoy_pct": 4.2,
     "apcma_export_dispatches_yoy_pct": 12.0
@@ -162,17 +183,17 @@
     "nfmdc_urea_offtake_yoy_pct": 2.5
   },
   "steel_and_engineering": {
-    "hrc_steel_usd_t": 515.52,
-    "iron_ore_usd_t": 90.6,
+    "hrc_steel_usd_t": 626.51,
+    "iron_ore_usd_t": 161.91,
     "local_rebar_pkr_t": 248000.0
   },
   "textiles_and_autos": {
     "cotton_cotlook_a_usc_lb": 82.0,
-    "psf_china_usd_t": 1107.64,
+    "psf_china_usd_t": 1108.72,
     "pbs_textile_exports_yoy_pct": 7.5,
     "pama_auto_sales_yoy_pct": 18.0,
     "usd_jpy": 152.0,
-    "hrc_steel_usd_t": 515.52
+    "hrc_steel_usd_t": 626.51
   },
   "historical_cpi_by_year": {
     "2016": 2.86,
@@ -226,6 +247,6 @@
     "2025": 11.18,
     "2026": 12.51
   },
-  "macro_enrichment_updated_utc": "2026-12-27T19:01:54.750321+00:00",
-  "macro_enrichment_updated_pkt": "2026-12-28 12:01 AM PKT"
+  "macro_enrichment_updated_utc": "2026-12-28T21:40:18.934569+00:00",
+  "macro_enrichment_updated_pkt": "2026-12-29 02:40 AM PKT"
 }

@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-27T19:02:55.127691+00:00",
+  "updated_at_utc": "2026-12-28T21:41:47.407087+00:00",
   "data_mode": "LIVE_PSX_KMI_OFFICIAL",
-  "total_stocks_screened": 497,
+  "total_stocks_screened": 501,
   "kmi30_count": 30,
-  "kmi_all_share_count": 285,
+  "kmi_all_share_count": 286,
   "kmi30_symbols": [
     "AIRLINK",
     "ATRL",
@@ -683,7 +683,7 @@
       "is_kmi30": false,
       "is_kmi_all_share": true,
       "shariah_status": "KMI_ALL_SHARE",
-      "dividend_purification_pct": null
+      "dividend_purification_pct": 0.22
     },
     "BIPL": {
       "symbol": "BIPL",
@@ -1268,7 +1268,7 @@
       "is_kmi30": false,
       "is_kmi_all_share": true,
       "shariah_status": "KMI_ALL_SHARE",
-      "dividend_purification_pct": null
+      "dividend_purification_pct": 0.9
     },
     "ESBL": {
       "symbol": "ESBL",
@@ -1358,7 +1358,7 @@
       "is_kmi30": false,
       "is_kmi_all_share": true,
       "shariah_status": "KMI_ALL_SHARE",
-      "dividend_purification_pct": null
+      "dividend_purification_pct": 0.13
     },
     "FCIBL": {
       "symbol": "FCIBL",
@@ -1657,6 +1657,15 @@
       "shariah_status": "KMI_ALL_SHARE",
       "dividend_purification_pct": null
     },
+    "GCWLPRS": {
+      "symbol": "GCWLPRS",
+      "company_name": "Ghani Chemworld Limited(PRS)",
+      "sector": "CHEMICAL",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
     "GDL": {
       "symbol": "GDL",
       "company_name": "Ghani Dairies Limited",
@@ -1673,6 +1682,15 @@
       "is_kmi30": false,
       "is_kmi_all_share": true,
       "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "GEMNETS": {
+      "symbol": "GEMNETS",
+      "company_name": "Nets International Communication Limited",
+      "sector": "TECHNOLOGY & COMMUNICATION",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
       "dividend_purification_pct": null
     },
     "GEMPACRA": {
@@ -1745,7 +1763,7 @@
       "is_kmi30": false,
       "is_kmi_all_share": true,
       "shariah_status": "KMI_ALL_SHARE",
-      "dividend_purification_pct": null
+      "dividend_purification_pct": 0.24
     },
     "GRR": {
       "symbol": "GRR",
@@ -1866,7 +1884,7 @@
     },
     "HBLTETF": {
       "symbol": "HBLTETF",
-      "company_name": "HBL Total Treasury ETF",
+      "company_name": "HBL Total Treasury (ETF)",
       "sector": "EXCHANGE TRADED FUNDS",
       "is_kmi30": false,
       "is_kmi_all_share": false,
@@ -2024,7 +2042,7 @@
       "is_kmi30": false,
       "is_kmi_all_share": true,
       "shariah_status": "KMI_ALL_SHARE",
-      "dividend_purification_pct": null
+      "dividend_purification_pct": 0.0
     },
     "ICIBL": {
       "symbol": "ICIBL",
@@ -2069,7 +2087,7 @@
       "is_kmi30": false,
       "is_kmi_all_share": false,
       "shariah_status": "NON_COMPLIANT",
-      "dividend_purification_pct": null
+      "dividend_purification_pct": 0.41
     },
     "IGIHL": {
       "symbol": "IGIHL",
@@ -2159,7 +2177,7 @@
       "is_kmi30": false,
       "is_kmi_all_share": true,
       "shariah_status": "KMI_ALL_SHARE",
-      "dividend_purification_pct": null
+      "dividend_purification_pct": 2.22
     },
     "IREIT": {
       "symbol": "IREIT",
@@ -2258,7 +2276,7 @@
       "is_kmi30": false,
       "is_kmi_all_share": false,
       "shariah_status": "NON_COMPLIANT",
-      "dividend_purification_pct": null
+      "dividend_purification_pct": 0.17
     },
     "JLICL": {
       "symbol": "JLICL",
@@ -2339,7 +2357,7 @@
       "is_kmi30": false,
       "is_kmi_all_share": true,
       "shariah_status": "KMI_ALL_SHARE",
-      "dividend_purification_pct": null
+      "dividend_purification_pct": 0.0
     },
     "JSRR": {
       "symbol": "JSRR",
@@ -2429,7 +2447,7 @@
       "is_kmi30": false,
       "is_kmi_all_share": false,
       "shariah_status": "NON_COMPLIANT",
-      "dividend_purification_pct": null
+      "dividend_purification_pct": 0.25
     },
     "KOHC": {
       "symbol": "KOHC",
@@ -2501,7 +2519,7 @@
       "is_kmi30": false,
       "is_kmi_all_share": true,
       "shariah_status": "KMI_ALL_SHARE",
-      "dividend_purification_pct": null
+      "dividend_purification_pct": 0.23
     },
     "KSTM": {
       "symbol": "KSTM",
@@ -2726,7 +2744,7 @@
       "is_kmi30": false,
       "is_kmi_all_share": true,
       "shariah_status": "KMI_ALL_SHARE",
-      "dividend_purification_pct": null
+      "dividend_purification_pct": 0.01
     },
     "MLCF": {
       "symbol": "MLCF",
@@ -2834,7 +2852,7 @@
       "is_kmi30": false,
       "is_kmi_all_share": false,
       "shariah_status": "NON_COMPLIANT",
-      "dividend_purification_pct": null
+      "dividend_purification_pct": 0.59
     },
     "NATF": {
       "symbol": "NATF",
@@ -3023,7 +3041,7 @@
       "is_kmi30": false,
       "is_kmi_all_share": true,
       "shariah_status": "KMI_ALL_SHARE",
-      "dividend_purification_pct": null
+      "dividend_purification_pct": 0.01
     },
     "OBOY": {
       "symbol": "OBOY",
@@ -3131,7 +3149,7 @@
       "is_kmi30": false,
       "is_kmi_all_share": true,
       "shariah_status": "KMI_ALL_SHARE",
-      "dividend_purification_pct": null
+      "dividend_purification_pct": 4.1
     },
     "PAKL": {
       "symbol": "PAKL",
@@ -3158,7 +3176,7 @@
       "is_kmi30": false,
       "is_kmi_all_share": true,
       "shariah_status": "KMI_ALL_SHARE",
-      "dividend_purification_pct": null
+      "dividend_purification_pct": 0.0
     },
     "PAKRI": {
       "symbol": "PAKRI",
@@ -3311,7 +3329,7 @@
       "is_kmi30": false,
       "is_kmi_all_share": false,
       "shariah_status": "NON_COMPLIANT",
-      "dividend_purification_pct": null
+      "dividend_purification_pct": 202.51
     },
     "PKGS": {
       "symbol": "PKGS",
@@ -3367,6 +3385,15 @@
       "shariah_status": "KMI_ALL_SHARE",
       "dividend_purification_pct": null
     },
+    "POWERPS": {
+      "symbol": "POWERPS",
+      "company_name": "Power Cement (Pref)",
+      "sector": "CEMENT",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
     "PPL": {
       "symbol": "PPL",
       "company_name": "Pakistan Petroleum Limited",
@@ -3401,7 +3428,7 @@
       "is_kmi30": false,
       "is_kmi_all_share": true,
       "shariah_status": "KMI_ALL_SHARE",
-      "dividend_purification_pct": null
+      "dividend_purification_pct": 0.0
     },
     "PREMA": {
       "symbol": "PREMA",
@@ -3410,7 +3437,7 @@
       "is_kmi30": false,
       "is_kmi_all_share": true,
       "shariah_status": "KMI_ALL_SHARE",
-      "dividend_purification_pct": null
+      "dividend_purification_pct": 0.01
     },
     "PRET": {
       "symbol": "PRET",
@@ -3437,7 +3464,7 @@
       "is_kmi30": false,
       "is_kmi_all_share": false,
       "shariah_status": "NON_COMPLIANT",
-      "dividend_purification_pct": null
+      "dividend_purification_pct": 0.12
     },
     "PSEL": {
       "symbol": "PSEL",
@@ -3581,7 +3608,7 @@
       "is_kmi30": false,
       "is_kmi_all_share": false,
       "shariah_status": "NON_COMPLIANT",
-      "dividend_purification_pct": null
+      "dividend_purification_pct": 0.0
     },
     "SANSM": {
       "symbol": "SANSM",
@@ -3680,7 +3707,7 @@
       "is_kmi30": false,
       "is_kmi_all_share": false,
       "shariah_status": "NON_COMPLIANT",
-      "dividend_purification_pct": null
+      "dividend_purification_pct": 11.29
     },
     "SERT": {
       "symbol": "SERT",
@@ -3848,6 +3875,15 @@
       "symbol": "SMCPL",
       "company_name": "Safe Mix Concrete Limited",
       "sector": "CEMENT",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "SML": {
+      "symbol": "SML",
+      "company_name": "Shakarganj Limited",
+      "sector": "SUGAR & ALLIED INDUSTRIES",
       "is_kmi30": false,
       "is_kmi_all_share": true,
       "shariah_status": "KMI_ALL_SHARE",

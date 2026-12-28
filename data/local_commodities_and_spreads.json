@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-27T19:02:50.308729+00:00",
-  "as_of_date": "2026-12-28",
+  "updated_at_utc": "2026-12-28T21:41:42.467911+00:00",
+  "as_of_date": "2026-12-29",
   "local_prices": [
     {
       "code": "CEMENT_50KG",
@@ -33,7 +33,7 @@
     {
       "code": "KCA_COTTON",
       "name": "KCA Local Cotton Spot",
-      "price": 21445.0,
+      "price": 20451.0,
       "unit": "PKR/maund",
       "source": "KCA / Cotton Parity"
     },
@@ -87,8 +87,8 @@
     },
     {
       "sector": "Textile Exports",
-      "signal": "HEADWIND",
-      "key_spread": "Cotton 88.3c/lb • Local Rs 21,445/md",
+      "signal": "NEUTRAL",
+      "key_spread": "Cotton 84.2c/lb • Local Rs 20,451/md",
       "driver": "Soft cotton costs support apparel & yarn gross margins",
       "beneficiaries": [
         "ILP",
@@ -100,8 +100,8 @@
     {
       "sector": "Oil & Gas E&P / OMCs",
       "signal": "NEUTRAL",
-      "key_spread": "Brent $87.9/bbl • HSD Rs 263.9/L",
-      "driver": "Natural Gas $3.13/MMBtu • Stable OMC inventory margins",
+      "key_spread": "Brent $88.1/bbl • HSD Rs 263.9/L",
+      "driver": "Natural Gas $2.74/MMBtu • Stable OMC inventory margins",
       "beneficiaries": [
         "OGDC",
         "PPL",
@@ -114,7 +114,7 @@
     {
       "sector": "Sugar & Ethanol",
       "signal": "NEUTRAL",
-      "key_spread": "World Sugar 17.5c/lb",
+      "key_spread": "World Sugar 17.1c/lb",
       "driver": "Export quota & ethanol realizations drive earnings",
       "beneficiaries": [
         "JDWS",

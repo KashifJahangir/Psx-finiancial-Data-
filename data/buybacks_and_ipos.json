@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-27T19:02:55.122542+00:00",
+  "updated_at_utc": "2026-12-28T21:41:47.393063+00:00",
   "data_mode": "LIVE_PSX_MERGED",
   "live_filings_count": 50,
   "active_and_recent_buybacks": [
@@ -10,7 +10,7 @@
       "authorized_shares_mln": 23.8,
       "status": "COMPLETED_RECENT",
       "notes": "Repeated institutional share buybacks significantly reduced free float and boosted EPS.",
-      "spot_price_pkr": 402.33
+      "spot_price_pkr": 401.83
     },
     {
       "symbol": "KOHC",
@@ -19,7 +19,7 @@
       "authorized_shares_mln": 12.0,
       "status": "ACTIVE_WATCH",
       "notes": "Strong net-cash balance sheet backing periodic treasury share repurchases.",
-      "spot_price_pkr": 87.63
+      "spot_price_pkr": 87.04
     },
     {
       "symbol": "NML",
@@ -28,7 +28,7 @@
       "authorized_shares_mln": 20.0,
       "status": "ACTIVE_WATCH",
       "notes": "Deep discount to portfolio NAV driving buyback support.",
-      "spot_price_pkr": 120.28
+      "spot_price_pkr": 119.87
     },
     {
       "symbol": "HBL",
@@ -37,7 +37,7 @@
       "authorized_shares_mln": 15.0,
       "status": "ACTIVE_WATCH",
       "notes": "AKFED / sponsor open-market buying support tracked via Rule 5.6.4 filings.",
-      "spot_price_pkr": 286.36
+      "spot_price_pkr": 285.35
     },
     {
       "symbol": "NETSOL",
@@ -46,7 +46,7 @@
       "authorized_shares_mln": 10.0,
       "status": "COMPLETED_RECENT",
       "notes": "Completed treasury buyback program supporting EPS growth.",
-      "spot_price_pkr": 110.25
+      "spot_price_pkr": 110.13
     },
     {
       "symbol": "KTML",
@@ -55,7 +55,7 @@
       "authorized_shares_mln": 30.0,
       "status": "COMPLETED_RECENT",
       "notes": "Multi-tranche buyback program executed at deep discount to book value.",
-      "spot_price_pkr": 41.49
+      "spot_price_pkr": 41.59
     }
   ],
   "recent_and_upcoming_ipos": [
@@ -67,8 +67,8 @@
       "strike_price_pkr": 77.0,
       "oversubscription_x": 3.4,
       "status": "LISTED",
-      "spot_price_pkr": 125.84,
-      "post_ipo_return_pct": 63.43
+      "spot_price_pkr": 125.05,
+      "post_ipo_return_pct": 62.4
     },
     {
       "symbol": "FCL",
@@ -78,8 +78,8 @@
       "strike_price_pkr": 24.45,
       "oversubscription_x": 1.6,
       "status": "LISTED",
-      "spot_price_pkr": 23.04,
-      "post_ipo_return_pct": -5.77
+      "spot_price_pkr": 22.78,
+      "post_ipo_return_pct": -6.83
     },
     {
       "symbol": "SLGL",
@@ -89,8 +89,8 @@
       "strike_price_pkr": 12.0,
       "oversubscription_x": 1.1,
       "status": "LISTED",
-      "spot_price_pkr": 14.73,
-      "post_ipo_return_pct": 22.75
+      "spot_price_pkr": 14.43,
+      "post_ipo_return_pct": 20.25
     },
     {
       "symbol": "TPLRF1",
@@ -100,8 +100,8 @@
       "strike_price_pkr": 17.59,
       "oversubscription_x": 1.0,
       "status": "LISTED",
-      "spot_price_pkr": 7.97,
-      "post_ipo_return_pct": -54.69
+      "spot_price_pkr": 7.83,
+      "post_ipo_return_pct": -55.49
     },
     {
       "symbol": "IPA",
@@ -116,6 +116,22 @@
     }
   ],
   "live_buyback_and_ipo_filings": [
+    {
+      "date": "Dec 28, 2026",
+      "symbol": "NETSOL",
+      "company_name": "NetSol Technologies Limited",
+      "title": "Buy-Back Of Shares",
+      "event_type": "BUYBACK_FILING",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291765.pdf"
+    },
+    {
+      "date": "Dec 28, 2026",
+      "symbol": "ENGROH",
+      "company_name": "Engro Holdings Limited",
+      "title": "PUBLIC ANNOUNCEMENT FOR BUY-BACK OF SHARES BY ENGRO HOLDINGS LIMITED",
+      "event_type": "BUYBACK_FILING",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291700.pdf"
+    },
     {
       "date": "Dec 24, 2026",
       "symbol": "NETSOL",
@@ -261,20 +277,68 @@
       "pdf_url": "https://dps.psx.com.pk/download/document/286831.pdf"
     },
     {
-      "date": "Oct 20, 2026",
-      "symbol": "AGP",
-      "company_name": "AGP Limited",
-      "title": "COMPLETION OF PURCHASE PERIOD FOR BUY-BACK OF SHARES BY AGP LIMITED",
+      "date": "Dec 28, 2026",
+      "symbol": "SMCPL",
+      "company_name": "Safe Mix Concrete Limited",
+      "title": "Unusual Movement in Volume of the Shares of Safe Mix Concrete Limited",
       "event_type": "BUYBACK_FILING",
-      "pdf_url": "https://dps.psx.com.pk/download/document/286210.pdf"
+      "pdf_url": "https://dps.psx.com.pk/download/document/291752.pdf"
     },
     {
-      "date": "Oct 19, 2026",
-      "symbol": "ENGROH",
-      "company_name": "Engro Holdings Limited",
-      "title": "Reporting of shares purchased (buy-back) by Engro Holdings Limited",
+      "date": "Dec 28, 2026",
+      "symbol": "PAKL",
+      "company_name": "Pak Leather Crafts Limited",
+      "title": "UNUSUAL MOVEMENT IN PRICE OF THE SHARES OF PAK LEATHER CRAFTS LIMITED (PAKL)",
       "event_type": "BUYBACK_FILING",
-      "pdf_url": "https://dps.psx.com.pk/download/document/285932.pdf"
+      "pdf_url": "https://dps.psx.com.pk/download/document/291748.pdf"
+    },
+    {
+      "date": "Dec 28, 2026",
+      "symbol": "ASIC",
+      "company_name": "Asia Insurance Company Limited",
+      "title": "ISSUANCE OF NO OBJECTION CERTIFICATE (NOC) FOR RELEASE OF RIGHT SHARES SUBSCRIPTION AMOUNT",
+      "event_type": "BUYBACK_FILING",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291739.pdf"
+    },
+    {
+      "date": "Dec 28, 2026",
+      "symbol": "AHL",
+      "company_name": "Arif Habib Limited",
+      "title": "Submission of Proposed Offer Letter with respect to the Public Announcement of Offer to acquire up to 159,094,939 ordinary shares of Engro Polymer & Chemicals Limited under the Securities Act, 2015 and the Listed Companies (Substantial Acquisition of Voti",
+      "event_type": "BUYBACK_FILING",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291738.pdf"
+    },
+    {
+      "date": "Dec 28, 2026",
+      "symbol": "NCML",
+      "company_name": "Nazir Cotton Mills Limited",
+      "title": "UNUSUAL MOVEMENT IN VOLUME OF THE SHARES OF NAZIR COTTON MILLS LIMITED",
+      "event_type": "BUYBACK_FILING",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291685.pdf"
+    },
+    {
+      "date": "Dec 28, 2026",
+      "symbol": "GGL",
+      "company_name": "Ghani Global Holdings Limited",
+      "title": "UNUSUAL MOVEMENT IN VOLUME OF THE SHARES OF GHANI GLOBAL HOLDINGS LIMITED (GGL)",
+      "event_type": "BUYBACK_FILING",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291681.pdf"
+    },
+    {
+      "date": "Dec 28, 2026",
+      "symbol": "IML",
+      "company_name": "Imperial Limited",
+      "title": "Unusual Movement in volume of the shares of Imperial Limited",
+      "event_type": "BUYBACK_FILING",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291680.pdf"
+    },
+    {
+      "date": "Dec 28, 2026",
+      "symbol": "GGGL",
+      "company_name": "Ghani Global Glass Limited",
+      "title": "UNUSUAL MOVEMENT IN VOLUME OF THE SHARES OF GHANI GLOBAL GLASS LIMITED (GGGL)",
+      "event_type": "BUYBACK_FILING",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291678.pdf"
     },
     {
       "date": "Dec 24, 2026",
@@ -341,68 +405,12 @@
       "pdf_url": "https://dps.psx.com.pk/download/document/291538.pdf"
     },
     {
-      "date": "Dec 23, 2026",
-      "symbol": "AMBL",
-      "company_name": "Apna Microfinance Bank Limited",
-      "title": "Disclosure under Regulation 5 of the Listed Companies (Substantial Acquisition of Voting Shares and Takeovers) Regulations, 2017",
-      "event_type": "BUYBACK_FILING",
-      "pdf_url": "https://dps.psx.com.pk/download/document/291522.pdf"
-    },
-    {
-      "date": "Dec 23, 2026",
-      "symbol": "GCIL",
-      "company_name": "Ghani Chemical Industries Limited",
-      "title": "GCIL | Ghani Chemical Industries Limited - Issuance of 20.40% Class-B Tracking Shares by way of Right Issue at PKR 10/-Per Share",
-      "event_type": "BUYBACK_FILING",
-      "pdf_url": "https://dps.psx.com.pk/download/attachment/291521-1.pdf"
-    },
-    {
-      "date": "Dec 23, 2026",
-      "symbol": "MERIT",
-      "company_name": "Merit Packaging Limited",
-      "title": "UNUSUAL MOVEMENT IN VOLUME OF THE SHARES",
-      "event_type": "BUYBACK_FILING",
-      "pdf_url": "https://dps.psx.com.pk/download/document/291512.pdf"
-    },
-    {
-      "date": "Dec 23, 2026",
-      "symbol": "SHEZ",
-      "company_name": "Shezan International Limited",
-      "title": "Unusual Movement of Share Price of the Company",
-      "event_type": "BUYBACK_FILING",
-      "pdf_url": "https://dps.psx.com.pk/download/document/291511.pdf"
-    },
-    {
-      "date": "Dec 22, 2026",
-      "symbol": "PIAHCLA",
-      "company_name": "PIA Holding Company Limited",
-      "title": "UNUSUAL MOVEMENT IN VOLUME OF THE SHARES OF PIA HOLDING COMPANY LIMITED - CLASS A (PIAHCLA)",
-      "event_type": "BUYBACK_FILING",
-      "pdf_url": "https://dps.psx.com.pk/download/document/291488.pdf"
-    },
-    {
-      "date": "Dec 22, 2026",
-      "symbol": "ABHI",
-      "company_name": "ABHI Microfinance Bank Limited",
-      "title": "Reply on Unusual movement in volume of shares of ABHI Bank",
-      "event_type": "BUYBACK_FILING",
-      "pdf_url": "https://dps.psx.com.pk/download/document/291453.pdf"
-    },
-    {
-      "date": "Dec 22, 2026",
-      "symbol": "ADAMS",
-      "company_name": "Adam Sugar Mills Limited",
-      "title": "UNUSUAL MOVEMENT IN VOLUME OF THE SHARES OF ADAM SUGAR MILLS LIMITED (\"ADAMS\")",
-      "event_type": "BUYBACK_FILING",
-      "pdf_url": "https://dps.psx.com.pk/download/document/291452.pdf"
-    },
-    {
-      "date": "Dec 22, 2026",
-      "symbol": "SUHJ",
-      "company_name": "Suhail Jute Mills Limited",
-      "title": "Unusual Movement in the price of shares of SJM SUHJ",
-      "event_type": "BUYBACK_FILING",
-      "pdf_url": null
+      "date": "Dec 28, 2026",
+      "symbol": "JSBL",
+      "company_name": "JS Bank Limited",
+      "title": "Book Closure for Second Profit Payment of JSBL TFC-VI",
+      "event_type": "IPO_BOOK_BUILDING",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291674.pdf"
     },
     {
       "date": "Dec 22, 2026",
@@ -507,14 +515,6 @@
       "title": "Book Closure of BankIslami Ehad Sukuk II (BIPLSC2)",
       "event_type": "IPO_BOOK_BUILDING",
       "pdf_url": "https://dps.psx.com.pk/download/document/290934.pdf"
-    },
-    {
-      "date": "Dec 11, 2026",
-      "symbol": "BIPLSC",
-      "company_name": "BIPLSC",
-      "title": "Book Closure of Banklslami Ehad Sukuk I (BIPLSC)",
-      "event_type": "IPO_BOOK_BUILDING",
-      "pdf_url": "https://dps.psx.com.pk/download/document/290933.pdf"
     }
   ]
 }
