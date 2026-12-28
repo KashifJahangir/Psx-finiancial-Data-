@@ -22,6 +22,7 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime
 from pathlib import Path
 from typing import List, Optional, Tuple
+from urllib.parse import urljoin
 
 import pymupdf
 import requests
@@ -108,90 +109,150 @@ def fetch_all_psx_symbols() -> List[str]:
     return sorted(symbols)
 
 
-def fetch_year_pdf_meta(symbol: str, target_year: str, annual_only: bool = False) -> Optional[dict]:
-    """Selects ONLY reports whose period matches target_year."""
-    try:
-        resp = requests.post(
-            f"{FIN_BASE}/annQtrStmts.php",
-            data={"name": "get_comp_data", "company": symbol},
-            headers=HTTP_HEADERS,
-            timeout=(10, 25),
-        )
-        html = resp.text
-        if "DownloadPDF.php" not in html:
-            page = requests.get(f"{FIN_BASE}/?symbol={symbol}", headers=HTTP_HEADERS, timeout=(10, 25))
-            html = page.text
+def fetch_year_pdf_meta(
+    symbol: str,
+    target_year: str,
+    annual_only: bool = False,
+    timeout: int = 25,
+) -> Tuple[Optional[dict], str]:
+    """Selects reports from financials.psx.com.pk/annQtrStmts.php whose period_ended matches target_year.
 
-        soup = BeautifulSoup(html, "html.parser")
-        candidates = []
-
-        for row in soup.select("table tr"):
-            a = row.select_one("a[href*='DownloadPDF.php']")
-            if not a or not a.get("href"):
-                continue
-
-            cols = [c.get_text(" ", strip=True) for c in row.select("td")]
-            row_text = " ".join(cols)
-            low = row_text.lower()
-
-            period_str = cols[1] if len(cols) > 1 else row_text
-            posting_date = cols[2] if len(cols) > 2 else ""
-
-            if target_year not in period_str:
-                continue
-
-            is_annual = "annual" in low
-            if annual_only and not is_annual:
-                continue
-
-            if is_annual:
-                rank = 100
-                report_type = "Annual"
-            else:
-                report_type = "Quarterly"
-                if any(k in low for k in ("q3", "3rd", "sep", "09-30", "9m")):
-                    rank = 30
-                elif any(k in low for k in ("q2", "2nd", "half", "jun", "06-30", "6m")):
-                    rank = 20
-                else:
-                    rank = 10
-
-            href = a["href"]
-            pdf_url = href if href.startswith("http") else f"{FIN_BASE}/{href.lstrip('/')}"
-            candidates.append((
-                rank,
-                posting_date,
-                {
-                    "pdf_url": pdf_url,
-                    "report_type": report_type,
-                    "period": period_str,
-                    "posting_date": posting_date,
-                    "source": "financials.psx.com.pk",
-                },
-            ))
-
-        if not candidates:
-            return None
-
-        candidates.sort(key=lambda x: (x[0], x[1]), reverse=True)
-        return candidates[0][2]
-    except Exception:
-        return None
-
-
-def download_pdf_with_retry(url: str) -> bytes:
+    Returns (meta_dict, status) where status is "ok", "no_report", or "lookup_error".
+    """
+    sym_u = symbol.upper().strip()
+    headers = {
+        **HTTP_HEADERS,
+        "Referer": f"{FIN_BASE}/",
+        "Origin": FIN_BASE,
+        "X-Requested-With": "XMLHttpRequest",
+    }
+    year_re = re.compile(rf"\b{re.escape(target_year)}\b")
+    rows = None
     last_err = None
+
     for attempt in range(1, 4):
         try:
-            r = requests.get(url, headers=HTTP_HEADERS, timeout=(15, 60))
-            if r.status_code in (502, 503, 504):
-                raise requests.HTTPError(f"{r.status_code} Server Error for url: {url}")
-            r.raise_for_status()
-            return r.content
+            resp = requests.post(
+                f"{FIN_BASE}/annQtrStmts.php",
+                data={"name": "get_comp_data", "smbCode": sym_u},
+                headers=headers,
+                timeout=(10, timeout),
+            )
+            if resp.status_code in (429, 500, 502, 503, 504):
+                last_err = f"http_{resp.status_code}"
+                time.sleep(2 * attempt)
+                continue
+            if resp.status_code != 200 or not resp.text.strip():
+                last_err = f"http_{resp.status_code}_empty"
+                time.sleep(1.5 * attempt)
+                continue
+            parsed = resp.json()
+            if not isinstance(parsed, list):
+                last_err = "unexpected_json_shape"
+                return None, last_err
+            rows = parsed
+            break
         except Exception as e:
-            last_err = e
-            if attempt < 3:
-                time.sleep(3 * attempt)
+            last_err = str(e)[:120]
+            time.sleep(1.5 * attempt)
+
+    if rows is None:
+        return None, f"lookup_error:{last_err or 'unknown'}"
+
+    candidates = []
+    for row in rows:
+        if not isinstance(row, dict):
+            continue
+        rep_html = str(row.get("Reports") or "")
+        if not rep_html:
+            continue
+        soup = BeautifulSoup(rep_html, "html.parser")
+        a = soup.find("a", href=True)
+        if not a:
+            continue
+        href = a["href"].strip()
+        if "DownloadPDF.php" not in href:
+            continue
+
+        link_text = a.get_text(" ", strip=True)
+        period_str = str(row.get("period_ended") or "").strip()
+        posting_date = str(row.get("posting_date") or "").strip()
+
+        if not year_re.search(period_str):
+            continue
+
+        is_annual = "annual" in link_text.lower() or "annual" in href.lower()
+        if annual_only and not is_annual:
+            continue
+
+        report_type = "Annual" if is_annual else "Quarterly"
+        pdf_url = urljoin(f"{FIN_BASE}/", href)
+        candidates.append((
+            1 if is_annual else 0,
+            period_str,
+            posting_date,
+            {
+                "pdf_url": pdf_url,
+                "report_type": report_type,
+                "period": period_str,
+                "posting_date": posting_date,
+                "source": "financials.psx.com.pk",
+            },
+        ))
+
+    if not candidates:
+        return None, "no_report"
+
+    candidates.sort(key=lambda x: (x[0], x[1], x[2]), reverse=True)
+    return candidates[0][3], "ok"
+
+
+def download_pdf_with_retry(url: str, timeout: int = 360, max_mb: int = 60) -> bytes:
+    """Downloads PDF using DPS mirror first, then financials.psx.com.pk fallback."""
+    urls_to_try = [url]
+    m_id = re.search(r"id=(\d+)", url)
+    if m_id:
+        dps_url = f"https://dps.psx.com.pk/download/document/{m_id.group(1)}.pdf"
+        if dps_url not in urls_to_try:
+            urls_to_try.insert(0, dps_url)
+
+    last_err = None
+    for try_url in urls_to_try:
+        for attempt in range(1, 3):
+            try:
+                t0 = time.time()
+                req_headers = {**HTTP_HEADERS, "Referer": f"{FIN_BASE}/", "Connection": "close"}
+                with requests.get(try_url, headers=req_headers, timeout=(15, 35), stream=True) as r:
+                    if r.status_code in (429, 502, 503, 504):
+                        raise requests.HTTPError(f"{r.status_code} Server Error for url: {try_url}")
+                    r.raise_for_status()
+                    cl = r.headers.get("Content-Length")
+                    if cl and cl.isdigit() and (int(cl) / (1024 * 1024)) > max_mb:
+                        raise ValueError(f"PDF too large: {int(cl) // (1024 * 1024)} MB > {max_mb} MB")
+
+                    chunks: List[bytes] = []
+                    total_bytes = 0
+                    first = True
+                    for chunk in r.iter_content(chunk_size=131072):
+                        if not chunk:
+                            continue
+                        if first:
+                            first = False
+                            if not chunk.lstrip().startswith(b"%PDF"):
+                                raise ValueError(f"Non-PDF response from {try_url}")
+                        chunks.append(chunk)
+                        total_bytes += len(chunk)
+                        if total_bytes > max_mb * 1024 * 1024:
+                            raise ValueError(f"PDF exceeded {max_mb} MB limit")
+                        if (time.time() - t0) > timeout:
+                            raise TimeoutError(f"Download exceeded {timeout}s timeout")
+                    if chunks:
+                        return b"".join(chunks)
+                    raise ValueError(f"Empty PDF response from {try_url}")
+            except Exception as e:
+                last_err = e
+                if attempt < 2:
+                    time.sleep(2 * attempt)
     raise last_err
 
 
@@ -337,8 +398,16 @@ def process_symbol(symbol: str, year: str, annual_only: bool, rotator: KeyRotato
         return symbol, None
 
     now_iso = datetime.now().strftime("%Y-%m-%dT%H:%M:%S")
-    meta = fetch_year_pdf_meta(symbol, target_year=year, annual_only=annual_only)
-    if not meta or not meta.get("pdf_url"):
+    meta, lookup_status = fetch_year_pdf_meta(symbol, target_year=year, annual_only=annual_only)
+    if lookup_status != "ok" or not meta or not meta.get("pdf_url"):
+        if lookup_status.startswith("lookup_error"):
+            return symbol, {
+                "status": "lookup_error",
+                "message": f"Failed to query financials.psx.com.pk ({lookup_status})",
+                "psx_report_meta": {"pdf_url": ""},
+                "updated_at": now_iso,
+                "data": None,
+            }
         return symbol, {
             "status": f"no_{year}_pdf_found",
             "message": f"No {year} report posted on financials.psx.com.pk yet",
@@ -349,7 +418,7 @@ def process_symbol(symbol: str, year: str, annual_only: bool, rotator: KeyRotato
 
     try:
         pdf_bytes = download_pdf_with_retry(meta["pdf_url"])
-        if not pdf_bytes.startswith(b"%PDF"):
+        if not pdf_bytes.lstrip().startswith(b"%PDF"):
             return symbol, {
                 "status": "invalid_pdf",
                 "message": "Downloaded file is not a valid PDF",
@@ -402,7 +471,9 @@ def save_outputs(db: dict, year: str, out_json: Path, out_csv: Path):
         "completed": completed,
         "failed_or_pending": len(stocks) - completed,
     }
-    out_json.write_text(json.dumps(db, indent=2), encoding="utf-8")
+    tmp_json = out_json.with_suffix(out_json.suffix + ".tmp")
+    tmp_json.write_text(json.dumps(db, indent=2), encoding="utf-8")
+    os.replace(tmp_json, out_json)
 
     fields = [
         "symbol", "status", "report_type", "as_of_date", "period_label",
@@ -447,7 +518,7 @@ def main():
     out_csv = Path(f"output/revenue_breakdown_{year}_summary.csv")
 
     raw_keys = os.environ.get("GEMINI_API_KEYS") or os.environ.get("GEMINI_API_KEY") or ""
-    keys = [k.strip() for k in raw_keys.split(",") if k.strip()]
+    keys = [k.strip() for k in re.split(r"[,;\n]+", raw_keys) if k.strip()]
     if not keys:
         raise RuntimeError("GEMINI_API_KEY or GEMINI_API_KEYS environment variable is required.")
 
