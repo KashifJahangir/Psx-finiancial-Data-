@@ -1,6 +1,94 @@
 {
-  "updated_at_utc": "2026-12-29T00:25:50.653799+00:00",
+  "updated_at_utc": "2026-12-29T19:00:15.877431+00:00",
   "insider_transactions": [
+    {
+      "date": "2026-12-29",
+      "symbol": "TPLRF1",
+      "insider_name": "TPL REIT Fund I",
+      "role": "CEO / Executive",
+      "action": "DISCLOSED",
+      "shares": null,
+      "price": null,
+      "post_holding_pct": null,
+      "source_pdf_url": null
+    },
+    {
+      "date": "2026-12-29",
+      "symbol": "TPL",
+      "insider_name": "TPL Corp Limited",
+      "role": "CEO / Executive",
+      "action": "DISCLOSED",
+      "shares": null,
+      "price": null,
+      "post_holding_pct": null,
+      "source_pdf_url": null
+    },
+    {
+      "date": "2026-12-29",
+      "symbol": "TPLRF1",
+      "insider_name": "TPL REIT Fund I",
+      "role": "CEO / Executive",
+      "action": "DISCLOSED",
+      "shares": null,
+      "price": null,
+      "post_holding_pct": null,
+      "source_pdf_url": null
+    },
+    {
+      "date": "2026-12-29",
+      "symbol": "TPLP",
+      "insider_name": "TPL Properties Limited",
+      "role": "CEO / Executive",
+      "action": "DISCLOSED",
+      "shares": null,
+      "price": null,
+      "post_holding_pct": null,
+      "source_pdf_url": null
+    },
+    {
+      "date": "2026-12-29",
+      "symbol": "TPLP",
+      "insider_name": "TPL Properties Limited",
+      "role": "CEO / Executive",
+      "action": "DISCLOSED",
+      "shares": null,
+      "price": null,
+      "post_holding_pct": null,
+      "source_pdf_url": null
+    },
+    {
+      "date": "2026-12-29",
+      "symbol": "PAKL",
+      "insider_name": "Pak Leather Crafts Limited",
+      "role": "CEO / Executive",
+      "action": "DISCLOSED",
+      "shares": null,
+      "price": null,
+      "post_holding_pct": null,
+      "source_pdf_url": null
+    },
+    {
+      "date": "2026-12-29",
+      "symbol": "CSIL",
+      "insider_name": "Crescent Star Insurance Limited",
+      "role": "CEO / Executive",
+      "action": "DISCLOSED",
+      "shares": null,
+      "price": null,
+      "post_holding_pct": null,
+      "source_pdf_url": "https://dps.psx.com.pk/download/document/291783.pdf"
+    },
+    {
+      "date": "2026-12-29",
+      "symbol": "HPL",
+      "insider_name": "Hoechst Pakistan Limited",
+      "role": "CEO / Executive",
+      "action": "DISCLOSED",
+      "shares": null,
+      "price": null,
+      "post_holding_pct": null,
+      "source_pdf_url": null
+    },
     {
       "date": "2026-12-28",
       "symbol": "POL",
@@ -49,39 +137,6 @@
       "date": "2026-12-28",
       "symbol": "IPAK",
       "insider_name": "International Packaging Films Limited",
-      "role": "CEO / Executive",
-      "action": "DISCLOSED",
-      "shares": null,
-      "price": null,
-      "post_holding_pct": null,
-      "source_pdf_url": null
-    },
-    {
-      "date": "2026-12-24",
-      "symbol": "WAVES",
-      "insider_name": "Waves Corporation Limited",
-      "role": "CEO / Executive",
-      "action": "DISCLOSED",
-      "shares": null,
-      "price": null,
-      "post_holding_pct": null,
-      "source_pdf_url": null
-    },
-    {
-      "date": "2026-12-24",
-      "symbol": "GEMPACRA",
-      "insider_name": "The Pakistan Credit Rating Agency Ltd",
-      "role": "CEO / Executive",
-      "action": "DISCLOSED",
-      "shares": null,
-      "price": null,
-      "post_holding_pct": null,
-      "source_pdf_url": "https://dps.psx.com.pk/download/document/291633.pdf"
-    },
-    {
-      "date": "2026-12-24",
-      "symbol": "NATF",
-      "insider_name": "National Foods Limited",
       "role": "CEO / Executive",
       "action": "DISCLOSED",
       "shares": null,
@@ -774,11 +829,11 @@
     "BAPL": [
       {
         "category": "Sponsor / Non-Free-Float (>10% Block)",
-        "pct": 95.0
+        "pct": 80.0
       },
       {
         "category": "Free Float",
-        "pct": 5.0
+        "pct": 20.0
       }
     ],
     "BATA": [
@@ -974,11 +1029,11 @@
     "BOP": [
       {
         "category": "Sponsor / Non-Free-Float (>10% Block)",
-        "pct": 57.75
+        "pct": 63.58
       },
       {
         "category": "Free Float",
-        "pct": 42.25
+        "pct": 36.42
       }
     ],
     "BPL": [

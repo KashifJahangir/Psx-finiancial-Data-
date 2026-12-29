@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-29T00:26:41.514928+00:00",
-  "as_of_date": "2026-12-29",
+  "updated_at_utc": "2026-12-29T19:01:07.803462+00:00",
+  "as_of_date": "2026-12-30",
   "local_prices": [
     {
       "code": "CEMENT_50KG",
@@ -33,7 +33,7 @@
     {
       "code": "KCA_COTTON",
       "name": "KCA Local Cotton Spot",
-      "price": 20451.0,
+      "price": 20296.0,
       "unit": "PKR/maund",
       "source": "KCA / Cotton Parity"
     },
@@ -88,7 +88,7 @@
     {
       "sector": "Textile Exports",
       "signal": "NEUTRAL",
-      "key_spread": "Cotton 84.2c/lb • Local Rs 20,451/md",
+      "key_spread": "Cotton 83.5c/lb • Local Rs 20,296/md",
       "driver": "Soft cotton costs support apparel & yarn gross margins",
       "beneficiaries": [
         "ILP",
@@ -100,7 +100,7 @@
     {
       "sector": "Oil & Gas E&P / OMCs",
       "signal": "NEUTRAL",
-      "key_spread": "Brent $88.0/bbl • HSD Rs 263.9/L",
+      "key_spread": "Brent $87.2/bbl • HSD Rs 263.9/L",
       "driver": "Natural Gas $2.76/MMBtu • Stable OMC inventory margins",
       "beneficiaries": [
         "OGDC",
@@ -114,7 +114,7 @@
     {
       "sector": "Sugar & Ethanol",
       "signal": "NEUTRAL",
-      "key_spread": "World Sugar 17.1c/lb",
+      "key_spread": "World Sugar 17.2c/lb",
       "driver": "Export quota & ethanol realizations drive earnings",
       "beneficiaries": [
         "JDWS",

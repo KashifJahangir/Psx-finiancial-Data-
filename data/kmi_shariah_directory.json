@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-29T00:26:46.570759+00:00",
+  "updated_at_utc": "2026-12-29T19:01:11.927713+00:00",
   "data_mode": "LIVE_PSX_KMI_OFFICIAL",
-  "total_stocks_screened": 501,
+  "total_stocks_screened": 502,
   "kmi30_count": 30,
-  "kmi_all_share_count": 286,
+  "kmi_all_share_count": 287,
   "kmi30_symbols": [
     "AIRLINK",
     "ATRL",
@@ -99,15 +99,6 @@
       "is_kmi_all_share": false,
       "shariah_status": "NON_COMPLIANT",
       "dividend_purification_pct": null
-    },
-    "ACPL": {
-      "symbol": "ACPL",
-      "company_name": "Attock Cement Pakistan Limited",
-      "sector": "CEMENT",
-      "is_kmi30": false,
-      "is_kmi_all_share": true,
-      "shariah_status": "KMI_ALL_SHARE",
-      "dividend_purification_pct": 4.12
     },
     "ADAMS": {
       "symbol": "ADAMS",
@@ -1306,6 +1297,15 @@
       "shariah_status": "KMI_ALL_SHARE",
       "dividend_purification_pct": null
     },
+    "FALCON": {
+      "symbol": "FALCON",
+      "company_name": "Falcon Cement Limited",
+      "sector": "CEMENT",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
     "FANM": {
       "symbol": "FANM",
       "company_name": "First Al-Noor Modaraba",
@@ -1648,6 +1648,15 @@
       "shariah_status": "KMI_ALL_SHARE",
       "dividend_purification_pct": null
     },
+    "GCILR": {
+      "symbol": "GCILR",
+      "company_name": "Ghani Chemical Industries Limited Right",
+      "sector": "CHEMICAL",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
     "GCWL": {
       "symbol": "GCWL",
       "company_name": "Ghani Chemworld Limited",
@@ -1697,6 +1706,15 @@
       "symbol": "GEMPACRA",
       "company_name": "The Pakistan Credit Rating Agency Ltd",
       "sector": "MISCELLANEOUS",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "GEMPAPL": {
+      "symbol": "GEMPAPL",
+      "company_name": "Pak Agro Packaging Limited(GEM)",
+      "sector": "PAPER, BOARD & PACKAGING",
       "is_kmi30": false,
       "is_kmi_all_share": true,
       "shariah_status": "KMI_ALL_SHARE",
@@ -2386,15 +2404,6 @@
       "shariah_status": "KMI_ALL_SHARE",
       "dividend_purification_pct": null
     },
-    "JVDCPS": {
-      "symbol": "JVDCPS",
-      "company_name": "Javedan Corporation (Pref)",
-      "sector": "PROPERTY",
-      "is_kmi30": false,
-      "is_kmi_all_share": false,
-      "shariah_status": "NON_COMPLIANT",
-      "dividend_purification_pct": null
-    },
     "KAPCO": {
       "symbol": "KAPCO",
       "company_name": "Kot Addu Power Company Limited",
@@ -2611,15 +2620,6 @@
       "shariah_status": "NON_COMPLIANT",
       "dividend_purification_pct": null
     },
-    "LSEVL": {
-      "symbol": "LSEVL",
-      "company_name": "LSE Ventures Limited",
-      "sector": "INV. BANKS / INV. COS. / SECURITIES COS.",
-      "is_kmi30": false,
-      "is_kmi_all_share": false,
-      "shariah_status": "NON_COMPLIANT",
-      "dividend_purification_pct": null
-    },
     "LUCK": {
       "symbol": "LUCK",
       "company_name": "Lucky Cement Limited",
@@ -2822,6 +2822,15 @@
       "symbol": "MUREB",
       "company_name": "Murree Brewery Company Limited",
       "sector": "FOOD & PERSONAL CARE PRODUCTS",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
+      "dividend_purification_pct": null
+    },
+    "MVL": {
+      "symbol": "MVL",
+      "company_name": "Market Ventures Limited",
+      "sector": "INV. BANKS / INV. COS. / SECURITIES COS.",
       "is_kmi30": false,
       "is_kmi_all_share": false,
       "shariah_status": "NON_COMPLIANT",
@@ -3556,6 +3565,15 @@
       "shariah_status": "KMI_ALL_SHARE",
       "dividend_purification_pct": null
     },
+    "REWM": {
+      "symbol": "REWM",
+      "company_name": "Reliance Weaving Mills Limited",
+      "sector": "TEXTILE COMPOSITE",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
     "RICL": {
       "symbol": "RICL",
       "company_name": "Reliance Insurance Company Limited",
@@ -3806,15 +3824,6 @@
       "is_kmi30": false,
       "is_kmi_all_share": false,
       "shariah_status": "NON_COMPLIANT",
-      "dividend_purification_pct": null
-    },
-    "SIEM": {
-      "symbol": "SIEM",
-      "company_name": "Siemens (Pakistan) Engineering",
-      "sector": "CABLE & ELECTRICAL GOODS",
-      "is_kmi30": false,
-      "is_kmi_all_share": true,
-      "shariah_status": "KMI_ALL_SHARE",
       "dividend_purification_pct": null
     },
     "SINDM": {

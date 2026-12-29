@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-29T00:26:46.558850+00:00",
+  "updated_at_utc": "2026-12-29T19:01:11.913776+00:00",
   "data_mode": "LIVE_PSX_MERGED",
   "live_filings_count": 50,
   "active_and_recent_buybacks": [
@@ -10,7 +10,7 @@
       "authorized_shares_mln": 23.8,
       "status": "COMPLETED_RECENT",
       "notes": "Repeated institutional share buybacks significantly reduced free float and boosted EPS.",
-      "spot_price_pkr": 401.83
+      "spot_price_pkr": 404.76
     },
     {
       "symbol": "KOHC",
@@ -19,7 +19,7 @@
       "authorized_shares_mln": 12.0,
       "status": "ACTIVE_WATCH",
       "notes": "Strong net-cash balance sheet backing periodic treasury share repurchases.",
-      "spot_price_pkr": 87.04
+      "spot_price_pkr": 87.08
     },
     {
       "symbol": "NML",
@@ -28,7 +28,7 @@
       "authorized_shares_mln": 20.0,
       "status": "ACTIVE_WATCH",
       "notes": "Deep discount to portfolio NAV driving buyback support.",
-      "spot_price_pkr": 119.87
+      "spot_price_pkr": 119.11
     },
     {
       "symbol": "HBL",
@@ -37,7 +37,7 @@
       "authorized_shares_mln": 15.0,
       "status": "ACTIVE_WATCH",
       "notes": "AKFED / sponsor open-market buying support tracked via Rule 5.6.4 filings.",
-      "spot_price_pkr": 285.35
+      "spot_price_pkr": 285.06
     },
     {
       "symbol": "NETSOL",
@@ -46,7 +46,7 @@
       "authorized_shares_mln": 10.0,
       "status": "COMPLETED_RECENT",
       "notes": "Completed treasury buyback program supporting EPS growth.",
-      "spot_price_pkr": 110.13
+      "spot_price_pkr": 110.79
     },
     {
       "symbol": "KTML",
@@ -55,7 +55,7 @@
       "authorized_shares_mln": 30.0,
       "status": "COMPLETED_RECENT",
       "notes": "Multi-tranche buyback program executed at deep discount to book value.",
-      "spot_price_pkr": 41.59
+      "spot_price_pkr": 41.43
     }
   ],
   "recent_and_upcoming_ipos": [
@@ -67,8 +67,8 @@
       "strike_price_pkr": 77.0,
       "oversubscription_x": 3.4,
       "status": "LISTED",
-      "spot_price_pkr": 125.05,
-      "post_ipo_return_pct": 62.4
+      "spot_price_pkr": 124.82,
+      "post_ipo_return_pct": 62.1
     },
     {
       "symbol": "FCL",
@@ -78,8 +78,8 @@
       "strike_price_pkr": 24.45,
       "oversubscription_x": 1.6,
       "status": "LISTED",
-      "spot_price_pkr": 22.78,
-      "post_ipo_return_pct": -6.83
+      "spot_price_pkr": 22.7,
+      "post_ipo_return_pct": -7.16
     },
     {
       "symbol": "SLGL",
@@ -89,8 +89,8 @@
       "strike_price_pkr": 12.0,
       "oversubscription_x": 1.1,
       "status": "LISTED",
-      "spot_price_pkr": 14.43,
-      "post_ipo_return_pct": 20.25
+      "spot_price_pkr": 14.36,
+      "post_ipo_return_pct": 19.67
     },
     {
       "symbol": "TPLRF1",
@@ -100,8 +100,8 @@
       "strike_price_pkr": 17.59,
       "oversubscription_x": 1.0,
       "status": "LISTED",
-      "spot_price_pkr": 7.83,
-      "post_ipo_return_pct": -55.49
+      "spot_price_pkr": 8.07,
+      "post_ipo_return_pct": -54.12
     },
     {
       "symbol": "IPA",
@@ -116,6 +116,14 @@
     }
   ],
   "live_buyback_and_ipo_filings": [
+    {
+      "date": "Dec 29, 2026",
+      "symbol": "NETSOL",
+      "company_name": "NetSol Technologies Limited",
+      "title": "Buy-Back of Shares",
+      "event_type": "BUYBACK_FILING",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291825.pdf"
+    },
     {
       "date": "Dec 28, 2026",
       "symbol": "NETSOL",
@@ -269,12 +277,44 @@
       "pdf_url": "https://dps.psx.com.pk/download/document/286867.pdf"
     },
     {
-      "date": "Oct 26, 2026",
-      "symbol": "ENGROH",
-      "company_name": "Engro Holdings Limited",
-      "title": "COMPLETION OF PURCHASE PERIOD FOR BUY-BACK OF SHARES BY ENGRO HOLDINGS LIMITED",
+      "date": "Dec 29, 2026",
+      "symbol": "AGL",
+      "company_name": "Agritech Limited",
+      "title": "Unusual Movement in Volume of the Shares of Agritech Limited",
       "event_type": "BUYBACK_FILING",
-      "pdf_url": "https://dps.psx.com.pk/download/document/286831.pdf"
+      "pdf_url": "https://dps.psx.com.pk/download/document/291809.pdf"
+    },
+    {
+      "date": "Dec 29, 2026",
+      "symbol": "TSBL",
+      "company_name": "Trust Securities & Brokerage Limited",
+      "title": "Unusual Movement in Trading Volume of the Shares of Trust Securities & Brokerage Limited",
+      "event_type": "BUYBACK_FILING",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291808.pdf"
+    },
+    {
+      "date": "Dec 29, 2026",
+      "symbol": "UVIC",
+      "company_name": "The Universal Insurance Company Limited",
+      "title": "Credit/Delivery of Shares -Right Issue of UVIC",
+      "event_type": "BUYBACK_FILING",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291784.pdf"
+    },
+    {
+      "date": "Dec 29, 2026",
+      "symbol": "FNEL",
+      "company_name": "First National Equities Limited",
+      "title": "FNEL | First National Equities Limited UNUSUAL MOVEMENT IN VOLUME OF THE SHARES OF FIRST NATIONAL EQUITIES LIMITED (FNEL)",
+      "event_type": "BUYBACK_FILING",
+      "pdf_url": "https://dps.psx.com.pk/download/attachment/291781-1.pdf"
+    },
+    {
+      "date": "Dec 29, 2026",
+      "symbol": "KSTM",
+      "company_name": "Khalid Siraj Textile Mills Limited",
+      "title": "UNUSUAL MOVEMENT IN THE PRICE OF THE SHARES OF M/S KHALID SIRAJ TEXTILE MILLS LIMITED (KSTM)",
+      "event_type": "BUYBACK_FILING",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291776.pdf"
     },
     {
       "date": "Dec 28, 2026",
@@ -363,46 +403,6 @@
       "title": "Unusual Movement in volume of the shares of Allied Bank Limited (ABL)",
       "event_type": "BUYBACK_FILING",
       "pdf_url": "https://dps.psx.com.pk/download/document/291599.pdf"
-    },
-    {
-      "date": "Dec 24, 2026",
-      "symbol": "AHL",
-      "company_name": "Arif Habib Limited",
-      "title": "Publication of Corrigendum to the Public Announcement of Offer dated December 04, 2026, in relation to the acquisition of up to 159,094,939 ordinary shares (17.50%) of Engro Polymer & Chemicals Limited",
-      "event_type": "BUYBACK_FILING",
-      "pdf_url": "https://dps.psx.com.pk/download/document/291595.pdf"
-    },
-    {
-      "date": "Dec 24, 2026",
-      "symbol": "ELCM",
-      "company_name": "Elahi Cotton Mills Limited",
-      "title": "Unusual Movement in Price of the Shares of Elahi Cotton Mills Limited (ELCM)",
-      "event_type": "BUYBACK_FILING",
-      "pdf_url": "https://dps.psx.com.pk/download/document/291592.pdf"
-    },
-    {
-      "date": "Dec 23, 2026",
-      "symbol": "EFUL",
-      "company_name": "EFU Life Assurance Limited",
-      "title": "UNUSUAL MOVEMENT IN VOLUME OF THE SHARES OF EFU LIFE ASSURANCE LIMITED (EFUL)",
-      "event_type": "BUYBACK_FILING",
-      "pdf_url": "https://dps.psx.com.pk/download/document/291548.pdf"
-    },
-    {
-      "date": "Dec 23, 2026",
-      "symbol": "DWAE",
-      "company_name": "Dewan Automotive Engineering Limited",
-      "title": "Unusual Movement in Volume of the Shares of DWAE",
-      "event_type": "BUYBACK_FILING",
-      "pdf_url": "https://dps.psx.com.pk/download/document/291544.pdf"
-    },
-    {
-      "date": "Dec 23, 2026",
-      "symbol": "AHL",
-      "company_name": "Arif Habib Limited",
-      "title": "Corrigendum to the Public Announcement of Offer dated December 04, 2026, in relation to the acquisition of up to 159,094,939 ordinary shares (17.50%) of Engro Polymer & Chemicals Limited",
-      "event_type": "BUYBACK_FILING",
-      "pdf_url": "https://dps.psx.com.pk/download/document/291538.pdf"
     },
     {
       "date": "Dec 28, 2026",

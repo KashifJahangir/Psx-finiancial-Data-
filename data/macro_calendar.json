@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-29T00:25:50.653799+00:00",
+  "updated_at_utc": "2026-12-29T19:00:15.877431+00:00",
   "macro_events": [
     {
       "date": "2026-12-14",
@@ -60,6 +60,18 @@
   ],
   "upcoming_board_meetings": [
     {
+      "date": "2026-12-29",
+      "symbol": "ADAMS",
+      "company": "Adam Sugar Mills Limited",
+      "agenda": "Board Meetings"
+    },
+    {
+      "date": "2026-12-29",
+      "symbol": "FRSM",
+      "company": "Faran Sugar Mills Limited",
+      "agenda": "Board Meeting"
+    },
+    {
       "date": "2026-12-28",
       "symbol": "SHJS",
       "company": "Shahtaj Sugar Mills Limited",
@@ -94,42 +106,6 @@
       "symbol": "SML",
       "company": "Shakarganj Limited",
       "agenda": "Board Meeting other than Financial Results"
-    },
-    {
-      "date": "2026-12-28",
-      "symbol": "PAKRI",
-      "company": "Pakistan Reinsurance Company Limited",
-      "agenda": "Board Meeting Rescheduled (Without the Entitlement)"
-    },
-    {
-      "date": "2026-12-28",
-      "symbol": "TRG",
-      "company": "TRG Pakistan Limited",
-      "agenda": "Board Meeting Other Than Financial Results"
-    },
-    {
-      "date": "2026-12-28",
-      "symbol": "UBL",
-      "company": "United Bank Limited",
-      "agenda": "EMERGENT BOARD MEETING OF UNITED BANK LIMITED"
-    },
-    {
-      "date": "2026-12-24",
-      "symbol": "ILP",
-      "company": "Interloop Limited",
-      "agenda": "Outcome of the Board Meeting (Other Than Financial Results)"
-    },
-    {
-      "date": "2026-12-24",
-      "symbol": "NGLEL",
-      "company": "Ningbo Green Light Energy Limited",
-      "agenda": "Board Meeting Other than Financial results"
-    },
-    {
-      "date": "2026-12-24",
-      "symbol": "TCORP",
-      "company": "Tariq Corporation Limited",
-      "agenda": "Board Meeting"
     }
   ]
 }

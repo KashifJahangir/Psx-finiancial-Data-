@@ -1,11 +1,11 @@
 {
-  "as_of_date": "2026-12-28",
+  "as_of_date": "2026-12-29",
   "currency": "USD_MLN",
   "data_mode": "LIVE_NCCPL",
   "summary": {
-    "fipi_net_usd_mln": 0.4,
-    "lipi_net_usd_mln": -0.39,
-    "fipi_mtd_net_usd_mln": 1.38,
+    "fipi_net_usd_mln": -0.03,
+    "lipi_net_usd_mln": 0.03,
+    "fipi_mtd_net_usd_mln": 1.35,
     "fipi_ytd_net_usd_mln": -69.1
   },
   "client_breakdown": [
@@ -13,43 +13,43 @@
       "category": "Foreign Corporates",
       "group": "FIPI",
       "buy_usd_mln": 0.0,
-      "sell_usd_mln": 0.22,
-      "net_usd_mln": -0.22
+      "sell_usd_mln": 0.45,
+      "net_usd_mln": -0.45
     },
     {
       "category": "Overseas Pakistanis",
       "group": "FIPI",
-      "buy_usd_mln": 0.62,
+      "buy_usd_mln": 0.43,
       "sell_usd_mln": 0.0,
-      "net_usd_mln": 0.62
+      "net_usd_mln": 0.43
     },
     {
       "category": "Foreign Individuals",
       "group": "FIPI",
       "buy_usd_mln": 0.0,
-      "sell_usd_mln": 0.0,
-      "net_usd_mln": 0.0
+      "sell_usd_mln": 0.01,
+      "net_usd_mln": -0.01
     },
     {
       "category": "Individuals",
       "group": "LIPI",
-      "buy_usd_mln": 0.9,
+      "buy_usd_mln": 1.13,
       "sell_usd_mln": 0.0,
-      "net_usd_mln": 0.9
+      "net_usd_mln": 1.13
     },
     {
       "category": "Companies",
       "group": "LIPI",
       "buy_usd_mln": 0.0,
-      "sell_usd_mln": 0.62,
-      "net_usd_mln": -0.62
+      "sell_usd_mln": 0.8,
+      "net_usd_mln": -0.8
     },
     {
       "category": "Banks / DFI",
       "group": "LIPI",
       "buy_usd_mln": 0.0,
-      "sell_usd_mln": 0.69,
-      "net_usd_mln": -0.69
+      "sell_usd_mln": 1.53,
+      "net_usd_mln": -1.53
     },
     {
       "category": "NBFC",
@@ -61,70 +61,70 @@
     {
       "category": "Mutual Funds",
       "group": "LIPI",
-      "buy_usd_mln": 0.0,
-      "sell_usd_mln": 0.33,
-      "net_usd_mln": -0.33
+      "buy_usd_mln": 0.51,
+      "sell_usd_mln": 0.0,
+      "net_usd_mln": 0.51
     },
     {
       "category": "Insurance Companies",
       "group": "LIPI",
       "buy_usd_mln": 0.0,
-      "sell_usd_mln": 0.05,
-      "net_usd_mln": -0.05
+      "sell_usd_mln": 0.02,
+      "net_usd_mln": -0.02
     },
     {
       "category": "Broker Proprietary Trading",
       "group": "LIPI",
-      "buy_usd_mln": 0.16,
+      "buy_usd_mln": 0.43,
       "sell_usd_mln": 0.0,
-      "net_usd_mln": 0.16
+      "net_usd_mln": 0.43
     },
     {
       "category": "Other Organization",
       "group": "LIPI",
-      "buy_usd_mln": 0.22,
+      "buy_usd_mln": 0.29,
       "sell_usd_mln": 0.0,
-      "net_usd_mln": 0.22
+      "net_usd_mln": 0.29
     }
   ],
   "sector_fipi_net_usd_mln": [
     {
       "sector": "Commercial Banks",
-      "net_usd_mln": 0.12
+      "net_usd_mln": -0.15
     },
     {
       "sector": "Cement",
-      "net_usd_mln": 0.01
+      "net_usd_mln": -0.14
     },
     {
       "sector": "Fertilizer",
-      "net_usd_mln": 0.14
+      "net_usd_mln": 0.02
     },
     {
       "sector": "Oil & Gas Exploration",
-      "net_usd_mln": -0.04
+      "net_usd_mln": -0.11
     },
     {
       "sector": "Oil & Gas Marketing",
-      "net_usd_mln": 0.03
+      "net_usd_mln": 0.07
     },
     {
       "sector": "Power Generation",
-      "net_usd_mln": 0.11
+      "net_usd_mln": 0.2
     },
     {
       "sector": "Technology & Communication",
-      "net_usd_mln": 0.01
+      "net_usd_mln": -0.13
     },
     {
       "sector": "Food & Personal Care",
-      "net_usd_mln": 0.05
+      "net_usd_mln": 0.01
     },
     {
       "sector": "Textile Composite",
-      "net_usd_mln": 0.03
+      "net_usd_mln": -0.05
     }
   ],
-  "updated_at_utc": "2026-12-29T00:25:56.881664+00:00",
+  "updated_at_utc": "2026-12-29T19:00:23.147245+00:00",
   "source": "NCCPL via Investify"
 }
