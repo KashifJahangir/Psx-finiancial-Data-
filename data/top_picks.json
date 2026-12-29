@@ -1,15 +1,15 @@
 {
   "engine_version": "top-picks-v2.0-institutional",
   "source": "github_actions_canonical",
-  "updated_at_utc": "2026-12-28T21:42:23.793609+00:00",
+  "updated_at_utc": "2026-12-29T00:27:18.211586+00:00",
   "market_date": "2026-12-29",
   "stocks_with_technicals": 139,
   "stocks_with_forecasts": 519,
   "weekly": {
     "horizon": "WEEKLY",
     "total_universe_evaluated": 575,
-    "eligible_count": 133,
-    "filtered_out_count": 442,
+    "eligible_count": 132,
+    "filtered_out_count": 443,
     "average_top10_score": 73.9,
     "average_top10_upside_pct": 18.2,
     "data_as_of_label": "Global Sync · 2026-12-29",
@@ -25,7 +25,7 @@
         "total_score": 75.7,
         "conviction_label": "Outperform",
         "forecast_upside_pct": 29.3,
-        "target_price_pkr": 904.3,
+        "target_price_pkr": 904.2,
         "dividend_yield_pct": 10.4,
         "rsi14": 81.4,
         "roe_pct": null,
@@ -2277,7 +2277,7 @@
         "total_score": 63.1,
         "conviction_label": "Buy",
         "forecast_upside_pct": 49.0,
-        "target_price_pkr": 846.9,
+        "target_price_pkr": 846.5,
         "dividend_yield_pct": 7.0,
         "rsi14": 45.7,
         "roe_pct": null,
@@ -2489,7 +2489,7 @@
         "price_pkr": 575.07,
         "day_change": -0.33,
         "day_change_pct": -0.06,
-        "total_score": 62.3,
+        "total_score": 62.2,
         "conviction_label": "Buy",
         "forecast_upside_pct": 16.5,
         "target_price_pkr": 670.3,
@@ -2778,88 +2778,13 @@
       },
       {
         "rank": 18,
-        "symbol": "SEARL",
-        "name": "The Searle Company Limited",
-        "sector": "PHARMACEUTICALS",
-        "price_pkr": 71.66,
-        "day_change": -1.56,
-        "day_change_pct": -2.13,
-        "total_score": 61.0,
-        "conviction_label": "Buy",
-        "forecast_upside_pct": 33.6,
-        "target_price_pkr": 123.3,
-        "dividend_yield_pct": 1.4,
-        "rsi14": 27.8,
-        "roe_pct": null,
-        "pe_ratio": 10.5,
-        "market_cap_pkr": 47680998910.0,
-        "avg_turnover_20d_pkr": 54421685.0,
-        "data_coverage_pct": 100.0,
-        "is_kse100": true,
-        "is_shariah": true,
-        "multi_horizon_count": 0,
-        "pillars": [
-          {
-            "id": "weekly_tech",
-            "title": "Technicals",
-            "short_label": "Tech",
-            "score": 24.0,
-            "max_points": 55.0,
-            "normalized_pct": 44,
-            "grade": "C",
-            "metric_summary": "RSI 28 · Vol 1.2x",
-            "is_missing": false
-          },
-          {
-            "id": "weekly_cat",
-            "title": "Catalysts",
-            "short_label": "Cat",
-            "score": 16.0,
-            "max_points": 25.0,
-            "normalized_pct": 64,
-            "grade": "B",
-            "metric_summary": "Results in 0d",
-            "is_missing": false
-          },
-          {
-            "id": "weekly_safety",
-            "title": "Liquidity & Floor",
-            "short_label": "Liq",
-            "score": 18.9,
-            "max_points": 20.0,
-            "normalized_pct": 95,
-            "grade": "A+",
-            "metric_summary": "Rs.54.4M/d",
-            "is_missing": false
-          }
-        ],
-        "signal_chips": [
-          {
-            "label": "Results Today",
-            "tone": "GOLD",
-            "priority": 96.0
-          },
-          {
-            "label": "RSI Bounce (28)",
-            "tone": "POSITIVE",
-            "priority": 92.0
-          },
-          {
-            "label": "Upside +34%",
-            "tone": "GOLD",
-            "priority": 74.0
-          }
-        ]
-      },
-      {
-        "rank": 19,
         "symbol": "TGL",
         "name": "Tariq Glass Industries Limited",
         "sector": "GLASS & CERAMICS",
         "price_pkr": 185.56,
         "day_change": 2.4,
         "day_change_pct": 1.31,
-        "total_score": 60.4,
+        "total_score": 60.6,
         "conviction_label": "Buy",
         "forecast_upside_pct": 17.0,
         "target_price_pkr": 217.1,
@@ -2922,17 +2847,17 @@
         ]
       },
       {
-        "rank": 20,
+        "rank": 19,
         "symbol": "MARI",
         "name": "Mari Energies Limited",
         "sector": "OIL & GAS EXPLORATION COMPANIES",
         "price_pkr": 667.68,
         "day_change": -4.54,
         "day_change_pct": -0.67,
-        "total_score": 60.2,
+        "total_score": 60.4,
         "conviction_label": "Buy",
         "forecast_upside_pct": 49.1,
-        "target_price_pkr": 1156.5,
+        "target_price_pkr": 1156.4,
         "dividend_yield_pct": 2.8,
         "rsi14": 37.0,
         "roe_pct": null,
@@ -2990,6 +2915,76 @@
             "priority": 74.0
           }
         ]
+      },
+      {
+        "rank": 20,
+        "symbol": "FATIMA",
+        "name": "Fatima Fertilizer Company Limited",
+        "sector": "FERTILIZER",
+        "price_pkr": 146.66,
+        "day_change": -0.21,
+        "day_change_pct": -0.14,
+        "total_score": 60.0,
+        "conviction_label": "Buy",
+        "forecast_upside_pct": 17.0,
+        "target_price_pkr": 171.6,
+        "dividend_yield_pct": 1.7,
+        "rsi14": 47.6,
+        "roe_pct": null,
+        "pe_ratio": 10.1,
+        "market_cap_pkr": 312816000000.0,
+        "avg_turnover_20d_pkr": 104599379.0,
+        "data_coverage_pct": 100.0,
+        "is_kse100": true,
+        "is_shariah": true,
+        "multi_horizon_count": 0,
+        "pillars": [
+          {
+            "id": "weekly_tech",
+            "title": "Technicals",
+            "short_label": "Tech",
+            "score": 25.3,
+            "max_points": 55.0,
+            "normalized_pct": 46,
+            "grade": "C",
+            "metric_summary": "RSI 48 · Vol 0.5x",
+            "is_missing": false
+          },
+          {
+            "id": "weekly_cat",
+            "title": "Catalysts",
+            "short_label": "Cat",
+            "score": 13.7,
+            "max_points": 25.0,
+            "normalized_pct": 55,
+            "grade": "C+",
+            "metric_summary": "1W -0.0%",
+            "is_missing": false
+          },
+          {
+            "id": "weekly_safety",
+            "title": "Liquidity & Floor",
+            "short_label": "Liq",
+            "score": 19.1,
+            "max_points": 20.0,
+            "normalized_pct": 96,
+            "grade": "A+",
+            "metric_summary": "Rs.104.6M/d",
+            "is_missing": false
+          }
+        ],
+        "signal_chips": [
+          {
+            "label": "Fresh Results",
+            "tone": "INFO",
+            "priority": 74.0
+          },
+          {
+            "label": "EMA 20>50",
+            "tone": "POSITIVE",
+            "priority": 68.0
+          }
+        ]
       }
     ]
   },
@@ -2998,7 +2993,7 @@
     "total_universe_evaluated": 575,
     "eligible_count": 324,
     "filtered_out_count": 251,
-    "average_top10_score": 77.5,
+    "average_top10_score": 77.3,
     "average_top10_upside_pct": 33.7,
     "data_as_of_label": "Global Sync · 2026-12-29",
     "top20": [
@@ -3013,7 +3008,7 @@
         "total_score": 84.5,
         "conviction_label": "Strong Buy",
         "forecast_upside_pct": 29.3,
-        "target_price_pkr": 904.3,
+        "target_price_pkr": 904.2,
         "dividend_yield_pct": 10.4,
         "rsi14": 81.4,
         "roe_pct": null,
@@ -3088,7 +3083,7 @@
         "total_score": 83.4,
         "conviction_label": "Strong Buy",
         "forecast_upside_pct": 49.0,
-        "target_price_pkr": 846.9,
+        "target_price_pkr": 846.5,
         "dividend_yield_pct": 7.0,
         "rsi14": 45.7,
         "roe_pct": null,
@@ -3304,81 +3299,6 @@
       },
       {
         "rank": 5,
-        "symbol": "PAKRI",
-        "name": "Pakistan Reinsurance Company Limited",
-        "sector": "INSURANCE",
-        "price_pkr": 16.27,
-        "day_change": -0.17,
-        "day_change_pct": -1.03,
-        "total_score": 76.2,
-        "conviction_label": "Outperform",
-        "forecast_upside_pct": 29.5,
-        "target_price_pkr": 21.1,
-        "dividend_yield_pct": 6.1,
-        "rsi14": null,
-        "roe_pct": null,
-        "pe_ratio": 4.7,
-        "market_cap_pkr": 14931000000.0,
-        "avg_turnover_20d_pkr": 3316851.0,
-        "data_coverage_pct": 77.5,
-        "is_kse100": false,
-        "is_shariah": false,
-        "multi_horizon_count": 1,
-        "pillars": [
-          {
-            "id": "monthly_forecast",
-            "title": "Forecast & Earnings",
-            "short_label": "Fcast",
-            "score": 36.5,
-            "max_points": 40.0,
-            "normalized_pct": 91,
-            "grade": "A+",
-            "metric_summary": "Upside +30%",
-            "is_missing": false
-          },
-          {
-            "id": "monthly_tech",
-            "title": "50-DMA Trend",
-            "short_label": "Trend",
-            "score": 13.6,
-            "max_points": 30.0,
-            "normalized_pct": 45,
-            "grade": "C",
-            "metric_summary": "Trend pending",
-            "is_missing": false
-          },
-          {
-            "id": "monthly_val_div",
-            "title": "Value & Dividend",
-            "short_label": "Val",
-            "score": 23.0,
-            "max_points": 30.0,
-            "normalized_pct": 77,
-            "grade": "A-",
-            "metric_summary": "P/E 4.7x · Div 6.1%",
-            "is_missing": false
-          }
-        ],
-        "signal_chips": [
-          {
-            "label": "Upside +30%",
-            "tone": "GOLD",
-            "priority": 94.0
-          },
-          {
-            "label": "Results Today",
-            "tone": "GOLD",
-            "priority": 89.0
-          },
-          {
-            "label": "EPS Accel",
-            "tone": "POSITIVE",
-            "priority": 87.0
-          }
-        ]
-      },
-      {
-        "rank": 6,
         "symbol": "SURC",
         "name": "Suraj Cotton Mills Limited",
         "sector": "TEXTILE COMPOSITE",
@@ -3453,14 +3373,14 @@
         ]
       },
       {
-        "rank": 7,
+        "rank": 6,
         "symbol": "GHGL",
         "name": "Ghani Glass Limited",
         "sector": "GLASS & CERAMICS",
         "price_pkr": 36.69,
         "day_change": -0.28,
         "day_change_pct": -0.76,
-        "total_score": 75.9,
+        "total_score": 76.0,
         "conviction_label": "Outperform",
         "forecast_upside_pct": 42.3,
         "target_price_pkr": 52.4,
@@ -3528,14 +3448,14 @@
         ]
       },
       {
-        "rank": 8,
+        "rank": 7,
         "symbol": "SELECT",
         "name": "Select Technologies Limited",
         "sector": "TECHNOLOGY & COMMUNICATION",
         "price_pkr": 24.8,
         "day_change": 0.84,
         "day_change_pct": 3.51,
-        "total_score": 75.7,
+        "total_score": 75.8,
         "conviction_label": "Outperform",
         "forecast_upside_pct": 12.5,
         "target_price_pkr": 27.9,
@@ -3598,7 +3518,7 @@
         ]
       },
       {
-        "rank": 9,
+        "rank": 8,
         "symbol": "DADX",
         "name": "Dadex Eternit Limited",
         "sector": "ENGINEERING",
@@ -3669,6 +3589,81 @@
             "label": "EPS +218%",
             "tone": "POSITIVE",
             "priority": 76.0
+          }
+        ]
+      },
+      {
+        "rank": 9,
+        "symbol": "PAKRI",
+        "name": "Pakistan Reinsurance Company Limited",
+        "sector": "INSURANCE",
+        "price_pkr": 16.27,
+        "day_change": -0.17,
+        "day_change_pct": -1.03,
+        "total_score": 74.5,
+        "conviction_label": "Outperform",
+        "forecast_upside_pct": 29.5,
+        "target_price_pkr": 21.1,
+        "dividend_yield_pct": 6.1,
+        "rsi14": null,
+        "roe_pct": null,
+        "pe_ratio": 4.7,
+        "market_cap_pkr": 14931000000.0,
+        "avg_turnover_20d_pkr": 3316851.0,
+        "data_coverage_pct": 77.5,
+        "is_kse100": false,
+        "is_shariah": false,
+        "multi_horizon_count": 1,
+        "pillars": [
+          {
+            "id": "monthly_forecast",
+            "title": "Forecast & Earnings",
+            "short_label": "Fcast",
+            "score": 34.8,
+            "max_points": 40.0,
+            "normalized_pct": 87,
+            "grade": "A",
+            "metric_summary": "Upside +30%",
+            "is_missing": false
+          },
+          {
+            "id": "monthly_tech",
+            "title": "50-DMA Trend",
+            "short_label": "Trend",
+            "score": 13.6,
+            "max_points": 30.0,
+            "normalized_pct": 45,
+            "grade": "C",
+            "metric_summary": "Trend pending",
+            "is_missing": false
+          },
+          {
+            "id": "monthly_val_div",
+            "title": "Value & Dividend",
+            "short_label": "Val",
+            "score": 23.0,
+            "max_points": 30.0,
+            "normalized_pct": 77,
+            "grade": "A-",
+            "metric_summary": "P/E 4.7x · Div 6.1%",
+            "is_missing": false
+          }
+        ],
+        "signal_chips": [
+          {
+            "label": "Upside +30%",
+            "tone": "GOLD",
+            "priority": 94.0
+          },
+          {
+            "label": "EPS Accel",
+            "tone": "POSITIVE",
+            "priority": 87.0
+          },
+          {
+            "label": "Q-EPS +31%",
+            "tone": "POSITIVE",
+            "priority": 85.0
           }
         ]
       },
@@ -4505,7 +4500,7 @@
         "total_score": 83.4,
         "conviction_label": "Strong Buy",
         "forecast_upside_pct": 49.0,
-        "target_price_pkr": 846.9,
+        "target_price_pkr": 846.5,
         "dividend_yield_pct": 7.0,
         "rsi14": 45.7,
         "roe_pct": null,
@@ -4652,7 +4647,7 @@
         "price_pkr": 36.69,
         "day_change": -0.28,
         "day_change_pct": -0.76,
-        "total_score": 75.9,
+        "total_score": 76.0,
         "conviction_label": "Outperform",
         "forecast_upside_pct": 42.3,
         "target_price_pkr": 52.4,
@@ -6760,7 +6755,7 @@
         "day_change_pct": -1.39,
         "total_score": 84.9,
         "conviction_label": "Strong Buy",
-        "forecast_upside_pct": 46.0,
+        "forecast_upside_pct": 45.9,
         "target_price_pkr": 16.6,
         "dividend_yield_pct": 8.8,
         "rsi14": null,
@@ -6836,7 +6831,7 @@
         "total_score": 84.5,
         "conviction_label": "Strong Buy",
         "forecast_upside_pct": 49.0,
-        "target_price_pkr": 846.9,
+        "target_price_pkr": 846.5,
         "dividend_yield_pct": 7.0,
         "rsi14": 45.7,
         "roe_pct": null,
@@ -7887,7 +7882,7 @@
         "day_change_pct": -1.39,
         "total_score": 84.9,
         "conviction_label": "Strong Buy",
-        "forecast_upside_pct": 46.0,
+        "forecast_upside_pct": 45.9,
         "target_price_pkr": 16.6,
         "dividend_yield_pct": 8.8,
         "rsi14": null,
@@ -7963,7 +7958,7 @@
         "total_score": 84.5,
         "conviction_label": "Strong Buy",
         "forecast_upside_pct": 49.0,
-        "target_price_pkr": 846.9,
+        "target_price_pkr": 846.5,
         "dividend_yield_pct": 7.0,
         "rsi14": 45.7,
         "roe_pct": null,

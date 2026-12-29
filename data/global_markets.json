@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-28T21:40:52.507661+00:00",
-  "updated_at_pkt": "2026-12-29 02:40 AM PKT",
+  "updated_at_utc": "2026-12-29T00:25:56.311408+00:00",
+  "updated_at_pkt": "2026-12-29 05:25 AM PKT",
   "indices": [
     {
       "code": "SP500",
@@ -43,9 +43,9 @@
       "symbol": "^N225",
       "name": "Nikkei 225",
       "unit": "JP",
-      "price": 59947.27,
-      "change": -1066.33,
-      "change_pct": -1.75
+      "price": 60424.23,
+      "change": 227.6,
+      "change_pct": 0.38
     },
     {
       "code": "HANGSENG",
@@ -81,8 +81,8 @@
       "symbol": "DX-Y.NYB",
       "name": "US Dollar Index",
       "unit": "USD",
-      "price": 106.421,
-      "change": 0.311,
+      "price": 106.422,
+      "change": 0.312,
       "change_pct": 0.29
     },
     {
@@ -90,27 +90,27 @@
       "symbol": "EURUSD=X",
       "name": "EUR / USD",
       "unit": "USD",
-      "price": 1.0671,
-      "change": -0.0036,
-      "change_pct": -0.34
+      "price": 1.0677,
+      "change": -0.0026,
+      "change_pct": -0.24
     },
     {
       "code": "GBPUSD",
       "symbol": "GBPUSD=X",
       "name": "GBP / USD",
       "unit": "USD",
-      "price": 1.2774,
-      "change": -0.0004,
-      "change_pct": -0.03
+      "price": 1.2777,
+      "change": -0.0021,
+      "change_pct": -0.16
     },
     {
       "code": "USDJPY",
       "symbol": "JPY=X",
       "name": "USD / JPY",
       "unit": "JPY",
-      "price": 162.727,
-      "change": 1.035,
-      "change_pct": 0.64
+      "price": 162.599,
+      "change": 0.99,
+      "change_pct": 0.61
     },
     {
       "code": "USDCNY",
@@ -126,18 +126,18 @@
       "symbol": "SAR=X",
       "name": "USD / SAR",
       "unit": "SAR",
-      "price": 3.75,
-      "change": 0.1115,
-      "change_pct": 3.06
+      "price": 3.753,
+      "change": 0.1145,
+      "change_pct": 3.15
     },
     {
       "code": "USDAED",
       "symbol": "AED=X",
       "name": "USD / AED",
       "unit": "AED",
-      "price": 3.6724,
-      "change": 0.0009,
-      "change_pct": 0.02
+      "price": 3.6726,
+      "change": 0.0011,
+      "change_pct": 0.03
     }
   ],
   "commodities": [
@@ -146,18 +146,18 @@
       "symbol": "GC=F",
       "name": "Gold Futures",
       "unit": "USD/oz",
-      "price": 3606.9,
-      "change": -0.4,
-      "change_pct": -0.01
+      "price": 3614.8,
+      "change": 7.5,
+      "change_pct": 0.21
     },
     {
       "code": "SILVER",
       "symbol": "SI=F",
       "name": "Silver Futures",
       "unit": "USD/oz",
-      "price": 42.06,
-      "change": 1.09,
-      "change_pct": 2.66
+      "price": 42.23,
+      "change": 1.25,
+      "change_pct": 3.05
     },
     {
       "code": "COPPER",
@@ -166,34 +166,34 @@
       "unit": "USD/lb",
       "price": 5.48,
       "change": 0.09,
-      "change_pct": 1.62
+      "change_pct": 1.66
     },
     {
       "code": "BRENT",
       "symbol": "BZ=F",
       "name": "Brent Crude",
       "unit": "USD/bbl",
-      "price": 88.12,
-      "change": -5.78,
-      "change_pct": -6.16
+      "price": 88.05,
+      "change": -5.85,
+      "change_pct": -6.23
     },
     {
       "code": "WTI",
       "symbol": "CL=F",
       "name": "WTI Crude",
       "unit": "USD/bbl",
-      "price": 80.18,
-      "change": -4.16,
-      "change_pct": -4.93
+      "price": 80.04,
+      "change": -4.3,
+      "change_pct": -5.1
     },
     {
       "code": "NATGAS",
       "symbol": "NG=F",
       "name": "Henry Hub Natural Gas",
       "unit": "USD/MMBtu",
-      "price": 2.74,
-      "change": -0.83,
-      "change_pct": -23.33
+      "price": 2.76,
+      "change": -0.82,
+      "change_pct": -22.8
     },
     {
       "code": "COTTON",
