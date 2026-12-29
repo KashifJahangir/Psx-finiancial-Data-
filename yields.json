@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-29T19:00:13.918376+00:00",
+  "updated_at_utc": "2026-12-29T22:03:34.819488+00:00",
   "tbill_source": "SBP EasyData API",
   "tbills": {
     "TBILL_3M_CUTOFF": {
@@ -157,10 +157,10 @@
     "industrial_electricity_pkr_kwh": 38.5
   },
   "energy": {
-    "brent_usd_bbl": 87.21,
-    "arab_light_usd_bbl": 88.36,
+    "brent_usd_bbl": 86.89,
+    "arab_light_usd_bbl": 88.04,
     "intl_lng_jkm_usd_mmbtu": 12.8,
-    "domestic_wellhead_gas_index_yoy_pct": 5.75
+    "domestic_wellhead_gas_index_yoy_pct": 5.74
   },
   "power": {
     "ipp_capacity_factor_pct": 42.5,
@@ -189,7 +189,7 @@
   },
   "textiles_and_autos": {
     "cotton_cotlook_a_usc_lb": 82.0,
-    "psf_china_usd_t": 1103.26,
+    "psf_china_usd_t": 1101.34,
     "pbs_textile_exports_yoy_pct": 7.5,
     "pama_auto_sales_yoy_pct": 18.0,
     "usd_jpy": 152.0,
@@ -247,6 +247,6 @@
     "2025": 11.18,
     "2026": 12.51
   },
-  "macro_enrichment_updated_utc": "2026-12-29T19:00:14.698617+00:00",
-  "macro_enrichment_updated_pkt": "2026-12-30 12:00 AM PKT"
+  "macro_enrichment_updated_utc": "2026-12-29T22:03:35.542998+00:00",
+  "macro_enrichment_updated_pkt": "2026-12-30 03:03 AM PKT"
 }

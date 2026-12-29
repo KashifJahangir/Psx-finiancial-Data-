@@ -1,8 +1,8 @@
 {
   "engine_version": "top-picks-v2.0-institutional",
   "source": "github_actions_canonical",
-  "updated_at_utc": "2026-12-29T19:01:51.673679+00:00",
-  "market_date": "2026-12-29",
+  "updated_at_utc": "2026-12-29T22:05:23.456498+00:00",
+  "market_date": "2026-12-30",
   "stocks_with_technicals": 142,
   "stocks_with_forecasts": 464,
   "weekly": {
@@ -11,8 +11,8 @@
     "eligible_count": 135,
     "filtered_out_count": 443,
     "average_top10_score": 73.3,
-    "average_top10_upside_pct": 39.8,
-    "data_as_of_label": "Global Sync · 2026-12-29",
+    "average_top10_upside_pct": 39.6,
+    "data_as_of_label": "Global Sync · 2026-12-30",
     "top20": [
       {
         "rank": 1,
@@ -249,8 +249,8 @@
         "day_change_pct": 0.32,
         "total_score": 74.3,
         "conviction_label": "Outperform",
-        "forecast_upside_pct": 52.6,
-        "target_price_pkr": 870.0,
+        "forecast_upside_pct": 51.3,
+        "target_price_pkr": 862.6,
         "dividend_yield_pct": 7.0,
         "rsi14": 55.4,
         "roe_pct": null,
@@ -474,8 +474,8 @@
         "day_change_pct": -1.29,
         "total_score": 71.9,
         "conviction_label": "Outperform",
-        "forecast_upside_pct": 35.9,
-        "target_price_pkr": 938.3,
+        "forecast_upside_pct": 35.8,
+        "target_price_pkr": 937.9,
         "dividend_yield_pct": 10.5,
         "rsi14": 76.9,
         "roe_pct": null,
@@ -1526,8 +1526,8 @@
         "day_change_pct": 0.32,
         "total_score": 74.3,
         "conviction_label": "Outperform",
-        "forecast_upside_pct": 52.6,
-        "target_price_pkr": 870.0,
+        "forecast_upside_pct": 51.3,
+        "target_price_pkr": 862.6,
         "dividend_yield_pct": 7.0,
         "rsi14": 55.4,
         "roe_pct": null,
@@ -2647,7 +2647,7 @@
         "total_score": 60.5,
         "conviction_label": "Buy",
         "forecast_upside_pct": 49.4,
-        "target_price_pkr": 1157.2,
+        "target_price_pkr": 1157.0,
         "dividend_yield_pct": 2.8,
         "rsi14": 34.6,
         "roe_pct": null,
@@ -3004,8 +3004,8 @@
     "eligible_count": 349,
     "filtered_out_count": 229,
     "average_top10_score": 77.4,
-    "average_top10_upside_pct": 36.3,
-    "data_as_of_label": "Global Sync · 2026-12-29",
+    "average_top10_upside_pct": 36.1,
+    "data_as_of_label": "Global Sync · 2026-12-30",
     "top20": [
       {
         "rank": 1,
@@ -3017,8 +3017,8 @@
         "day_change_pct": -1.29,
         "total_score": 85.0,
         "conviction_label": "Strong Buy",
-        "forecast_upside_pct": 35.9,
-        "target_price_pkr": 938.3,
+        "forecast_upside_pct": 35.8,
+        "target_price_pkr": 937.9,
         "dividend_yield_pct": 10.5,
         "rsi14": 76.9,
         "roe_pct": null,
@@ -3092,8 +3092,8 @@
         "day_change_pct": 0.32,
         "total_score": 84.7,
         "conviction_label": "Strong Buy",
-        "forecast_upside_pct": 52.6,
-        "target_price_pkr": 870.0,
+        "forecast_upside_pct": 51.3,
+        "target_price_pkr": 862.6,
         "dividend_yield_pct": 7.0,
         "rsi14": 55.4,
         "roe_pct": null,
@@ -3113,7 +3113,7 @@
             "max_points": 40.0,
             "normalized_pct": 81,
             "grade": "A-",
-            "metric_summary": "Upside +53%",
+            "metric_summary": "Upside +51%",
             "is_missing": false
           },
           {
@@ -3141,7 +3141,7 @@
         ],
         "signal_chips": [
           {
-            "label": "Upside +53%",
+            "label": "Upside +51%",
             "tone": "GOLD",
             "priority": 94.0
           },
@@ -3985,10 +3985,10 @@
         "price_pkr": 158.12,
         "day_change": 0.37,
         "day_change_pct": 0.24,
-        "total_score": 73.0,
+        "total_score": 73.1,
         "conviction_label": "Outperform",
-        "forecast_upside_pct": 31.7,
-        "target_price_pkr": 208.3,
+        "forecast_upside_pct": 31.8,
+        "target_price_pkr": 208.5,
         "dividend_yield_pct": 5.1,
         "rsi14": null,
         "roe_pct": null,
@@ -4514,8 +4514,8 @@
         "day_change_pct": 0.32,
         "total_score": 84.7,
         "conviction_label": "Strong Buy",
-        "forecast_upside_pct": 52.6,
-        "target_price_pkr": 870.0,
+        "forecast_upside_pct": 51.3,
+        "target_price_pkr": 862.6,
         "dividend_yield_pct": 7.0,
         "rsi14": 55.4,
         "roe_pct": null,
@@ -4535,7 +4535,7 @@
             "max_points": 40.0,
             "normalized_pct": 81,
             "grade": "A-",
-            "metric_summary": "Upside +53%",
+            "metric_summary": "Upside +51%",
             "is_missing": false
           },
           {
@@ -4563,7 +4563,7 @@
         ],
         "signal_chips": [
           {
-            "label": "Upside +53%",
+            "label": "Upside +51%",
             "tone": "GOLD",
             "priority": 94.0
           },
@@ -4882,10 +4882,10 @@
         "price_pkr": 158.12,
         "day_change": 0.37,
         "day_change_pct": 0.24,
-        "total_score": 73.0,
+        "total_score": 73.1,
         "conviction_label": "Outperform",
-        "forecast_upside_pct": 31.7,
-        "target_price_pkr": 208.3,
+        "forecast_upside_pct": 31.8,
+        "target_price_pkr": 208.5,
         "dividend_yield_pct": 5.1,
         "rsi14": null,
         "roe_pct": null,
@@ -6008,7 +6008,7 @@
     "filtered_out_count": 347,
     "average_top10_score": 88.8,
     "average_top10_upside_pct": 33.4,
-    "data_as_of_label": "Global Sync · 2026-12-29",
+    "data_as_of_label": "Global Sync · 2026-12-30",
     "top20": [
       {
         "rank": 1,
@@ -6995,8 +6995,8 @@
         "day_change_pct": 0.32,
         "total_score": 84.7,
         "conviction_label": "Strong Buy",
-        "forecast_upside_pct": 52.6,
-        "target_price_pkr": 870.0,
+        "forecast_upside_pct": 51.3,
+        "target_price_pkr": 862.6,
         "dividend_yield_pct": 7.0,
         "rsi14": 55.4,
         "roe_pct": null,
@@ -7027,7 +7027,7 @@
             "max_points": 30.0,
             "normalized_pct": 95,
             "grade": "A+",
-            "metric_summary": "Upside +53%",
+            "metric_summary": "Upside +51%",
             "is_missing": false
           },
           {
@@ -7044,7 +7044,7 @@
         ],
         "signal_chips": [
           {
-            "label": "Upside +53%",
+            "label": "Upside +51%",
             "tone": "GOLD",
             "priority": 90.0
           },
@@ -7822,8 +7822,8 @@
         "day_change_pct": 0.32,
         "total_score": 84.7,
         "conviction_label": "Strong Buy",
-        "forecast_upside_pct": 52.6,
-        "target_price_pkr": 870.0,
+        "forecast_upside_pct": 51.3,
+        "target_price_pkr": 862.6,
         "dividend_yield_pct": 7.0,
         "rsi14": 55.4,
         "roe_pct": null,
@@ -7854,7 +7854,7 @@
             "max_points": 30.0,
             "normalized_pct": 95,
             "grade": "A+",
-            "metric_summary": "Upside +53%",
+            "metric_summary": "Upside +51%",
             "is_missing": false
           },
           {
@@ -7871,7 +7871,7 @@
         ],
         "signal_chips": [
           {
-            "label": "Upside +53%",
+            "label": "Upside +51%",
             "tone": "GOLD",
             "priority": 90.0
           },
