@@ -1,0 +1,1981 @@
+{
+  "schema_version": "1.0",
+  "target_year": "2024",
+  "updated_at": "2026-12-29T15:39:41",
+  "summary": {
+    "target_year": "2024",
+    "total_stocks": 60,
+    "completed": 27,
+    "failed_or_pending": 33
+  },
+  "stocks": {
+    "786": {
+      "status": "no_revenue_notes_found",
+      "message": "Skipped: no_revenue_notes_found",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=237932",
+        "report_type": "Annual",
+        "period": "2024",
+        "posting_date": "2024-09-30",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:34:40",
+      "data": null
+    },
+    "AABS": {
+      "status": "no_revenue_notes_found",
+      "message": "Skipped: no_revenue_notes_found",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=245680",
+        "report_type": "Annual",
+        "period": "2024",
+        "posting_date": "2025-01-08",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:34:40",
+      "data": null
+    },
+    "AAL": {
+      "status": "no_2024_pdf_found",
+      "message": "No 2024 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-29T15:34:49",
+      "data": null
+    },
+    "AATM": {
+      "status": "scanned_pdf",
+      "message": "Skipped: scanned_pdf",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=239218",
+        "report_type": "Annual",
+        "period": "2024",
+        "posting_date": "2024-10-08",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:34:51",
+      "data": null
+    },
+    "AASM": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=242324",
+        "report_type": "Annual",
+        "period": "2024",
+        "posting_date": "2024-11-06",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:34:50",
+      "data": {
+        "symbol": "AASM",
+        "company_name": "Al-Abid Silk Mills Limited",
+        "as_of_date": "2024-06-30",
+        "period_label": "FY2024",
+        "currency_unit": "Rupees",
+        "total_revenue": null,
+        "by_segment": [],
+        "by_product": [],
+        "by_geography": [],
+        "extraction_notes": "Note 40 (Operating Segments) states that the financial statements have been prepared on the basis of a single reportable segment, and no numerical revenue breakdown by segment, product, or geography is disclosed in the provided excerpt.",
+        "source_pages": [
+          32,
+          46
+        ],
+        "report_type": "Annual"
+      }
+    },
+    "ABL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=249049",
+        "report_type": "Annual",
+        "period": "2024",
+        "posting_date": "2025-03-03",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:34:56",
+      "data": {
+        "symbol": "ABL",
+        "company_name": "Allied Bank Limited",
+        "as_of_date": "2024-12-31",
+        "period_label": "FY2024",
+        "currency_unit": "PKR in thousands",
+        "total_revenue": 143203233,
+        "by_segment": [
+          {
+            "name": "Corporate & Investment Banking",
+            "revenue": 20806811,
+            "pct_of_total": 14.53
+          },
+          {
+            "name": "Commercial and Retail Banking",
+            "revenue": 108079258,
+            "pct_of_total": 75.47
+          },
+          {
+            "name": "Trading & Sale (Treasury)",
+            "revenue": 20563441,
+            "pct_of_total": 14.36
+          },
+          {
+            "name": "Islamic Banking",
+            "revenue": 11834684,
+            "pct_of_total": 8.26
+          },
+          {
+            "name": "Other",
+            "revenue": -18080961,
+            "pct_of_total": -12.63
+          }
+        ],
+        "by_product": [],
+        "by_geography": [
+          {
+            "name": "Domestic Operations",
+            "revenue": 141601882,
+            "pct_of_total": 98.88
+          },
+          {
+            "name": "Middle East",
+            "revenue": 1601351,
+            "pct_of_total": 1.12
+          },
+          {
+            "name": "China",
+            "revenue": 0,
+            "pct_of_total": 0.0
+          }
+        ],
+        "extraction_notes": "Total income, business segments (Total income from Note 41.1), and geographical segments (Total Income from Note 41.2) for the year ended December 31, 2024 were used.",
+        "source_pages": [
+          78,
+          85,
+          88,
+          108,
+          119,
+          140,
+          141,
+          142,
+          162,
+          173,
+          196,
+          197
+        ],
+        "report_type": "Annual"
+      }
+    },
+    "ABOT": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=250032",
+        "report_type": "Annual",
+        "period": "2024",
+        "posting_date": "2025-03-25",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:35:00",
+      "data": {
+        "symbol": "ABOT",
+        "company_name": "Abbott Laboratories (Pakistan) Limited",
+        "as_of_date": "2024-12-31",
+        "period_label": "FY2024",
+        "currency_unit": "Rupees '000",
+        "total_revenue": 68177197,
+        "by_segment": [
+          {
+            "name": "Pharmaceutical",
+            "revenue": 46136735,
+            "pct_of_total": 67.67
+          },
+          {
+            "name": "Nutritional",
+            "revenue": 13784017,
+            "pct_of_total": 20.22
+          },
+          {
+            "name": "Diagnostics",
+            "revenue": 6536552,
+            "pct_of_total": 9.59
+          },
+          {
+            "name": "Others",
+            "revenue": 1719893,
+            "pct_of_total": 2.52
+          }
+        ],
+        "by_product": [],
+        "by_geography": [
+          {
+            "name": "Pakistan (Domicile country)",
+            "revenue": 65419029,
+            "pct_of_total": 95.95
+          },
+          {
+            "name": "Afghanistan",
+            "revenue": 1461505,
+            "pct_of_total": 2.14
+          },
+          {
+            "name": "Sri Lanka",
+            "revenue": 35922,
+            "pct_of_total": 0.05
+          },
+          {
+            "name": "Bangladesh",
+            "revenue": 60125,
+            "pct_of_total": 0.09
+          },
+          {
+            "name": "Switzerland",
+            "revenue": 1200616,
+            "pct_of_total": 1.76
+          }
+        ],
+        "extraction_notes": "Segment net sales extracted from Note 36 (Segment Wise Operating Results) and geographical net sales from Note 36.2 of the financial statements for the year ended December 31, 2024.",
+        "source_pages": [
+          93,
+          106,
+          119,
+          120,
+          139,
+          150,
+          151
+        ],
+        "report_type": "Annual"
+      }
+    },
+    "ADAMS": {
+      "status": "scanned_pdf",
+      "message": "Skipped: scanned_pdf",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=245655",
+        "report_type": "Annual",
+        "period": "2024",
+        "posting_date": "2025-01-08",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:35:26",
+      "data": null
+    },
+    "ADMM": {
+      "status": "no_revenue_notes_found",
+      "message": "Skipped: no_revenue_notes_found",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=238457",
+        "report_type": "Annual",
+        "period": "2024",
+        "posting_date": "2024-10-04",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:35:31",
+      "data": null
+    },
+    "ADOS": {
+      "status": "no_2024_pdf_found",
+      "message": "No 2024 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-29T15:35:36",
+      "data": null
+    },
+    "AEL": {
+      "status": "no_2024_pdf_found",
+      "message": "No 2024 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-29T15:35:37",
+      "data": null
+    },
+    "AGHA": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=239144",
+        "report_type": "Annual",
+        "period": "2024",
+        "posting_date": "2024-10-08",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:35:39",
+      "data": {
+        "symbol": "AGHA",
+        "company_name": "Agha Steel Industries Limited",
+        "as_of_date": "2024-06-30",
+        "period_label": "FY2024",
+        "currency_unit": "Rupees in '000",
+        "total_revenue": 13691815,
+        "by_segment": [
+          {
+            "name": "Single reportable segment",
+            "revenue": 13691815,
+            "pct_of_total": 100.0
+          }
+        ],
+        "by_product": [
+          {
+            "name": "Deformed bars",
+            "revenue": 13417979,
+            "pct_of_total": 98.0
+          },
+          {
+            "name": "Billets",
+            "revenue": 273836,
+            "pct_of_total": 1.9
+          },
+          {
+            "name": "Iron ore",
+            "revenue": 13168,
+            "pct_of_total": 0.1
+          }
+        ],
+        "by_geography": [
+          {
+            "name": "Local",
+            "revenue": 13678647,
+            "pct_of_total": 99.9
+          },
+          {
+            "name": "Export",
+            "revenue": 13168,
+            "pct_of_total": 0.1
+          }
+        ],
+        "extraction_notes": "Total net turnover obtained from Note 27 and Note 41. Product breakdown and percentages extracted from Note 41. Local sales net of sales tax plus export sales equal total turnover.",
+        "source_pages": [
+          59,
+          61,
+          68,
+          79,
+          86
+        ],
+        "report_type": "Annual"
+      }
+    },
+    "AGIC": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=250699",
+        "report_type": "Annual",
+        "period": "2024",
+        "posting_date": "2025-04-08",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:36:00",
+      "data": {
+        "symbol": "AGIC",
+        "company_name": "Askari General Insurance Co. Ltd.",
+        "as_of_date": "2024-12-31",
+        "period_label": "FY2024",
+        "currency_unit": "PKR in thousands",
+        "total_revenue": 3403927,
+        "by_segment": [
+          {
+            "name": "Fire and property damage",
+            "revenue": 106599,
+            "pct_of_total": 3.13
+          },
+          {
+            "name": "Marine, aviation and transport",
+            "revenue": 101826,
+            "pct_of_total": 2.99
+          },
+          {
+            "name": "Motor",
+            "revenue": 1202722,
+            "pct_of_total": 35.33
+          },
+          {
+            "name": "Accident and health",
+            "revenue": 1786190,
+            "pct_of_total": 52.47
+          },
+          {
+            "name": "Miscellaneous",
+            "revenue": 206589,
+            "pct_of_total": 6.07
+          }
+        ],
+        "by_product": [],
+        "by_geography": [],
+        "extraction_notes": "Extracted from Note 39.1 Segment Information (Segment Profit and loss - Net insurance premium) for the year ended 31 December 2024.",
+        "source_pages": [
+          25,
+          34,
+          58,
+          59,
+          60,
+          61,
+          62,
+          90,
+          132,
+          168,
+          209,
+          258
+        ],
+        "report_type": "Annual"
+      }
+    },
+    "AGIL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=237846",
+        "report_type": "Annual",
+        "period": "2024",
+        "posting_date": "2024-09-30",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:36:07",
+      "data": {
+        "symbol": "AGIL",
+        "company_name": "Agriauto Industries Limited",
+        "as_of_date": "2024-06-30",
+        "period_label": "FY2024",
+        "currency_unit": "PKR in thousands",
+        "total_revenue": 8534184,
+        "by_segment": [],
+        "by_product": [],
+        "by_geography": [
+          {
+            "name": "Local",
+            "revenue": 8505988,
+            "pct_of_total": 99.67
+          },
+          {
+            "name": "Export",
+            "revenue": 28196,
+            "pct_of_total": 0.33
+          }
+        ],
+        "extraction_notes": "Total revenue is based on consolidated turnover - net (Note 24). Local sales revenue is derived by subtracting export sales (Rs. 28,196 thousand from Note 24.2) from total net revenue (or net sales local of 10,046,957 less sales tax of 1,540,969 giving 8,505,988 local net revenue).",
+        "source_pages": [
+          16,
+          18,
+          50,
+          55,
+          66,
+          80,
+          93,
+          101,
+          113,
+          125,
+          126,
+          138
+        ],
+        "report_type": "Annual"
+      }
+    },
+    "ACPL": {
+      "status": "extraction_error",
+      "message": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=237751",
+        "report_type": "Annual",
+        "period": "2024",
+        "posting_date": "2024-09-27",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:35:09",
+      "data": null
+    },
+    "AGL": {
+      "status": "no_revenue_notes_found",
+      "message": "Skipped: no_revenue_notes_found",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=250293",
+        "report_type": "Annual",
+        "period": "2024",
+        "posting_date": "2025-03-27",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:36:17",
+      "data": null
+    },
+    "AGP": {
+      "status": "scanned_pdf",
+      "message": "Skipped: scanned_pdf",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=249742",
+        "report_type": "Annual",
+        "period": "2024",
+        "posting_date": "2025-03-19",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:36:20",
+      "data": null
+    },
+    "AGSML": {
+      "status": "scanned_pdf",
+      "message": "Skipped: scanned_pdf",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=245615",
+        "report_type": "Annual",
+        "period": "2024",
+        "posting_date": "2025-01-07",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:36:24",
+      "data": null
+    },
+    "AGTL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=250341",
+        "report_type": "Annual",
+        "period": "2024",
+        "posting_date": "2025-04-03",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:36:25",
+      "data": {
+        "symbol": "AGTL",
+        "company_name": "Al-Ghazi Tractors Limited",
+        "as_of_date": "2024-12-31",
+        "period_label": "FY2024",
+        "currency_unit": "Rupees in thousand",
+        "total_revenue": 34574430,
+        "by_segment": [],
+        "by_product": [
+          {
+            "name": "Tractors",
+            "revenue": 34337783,
+            "pct_of_total": 99.32
+          },
+          {
+            "name": "Trading goods and others",
+            "revenue": 236647,
+            "pct_of_total": 0.68
+          }
+        ],
+        "by_geography": [
+          {
+            "name": "Local",
+            "revenue": 34246079,
+            "pct_of_total": 99.05
+          },
+          {
+            "name": "Export",
+            "revenue": 328351,
+            "pct_of_total": 0.95
+          }
+        ],
+        "extraction_notes": "Note 21 (Revenue from contracts with customers) was used. Total revenue represents net revenue after deducting discounts, commissions, incentives, and sales tax. Local vs Export geography is derived by summing local and export sales across product lines after proportionate deduction of related deductions if applicable, or as explicitly reported.",
+        "source_pages": [
+          90,
+          100,
+          102,
+          105,
+          113
+        ],
+        "report_type": "Annual"
+      }
+    },
+    "AHCL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=242375",
+        "report_type": "Annual",
+        "period": "2024",
+        "posting_date": "2024-11-06",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:36:32",
+      "data": {
+        "symbol": "AHCL",
+        "company_name": "Arif Habib Corporation Limited",
+        "as_of_date": "2024-06-30",
+        "period_label": "FY2024",
+        "currency_unit": "Rupees",
+        "total_revenue": null,
+        "by_segment": [
+          {
+            "name": "Capital market operations",
+            "revenue": 192901618,
+            "pct_of_total": null
+          },
+          {
+            "name": "Brokerage",
+            "revenue": 12650971,
+            "pct_of_total": null
+          },
+          {
+            "name": "Energy Development",
+            "revenue": null,
+            "pct_of_total": null
+          },
+          {
+            "name": "Others",
+            "revenue": null,
+            "pct_of_total": null
+          }
+        ],
+        "by_product": [],
+        "by_geography": [],
+        "extraction_notes": "Segment revenue figures extracted from Note 51 (Segment Information) for the year ended June 30, 2024.",
+        "source_pages": [
+          109,
+          127,
+          172,
+          226
+        ],
+        "report_type": "Annual"
+      }
+    },
+    "AHL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=242403",
+        "report_type": "Annual",
+        "period": "2024",
+        "posting_date": "2024-11-06",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:36:41",
+      "data": {
+        "symbol": "AHL",
+        "company_name": "Arif Habib Limited",
+        "as_of_date": "2024-06-30",
+        "period_label": "FY2024",
+        "currency_unit": "PKR in thousands",
+        "total_revenue": null,
+        "by_segment": [],
+        "by_product": [],
+        "by_geography": [],
+        "extraction_notes": "The provided financial report excerpts only contain notes on accounting standards (IFRS/IAS amendments) and do not include the financial statements or revenue breakdown notes for 2024.",
+        "source_pages": [
+          78,
+          136
+        ],
+        "report_type": "Annual"
+      }
+    },
+    "AHTM": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=239757",
+        "report_type": "Annual",
+        "period": "2024",
+        "posting_date": "2024-10-16",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:36:43",
+      "data": {
+        "symbol": "AHTM",
+        "company_name": "Ahmad Hassan Textile Mills Limited",
+        "as_of_date": "2024-06-30",
+        "period_label": "FY2024",
+        "currency_unit": "Rupees",
+        "total_revenue": 5078314652,
+        "by_segment": [],
+        "by_product": [
+          {
+            "name": "Export Direct - fabric",
+            "revenue": 715822276,
+            "pct_of_total": 14.1
+          },
+          {
+            "name": "Export Indirect - fabric",
+            "revenue": 1032841952,
+            "pct_of_total": 20.34
+          }
+        ],
+        "by_geography": [
+          {
+            "name": "Export",
+            "revenue": 1748664228,
+            "pct_of_total": 34.43
+          }
+        ],
+        "extraction_notes": "Total revenue obtained from Statement of Profit or Loss (Note 32). Detailed breakdown obtained from Note 32 'Revenue from contracts with customers', showing export direct and indirect fabric sales. Local revenue and other product lines are not explicitly itemized in the provided excerpts.",
+        "source_pages": [
+          27,
+          39,
+          53,
+          56,
+          59
+        ],
+        "report_type": "Annual"
+      }
+    },
+    "AIRLINK": {
+      "status": "scanned_pdf",
+      "message": "Skipped: scanned_pdf",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=236510",
+        "report_type": "Annual",
+        "period": "2024",
+        "posting_date": "2024-09-09",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:36:57",
+      "data": null
+    },
+    "AICL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=250777",
+        "report_type": "Annual",
+        "period": "2024",
+        "posting_date": "2025-04-08",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:36:54",
+      "data": {
+        "symbol": "AICL",
+        "company_name": "Adamjee Insurance Company Limited",
+        "as_of_date": "2024-12-31",
+        "period_label": "FY2024",
+        "currency_unit": "PKR in thousands",
+        "total_revenue": 54265777,
+        "by_segment": [
+          {
+            "name": "Fire & property damage",
+            "revenue": 19900779,
+            "pct_of_total": 36.67
+          },
+          {
+            "name": "Marine, aviation & transport",
+            "revenue": 2831399,
+            "pct_of_total": 5.22
+          },
+          {
+            "name": "Motor",
+            "revenue": 24433306,
+            "pct_of_total": 45.02
+          },
+          {
+            "name": "Accident & health",
+            "revenue": 5313283,
+            "pct_of_total": 9.79
+          },
+          {
+            "name": "Miscellaneous",
+            "revenue": 1725210,
+            "pct_of_total": 3.18
+          }
+        ],
+        "by_product": [],
+        "by_geography": [
+          {
+            "name": "Inside Pakistan",
+            "revenue": 31225590,
+            "pct_of_total": 57.54
+          },
+          {
+            "name": "Outside Pakistan",
+            "revenue": 23040187,
+            "pct_of_total": 42.46
+          }
+        ],
+        "extraction_notes": "Extracted from Note 40 Segment Information (Gross written premium inclusive of administrative surcharge) for the year ended 31 December 2024.",
+        "source_pages": [
+          101,
+          102,
+          103,
+          232,
+          270,
+          271,
+          315,
+          369,
+          370,
+          415,
+          421,
+          434
+        ],
+        "report_type": "Annual"
+      }
+    },
+    "AKDCL": {
+      "status": "no_2024_pdf_found",
+      "message": "No 2024 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-29T15:37:03",
+      "data": null
+    },
+    "AKDHL": {
+      "status": "no_revenue_notes_found",
+      "message": "Skipped: no_revenue_notes_found",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=239244",
+        "report_type": "Annual",
+        "period": "2024",
+        "posting_date": "2024-10-08",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:37:04",
+      "data": null
+    },
+    "AKBL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=249042",
+        "report_type": "Annual",
+        "period": "2024",
+        "posting_date": "2025-03-03",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:37:01",
+      "data": {
+        "symbol": "AKBL",
+        "company_name": "Askari Bank Limited",
+        "as_of_date": "2024-12-31",
+        "period_label": "FY2024",
+        "currency_unit": "PKR in thousands",
+        "total_revenue": 401028447,
+        "by_segment": [],
+        "by_product": [],
+        "by_geography": [],
+        "extraction_notes": "Note 27 (Mark-up / return / interest earned) and Note 44 (Segment Information) provide total interest income and segment details, but explicit net revenue breakdowns for product/service lines are not disclosed in the provided excerpt.",
+        "source_pages": [
+          33,
+          35,
+          36,
+          41,
+          48,
+          70,
+          94,
+          123,
+          137,
+          139,
+          211,
+          254
+        ],
+        "report_type": "Annual"
+      }
+    },
+    "AKGL": {
+      "status": "scanned_pdf",
+      "message": "Skipped: scanned_pdf",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=239290",
+        "report_type": "Annual",
+        "period": "2024",
+        "posting_date": "2024-10-09",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:37:10",
+      "data": null
+    },
+    "AKZO": {
+      "status": "no_2024_pdf_found",
+      "message": "No 2024 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-29T15:37:19",
+      "data": null
+    },
+    "AKDSL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=239221",
+        "report_type": "Annual",
+        "period": "2024",
+        "posting_date": "2024-10-08",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:37:09",
+      "data": {
+        "symbol": "AKDSL",
+        "company_name": "AKD Securities Limited",
+        "as_of_date": "2024-06-30",
+        "period_label": "FY2024",
+        "currency_unit": "PKR",
+        "total_revenue": 2820624941,
+        "by_segment": [
+          {
+            "name": "Brokerage",
+            "revenue": 1311486635,
+            "pct_of_total": 46.5
+          },
+          {
+            "name": "Financial Advisory",
+            "revenue": 110505201,
+            "pct_of_total": 3.92
+          },
+          {
+            "name": "Underwriting",
+            "revenue": 12736054,
+            "pct_of_total": 0.45
+          },
+          {
+            "name": "Other Operation",
+            "revenue": 1385897051,
+            "pct_of_total": 49.13
+          }
+        ],
+        "by_product": [],
+        "by_geography": [],
+        "extraction_notes": "Extracted segment revenues for 2024 from Note 37 (Operating Segments) on page 121 of the financial report.",
+        "source_pages": [
+          54,
+          75,
+          99,
+          121
+        ],
+        "report_type": "Annual"
+      }
+    },
+    "ALAC": {
+      "status": "no_revenue_notes_found",
+      "message": "Skipped: no_revenue_notes_found",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=250681",
+        "report_type": "Annual",
+        "period": "2024",
+        "posting_date": "2025-04-07",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:37:20",
+      "data": null
+    },
+    "ALIFE": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=250607",
+        "report_type": "Annual",
+        "period": "2024",
+        "posting_date": "2025-04-07",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:37:21",
+      "data": {
+        "symbol": "ALIFE",
+        "company_name": "Adamjee Life Assurance Company Limited",
+        "as_of_date": "2024-12-31",
+        "period_label": "FY2024",
+        "currency_unit": "PKR in thousands",
+        "total_revenue": 30284691,
+        "by_segment": [
+          {
+            "name": "Individual life distributed through banks",
+            "revenue": 27750054,
+            "pct_of_total": 91.63
+          },
+          {
+            "name": "Other lines of business",
+            "revenue": 2534637,
+            "pct_of_total": 8.37
+          }
+        ],
+        "by_product": [
+          {
+            "name": "First year individual regular premiums / contributions",
+            "revenue": 2806172,
+            "pct_of_total": 9.06
+          },
+          {
+            "name": "Second year renewal individual regular premiums / contributions",
+            "revenue": 2130498,
+            "pct_of_total": 6.88
+          },
+          {
+            "name": "Subsequent years renewal individual regular premiums / contributions",
+            "revenue": 7992781,
+            "pct_of_total": 25.81
+          },
+          {
+            "name": "Single premium / contributions individual policies",
+            "revenue": 17086687,
+            "pct_of_total": 55.17
+          },
+          {
+            "name": "Group policies / contracts without cash values",
+            "revenue": 1105582,
+            "pct_of_total": 3.57
+          }
+        ],
+        "by_geography": [
+          {
+            "name": "Pakistan",
+            "revenue": 30284691,
+            "pct_of_total": 100.0
+          }
+        ],
+        "extraction_notes": "Total revenue represents Net Premium Revenue for FY2024 from Note 26 and Note 41.3. Segment breakdown is derived from Note 41.3 (Segmental results by line of business). Product breakdown is based on gross premiums in Note 26. Geographic breakdown notes that the company operates in Pakistan only.",
+        "source_pages": [
+          61,
+          84,
+          119,
+          123,
+          126,
+          128,
+          149,
+          170,
+          193,
+          208,
+          209,
+          261
+        ],
+        "report_type": "Annual"
+      }
+    },
+    "ALQT": {
+      "status": "no_2024_pdf_found",
+      "message": "No 2024 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-29T15:37:41",
+      "data": null
+    },
+    "ALNRS": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=245639",
+        "report_type": "Annual",
+        "period": "2024",
+        "posting_date": "2025-01-08",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:37:24",
+      "data": {
+        "symbol": "ALNRS",
+        "company_name": "Al-Noor Sugar Mills Limited",
+        "as_of_date": "2024-09-30",
+        "period_label": "FY2024",
+        "currency_unit": "Rupees in thousand",
+        "total_revenue": 20736291,
+        "by_segment": [
+          {
+            "name": "Sugar Division",
+            "revenue": 13983194,
+            "pct_of_total": 67.43
+          },
+          {
+            "name": "MDF Board",
+            "revenue": 6753097,
+            "pct_of_total": 32.57
+          }
+        ],
+        "by_product": [],
+        "by_geography": [
+          {
+            "name": "Pakistan",
+            "revenue": 20289336,
+            "pct_of_total": 97.84
+          },
+          {
+            "name": "Tajikistan",
+            "revenue": 0,
+            "pct_of_total": 0.0
+          },
+          {
+            "name": "Netherland",
+            "revenue": 0,
+            "pct_of_total": 0.0
+          },
+          {
+            "name": "Afghanistan",
+            "revenue": 446955,
+            "pct_of_total": 2.16
+          },
+          {
+            "name": "Kuwait",
+            "revenue": 0,
+            "pct_of_total": 0.0
+          }
+        ],
+        "extraction_notes": "Extracted from Note 39 (Segment Information) and Note 27 (Sales) for the year 2024. Total external revenue net of brokerage and commission is Rs. 20,736,291 thousand.",
+        "source_pages": [
+          40,
+          49,
+          60,
+          66
+        ],
+        "report_type": "Annual"
+      }
+    },
+    "AMBL": {
+      "status": "no_revenue_notes_found",
+      "message": "Skipped: no_revenue_notes_found",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=249351",
+        "report_type": "Annual",
+        "period": "2024",
+        "posting_date": "2025-03-07",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:37:44",
+      "data": null
+    },
+    "ALTN": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=238844",
+        "report_type": "Annual",
+        "period": "2024",
+        "posting_date": "2024-10-07",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:37:42",
+      "data": {
+        "symbol": "ALTN",
+        "company_name": "Loads Limited",
+        "as_of_date": "2024-06-30",
+        "period_label": "FY2024",
+        "currency_unit": "Rupees in thousand",
+        "total_revenue": 9602464,
+        "by_segment": [],
+        "by_product": [],
+        "by_geography": [],
+        "extraction_notes": "Total net revenue of 9,602,464 thousand extracted from the summarised consolidated statement of comprehensive income for the year ended June 30, 2024. No segment, product, or geographic breakdown is disclosed in the provided excerpt.",
+        "source_pages": [
+          136
+        ],
+        "report_type": "Annual"
+      }
+    },
+    "ANL": {
+      "status": "no_revenue_notes_found",
+      "message": "Skipped: no_revenue_notes_found",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=238827",
+        "report_type": "Annual",
+        "period": "2024",
+        "posting_date": "2024-10-07",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:37:59",
+      "data": null
+    },
+    "AMTEX": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=239146",
+        "report_type": "Annual",
+        "period": "2024",
+        "posting_date": "2024-10-08",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:37:50",
+      "data": {
+        "symbol": "AMTEX",
+        "company_name": "Amtex Limited",
+        "as_of_date": "2024-06-30",
+        "period_label": "FY2024",
+        "currency_unit": "Rupees",
+        "total_revenue": 2775798225,
+        "by_segment": [],
+        "by_product": [
+          {
+            "name": "Direct export - Fabrics / made ups / garments",
+            "revenue": 2276622529,
+            "pct_of_total": 82.02
+          },
+          {
+            "name": "Indirect export - Processing & Stitching",
+            "revenue": 318138818,
+            "pct_of_total": 11.46
+          },
+          {
+            "name": "Local Sales - Made ups",
+            "revenue": 119661493,
+            "pct_of_total": 4.31
+          },
+          {
+            "name": "Local Sales - Waste and left over",
+            "revenue": 20889720,
+            "pct_of_total": 0.75
+          },
+          {
+            "name": "Local Sales - Cloth",
+            "revenue": 40485665,
+            "pct_of_total": 1.46
+          }
+        ],
+        "by_geography": [
+          {
+            "name": "Pakistan",
+            "revenue": 499175696,
+            "pct_of_total": 17.98
+          },
+          {
+            "name": "UK",
+            "revenue": 1691932774,
+            "pct_of_total": 60.95
+          },
+          {
+            "name": "USA",
+            "revenue": 325134409,
+            "pct_of_total": 11.71
+          },
+          {
+            "name": "Canada",
+            "revenue": 0,
+            "pct_of_total": 0.0
+          },
+          {
+            "name": "Italy",
+            "revenue": 532661,
+            "pct_of_total": 0.02
+          },
+          {
+            "name": "Saudia Arabia",
+            "revenue": 0,
+            "pct_of_total": 0.0
+          },
+          {
+            "name": "Netherland",
+            "revenue": 0,
+            "pct_of_total": 0.0
+          },
+          {
+            "name": "Denmark",
+            "revenue": 3577299,
+            "pct_of_total": 0.13
+          },
+          {
+            "name": "Hong kong",
+            "revenue": 56567749,
+            "pct_of_total": 2.04
+          },
+          {
+            "name": "Spain",
+            "revenue": 59118436,
+            "pct_of_total": 2.13
+          },
+          {
+            "name": "France",
+            "revenue": 67337768,
+            "pct_of_total": 2.43
+          },
+          {
+            "name": "Czech Republic",
+            "revenue": 29538286,
+            "pct_of_total": 1.06
+          },
+          {
+            "name": "Nigeria",
+            "revenue": 35339014,
+            "pct_of_total": 1.27
+          },
+          {
+            "name": "Scotland",
+            "revenue": 7544133,
+            "pct_of_total": 0.27
+          }
+        ],
+        "extraction_notes": "Revenue figures extracted from Note 28 (Revenue from contract with customers-Net) and Note 28.3 (Geographic markets disaggregation) for the year 2024.",
+        "source_pages": [
+          47,
+          52,
+          61
+        ],
+        "report_type": "Annual"
+      }
+    },
+    "ANSM": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=252388",
+        "report_type": "Annual",
+        "period": "2024",
+        "posting_date": "2025-04-28",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:38:05",
+      "data": {
+        "symbol": "ANSM",
+        "company_name": "Al-Noor Sugar Mills Limited",
+        "as_of_date": "2024-09-30",
+        "period_label": "FY2024",
+        "currency_unit": "Rupees",
+        "total_revenue": 716921057,
+        "by_segment": [],
+        "by_product": [],
+        "by_geography": [
+          {
+            "name": "Local Sales",
+            "revenue": 610642505,
+            "pct_of_total": 85.17
+          },
+          {
+            "name": "Exports Sales",
+            "revenue": 199427408,
+            "pct_of_total": 27.82
+          }
+        ],
+        "extraction_notes": "Note 21 'SALES - Net' provides Local Sales and Exports Sales along with Sales tax / Federal Excise Duty deductions, totaling net sales of 716,921,057 Rupees for the year ended September 30, 2024.",
+        "source_pages": [
+          36,
+          41,
+          55
+        ],
+        "report_type": "Annual"
+      }
+    },
+    "ANTM": {
+      "status": "no_revenue_notes_found",
+      "message": "Skipped: no_revenue_notes_found",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=238971",
+        "report_type": "Annual",
+        "period": "2024",
+        "posting_date": "2024-10-07",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:38:14",
+      "data": null
+    },
+    "APOT": {
+      "status": "no_2024_pdf_found",
+      "message": "No 2024 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-29T15:38:20",
+      "data": null
+    },
+    "ARCTM": {
+      "status": "scanned_pdf",
+      "message": "Skipped: scanned_pdf",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=238608",
+        "report_type": "Annual",
+        "period": "2024",
+        "posting_date": "2024-10-04",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:38:21",
+      "data": null
+    },
+    "ARM": {
+      "status": "no_2024_pdf_found",
+      "message": "No 2024 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-29T15:38:27",
+      "data": null
+    },
+    "ARMG": {
+      "status": "no_2024_pdf_found",
+      "message": "No 2024 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-29T15:38:28",
+      "data": null
+    },
+    "APL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=237414",
+        "report_type": "Annual",
+        "period": "2024",
+        "posting_date": "2024-09-25",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:38:19",
+      "data": {
+        "symbol": "APL",
+        "company_name": "Attock Petroleum Limited",
+        "as_of_date": "2024-06-30",
+        "period_label": "FY2024",
+        "currency_unit": "PKR in thousands",
+        "total_revenue": 538095084,
+        "by_segment": [],
+        "by_product": [
+          {
+            "name": "Premier Motor Gasoline",
+            "revenue": 242667450,
+            "pct_of_total": 45.1
+          },
+          {
+            "name": "High Speed Diesel",
+            "revenue": 193856354,
+            "pct_of_total": 36.03
+          },
+          {
+            "name": "Furnace Fuel Oil",
+            "revenue": 51213372,
+            "pct_of_total": 9.52
+          },
+          {
+            "name": "Jet Petroleum",
+            "revenue": 27094386,
+            "pct_of_total": 5.04
+          },
+          {
+            "name": "Bitumen",
+            "revenue": 8219922,
+            "pct_of_total": 1.53
+          },
+          {
+            "name": "Others",
+            "revenue": 15043600,
+            "pct_of_total": 2.8
+          }
+        ],
+        "by_geography": [],
+        "extraction_notes": "Total revenue and product breakdown were extracted from Note 24 (Sales) and Note 39.1 (Segment Reporting) respectively. Note 5.1 and Note 39.1 state that the company operates as a single reportable segment and geographic breakdown beyond total local sales was not disclosed for 2024 (export sales were nil).",
+        "source_pages": [
+          182,
+          202,
+          224,
+          225,
+          226
+        ],
+        "report_type": "Annual"
+      }
+    },
+    "ARPAK": {
+      "status": "no_revenue_notes_found",
+      "message": "Skipped: no_revenue_notes_found",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=238718",
+        "report_type": "Annual",
+        "period": "2024",
+        "posting_date": "2024-10-04",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:38:29",
+      "data": null
+    },
+    "ARPL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=243915",
+        "report_type": "Annual",
+        "period": "2024",
+        "posting_date": "2024-12-04",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:38:30",
+      "data": {
+        "symbol": "ARPL",
+        "company_name": "Archroma Pakistan Limited",
+        "as_of_date": "2024-09-30",
+        "period_label": "FY2024",
+        "currency_unit": "Rupees in '000",
+        "total_revenue": 24773123,
+        "by_segment": [
+          {
+            "name": "Textile Effects (TE)",
+            "revenue": 21203494,
+            "pct_of_total": 85.59
+          },
+          {
+            "name": "Packaging Technologies",
+            "revenue": 3569629,
+            "pct_of_total": 14.41
+          }
+        ],
+        "by_product": [],
+        "by_geography": [
+          {
+            "name": "Domestic sales",
+            "revenue": 23409301,
+            "pct_of_total": 82.04
+          },
+          {
+            "name": "Export sales",
+            "revenue": 5124095,
+            "pct_of_total": 17.96
+          }
+        ],
+        "extraction_notes": "Total revenue represents net sales from Note 23 and Note 34 (Segment Information). Segment revenue uses net revenue from contracts with customers. Geographical information uses gross revenue from external customers by geographical location from Note 34.5 as percentage base since net revenue breakdown by geography is not explicitly detailed.",
+        "source_pages": [
+          33,
+          169,
+          187,
+          195,
+          201,
+          212,
+          213
+        ],
+        "report_type": "Annual"
+      }
+    },
+    "ASC": {
+      "status": "scanned_pdf",
+      "message": "Skipped: scanned_pdf",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=258890",
+        "report_type": "Annual",
+        "period": "2024",
+        "posting_date": "2025-09-05",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:38:42",
+      "data": null
+    },
+    "ASHT": {
+      "status": "scanned_pdf",
+      "message": "Skipped: scanned_pdf",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=241214",
+        "report_type": "Annual",
+        "period": "2024",
+        "posting_date": "2024-10-29",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:38:48",
+      "data": null
+    },
+    "ARUJ": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=244662",
+        "report_type": "Annual",
+        "period": "2024",
+        "posting_date": "2024-12-19",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:38:38",
+      "data": {
+        "symbol": "ARUJ",
+        "company_name": "ARUJ INDUSTRIES LTD.",
+        "as_of_date": "2024-06-30",
+        "period_label": "FY2024",
+        "currency_unit": "Rupees",
+        "total_revenue": 358277910,
+        "by_segment": [],
+        "by_product": [],
+        "by_geography": [
+          {
+            "name": "Local",
+            "revenue": 32940415,
+            "pct_of_total": 9.19
+          },
+          {
+            "name": "Export",
+            "revenue": 0,
+            "pct_of_total": 0.0
+          },
+          {
+            "name": "Local: Processing and coating",
+            "revenue": 325337495,
+            "pct_of_total": 90.81
+          }
+        ],
+        "extraction_notes": "Note 25 (Sales - net) provides the breakdown of local sales (32,940,415), export sales (nil), and local processing and coating (325,337,495), totaling 358,277,910.",
+        "source_pages": [
+          24,
+          46,
+          48
+        ],
+        "report_type": "Annual"
+      }
+    },
+    "ASIC": {
+      "status": "scanned_pdf",
+      "message": "Skipped: scanned_pdf",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=250465",
+        "report_type": "Annual",
+        "period": "2024",
+        "posting_date": "2025-04-03",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:38:52",
+      "data": null
+    },
+    "ASLCPS": {
+      "status": "no_2024_pdf_found",
+      "message": "No 2024 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-29T15:38:58",
+      "data": null
+    },
+    "ASRL": {
+      "status": "no_2024_pdf_found",
+      "message": "No 2024 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-29T15:38:59",
+      "data": null
+    },
+    "ASL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=238970",
+        "report_type": "Annual",
+        "period": "2024",
+        "posting_date": "2024-10-07",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:38:58",
+      "data": {
+        "symbol": "ASL",
+        "company_name": "Aisha Steel Mills Limited",
+        "as_of_date": "2024-06-30",
+        "period_label": "FY2024",
+        "currency_unit": "PKR in thousands",
+        "total_revenue": 42749652,
+        "by_segment": [
+          {
+            "name": "Steel Products",
+            "revenue": 42749652,
+            "pct_of_total": 100.0
+          }
+        ],
+        "by_product": [],
+        "by_geography": [
+          {
+            "name": "Local",
+            "revenue": 37675233,
+            "pct_of_total": 88.13
+          },
+          {
+            "name": "North America",
+            "revenue": 3120715,
+            "pct_of_total": 7.3
+          },
+          {
+            "name": "Europe",
+            "revenue": 1827643,
+            "pct_of_total": 4.28
+          },
+          {
+            "name": "Middle East",
+            "revenue": 126061,
+            "pct_of_total": 0.29
+          },
+          {
+            "name": "Asia",
+            "revenue": 0,
+            "pct_of_total": 0.0
+          }
+        ],
+        "extraction_notes": "Revenue figures and geographic disaggregation extracted from Notes 24, 24.5, 44.2, and 44.5 of the 2024 financial statements. The company operates as a single reportable segment per note 44.1.",
+        "source_pages": [
+          126,
+          146,
+          151,
+          170,
+          176,
+          187,
+          192,
+          227,
+          244,
+          250,
+          251,
+          280
+        ],
+        "report_type": "Annual"
+      }
+    },
+    "ASTL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=238699",
+        "report_type": "Annual",
+        "period": "2024",
+        "posting_date": "2024-10-04",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:39:00",
+      "data": {
+        "symbol": "ASTL",
+        "company_name": "Amreli Steels Limited",
+        "as_of_date": "2024-06-30",
+        "period_label": "FY2024",
+        "currency_unit": "Rupees in \u2018000\u2019",
+        "total_revenue": 38775737,
+        "by_segment": [],
+        "by_product": [],
+        "by_geography": [
+          {
+            "name": "Local",
+            "revenue": 38505307,
+            "pct_of_total": 99.3
+          },
+          {
+            "name": "Export",
+            "revenue": 270430,
+            "pct_of_total": 0.7
+          }
+        ],
+        "extraction_notes": "Extracted from Note 32 (Sales - Net) and Note 50 (Operating Segments) for the year ended June 30, 2024. Total net revenue is Rs. 38,775,737 thousand.",
+        "source_pages": [
+          98,
+          127,
+          136,
+          155,
+          166,
+          167
+        ],
+        "report_type": "Annual"
+      }
+    },
+    "ASTM": {
+      "status": "scanned_pdf",
+      "message": "Skipped: scanned_pdf",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=238988",
+        "report_type": "Annual",
+        "period": "2024",
+        "posting_date": "2024-10-07",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:39:08",
+      "data": null
+    },
+    "ATBA": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=236477",
+        "report_type": "Annual",
+        "period": "2024",
+        "posting_date": "2024-09-06",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:39:09",
+      "data": {
+        "symbol": "ATBA",
+        "company_name": "Atlas Battery Limited",
+        "as_of_date": "2024-06-30",
+        "period_label": "FY2024",
+        "currency_unit": "Rupees in \u2018000",
+        "total_revenue": 41470592,
+        "by_segment": [],
+        "by_product": [
+          {
+            "name": "Battery and allied products",
+            "revenue": 39837910,
+            "pct_of_total": 96.06
+          }
+        ],
+        "by_geography": [
+          {
+            "name": "Local",
+            "revenue": 40870320,
+            "pct_of_total": 98.55
+          },
+          {
+            "name": "Export",
+            "revenue": 600272,
+            "pct_of_total": 1.45
+          }
+        ],
+        "extraction_notes": "Total net revenue extracted from Note 30 (Sales - Net). Geographic split derived from Note 30 gross local/export sales adjusted proportionally or using stated export figures. Product percentage derived from Note 43.1 applied to net revenue.",
+        "source_pages": [
+          143,
+          160,
+          169
+        ],
+        "report_type": "Annual"
+      }
+    },
+    "ATIL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=250010",
+        "report_type": "Annual",
+        "period": "2024",
+        "posting_date": "2025-03-24",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:39:13",
+      "data": {
+        "symbol": "ATIL",
+        "company_name": "Atlas Insurance Limited",
+        "as_of_date": "2024-12-31",
+        "period_label": "FY2024",
+        "currency_unit": "PKR in thousands",
+        "total_revenue": 6545434,
+        "by_segment": [
+          {
+            "name": "Fire and property damage",
+            "revenue": 2932377,
+            "pct_of_total": 44.8
+          },
+          {
+            "name": "Marine, aviation and transport",
+            "revenue": 1432344,
+            "pct_of_total": 21.88
+          },
+          {
+            "name": "Motor",
+            "revenue": 1152518,
+            "pct_of_total": 17.61
+          },
+          {
+            "name": "Miscellaneous",
+            "revenue": 1028195,
+            "pct_of_total": 15.71
+          }
+        ],
+        "by_product": [],
+        "by_geography": [],
+        "extraction_notes": "Extracted from Note 38 'Segment reporting' showing Gross written premium (inclusive of Administrative Surcharge) for 2024. As per Note 7.9, geographical segment information is not considered relevant as operations are predominantly carried out in Pakistan.",
+        "source_pages": [
+          6,
+          58,
+          60,
+          62,
+          63,
+          65,
+          123,
+          124,
+          126,
+          146,
+          177,
+          186
+        ],
+        "report_type": "Annual"
+      }
+    },
+    "ATLH": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=232672",
+        "report_type": "Annual",
+        "period": "2024",
+        "posting_date": "2024-06-06",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:39:20",
+      "data": {
+        "symbol": "ATLH",
+        "company_name": "Atlas Honda Limited",
+        "as_of_date": "2024-03-31",
+        "period_label": "FY2024",
+        "currency_unit": "PKR in thousands",
+        "total_revenue": 159292229,
+        "by_segment": [],
+        "by_product": [],
+        "by_geography": [
+          {
+            "name": "Pakistan",
+            "revenue": 153480305,
+            "pct_of_total": 96.35
+          },
+          {
+            "name": "Other countries",
+            "revenue": 5811924,
+            "pct_of_total": 3.65
+          }
+        ],
+        "extraction_notes": "Total net revenue obtained from Note 27 (SALES - Net) for 2024 (Rupees in '000: 159,292,229). Geographic revenue breakdown obtained from Note 40.2 (Segment reporting - external customers in Pakistan vs other countries).",
+        "source_pages": [
+          151,
+          168,
+          176,
+          180
+        ],
+        "report_type": "Annual"
+      }
+    },
+    "ATRL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=237421",
+        "report_type": "Annual",
+        "period": "2024",
+        "posting_date": "2024-09-25",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:39:21",
+      "data": {
+        "symbol": "ATRL",
+        "company_name": "Attock Refinery Limited",
+        "as_of_date": "2024-06-30",
+        "period_label": "FY2024",
+        "currency_unit": "Rs \u2018000",
+        "total_revenue": 382916673,
+        "by_segment": [],
+        "by_product": [
+          {
+            "name": "High Speed Diesel",
+            "revenue": 186790424,
+            "pct_of_total": 36.97
+          },
+          {
+            "name": "Premier Motor Gasoline",
+            "revenue": 203863493,
+            "pct_of_total": 40.35
+          },
+          {
+            "name": "Furnace Fuel Oil",
+            "revenue": 39453493,
+            "pct_of_total": 7.81
+          },
+          {
+            "name": "Jet Petroleum",
+            "revenue": 42421403,
+            "pct_of_total": 8.4
+          },
+          {
+            "name": "Export sales FFO",
+            "revenue": 11505232,
+            "pct_of_total": 2.28
+          },
+          {
+            "name": "Export sales Naphtha",
+            "revenue": 4917491,
+            "pct_of_total": 0.97
+          },
+          {
+            "name": "Others",
+            "revenue": 16339039,
+            "pct_of_total": 3.23
+          }
+        ],
+        "by_geography": [
+          {
+            "name": "Local",
+            "revenue": 488867852,
+            "pct_of_total": 96.75
+          },
+          {
+            "name": "Export",
+            "revenue": 16422723,
+            "pct_of_total": 3.25
+          }
+        ],
+        "extraction_notes": "Extracted from Note 24 (Gross Sales), Note 38 (Operating Segments), and the Statement of Profit or Loss for the year ended June 30, 2024. Total revenue corresponds to Net sales of Rs 382,916,673 thousand. Product breakdown percentages are calculated based on Gross Sales total of Rs 505,290,575 thousand.",
+        "source_pages": [
+          142,
+          150,
+          156,
+          171,
+          173,
+          182,
+          188,
+          206,
+          220,
+          236,
+          238,
+          248
+        ],
+        "report_type": "Annual"
+      }
+    }
+  }
+}
