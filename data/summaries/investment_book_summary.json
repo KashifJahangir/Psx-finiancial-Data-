@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-29T16:43:16.171586+00:00",
-  "total_companies": 286,
-  "hidden_asset_candidates": 87,
+  "updated_at_utc": "2026-12-29T16:47:13.451211+00:00",
+  "total_companies": 291,
+  "hidden_asset_candidates": 89,
   "items": [
     {
       "symbol": "FNBM",
@@ -157,6 +157,41 @@
           "psx_symbol": null,
           "category": "govt_securities",
           "value_pkr_mln": 72613.46
+        }
+      ]
+    },
+    {
+      "symbol": "UBL",
+      "company_name": "United Bank Limited",
+      "sector": "Financials",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 296.0,
+      "market_cap_pkr_mln": 1106176.32,
+      "long_term_inv_pkr_mln": 9886127.29,
+      "short_term_inv_pkr_mln": 64927.36,
+      "total_investments_pkr_mln": 9951054.65,
+      "investments_to_mcap_pct": 899.59,
+      "is_hidden_asset_candidate": true,
+      "holdings_count": 15,
+      "top_holdings": [
+        {
+          "name": "Federal Government securities (FVOCI)",
+          "psx_symbol": null,
+          "category": "govt_securities",
+          "value_pkr_mln": 8771870.6
+        },
+        {
+          "name": "Federal Government securities (Amortised cost)",
+          "psx_symbol": null,
+          "category": "govt_securities",
+          "value_pkr_mln": 651569.59
+        },
+        {
+          "name": "Foreign securities (FVOCI)",
+          "psx_symbol": null,
+          "category": "other",
+          "value_pkr_mln": 394789.05
         }
       ]
     },
@@ -413,6 +448,41 @@
           "psx_symbol": "CHCC",
           "category": "listed_equity",
           "value_pkr_mln": 1179.19
+        }
+      ]
+    },
+    {
+      "symbol": "TSMF",
+      "company_name": "Tri-Star Mutual Fund Limited",
+      "sector": "CLOSE - END MUTUAL FUND",
+      "is_financial_sector": true,
+      "period_label": "FY2025",
+      "spot_price_pkr": 14.98,
+      "market_cap_pkr_mln": 74.95,
+      "long_term_inv_pkr_mln": 10.5,
+      "short_term_inv_pkr_mln": 102.12,
+      "total_investments_pkr_mln": 112.62,
+      "investments_to_mcap_pct": 150.26,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 25,
+      "top_holdings": [
+        {
+          "name": "Faisal Spinning Mills Ltd.",
+          "psx_symbol": "FASM",
+          "category": "listed_equity",
+          "value_pkr_mln": 27.32
+        },
+        {
+          "name": "MCB Bank Ltd.",
+          "psx_symbol": "MCB",
+          "category": "listed_equity",
+          "value_pkr_mln": 17.75
+        },
+        {
+          "name": "Bank Al-Habib Ltd.",
+          "psx_symbol": "BAHL",
+          "category": "listed_equity",
+          "value_pkr_mln": 16.51
         }
       ]
     },
@@ -2380,6 +2450,35 @@
       ]
     },
     {
+      "symbol": "TSPL",
+      "company_name": "Tri-Star Power Limited",
+      "sector": "Utilities",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 24.29,
+      "market_cap_pkr_mln": 215.4,
+      "long_term_inv_pkr_mln": 81.26,
+      "short_term_inv_pkr_mln": 0.0,
+      "total_investments_pkr_mln": 81.26,
+      "investments_to_mcap_pct": 37.73,
+      "is_hidden_asset_candidate": true,
+      "holdings_count": 2,
+      "top_holdings": [
+        {
+          "name": "Tri-Star Energy Ltd.",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 36.7
+        },
+        {
+          "name": "First Tri Star Modaraba",
+          "psx_symbol": "FTSM",
+          "category": "listed_equity",
+          "value_pkr_mln": 9.97
+        }
+      ]
+    },
+    {
       "symbol": "AKDSL",
       "company_name": "AKD Securities Limited",
       "sector": "Financials",
@@ -3755,6 +3854,41 @@
       ]
     },
     {
+      "symbol": "TPLT",
+      "company_name": "TPL Trakker Limited",
+      "sector": "Real Estate",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 39.79,
+      "market_cap_pkr_mln": 8445.57,
+      "long_term_inv_pkr_mln": 1354.59,
+      "short_term_inv_pkr_mln": 0.0,
+      "total_investments_pkr_mln": 1354.59,
+      "investments_to_mcap_pct": 16.04,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 3,
+      "top_holdings": [
+        {
+          "name": "Trakker Middle East LLC",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 738.68
+        },
+        {
+          "name": "Astra Location Services (Singapore) Pte. Limited (ALSS)",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 467.36
+        },
+        {
+          "name": "TPL Security Services (Private) Limited (TPLS)",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 148.55
+        }
+      ]
+    },
+    {
       "symbol": "HASCOL",
       "company_name": "Hascol Petroleum Limited",
       "sector": "Energy",
@@ -4475,6 +4609,29 @@
           "psx_symbol": null,
           "category": "term_deposit",
           "value_pkr_mln": 38.3
+        }
+      ]
+    },
+    {
+      "symbol": "UBDL",
+      "company_name": "United Brands Limited",
+      "sector": "Consumer Non-Cyclicals",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 27.94,
+      "market_cap_pkr_mln": 2271.13,
+      "long_term_inv_pkr_mln": 219.83,
+      "short_term_inv_pkr_mln": 0.0,
+      "total_investments_pkr_mln": 219.83,
+      "investments_to_mcap_pct": 9.68,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 1,
+      "top_holdings": [
+        {
+          "name": "IBL Logistics (Private) Limited",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 219.83
         }
       ]
     },

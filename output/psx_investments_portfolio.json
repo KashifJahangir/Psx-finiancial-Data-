@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-28T19:42:07",
+  "updated_at": "2026-12-29T16:47:12",
   "summary": {
-    "total_stocks": 645,
-    "completed": 430,
-    "failed_or_pending": 215
+    "total_stocks": 655,
+    "completed": 438,
+    "failed_or_pending": 217
   },
   "stocks": {
     "AASM": {
@@ -25872,7 +25872,7 @@
         "posting_date": "2025-10-03",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-28T19:39:18",
+      "updated_at": "2026-12-29T16:43:56",
       "data": null
     },
     "META": {
@@ -38635,7 +38635,7 @@
         "posting_date": "2026-02-19",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-28T19:39:18",
+      "updated_at": "2026-12-29T16:43:56",
       "data": null
     },
     "SNAI": {
@@ -41114,16 +41114,72 @@
       }
     },
     "TPLT": {
-      "status": "extraction_error",
-      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+      "status": "completed",
+      "message": "OK",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=265202",
         "period": "2025",
         "posting_date": "2025-11-06",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-28T19:39:44",
-      "data": null
+      "updated_at": "2026-12-29T16:43:57",
+      "data": {
+        "symbol": "TPLT",
+        "company_name": "TPL Trakker Limited",
+        "as_of_date": "2025-06-30",
+        "period_label": "FY2025",
+        "currency_unit": "Rupees",
+        "long_term_investments": [
+          {
+            "investee_name": "Astra Location Services (Singapore) Pte. Limited (ALSS)",
+            "psx_symbol": null,
+            "category": "unlisted_equity",
+            "classification": "subsidiary",
+            "shares_or_units": null,
+            "cost_value": null,
+            "carrying_or_market_value": 467357607,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "TPL Security Services (Private) Limited (TPLS)",
+            "psx_symbol": null,
+            "category": "unlisted_equity",
+            "classification": "subsidiary",
+            "shares_or_units": null,
+            "cost_value": null,
+            "carrying_or_market_value": 148549653,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Trakker Middle East LLC",
+            "psx_symbol": null,
+            "category": "unlisted_equity",
+            "classification": "associate",
+            "shares_or_units": null,
+            "cost_value": null,
+            "carrying_or_market_value": 738681904,
+            "ownership_pct": null
+          }
+        ],
+        "short_term_investments": [],
+        "total_long_term_value": 1354589164,
+        "total_short_term_value": 0,
+        "extraction_notes": "Extracted from Note 9 (Long-Term Investments) of the unconsolidated financial statements for the year ended June 30, 2025.",
+        "source_pages": [
+          36,
+          38,
+          69,
+          75,
+          81,
+          85,
+          94,
+          101,
+          114,
+          118,
+          127,
+          128
+        ]
+      }
     },
     "TRIBL": {
       "status": "completed",
@@ -41163,16 +41219,41 @@
       }
     },
     "TRG": {
-      "status": "extraction_error",
-      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+      "status": "completed",
+      "message": "OK",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=260965",
         "period": "2025",
         "posting_date": "2025-10-03",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-28T19:40:23",
-      "data": null
+      "updated_at": "2026-12-29T16:43:59",
+      "data": {
+        "symbol": "TRG",
+        "company_name": "TRG Pakistan Limited",
+        "as_of_date": "2025-06-30",
+        "period_label": "FY2025",
+        "currency_unit": "Rupees in '000",
+        "long_term_investments": [],
+        "short_term_investments": [],
+        "total_long_term_value": 0,
+        "total_short_term_value": 0,
+        "extraction_notes": "The provided annual report pages contain shareholding patterns and general financial disclosures, but do not disclose a detailed schedule or note specifying explicit long-term or short-term investment holdings or their carrying/market values.",
+        "source_pages": [
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          48,
+          49,
+          50,
+          54,
+          57,
+          61
+        ]
+      }
     },
     "TRPOL": {
       "status": "scanned_pdf",
@@ -41211,27 +41292,731 @@
       "data": null
     },
     "TRIPF": {
-      "status": "extraction_error",
-      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+      "status": "completed",
+      "message": "OK",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=273306",
         "period": "2025",
         "posting_date": "2026-03-31",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-28T19:41:04",
-      "data": null
+      "updated_at": "2026-12-29T16:44:06",
+      "data": {
+        "symbol": "TRIPF",
+        "company_name": "Tri-Pack Films Limited",
+        "as_of_date": "2025-12-31",
+        "period_label": "FY2025",
+        "currency_unit": "PKR in thousands",
+        "long_term_investments": [],
+        "short_term_investments": [],
+        "total_long_term_value": 0,
+        "total_short_term_value": 0,
+        "extraction_notes": "Reviewed the provided annual report pages for TRIPF. No explicit schedules or details for long-term or short-term investments (such as equity or debt securities holdings) were disclosed in the financial statement notes provided, other than bank balances and term deposit receipts (TDRs) which are classified under cash and bank balances.",
+        "source_pages": [
+          62,
+          71,
+          94,
+          99,
+          100,
+          104,
+          108,
+          113,
+          117,
+          123,
+          129
+        ]
+      }
     },
     "TSMF": {
-      "status": "extraction_error",
-      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+      "status": "completed",
+      "message": "OK",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261750",
         "period": "2025",
         "posting_date": "2025-10-08",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-28T19:41:23",
+      "updated_at": "2026-12-29T16:44:12",
+      "data": {
+        "symbol": "TSMF",
+        "company_name": "Tri-Star Mutual Fund Limited",
+        "as_of_date": "2025-06-30",
+        "period_label": "FY2025",
+        "currency_unit": "Rupees",
+        "long_term_investments": [
+          {
+            "investee_name": "First Tri-Star Modaraba",
+            "psx_symbol": "FTSM",
+            "category": "listed_equity",
+            "classification": "associate",
+            "shares_or_units": 670067,
+            "cost_value": 9698250,
+            "carrying_or_market_value": 9528353,
+            "ownership_pct": 4.58
+          },
+          {
+            "investee_name": "Tri-Star Power Ltd.",
+            "psx_symbol": "TSPL",
+            "category": "listed_equity",
+            "classification": "associate",
+            "shares_or_units": 119000,
+            "cost_value": 4964750,
+            "carrying_or_market_value": 968660,
+            "ownership_pct": 3.31
+          }
+        ],
+        "short_term_investments": [
+          {
+            "investee_name": "Askari Bank Ltd.",
+            "psx_symbol": "AKBL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 4565,
+            "cost_value": 57382,
+            "carrying_or_market_value": 225055,
+            "ownership_pct": 0.0009
+          },
+          {
+            "investee_name": "Bank Al-Habib Ltd.",
+            "psx_symbol": "BAHL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 104619,
+            "cost_value": 50255,
+            "carrying_or_market_value": 16506786,
+            "ownership_pct": 0.0007
+          },
+          {
+            "investee_name": "JS Bank Ltd.",
+            "psx_symbol": "JSBL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 47334,
+            "cost_value": 959549,
+            "carrying_or_market_value": 583628,
+            "ownership_pct": 0.0157
+          },
+          {
+            "investee_name": "Foreign Exchange Bearer Certificates",
+            "psx_symbol": null,
+            "category": "other",
+            "classification": "FVTPL",
+            "shares_or_units": 36000,
+            "cost_value": 3933000,
+            "carrying_or_market_value": 3636000,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "MCB Bank Ltd.",
+            "psx_symbol": "MCB",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 61564,
+            "cost_value": 821488,
+            "carrying_or_market_value": 17751364,
+            "ownership_pct": 0.0108
+          },
+          {
+            "investee_name": "Soneri Bank Ltd.",
+            "psx_symbol": "SNBL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 8655,
+            "cost_value": 27994,
+            "carrying_or_market_value": 153020,
+            "ownership_pct": 0.0005
+          },
+          {
+            "investee_name": "OLP Financial Services Pak. Ltd. Formerly Orix Leasing Pakistan Ltd.",
+            "psx_symbol": null,
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 6545,
+            "cost_value": 98975,
+            "carrying_or_market_value": 251786,
+            "ownership_pct": 0.0101
+          },
+          {
+            "investee_name": "Adamjee Insurance Co. Ltd.",
+            "psx_symbol": "AICL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 17117,
+            "cost_value": 1891417,
+            "carrying_or_market_value": 856021,
+            "ownership_pct": 0.1529
+          },
+          {
+            "investee_name": "Faisal Spinning Mills Ltd.",
+            "psx_symbol": "FASM",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 74000,
+            "cost_value": 2206265,
+            "carrying_or_market_value": 27323760,
+            "ownership_pct": 2.2063
+          },
+          {
+            "investee_name": "Crescent Textile Mills Ltd.",
+            "psx_symbol": "CRTM",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 478,
+            "cost_value": 16019,
+            "carrying_or_market_value": 11453,
+            "ownership_pct": 0.0033
+          },
+          {
+            "investee_name": "Cordoba Log. & Vent. Ltd. Formerly Mian Textile Industries Ltd",
+            "psx_symbol": null,
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 90000,
+            "cost_value": 701170,
+            "carrying_or_market_value": 1680300,
+            "ownership_pct": 0.3172
+          },
+          {
+            "investee_name": "Lucky Cement Ltd.",
+            "psx_symbol": "LUCK",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 15000,
+            "cost_value": 2083824,
+            "carrying_or_market_value": 5328600,
+            "ownership_pct": 0.0644
+          },
+          {
+            "investee_name": "Oil & Gas Development Co. Ltd.",
+            "psx_symbol": "OGDC",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 15000,
+            "cost_value": 2012403,
+            "carrying_or_market_value": 3308400,
+            "ownership_pct": 0.0047
+          },
+          {
+            "investee_name": "Pakistan State Oil Ltd.",
+            "psx_symbol": "PSO",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 5702,
+            "cost_value": 1525057,
+            "carrying_or_market_value": 2152676,
+            "ownership_pct": 0.0889
+          },
+          {
+            "investee_name": "WAFI Energy Pakistan Ltd. formerly Shell Pakistan Ltd.",
+            "psx_symbol": null,
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 316,
+            "cost_value": 28953,
+            "carrying_or_market_value": 58362,
+            "ownership_pct": 0.0042
+          },
+          {
+            "investee_name": "Pakistan Telecommunication Co. Ltd.",
+            "psx_symbol": "PTC",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 50000,
+            "cost_value": 2280683,
+            "carrying_or_market_value": 1272000,
+            "ownership_pct": 0.006
+          },
+          {
+            "investee_name": "Sui Northern Gas Co. Ltd.",
+            "psx_symbol": "SNGP",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 36748,
+            "cost_value": 566649,
+            "carrying_or_market_value": 4288859,
+            "ownership_pct": 0.0103
+          },
+          {
+            "investee_name": "Sui Southern Gas Ltd.",
+            "psx_symbol": "SSGC",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 1312,
+            "cost_value": 26150,
+            "carrying_or_market_value": 56140,
+            "ownership_pct": 0.0004
+          },
+          {
+            "investee_name": "Dewan Salman Fibre Ltd.",
+            "psx_symbol": "DSFL",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 33639,
+            "cost_value": 1750708,
+            "carrying_or_market_value": 29602,
+            "ownership_pct": 0.0478
+          },
+          {
+            "investee_name": "Engro Holding Ltd.",
+            "psx_symbol": "ENGROH",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 6479,
+            "cost_value": 153917,
+            "carrying_or_market_value": 1182743,
+            "ownership_pct": 0.0047
+          },
+          {
+            "investee_name": "Engro Fertilizer",
+            "psx_symbol": "EFERT",
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 288,
+            "cost_value": 0,
+            "carrying_or_market_value": 53450,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Fauji Fert Co. Ltd.",
+            "psx_symbol": null,
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 11655,
+            "cost_value": 1980593,
+            "carrying_or_market_value": 4573539,
+            "ownership_pct": 0.0212
+          },
+          {
+            "investee_name": "Hoechst Pakistan Ltd. Formerly Sanofi-Avantis Ltd.",
+            "psx_symbol": null,
+            "category": "listed_equity",
+            "classification": "FVTPL",
+            "shares_or_units": 3300,
+            "cost_value": 469937,
+            "carrying_or_market_value": 10832910,
+            "ownership_pct": 0.4872
+          }
+        ],
+        "total_long_term_value": 10497013,
+        "total_short_term_value": 102116455,
+        "extraction_notes": "Extracted from Notes 7, 7.1, and 7.2 of the financial statements for the year ended June 30, 2025.",
+        "source_pages": [
+          17,
+          25,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          40
+        ]
+      }
+    },
+    "TSML": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=268431",
+        "period": "2025",
+        "posting_date": "2026-01-08",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T16:44:23",
+      "data": {
+        "symbol": "TSML",
+        "company_name": "Tandlianwala Sugar Mills Limited",
+        "as_of_date": "2025-09-30",
+        "period_label": "FY2025",
+        "currency_unit": "Rupees",
+        "long_term_investments": [],
+        "short_term_investments": [],
+        "total_long_term_value": 0,
+        "total_short_term_value": 0,
+        "extraction_notes": "Reviewed provided pages from Tandlianwala Sugar Mills Limited Annual Report 2025. No explicit long-term or short-term investment portfolio schedules or holdings were disclosed in the provided excerpts.",
+        "source_pages": [
+          30,
+          52,
+          53,
+          70
+        ]
+      }
+    },
+    "TSPL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261909",
+        "period": "2025",
+        "posting_date": "2025-10-09",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T16:44:25",
+      "data": {
+        "symbol": "TSPL",
+        "company_name": "Tri-Star Power Limited",
+        "as_of_date": "2025-06-30",
+        "period_label": "FY2025",
+        "currency_unit": "Rupees",
+        "long_term_investments": [
+          {
+            "investee_name": "First Tri Star Modaraba",
+            "psx_symbol": "FTSM",
+            "category": "listed_equity",
+            "classification": "FVOCI",
+            "shares_or_units": 701000,
+            "cost_value": 7010000,
+            "carrying_or_market_value": 9968220,
+            "ownership_pct": 3.31
+          },
+          {
+            "investee_name": "Tri-Star Energy Ltd.",
+            "psx_symbol": null,
+            "category": "unlisted_equity",
+            "classification": "FVOCI",
+            "shares_or_units": 3670000,
+            "cost_value": 36700000,
+            "carrying_or_market_value": 36700000,
+            "ownership_pct": 11.85
+          },
+          {
+            "investee_name": "N.I.T. units",
+            "psx_symbol": null,
+            "category": "mutual_fund",
+            "classification": "amortized_cost",
+            "shares_or_units": 2373080,
+            "cost_value": 34594845,
+            "carrying_or_market_value": 0,
+            "ownership_pct": null
+          }
+        ],
+        "short_term_investments": [],
+        "total_long_term_value": 81263065,
+        "total_short_term_value": 0,
+        "extraction_notes": "Long-term investments extracted from Note 13 (Long Term Investment) of the financial statements for the year ended June 30, 2025.",
+        "source_pages": [
+          18,
+          23,
+          26,
+          34,
+          38
+        ]
+      }
+    },
+    "UBL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=271999",
+        "period": "2025",
+        "posting_date": "2026-03-04",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T16:44:48",
+      "data": {
+        "symbol": "UBL",
+        "company_name": "United Bank Limited",
+        "as_of_date": "2025-12-31",
+        "period_label": "FY2025",
+        "currency_unit": "Rupees in '000",
+        "long_term_investments": [
+          {
+            "investee_name": "Federal Government securities (FVOCI)",
+            "psx_symbol": null,
+            "category": "govt_securities",
+            "classification": "FVOCI",
+            "shares_or_units": null,
+            "cost_value": 8503717699,
+            "carrying_or_market_value": 8771870595,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Non-Government debt securities (FVOCI)",
+            "psx_symbol": null,
+            "category": "sukuk_tfc",
+            "classification": "FVOCI",
+            "shares_or_units": null,
+            "cost_value": 5786339,
+            "carrying_or_market_value": 5677490,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Foreign securities (FVOCI)",
+            "psx_symbol": null,
+            "category": "other",
+            "classification": "FVOCI",
+            "shares_or_units": null,
+            "cost_value": 395186313,
+            "carrying_or_market_value": 394789046,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Federal Government securities (Amortised cost)",
+            "psx_symbol": null,
+            "category": "govt_securities",
+            "classification": "amortized_cost",
+            "shares_or_units": null,
+            "cost_value": 651708282,
+            "carrying_or_market_value": 651569594,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Non-Government debt securities (Amortised cost)",
+            "psx_symbol": null,
+            "category": "sukuk_tfc",
+            "classification": "amortized_cost",
+            "shares_or_units": null,
+            "cost_value": 13598680,
+            "carrying_or_market_value": 12765041,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Foreign securities (Amortised cost)",
+            "psx_symbol": null,
+            "category": "other",
+            "classification": "amortized_cost",
+            "shares_or_units": null,
+            "cost_value": 20908768,
+            "carrying_or_market_value": 20893740,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Non-Government debt securities (FVTPL)",
+            "psx_symbol": null,
+            "category": "sukuk_tfc",
+            "classification": "FVTPL",
+            "shares_or_units": null,
+            "cost_value": 1864880,
+            "carrying_or_market_value": 1864880,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Ordinary shares - Listed companies",
+            "psx_symbol": null,
+            "category": "listed_equity",
+            "classification": "FVOCI",
+            "shares_or_units": null,
+            "cost_value": 10382250,
+            "carrying_or_market_value": 18376396,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Ordinary shares - Unlisted companies",
+            "psx_symbol": null,
+            "category": "unlisted_equity",
+            "classification": "FVOCI",
+            "shares_or_units": null,
+            "cost_value": 1563396,
+            "carrying_or_market_value": 4337548,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Real Estate Investment Trust units",
+            "psx_symbol": null,
+            "category": "other",
+            "classification": "FVOCI",
+            "shares_or_units": null,
+            "cost_value": 480913,
+            "carrying_or_market_value": 1633045,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "UBL Insurers Limited",
+            "psx_symbol": null,
+            "category": "unlisted_equity",
+            "classification": "associate",
+            "shares_or_units": null,
+            "cost_value": 240000,
+            "carrying_or_market_value": 240000,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "UBL Financial Sector Fund",
+            "psx_symbol": null,
+            "category": "mutual_fund",
+            "classification": "associate",
+            "shares_or_units": null,
+            "cost_value": 9910,
+            "carrying_or_market_value": 9910,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "Khushhali Microfinance Bank Limited",
+            "psx_symbol": null,
+            "category": "unlisted_equity",
+            "classification": "associate",
+            "shares_or_units": null,
+            "cost_value": 1057485,
+            "carrying_or_market_value": 0,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "UBL Currency Exchange (Private) Limited",
+            "psx_symbol": null,
+            "category": "unlisted_equity",
+            "classification": "subsidiary",
+            "shares_or_units": null,
+            "cost_value": 2000000,
+            "carrying_or_market_value": 2000000,
+            "ownership_pct": null
+          },
+          {
+            "investee_name": "UBL Fund Managers Limited",
+            "psx_symbol": null,
+            "category": "unlisted_equity",
+            "classification": "subsidiary",
+            "shares_or_units": null,
+            "cost_value": 100000,
+            "carrying_or_market_value": 100000,
+            "ownership_pct": null
+          }
+        ],
+        "short_term_investments": [
+          {
+            "investee_name": "Federal Government Securities (FVTPL)",
+            "psx_symbol": null,
+            "category": "govt_securities",
+            "classification": "FVTPL",
+            "shares_or_units": null,
+            "cost_value": 64677109,
+            "carrying_or_market_value": 64927365,
+            "ownership_pct": null
+          }
+        ],
+        "total_long_term_value": 9886127285,
+        "total_short_term_value": 64927365,
+        "extraction_notes": "Extracted from Note 8 (Investments) of the Unconsolidated Financial Statements for the year ended December 31, 2025.",
+        "source_pages": [
+          48,
+          49,
+          54,
+          55,
+          56,
+          64,
+          75,
+          104,
+          111,
+          112,
+          115,
+          134
+        ]
+      }
+    },
+    "UCAPM": {
+      "status": "no_investment_notes_found",
+      "message": "Skipped: no_investment_notes_found",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=245713",
+        "period": "2024",
+        "posting_date": "2025-01-09",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T16:44:57",
+      "data": null
+    },
+    "UBDL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261797",
+        "period": "2025",
+        "posting_date": "2025-10-08",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T16:44:39",
+      "data": {
+        "symbol": "UBDL",
+        "company_name": "United Brands Limited",
+        "as_of_date": "2025-06-30",
+        "period_label": "FY2025",
+        "currency_unit": "Rupees '000",
+        "long_term_investments": [
+          {
+            "investee_name": "IBL Logistics (Private) Limited",
+            "psx_symbol": null,
+            "category": "unlisted_equity",
+            "classification": "subsidiary",
+            "shares_or_units": 2500000,
+            "cost_value": 25000,
+            "carrying_or_market_value": 219830,
+            "ownership_pct": 100.0
+          }
+        ],
+        "short_term_investments": [],
+        "total_long_term_value": 219830,
+        "total_short_term_value": 0,
+        "extraction_notes": "Long-term investment extracted from Note 6 (Investment in Subsidiary) for IBL Logistics (Private) Limited. No short-term investments disclosed.",
+        "source_pages": [
+          24,
+          51,
+          55,
+          58,
+          59,
+          64,
+          71,
+          76,
+          106,
+          111,
+          121,
+          128
+        ]
+      }
+    },
+    "UDLI": {
+      "status": "extraction_error",
+      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261256",
+        "period": "2025",
+        "posting_date": "2025-10-06",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T16:45:01",
+      "data": null
+    },
+    "UMBLTFC1": {
+      "status": "no_annual_pdf_found",
+      "message": "No Annual Report PDF URL found",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-29T16:45:44",
+      "data": null
+    },
+    "UDPL": {
+      "status": "extraction_error",
+      "message": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261487",
+        "period": "2025",
+        "posting_date": "2025-10-07",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T16:45:01",
+      "data": null
+    },
+    "UNIC": {
+      "status": "extraction_error",
+      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=273526",
+        "period": "2025",
+        "posting_date": "2026-04-03",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T16:45:46",
+      "data": null
+    },
+    "UNITY": {
+      "status": "extraction_error",
+      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=261413",
+        "period": "2025",
+        "posting_date": "2025-10-06",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T16:46:21",
       "data": null
     }
   }
