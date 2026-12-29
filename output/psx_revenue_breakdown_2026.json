@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
   "target_year": "2026",
-  "updated_at": "2026-12-29T15:19:16",
+  "updated_at": "2026-12-29T18:24:28",
   "summary": {
     "target_year": "2026",
-    "total_stocks": 60,
-    "completed": 25,
-    "failed_or_pending": 35
+    "total_stocks": 113,
+    "completed": 48,
+    "failed_or_pending": 65
   },
   "stocks": {
     "AABS": {
@@ -15,7 +15,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-29T15:13:49",
+      "updated_at": "2026-12-29T18:19:30",
       "data": null
     },
     "AAL": {
@@ -24,7 +24,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-29T15:13:51",
+      "updated_at": "2026-12-29T18:19:30",
       "data": null
     },
     "786": {
@@ -178,7 +178,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-29T15:14:17",
+      "updated_at": "2026-12-29T18:19:31",
       "data": null
     },
     "ABOT": {
@@ -264,7 +264,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-29T15:14:23",
+      "updated_at": "2026-12-29T18:19:31",
       "data": null
     },
     "ADMM": {
@@ -302,7 +302,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-29T15:14:25",
+      "updated_at": "2026-12-29T18:19:32",
       "data": null
     },
     "AGHA": {
@@ -311,7 +311,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-29T15:14:28",
+      "updated_at": "2026-12-29T18:19:32",
       "data": null
     },
     "AGIL": {
@@ -695,7 +695,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-29T15:15:29",
+      "updated_at": "2026-12-29T18:19:32",
       "data": null
     },
     "AKBL": {
@@ -801,7 +801,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-29T15:15:47",
+      "updated_at": "2026-12-29T18:19:32",
       "data": null
     },
     "AKDHL": {
@@ -851,7 +851,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-29T15:15:54",
+      "updated_at": "2026-12-29T18:19:32",
       "data": null
     },
     "ALQT": {
@@ -860,7 +860,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-29T15:15:56",
+      "updated_at": "2026-12-29T18:19:32",
       "data": null
     },
     "ALTN": {
@@ -978,7 +978,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-29T15:16:44",
+      "updated_at": "2026-12-29T18:19:33",
       "data": null
     },
     "ANTM": {
@@ -1059,7 +1059,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-29T15:17:01",
+      "updated_at": "2026-12-29T18:19:33",
       "data": null
     },
     "ANL": {
@@ -1150,7 +1150,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-29T15:17:03",
+      "updated_at": "2026-12-29T18:19:33",
       "data": null
     },
     "ARCTM": {
@@ -1355,7 +1355,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-29T15:17:39",
+      "updated_at": "2026-12-29T18:19:33",
       "data": null
     },
     "ASRL": {
@@ -1364,7 +1364,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-29T15:17:41",
+      "updated_at": "2026-12-29T18:19:34",
       "data": null
     },
     "ASTL": {
@@ -1569,8 +1569,8 @@
       }
     },
     "ATLH": {
-      "status": "extraction_error",
-      "message": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+      "status": "completed",
+      "message": "OK",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=288171",
         "report_type": "Quarterly",
@@ -1578,7 +1578,1388 @@
         "posting_date": "2026-10-30",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-29T15:17:58",
+      "updated_at": "2026-12-29T18:19:34",
+      "data": {
+        "symbol": "ATLH",
+        "company_name": "Atlas Honda Limited",
+        "as_of_date": "2026-09-30",
+        "period_label": "H1-2026",
+        "currency_unit": "PKR in thousands",
+        "total_revenue": 161708375,
+        "by_segment": [],
+        "by_product": [],
+        "by_geography": [],
+        "extraction_notes": "Extracted net sales (revenue) of 161,708,300 (or exactly 161,708,375) for the half year ended September 30, 2026 from the condensed interim statement of profit or loss. No segment, product, or geographic breakdowns were disclosed in the provided excerpt.",
+        "source_pages": [
+          14
+        ],
+        "report_type": "Quarterly"
+      }
+    },
+    "AVN": {
+      "status": "no_revenue_notes_found",
+      "message": "Skipped: no_revenue_notes_found",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=288472",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-11-03",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T18:19:34",
+      "data": null
+    },
+    "AWWAL": {
+      "status": "no_2026_pdf_found",
+      "message": "No 2026 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-29T18:19:40",
+      "data": null
+    },
+    "AYTM": {
+      "status": "no_2026_pdf_found",
+      "message": "No 2026 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-29T18:19:40",
+      "data": null
+    },
+    "AWTX": {
+      "status": "no_revenue_notes_found",
+      "message": "Skipped: no_revenue_notes_found",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=287667",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-10-29",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T18:19:39",
+      "data": null
+    },
+    "BAFS": {
+      "status": "no_2026_pdf_found",
+      "message": "No 2026 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-29T18:19:43",
+      "data": null
+    },
+    "BAFL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=287601",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-10-29",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T18:19:41",
+      "data": {
+        "symbol": "BAFL",
+        "company_name": "Bank Alfalah Limited",
+        "as_of_date": "2026-09-30",
+        "period_label": "9M-2026",
+        "currency_unit": "PKR in thousands",
+        "total_revenue": 151002555,
+        "by_segment": [
+          {
+            "name": "Retail",
+            "revenue": 70443142,
+            "pct_of_total": 46.65
+          },
+          {
+            "name": "Corporate",
+            "revenue": 15365292,
+            "pct_of_total": 10.18
+          },
+          {
+            "name": "Islamic (Domestic)",
+            "revenue": 25694720,
+            "pct_of_total": 17.02
+          },
+          {
+            "name": "Treasury",
+            "revenue": 36173886,
+            "pct_of_total": 23.96
+          },
+          {
+            "name": "Digital",
+            "revenue": 12849296,
+            "pct_of_total": 8.51
+          },
+          {
+            "name": "Overseas",
+            "revenue": 7015044,
+            "pct_of_total": 4.65
+          }
+        ],
+        "by_product": [],
+        "by_geography": [],
+        "extraction_notes": "Segment information was extracted from Note 40.1 (Segment details with respect to business activities) for the nine months period ended September 30, 2026, using the 'Total income / (loss)' row.",
+        "source_pages": [
+          16,
+          41,
+          49,
+          50,
+          52,
+          54,
+          63,
+          89,
+          94,
+          99,
+          100,
+          102
+        ],
+        "report_type": "Quarterly"
+      }
+    },
+    "BAPL": {
+      "status": "no_revenue_notes_found",
+      "message": "Skipped: no_revenue_notes_found",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=288362",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-11-02",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T18:19:52",
+      "data": null
+    },
+    "BATA": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=287992",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-10-30",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T18:19:57",
+      "data": {
+        "symbol": "BATA",
+        "company_name": "Bata Pakistan Limited",
+        "as_of_date": "2026-09-30",
+        "period_label": "9M-2026",
+        "currency_unit": "PKR in thousands",
+        "total_revenue": 14340450,
+        "by_segment": [
+          {
+            "name": "Retail",
+            "revenue": 11782556,
+            "pct_of_total": 82.16
+          },
+          {
+            "name": "Wholesale",
+            "revenue": 1526179,
+            "pct_of_total": 10.64
+          },
+          {
+            "name": "Export",
+            "revenue": 1169085,
+            "pct_of_total": 8.15
+          },
+          {
+            "name": "Others",
+            "revenue": 46464,
+            "pct_of_total": 0.32
+          }
+        ],
+        "by_product": [],
+        "by_geography": [],
+        "extraction_notes": "Extracted from Note 18 'Segment Reporting' for the nine-month period ended September 30, 2026. Total revenue is 14,340,450 (in '000).",
+        "source_pages": [
+          20
+        ],
+        "report_type": "Quarterly"
+      }
+    },
+    "BAHL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=287652",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-10-29",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T18:19:44",
+      "data": {
+        "symbol": "BAHL",
+        "company_name": "Bank Al-Habib Limited",
+        "as_of_date": "2026-09-30",
+        "period_label": "9M-2026",
+        "currency_unit": "PKR in thousands",
+        "total_revenue": 286893987,
+        "by_segment": [
+          {
+            "name": "Corporate",
+            "value": null,
+            "revenue": 39965527,
+            "pct_of_total": 13.93
+          },
+          {
+            "name": "Treasury",
+            "value": null,
+            "revenue": 176279782,
+            "pct_of_total": 61.44
+          },
+          {
+            "name": "Retail",
+            "value": null,
+            "revenue": 22420859,
+            "pct_of_total": 7.82
+          },
+          {
+            "name": "Islamic",
+            "value": null,
+            "revenue": 45124863,
+            "pct_of_total": 15.73
+          },
+          {
+            "name": "Overseas",
+            "value": null,
+            "revenue": 2502990,
+            "pct_of_total": 0.87
+          },
+          {
+            "name": "Retail brokerage",
+            "value": null,
+            "revenue": 300389,
+            "pct_of_total": 0.1
+          },
+          {
+            "name": "Asset management",
+            "value": null,
+            "revenue": 2178748,
+            "pct_of_total": 0.76
+          },
+          {
+            "name": "Currency exchange",
+            "value": null,
+            "revenue": 435327,
+            "pct_of_total": 0.15
+          }
+        ],
+        "by_product": [],
+        "by_geography": [],
+        "extraction_notes": "Total revenue calculated as total income before expenses from the segment information note (Note 38 of consolidated accounts), summing Mark-up / return / profit and Non mark-up / return / interest income for the nine months ended 30 September 2026. Segment figures exclude inter-segment net revenue.",
+        "source_pages": [
+          7,
+          15,
+          36,
+          37,
+          43,
+          44,
+          46,
+          58,
+          89,
+          96,
+          97,
+          99
+        ],
+        "report_type": "Quarterly"
+      }
+    },
+    "BBFL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=288148",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-10-30",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T18:20:08",
+      "data": {
+        "symbol": "BBFL",
+        "company_name": "Bibojee Services Limited",
+        "as_of_date": "2026-09-30",
+        "period_label": "Q1-2026",
+        "currency_unit": "Rupees",
+        "total_revenue": 4071616489,
+        "by_segment": [],
+        "by_product": [],
+        "by_geography": [],
+        "extraction_notes": "Total net sales obtained from Note 9 (Sales) and the Statement of Profit or Loss for the period ended September 30, 2026. Detailed breakdowns by segment, product, or geography were not disclosed in the provided report excerpt.",
+        "source_pages": [
+          11,
+          17
+        ],
+        "report_type": "Quarterly"
+      }
+    },
+    "BCML": {
+      "status": "no_2026_pdf_found",
+      "message": "No 2026 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-29T18:20:21",
+      "data": null
+    },
+    "BECO": {
+      "status": "no_revenue_notes_found",
+      "message": "Skipped: no_revenue_notes_found",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=287713",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-10-29",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T18:20:23",
+      "data": null
+    },
+    "BELA": {
+      "status": "no_revenue_notes_found",
+      "message": "Skipped: no_revenue_notes_found",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=288662",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-11-05",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T18:20:27",
+      "data": null
+    },
+    "BERG": {
+      "status": "no_revenue_notes_found",
+      "message": "Skipped: no_revenue_notes_found",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=288280",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-10-30",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T18:20:34",
+      "data": null
+    },
+    "BCL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=275046",
+        "report_type": "Quarterly",
+        "period": "2026-03-31",
+        "posting_date": "2026-04-23",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T18:20:09",
+      "data": {
+        "symbol": "BCL",
+        "company_name": "Bolan Castings Limited",
+        "as_of_date": "2026-03-31",
+        "period_label": "9M-2026",
+        "currency_unit": "Rupees",
+        "total_revenue": 1177586298,
+        "by_segment": [],
+        "by_product": [],
+        "by_geography": [],
+        "extraction_notes": "Total revenue extracted from Note 16 for the nine months period ended March 31, 2026. Detailed segment, product, and geographic breakdown were not disclosed in the provided excerpt.",
+        "source_pages": [
+          6
+        ],
+        "report_type": "Quarterly"
+      }
+    },
+    "BFAGRO": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=288150",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-10-30",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T18:20:40",
+      "data": {
+        "symbol": "BFAGRO",
+        "company_name": "Barkat Frisian Agro Limited",
+        "as_of_date": "2026-09-30",
+        "period_label": "Q1-2027",
+        "currency_unit": "PKR",
+        "total_revenue": 2274106895,
+        "by_segment": [],
+        "by_product": [],
+        "by_geography": [
+          {
+            "name": "Export",
+            "revenue": 634616149,
+            "pct_of_total": 27.91
+          },
+          {
+            "name": "Local",
+            "revenue": 1639490746,
+            "pct_of_total": 72.09
+          }
+        ],
+        "extraction_notes": "Extracted from Note 11 (Sales - net) for the three months period ended September 30, 2026. Local sales is reported net of sales tax amounting to PKR 292,843,763 (Gross local sales: PKR 1,932,334,510 less sales tax PKR 292,843,763 = Net local sales PKR 1,639,490,746).",
+        "source_pages": [
+          4,
+          5,
+          12,
+          19,
+          24,
+          31
+        ],
+        "report_type": "Quarterly"
+      }
+    },
+    "BFBIO": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=288025",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-10-30",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T18:20:40",
+      "data": {
+        "symbol": "BFBIO",
+        "company_name": "BF Biosciences Limited",
+        "as_of_date": "2026-09-30",
+        "period_label": "Q1-2026",
+        "currency_unit": "Rupees",
+        "total_revenue": 2783886116,
+        "by_segment": [],
+        "by_product": [],
+        "by_geography": [
+          {
+            "name": "Local",
+            "revenue": 3059467973,
+            "pct_of_total": 99.53
+          },
+          {
+            "name": "Export",
+            "revenue": 14425821,
+            "pct_of_total": 0.47
+          }
+        ],
+        "extraction_notes": "Extracted from Note 11 (Revenue - net) for the period ended 30 September 2026, using gross sales figures for Local and Export before deductions since product and segment breakdowns were not separately quantified.",
+        "source_pages": [
+          12,
+          18
+        ],
+        "report_type": "Quarterly"
+      }
+    },
+    "BFMOD": {
+      "status": "no_revenue_notes_found",
+      "message": "Skipped: no_revenue_notes_found",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=288293",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-10-30",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T18:20:53",
+      "data": null
+    },
+    "BGL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=287949",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-10-30",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T18:20:57",
+      "data": {
+        "symbol": "BGL",
+        "company_name": "Baluchistan Glass Limited",
+        "as_of_date": "2026-09-30",
+        "period_label": "Q1-2026",
+        "currency_unit": "PKR in thousands",
+        "total_revenue": 0,
+        "by_segment": [],
+        "by_product": [],
+        "by_geography": [],
+        "extraction_notes": "Operations remained suspended during the quarter ended September 30, 2026, resulting in zero net revenue as explicitly disclosed in Note 8 and the Directors' Review.",
+        "source_pages": [
+          4,
+          9,
+          13,
+          15
+        ],
+        "report_type": "Quarterly"
+      }
+    },
+    "BIFO": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=287057",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-10-27",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T18:21:12",
+      "data": {
+        "symbol": "BIFO",
+        "company_name": "Biafo Industries Limited",
+        "as_of_date": "2026-09-30",
+        "period_label": "Q1-2026",
+        "currency_unit": "Rupees",
+        "total_revenue": 1117653792,
+        "by_segment": [],
+        "by_product": [],
+        "by_geography": [
+          {
+            "name": "Local",
+            "revenue": 712778194,
+            "pct_of_total": 63.77
+          },
+          {
+            "name": "Export",
+            "revenue": 404875598,
+            "pct_of_total": 36.23
+          }
+        ],
+        "extraction_notes": "Revenue net total and geographic breakdown (Local vs Export) were extracted from the Three Months Ended 30 Sep 2026 column in the notes to the financial statements.",
+        "source_pages": [
+          16,
+          20
+        ],
+        "report_type": "Quarterly"
+      }
+    },
+    "BHAT": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=287838",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-10-30",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T18:21:01",
+      "data": {
+        "symbol": "BHAT",
+        "company_name": "Bhanero Textile Mills Limited",
+        "as_of_date": "2026-09-30",
+        "period_label": "Q1-2026",
+        "currency_unit": "Rupees",
+        "total_revenue": 9476325161,
+        "by_segment": [
+          {
+            "name": "Spinning",
+            "revenue": 7181329511,
+            "pct_of_total": 75.78
+          },
+          {
+            "name": "Weaving",
+            "revenue": 2294995650,
+            "pct_of_total": 24.22
+          }
+        ],
+        "by_product": [],
+        "by_geography": [],
+        "extraction_notes": "Extracted from Note 10 'SEGMENT REPORTING' for the period ended September 30, 2026. Revenue from external customers represents net external revenue for Spinning and Weaving segments.",
+        "source_pages": [
+          12
+        ],
+        "report_type": "Quarterly"
+      }
+    },
+    "BILF": {
+      "status": "no_2026_pdf_found",
+      "message": "No 2026 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-29T18:21:18",
+      "data": null
+    },
+    "BIPLS": {
+      "status": "no_2026_pdf_found",
+      "message": "No 2026 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-29T18:21:18",
+      "data": null
+    },
+    "BLUEX": {
+      "status": "no_revenue_notes_found",
+      "message": "Skipped: no_revenue_notes_found",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=288843",
+        "report_type": "Annual",
+        "period": "2026",
+        "posting_date": "2026-11-10",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T18:21:19",
+      "data": null
+    },
+    "BIPL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=287848",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-10-30",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T18:21:18",
+      "data": {
+        "symbol": "BIPL",
+        "company_name": "BankIslami Pakistan Limited",
+        "as_of_date": "2026-09-30",
+        "period_label": "9M-2026",
+        "currency_unit": "PKR in thousands",
+        "total_revenue": 31919623,
+        "by_segment": [
+          {
+            "name": "Trading & Sales",
+            "revenue": -10061,
+            "pct_of_total": -0.03
+          },
+          {
+            "name": "Retail Banking",
+            "revenue": 29610526,
+            "pct_of_total": 92.77
+          },
+          {
+            "name": "Commercial Banking",
+            "revenue": 1606437,
+            "pct_of_total": 5.03
+          },
+          {
+            "name": "Support Centre",
+            "revenue": 712721,
+            "pct_of_total": 2.23
+          }
+        ],
+        "by_product": [],
+        "by_geography": [],
+        "extraction_notes": "Total revenue corresponds to 'Total Income' from the Unconsolidated Profit and Loss Account for the Nine Months Ended September 30, 2026. Segment breakdown is derived from Note 37 (Segment Information with respect to Business Activities) for the period ended September 30, 2026.",
+        "source_pages": [
+          19,
+          46,
+          52,
+          53,
+          55,
+          61,
+          89,
+          96,
+          97,
+          99
+        ],
+        "report_type": "Quarterly"
+      }
+    },
+    "BML": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=276649",
+        "report_type": "Quarterly",
+        "period": "2026-03-31",
+        "posting_date": "2026-05-05",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T18:21:25",
+      "data": {
+        "symbol": "BML",
+        "company_name": "Bank Makramah Limited",
+        "as_of_date": "2026-03-31",
+        "period_label": "Q1-2026",
+        "currency_unit": "PKR in thousands",
+        "total_revenue": 460706,
+        "by_segment": [
+          {
+            "name": "Corporate, SME & Commercial",
+            "revenue": 208180,
+            "pct_of_total": 45.19
+          },
+          {
+            "name": "Treasury",
+            "revenue": 401539,
+            "pct_of_total": 87.16
+          },
+          {
+            "name": "Retail Banking",
+            "revenue": 1209061,
+            "pct_of_total": 262.44
+          },
+          {
+            "name": "Others",
+            "revenue": -1358074,
+            "pct_of_total": -294.78
+          }
+        ],
+        "by_product": [],
+        "by_geography": [
+          {
+            "name": "Local",
+            "revenue": 460706,
+            "pct_of_total": 100.0
+          }
+        ],
+        "extraction_notes": "Total revenue is taken as 'Total income' from the Unconsolidated Condensed Interim Statement of Profit and Loss Account for the quarter ended March 31, 2026. Segment revenue breakdown uses 'Total income' figures from Note 38.1 (Segment details with respect to business activities). Geographic information is based on Note 38.1.1 stating the bank does not have operations outside Pakistan.",
+        "source_pages": [
+          21,
+          40,
+          46,
+          47,
+          50,
+          53,
+          59,
+          78,
+          84,
+          85,
+          88,
+          91
+        ],
+        "report_type": "Quarterly"
+      }
+    },
+    "BNL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=288230",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-10-30",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T18:21:33",
+      "data": {
+        "symbol": "BNL",
+        "company_name": "Bunny's Limited",
+        "as_of_date": "2026-09-30",
+        "period_label": "Q1-2026",
+        "currency_unit": "Rupees",
+        "total_revenue": 2017723839,
+        "by_segment": [],
+        "by_product": [],
+        "by_geography": [],
+        "extraction_notes": "Total net revenue is extracted from the condensed interim statement of profit or loss for the quarter ended September 30, 2026. Detailed breakdowns by segment, product, or geography were not disclosed in this excerpt.",
+        "source_pages": [
+          9
+        ],
+        "report_type": "Quarterly"
+      }
+    },
+    "BNWM": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=286995",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-10-27",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T18:21:38",
+      "data": {
+        "symbol": "BNWM",
+        "company_name": "Bannu Woollen Mills Limited",
+        "as_of_date": "2026-09-30",
+        "period_label": "Q1-2026",
+        "currency_unit": "PKR in thousands",
+        "total_revenue": 103684,
+        "by_segment": [],
+        "by_product": [],
+        "by_geography": [],
+        "extraction_notes": "Extracted net sales for the quarter ended September 30, 2026. Segment, product, and geographic breakdowns are not disclosed in the provided excerpt.",
+        "source_pages": [
+          8
+        ],
+        "report_type": "Quarterly"
+      }
+    },
+    "BOK": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=288174",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-10-30",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T18:21:45",
+      "data": {
+        "symbol": "BOK",
+        "company_name": "The Bank of Khyber",
+        "as_of_date": "2026-09-30",
+        "period_label": "9M-2026",
+        "currency_unit": "PKR in thousands",
+        "total_revenue": 14278617,
+        "by_segment": [
+          {
+            "name": "Corporate Finance",
+            "revenue": 2018536,
+            "pct_of_total": 14.14
+          },
+          {
+            "name": "Trading and Sales",
+            "revenue": 8282701,
+            "pct_of_total": 58.01
+          },
+          {
+            "name": "Retail Banking",
+            "revenue": 1149889,
+            "pct_of_total": 8.05
+          },
+          {
+            "name": "Commercial Banking",
+            "revenue": 2827491,
+            "pct_of_total": 19.8
+          }
+        ],
+        "by_product": [],
+        "by_geography": [
+          {
+            "name": "Pakistan",
+            "revenue": 14278617,
+            "pct_of_total": 100.0
+          }
+        ],
+        "extraction_notes": "Extracted total income (revenue) and business/geographical segment details from Note 35 (Segment Information) for the nine-month period ended September 30, 2026.",
+        "source_pages": [
+          11,
+          36,
+          41,
+          42,
+          43,
+          46,
+          55,
+          81,
+          82,
+          87,
+          88,
+          89
+        ],
+        "report_type": "Quarterly"
+      }
+    },
+    "BPBL": {
+      "status": "no_2026_pdf_found",
+      "message": "No 2026 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-29T18:21:53",
+      "data": null
+    },
+    "BOP": {
+      "status": "no_revenue_notes_found",
+      "message": "Skipped: no_revenue_notes_found",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=287419",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-10-28",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T18:21:52",
+      "data": null
+    },
+    "BROT": {
+      "status": "no_2026_pdf_found",
+      "message": "No 2026 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-29T18:21:57",
+      "data": null
+    },
+    "BRR": {
+      "status": "no_2026_pdf_found",
+      "message": "No 2026 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-29T18:21:57",
+      "data": null
+    },
+    "BRRG": {
+      "status": "no_revenue_notes_found",
+      "message": "Skipped: no_revenue_notes_found",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=275253",
+        "report_type": "Quarterly",
+        "period": "2026-03-31",
+        "posting_date": "2026-04-27",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T18:21:58",
+      "data": null
+    },
+    "BPL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=288214",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-10-30",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T18:21:53",
+      "data": {
+        "symbol": "BPL",
+        "company_name": "BPL",
+        "as_of_date": "2026-09-30",
+        "period_label": "Q1-2026",
+        "currency_unit": "PKR in thousands",
+        "total_revenue": 3297073,
+        "by_segment": [],
+        "by_product": [],
+        "by_geography": [],
+        "extraction_notes": "Total net sales of 3,297,073 thousand reported for the three months period ended September 30, 2026. No detailed breakdown by segment, product, or geography was disclosed in the provided excerpt.",
+        "source_pages": [
+          9,
+          19
+        ],
+        "report_type": "Quarterly"
+      }
+    },
+    "BTL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=287845",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-10-30",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T18:22:02",
+      "data": {
+        "symbol": "BTL",
+        "company_name": "Blessed Textiles Limited",
+        "as_of_date": "2026-09-30",
+        "period_label": "Q1-2026",
+        "currency_unit": "Rupees",
+        "total_revenue": 9100554358,
+        "by_segment": [
+          {
+            "name": "Spinning",
+            "revenue": 7480058871,
+            "pct_of_total": 82.2
+          },
+          {
+            "name": "Weaving",
+            "revenue": 1620495487,
+            "pct_of_total": 17.8
+          }
+        ],
+        "by_product": [
+          {
+            "name": "Yarn",
+            "revenue": 7480058871,
+            "pct_of_total": 82.2
+          },
+          {
+            "name": "Fabric",
+            "revenue": 1620495487,
+            "pct_of_total": 17.8
+          }
+        ],
+        "by_geography": [],
+        "extraction_notes": "Revenue from contracts with customers and segment reporting notes were used to extract Q1 2026 figures (three months period ended September 30, 2026).",
+        "source_pages": [
+          7,
+          14,
+          15
+        ],
+        "report_type": "Quarterly"
+      }
+    },
+    "BUXL": {
+      "status": "no_revenue_notes_found",
+      "message": "Skipped: no_revenue_notes_found",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=288024",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-10-30",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T18:22:06",
+      "data": null
+    },
+    "BWCL": {
+      "status": "no_revenue_notes_found",
+      "message": "Skipped: no_revenue_notes_found",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=288359",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-11-02",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T18:22:08",
+      "data": null
+    },
+    "BYCO": {
+      "status": "no_2026_pdf_found",
+      "message": "No 2026 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-29T18:22:13",
+      "data": null
+    },
+    "CASH": {
+      "status": "no_2026_pdf_found",
+      "message": "No 2026 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-29T18:22:13",
+      "data": null
+    },
+    "BWHL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=274444",
+        "report_type": "Quarterly",
+        "period": "2026-03-31",
+        "posting_date": "2026-04-20",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T18:22:11",
+      "data": {
+        "symbol": "BWHL",
+        "company_name": "Baluchistan Wheels Limited",
+        "as_of_date": "2026-03-31",
+        "period_label": "9M-2026",
+        "currency_unit": "PKR in thousands",
+        "total_revenue": 2154203,
+        "by_segment": [],
+        "by_product": [
+          {
+            "name": "Scrap sales",
+            "revenue": 86651,
+            "pct_of_total": 4.02
+          }
+        ],
+        "by_geography": [
+          {
+            "name": "Local",
+            "revenue": 2154203,
+            "pct_of_total": 100.0
+          }
+        ],
+        "extraction_notes": "Extracted from Note 14 (Turnover - Net) for the nine months ended March 31, 2026. Local sales include scrap sales of Rs. 86.651 million as per note 14.1.",
+        "source_pages": [
+          19
+        ],
+        "report_type": "Quarterly"
+      }
+    },
+    "CECL": {
+      "status": "no_2026_pdf_found",
+      "message": "No 2026 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-29T18:22:21",
+      "data": null
+    },
+    "CENI": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=287963",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-10-30",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T18:22:22",
+      "data": {
+        "symbol": "CENI",
+        "company_name": "CENI",
+        "as_of_date": "2026-09-30",
+        "period_label": "9M-2026",
+        "currency_unit": "Rupees",
+        "total_revenue": 1343721084,
+        "by_segment": [
+          {
+            "name": "Fire and property damage",
+            "revenue": 22437745,
+            "pct_of_total": 4.59
+          },
+          {
+            "name": "Marine, aviation and transport",
+            "revenue": 74587981,
+            "pct_of_total": 15.25
+          },
+          {
+            "name": "Motor",
+            "revenue": 170850022,
+            "pct_of_total": 34.94
+          },
+          {
+            "name": "Accident & Health",
+            "revenue": 214300585,
+            "pct_of_total": 43.82
+          },
+          {
+            "name": "Miscellaneous",
+            "revenue": 6836243,
+            "pct_of_total": 1.4
+          }
+        ],
+        "by_product": [],
+        "by_geography": [],
+        "extraction_notes": "Extracted Net Insurance Premium from Note 20 for the nine months period ended September 30, 2026, and segment breakdown details from Note 28.",
+        "source_pages": [
+          22,
+          28,
+          30,
+          48
+        ],
+        "report_type": "Quarterly"
+      }
+    },
+    "CCM": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=287201",
+        "report_type": "Annual",
+        "period": "2026",
+        "posting_date": "2026-10-28",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T18:22:14",
+      "data": {
+        "symbol": "CCM",
+        "company_name": "The Crescent Cotton Mills Limited",
+        "as_of_date": "2026-06-30",
+        "period_label": "FY2026",
+        "currency_unit": "PKR in thousands",
+        "total_revenue": 6132227,
+        "by_segment": [],
+        "by_product": [
+          {
+            "name": "Yarn",
+            "revenue": 5501377,
+            "pct_of_total": 89.71
+          },
+          {
+            "name": "Home textiles",
+            "revenue": 920378,
+            "pct_of_total": 15.01
+          },
+          {
+            "name": "Raw materials",
+            "revenue": 42476,
+            "pct_of_total": 0.69
+          },
+          {
+            "name": "Waste",
+            "revenue": 60929,
+            "pct_of_total": 0.99
+          }
+        ],
+        "by_geography": [
+          {
+            "name": "Local sales",
+            "revenue": 5529797,
+            "pct_of_total": 90.18
+          },
+          {
+            "name": "Export sales",
+            "revenue": 598111,
+            "pct_of_total": 9.75
+          }
+        ],
+        "extraction_notes": "Extracted from Note 30 (Revenue) of the consolidated financial statements for the year ended 30 June 2026 (Page 141). Total revenue includes local sales, export sales, and export rebate.",
+        "source_pages": [
+          48,
+          73,
+          76,
+          110,
+          137,
+          141
+        ],
+        "report_type": "Annual"
+      }
+    },
+    "CFL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=288131",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-10-30",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T18:22:40",
+      "data": {
+        "symbol": "CFL",
+        "company_name": "CFL",
+        "as_of_date": "2026-09-30",
+        "period_label": "Q1-2026",
+        "currency_unit": "Rupees",
+        "total_revenue": 1173588170,
+        "by_segment": [],
+        "by_product": [],
+        "by_geography": [],
+        "extraction_notes": "Total net sales extracted from the Condensed Interim Statement of Profit or Loss for the quarter ended September 30, 2026. Detailed breakdowns by segment, product, or geography were not provided in this excerpt.",
+        "source_pages": [
+          6
+        ],
+        "report_type": "Quarterly"
+      }
+    },
+    "CHAS": {
+      "status": "no_2026_pdf_found",
+      "message": "No 2026 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-29T18:22:51",
+      "data": null
+    },
+    "CHBL": {
+      "status": "extraction_error",
+      "message": "Non-PDF response from https://financials.psx.com.pk/lib/DownloadPDF.php?id=288693",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=288693",
+        "report_type": "Annual",
+        "period": "2026",
+        "posting_date": "2026-11-05",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T18:22:52",
+      "data": null
+    },
+    "CEPB": {
+      "status": "extraction_error",
+      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=287981",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-10-30",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T18:22:32",
+      "data": null
+    },
+    "CJPL": {
+      "status": "no_revenue_notes_found",
+      "message": "Skipped: no_revenue_notes_found",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=287067",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-10-27",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T18:23:11",
+      "data": null
+    },
+    "CLOV": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=288259",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-10-30",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T18:23:17",
+      "data": {
+        "symbol": "CLOV",
+        "company_name": "Clover Pakistan Limited",
+        "as_of_date": "2026-09-30",
+        "period_label": "Q1-2026",
+        "currency_unit": "PKR in thousands",
+        "total_revenue": 3354368,
+        "by_segment": [],
+        "by_product": [
+          {
+            "name": "Sale of goods",
+            "revenue": 2664092,
+            "pct_of_total": 79.42
+          },
+          {
+            "name": "Services",
+            "revenue": 869991,
+            "pct_of_total": 25.94
+          }
+        ],
+        "by_geography": [],
+        "extraction_notes": "Extracted from Note 23 (Revenue - net) for the three months period ended September 30, 2026. Gross revenues of Sale of goods (2,664,092) and Services (869,991) total 3,534,083, less deductions of 179,715 yield net revenue of 3,354,368. Percentages are calculated based on net total revenue.",
+        "source_pages": [
+          9,
+          22
+        ],
+        "report_type": "Quarterly"
+      }
+    },
+    "CHCC": {
+      "status": "extraction_error",
+      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=287895",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-10-30",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T18:22:58",
+      "data": null
+    },
+    "CNERGY": {
+      "status": "extraction_error",
+      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=287870",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-10-30",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T18:23:40",
+      "data": null
+    },
+    "CLVL": {
+      "status": "extraction_error",
+      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=287744",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-10-29",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T18:23:40",
       "data": null
     }
   }
