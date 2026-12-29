@@ -1,12 +1,1585 @@
 {
   "schema_version": "1.0",
   "target_year": "2026",
-  "updated_at": "",
+  "updated_at": "2026-12-29T15:19:16",
   "summary": {
     "target_year": "2026",
-    "total_stocks": 0,
-    "completed": 0,
-    "failed_or_pending": 0
+    "total_stocks": 60,
+    "completed": 25,
+    "failed_or_pending": 35
   },
-  "stocks": {}
+  "stocks": {
+    "AABS": {
+      "status": "no_2026_pdf_found",
+      "message": "No 2026 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-29T15:13:49",
+      "data": null
+    },
+    "AAL": {
+      "status": "no_2026_pdf_found",
+      "message": "No 2026 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-29T15:13:51",
+      "data": null
+    },
+    "786": {
+      "status": "no_revenue_notes_found",
+      "message": "Skipped: no_revenue_notes_found",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=287833",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-10-30",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:13:49",
+      "data": null
+    },
+    "AASM": {
+      "status": "scanned_pdf",
+      "message": "Skipped: scanned_pdf",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=288032",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-10-30",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:13:53",
+      "data": null
+    },
+    "AATM": {
+      "status": "scanned_pdf",
+      "message": "Skipped: scanned_pdf",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=288340",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-11-02",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:13:57",
+      "data": null
+    },
+    "ABL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=288114",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-10-30",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:13:58",
+      "data": {
+        "symbol": "ABL",
+        "company_name": "Allied Bank Limited",
+        "as_of_date": "2026-09-30",
+        "period_label": "9M-2026",
+        "currency_unit": "Rupees in \u2018000",
+        "total_revenue": 102916258,
+        "by_segment": [
+          {
+            "name": "Corporate & Investment Banking",
+            "revenue": 5676999,
+            "pct_of_total": 5.52
+          },
+          {
+            "name": "Commercial & Retail Banking",
+            "revenue": 79107038,
+            "pct_of_total": 76.87
+          },
+          {
+            "name": "Trading & Sale (Treasury)",
+            "revenue": 11313435,
+            "pct_of_total": 11.0
+          },
+          {
+            "name": "Islamic Banking",
+            "revenue": 12274961,
+            "pct_of_total": 11.93
+          },
+          {
+            "name": "Others",
+            "revenue": -5456175,
+            "pct_of_total": -5.3
+          }
+        ],
+        "by_product": [],
+        "by_geography": [],
+        "extraction_notes": "Total revenue and segment breakdown extracted from Note 38.1 (Segment Details with respect to Business Activities) for the nine months ended September 30, 2026, representing Total Income.",
+        "source_pages": [
+          20,
+          44,
+          45,
+          51,
+          52,
+          55,
+          58,
+          64,
+          88,
+          95,
+          96,
+          99
+        ],
+        "report_type": "Quarterly"
+      }
+    },
+    "ACPL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=288250",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-10-30",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:14:08",
+      "data": {
+        "symbol": "ACPL",
+        "company_name": "Attock Cement Pakistan Limited",
+        "as_of_date": "2026-09-30",
+        "period_label": "Q1-2026",
+        "currency_unit": "PKR in thousands",
+        "total_revenue": 10543454,
+        "by_segment": [],
+        "by_product": [],
+        "by_geography": [
+          {
+            "name": "Local",
+            "revenue": 5302547,
+            "pct_of_total": 50.29
+          },
+          {
+            "name": "Export",
+            "revenue": 5240907,
+            "pct_of_total": 49.71
+          }
+        ],
+        "extraction_notes": "Extracted from Note 8 (Revenue from contracts with customers) for the quarter ended September 30, 2026. Local net revenue is after deducting sales tax, federal excise duty, and rebates/discounts from gross local sales.",
+        "source_pages": [
+          8,
+          12,
+          13
+        ],
+        "report_type": "Quarterly"
+      }
+    },
+    "ADAMS": {
+      "status": "no_2026_pdf_found",
+      "message": "No 2026 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-29T15:14:17",
+      "data": null
+    },
+    "ABOT": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=287822",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-10-30",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:14:05",
+      "data": {
+        "symbol": "ABOT",
+        "company_name": "Abbott Laboratories (Pakistan) Limited",
+        "as_of_date": "2026-09-30",
+        "period_label": "9M-2026",
+        "currency_unit": "Rupees in \u2018000",
+        "total_revenue": 58656293,
+        "by_segment": [
+          {
+            "name": "Pharmaceutical",
+            "revenue": 41596107,
+            "pct_of_total": 70.92
+          },
+          {
+            "name": "Nutritional",
+            "revenue": 11428825,
+            "pct_of_total": 19.48
+          },
+          {
+            "name": "Diagnostic",
+            "revenue": 4164948,
+            "pct_of_total": 7.1
+          },
+          {
+            "name": "Others",
+            "revenue": 1466414,
+            "pct_of_total": 2.5
+          }
+        ],
+        "by_product": [],
+        "by_geography": [
+          {
+            "name": "Pakistan",
+            "revenue": 57135984,
+            "pct_of_total": 97.41
+          },
+          {
+            "name": "Afghanistan",
+            "revenue": 167593,
+            "pct_of_total": 0.29
+          },
+          {
+            "name": "Sri lanka",
+            "revenue": 6751,
+            "pct_of_total": 0.01
+          },
+          {
+            "name": "Bangladesh",
+            "revenue": 35692,
+            "pct_of_total": 0.06
+          },
+          {
+            "name": "Switzerland",
+            "revenue": 1310272,
+            "pct_of_total": 2.23
+          }
+        ],
+        "extraction_notes": "Extracted from Note 19.1 (Segment wise operating results for nine months ended September 30, 2026) and Note 19.4 (Geographical information for nine months ended September 30, 2026).",
+        "source_pages": [
+          7,
+          17,
+          18
+        ],
+        "report_type": "Quarterly"
+      }
+    },
+    "ADOS": {
+      "status": "no_2026_pdf_found",
+      "message": "No 2026 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-29T15:14:23",
+      "data": null
+    },
+    "ADMM": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=287817",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-10-30",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:14:21",
+      "data": {
+        "symbol": "ADMM",
+        "company_name": "Artistic Denim Mills Limited",
+        "as_of_date": "2026-09-30",
+        "period_label": "Q1-2026",
+        "currency_unit": "PKR in thousands",
+        "total_revenue": 4104549,
+        "by_segment": [],
+        "by_product": [],
+        "by_geography": [],
+        "extraction_notes": "Total net turnover/sales is explicitly stated as Rs. 4,104,549 thousand for the quarter ended September 30, 2026. Detailed breakdowns by segment, product, or geography were not disclosed in the provided excerpt.",
+        "source_pages": [
+          4,
+          7
+        ],
+        "report_type": "Quarterly"
+      }
+    },
+    "AEL": {
+      "status": "no_2026_pdf_found",
+      "message": "No 2026 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-29T15:14:25",
+      "data": null
+    },
+    "AGHA": {
+      "status": "no_2026_pdf_found",
+      "message": "No 2026 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-29T15:14:28",
+      "data": null
+    },
+    "AGIL": {
+      "status": "no_revenue_notes_found",
+      "message": "Skipped: no_revenue_notes_found",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=287852",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-10-30",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:14:29",
+      "data": null
+    },
+    "AGL": {
+      "status": "no_revenue_notes_found",
+      "message": "Skipped: no_revenue_notes_found",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=287864",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-10-30",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:14:35",
+      "data": null
+    },
+    "AGIC": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=290273",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-11-27",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:14:28",
+      "data": {
+        "symbol": "AGIC",
+        "company_name": "Askari General Insurance Company Limited",
+        "as_of_date": "2026-09-30",
+        "period_label": "9M-2026",
+        "currency_unit": "PKR in thousands",
+        "total_revenue": 3670680,
+        "by_segment": [
+          {
+            "name": "Fire and property damage",
+            "revenue": 345741,
+            "pct_of_total": 9.42
+          },
+          {
+            "name": "Marine, aviation and transport",
+            "revenue": 70140,
+            "pct_of_total": 1.91
+          },
+          {
+            "name": "Motor",
+            "revenue": 1074664,
+            "pct_of_total": 29.28
+          },
+          {
+            "name": "Accident and health",
+            "revenue": 1923588,
+            "pct_of_total": 52.41
+          },
+          {
+            "name": "Miscellaneous",
+            "revenue": 256547,
+            "pct_of_total": 6.99
+          }
+        ],
+        "by_product": [],
+        "by_geography": [],
+        "extraction_notes": "Extracted Net Insurance Premium figures for the nine months ended 30 September 2026 from Note 27.1 (Segment Information) of the unconsolidated financial statements. Percentages of total are calculated against total net insurance premium of 3,670,680 thousand.",
+        "source_pages": [
+          10,
+          28,
+          35,
+          38,
+          56,
+          63,
+          84
+        ],
+        "report_type": "Quarterly"
+      }
+    },
+    "AGSML": {
+      "status": "scanned_pdf",
+      "message": "Skipped: scanned_pdf",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=291427",
+        "report_type": "Annual",
+        "period": "2026",
+        "posting_date": "2026-12-22",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:14:51",
+      "data": null
+    },
+    "AGP": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=288076",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-10-30",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:14:41",
+      "data": {
+        "symbol": "AGP",
+        "company_name": "AGP Limited",
+        "as_of_date": "2026-09-30",
+        "period_label": "9M-2026",
+        "currency_unit": "PKR in thousands",
+        "total_revenue": 13369005,
+        "by_segment": [],
+        "by_product": [],
+        "by_geography": [
+          {
+            "name": "Export",
+            "revenue": 1370323,
+            "pct_of_total": 10.25
+          },
+          {
+            "name": "Local",
+            "revenue": 11998682,
+            "pct_of_total": 89.75
+          }
+        ],
+        "extraction_notes": "Total revenue extracted from the unconsolidated condensed interim statement of profit or loss for the nine months ended 30 September 2026. Geographic breakdown calculated using the export revenue percentage (10.25%) disclosed in Note on Information about Operating Segments.",
+        "source_pages": [
+          12,
+          25,
+          29
+        ],
+        "report_type": "Quarterly"
+      }
+    },
+    "AGTL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=275720",
+        "report_type": "Quarterly",
+        "period": "2026-03-31",
+        "posting_date": "2026-04-29",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:14:56",
+      "data": {
+        "symbol": "AGTL",
+        "company_name": "Al-Ghazi Tractors Limited",
+        "as_of_date": "2026-03-31",
+        "period_label": "Q1-2026",
+        "currency_unit": "Rupees in thousand",
+        "total_revenue": 7027739,
+        "by_segment": [],
+        "by_product": [
+          {
+            "name": "Tractors",
+            "revenue": 8324704,
+            "pct_of_total": 98.59
+          },
+          {
+            "name": "Trading goods and others",
+            "revenue": 118977,
+            "pct_of_total": 1.41
+          }
+        ],
+        "by_geography": [],
+        "extraction_notes": "Extracted from Note 7 'Revenue from contracts with customers' for the period ended March 31, 2026. Gross revenue before commission, discounts, and sales tax was used for product line breakdown as net revenue breakdown by product was not separately provided in the notes.",
+        "source_pages": [
+          5,
+          8
+        ],
+        "report_type": "Quarterly"
+      }
+    },
+    "AHL": {
+      "status": "no_revenue_notes_found",
+      "message": "Skipped: no_revenue_notes_found",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=287555",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-10-29",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:15:03",
+      "data": null
+    },
+    "AHCL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=288220",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-10-30",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:14:59",
+      "data": {
+        "symbol": "AHCL",
+        "company_name": "Arif Habib Corporation Limited",
+        "as_of_date": "2026-09-30",
+        "period_label": "Q1-2026",
+        "currency_unit": "PKR in thousands",
+        "total_revenue": null,
+        "by_segment": [],
+        "by_product": [],
+        "by_geography": [],
+        "extraction_notes": "The financial report excerpt discusses reportable segments (Capital Market Operations, Brokerage, Energy Development, and Others) in Note 15, but does not disclose numerical revenue figures for these segments or total revenue for the 2026 period in the provided text.",
+        "source_pages": [
+          45
+        ],
+        "report_type": "Quarterly"
+      }
+    },
+    "AHTM": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=287839",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-10-30",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:15:07",
+      "data": {
+        "symbol": "AHTM",
+        "company_name": "Ahmad Hassan Textile Mills Limited",
+        "as_of_date": "2026-09-30",
+        "period_label": "Q1-2026",
+        "currency_unit": "Rupees",
+        "total_revenue": 1408174505,
+        "by_segment": [],
+        "by_product": [],
+        "by_geography": [],
+        "extraction_notes": "Total revenue from contracts with customers for the quarter ended September 30, 2026 is extracted from the Condensed Interim Statement of Profit or Loss. Segment, product, and geographic breakdowns are not disclosed in the provided excerpt.",
+        "source_pages": [
+          7
+        ],
+        "report_type": "Quarterly"
+      }
+    },
+    "AICL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=288118",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-10-30",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:15:07",
+      "data": {
+        "symbol": "AICL",
+        "company_name": "Adamjee Insurance Company Limited",
+        "as_of_date": "2026-09-30",
+        "period_label": "9M-2026",
+        "currency_unit": "Rupees in thousand",
+        "total_revenue": 54939266,
+        "by_segment": [
+          {
+            "name": "Fire and property damage",
+            "revenue": 17388883,
+            "pct_of_total": 31.65
+          },
+          {
+            "name": "Marine, aviation and transport",
+            "revenue": 2985790,
+            "pct_of_total": 5.44
+          },
+          {
+            "name": "Motor",
+            "revenue": 4247852,
+            "pct_of_total": 7.73
+          },
+          {
+            "name": "Health",
+            "revenue": 27258645,
+            "pct_of_total": 49.62
+          },
+          {
+            "name": "Miscellaneous",
+            "revenue": 3057096,
+            "pct_of_total": 5.56
+          }
+        ],
+        "by_product": [],
+        "by_geography": [
+          {
+            "name": "Inside Pakistan",
+            "revenue": 29202438,
+            "pct_of_total": 53.15
+          },
+          {
+            "name": "Outside Pakistan",
+            "revenue": 25736828,
+            "pct_of_total": 46.85
+          }
+        ],
+        "extraction_notes": "Data extracted from the segment information note for the Nine Months Ended 30 September 2026 (Gross Written Premium / Revenue breakdown).",
+        "source_pages": [
+          12,
+          28,
+          33,
+          34,
+          56,
+          62,
+          63,
+          83
+        ],
+        "report_type": "Quarterly"
+      }
+    },
+    "AIRLINK": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=287305",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-10-28",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:15:17",
+      "data": {
+        "symbol": "AIRLINK",
+        "company_name": "AIR LINK COMMUNICATION LIMITED",
+        "as_of_date": "2026-09-30",
+        "period_label": "9M-2026",
+        "currency_unit": "Rupees",
+        "total_revenue": 15366895429,
+        "by_segment": [],
+        "by_product": [
+          {
+            "name": "Sale of goods",
+            "revenue": 15353804383,
+            "pct_0f_total": null
+          },
+          {
+            "name": "Service income",
+            "revenue": 13091046,
+            "pct_of_total": null
+          }
+        ],
+        "by_geography": [
+          {
+            "name": "Local",
+            "revenue": 15366895429,
+            "pct_of_total": 100.0
+          }
+        ],
+        "extraction_notes": "Extracted from Note 13 (Unconsolidated Statement of Profit or Loss and related notes for the period ended September 30, 2026). Net revenue is 15,366,895,429 Rupees, derived from gross sales of local goods and service income minus sales tax and discounts.",
+        "source_pages": [
+          10,
+          23,
+          29,
+          30,
+          34,
+          36,
+          50,
+          51,
+          57,
+          61
+        ],
+        "report_type": "Quarterly"
+      }
+    },
+    "AKDCL": {
+      "status": "no_2026_pdf_found",
+      "message": "No 2026 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-29T15:15:29",
+      "data": null
+    },
+    "AKBL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=287560",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-10-29",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:15:24",
+      "data": {
+        "symbol": "AKBL",
+        "company_name": "Askari Bank Limited",
+        "as_of_date": "2026-09-30",
+        "period_label": "9M-2026",
+        "currency_unit": "PKR in thousands",
+        "total_revenue": 89024693,
+        "by_segment": [
+          {
+            "name": "Branch banking",
+            "revenue": 30055020,
+            "pct_of_total": 33.76
+          },
+          {
+            "name": "Corporate banking",
+            "revenue": 11487535,
+            "pct_of_total": 12.9
+          },
+          {
+            "name": "Consumer banking",
+            "revenue": 19973109,
+            "pct_of_total": 22.44
+          },
+          {
+            "name": "Islamic banking",
+            "revenue": 2050205,
+            "pct_of_total": 2.3
+          },
+          {
+            "name": "Foreign banking",
+            "revenue": 19660034,
+            "pct_of_total": 22.08
+          },
+          {
+            "name": "Head Office operations",
+            "revenue": 715142,
+            "pct_of_total": 0.8
+          },
+          {
+            "name": "Others",
+            "revenue": 5083648,
+            "pct_of_total": 5.71
+          }
+        ],
+        "by_product": [],
+        "by_geography": [],
+        "extraction_notes": "Extracted from Note 37.1 (Segment details with respect to business activities) for the nine-month period ended September 30, 2026. Total revenue corresponds to the 'Total income' row of the Statement of Profit and Loss account segment analysis.",
+        "source_pages": [
+          13,
+          33,
+          39,
+          41,
+          50,
+          69,
+          75,
+          77
+        ],
+        "report_type": "Quarterly"
+      }
+    },
+    "AKDSL": {
+      "status": "scanned_pdf",
+      "message": "Skipped: scanned_pdf",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=288208",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-10-30",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:15:36",
+      "data": null
+    },
+    "AKGL": {
+      "status": "scanned_pdf",
+      "message": "Skipped: scanned_pdf",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=288440",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-11-02",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:15:43",
+      "data": null
+    },
+    "AKZO": {
+      "status": "no_2026_pdf_found",
+      "message": "No 2026 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-29T15:15:47",
+      "data": null
+    },
+    "AKDHL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=288019",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-10-30",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:15:32",
+      "data": {
+        "symbol": "AKDHL",
+        "company_name": "AKD Hospitality Limited",
+        "as_of_date": "2026-09-30",
+        "period_label": "Q1-2026",
+        "currency_unit": "PKR",
+        "total_revenue": 750000,
+        "by_segment": [],
+        "by_product": [],
+        "by_geography": [],
+        "extraction_notes": "Total revenue from contracts with customers is reported as 750,000 Rupees for the quarter ended September 30, 2026. No breakdowns by segment, product, or geography were disclosed in the provided financial report excerpt.",
+        "source_pages": [
+          10
+        ],
+        "report_type": "Quarterly"
+      }
+    },
+    "ALAC": {
+      "status": "no_revenue_notes_found",
+      "message": "Skipped: no_revenue_notes_found",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=290288",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-11-27",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:15:49",
+      "data": null
+    },
+    "ALNRS": {
+      "status": "no_2026_pdf_found",
+      "message": "No 2026 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-29T15:15:54",
+      "data": null
+    },
+    "ALQT": {
+      "status": "no_2026_pdf_found",
+      "message": "No 2026 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-29T15:15:56",
+      "data": null
+    },
+    "ALTN": {
+      "status": "no_revenue_notes_found",
+      "message": "Skipped: no_revenue_notes_found",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=287892",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-10-30",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:15:57",
+      "data": null
+    },
+    "ALIFE": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=287835",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-10-30",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:15:49",
+      "data": {
+        "symbol": "ALIFE",
+        "company_name": "Adamjee Life Assurance Company Limited",
+        "as_of_date": "2026-09-30",
+        "period_label": "9M-2026",
+        "currency_unit": "Rupees in '000",
+        "total_revenue": 21837832,
+        "by_segment": [],
+        "by_product": [
+          {
+            "name": "Regular Premium / Contributions individual policies - first year",
+            "revenue": 2548404,
+            "pct_of_total": 11.67
+          },
+          {
+            "name": "Regular Premium / Contributions individual policies - second year renewal",
+            "revenue": 2321900,
+            "pct_of_total": 10.63
+          },
+          {
+            "name": "Regular Premium / Contributions individual policies - subsequent years renewal",
+            "revenue": 5366851,
+            "pct_of_total": 24.58
+          },
+          {
+            "name": "Single premium / contributions individual policies",
+            "revenue": 11268790,
+            "pct_of_total": 51.6
+          },
+          {
+            "name": "Group policies / contracts without cash values",
+            "revenue": 1063361,
+            "pct_of_total": 4.87
+          }
+        ],
+        "by_geography": [],
+        "extraction_notes": "Extracted from Note 19 'Net Premium / Contribution Revenue' for the nine months ended September 30, 2026. Total revenue represents Net premiums / contributions of 21,837,832 thousand rupees. Product breakdown reflects gross premium components prior to reinsurance cessions and experience refunds, as detailed segment net figures were not provided.",
+        "source_pages": [
+          9,
+          32
+        ],
+        "report_type": "Quarterly"
+      }
+    },
+    "AMTEX": {
+      "status": "no_revenue_notes_found",
+      "message": "Skipped: no_revenue_notes_found",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=288192",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-10-30",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:16:35",
+      "data": null
+    },
+    "AMBL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=287520",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-10-29",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:16:02",
+      "data": {
+        "symbol": "AMBL",
+        "company_name": "Al-Baraka Bank (Pakistan) Limited",
+        "as_of_date": "2026-09-30",
+        "period_label": "9M-2026",
+        "currency_unit": "Rupees",
+        "total_revenue": null,
+        "by_segment": [],
+        "by_product": [],
+        "by_geography": [],
+        "extraction_notes": "The provided financial report excerpt is an interim profit and loss statement for a bank (markup/return/interest earned and non-markup income). It does not disclose revenue breakdowns by segment, product, or geography for the 2026 period.",
+        "source_pages": [
+          7
+        ],
+        "report_type": "Quarterly"
+      }
+    },
+    "ANSM": {
+      "status": "no_2026_pdf_found",
+      "message": "No 2026 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-29T15:16:44",
+      "data": null
+    },
+    "ANTM": {
+      "status": "scanned_pdf",
+      "message": "Skipped: scanned_pdf",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=288203",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-10-30",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:16:46",
+      "data": null
+    },
+    "APL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=287510",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-10-29",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:16:51",
+      "data": {
+        "symbol": "APL",
+        "company_name": "Attock Petroleum Limited",
+        "as_of_date": "2026-09-30",
+        "period_label": "Q1-2026",
+        "currency_unit": "Rupees ('000)",
+        "total_revenue": 164696807,
+        "by_segment": [],
+        "by_product": [
+          {
+            "name": "Premier Motor Gasoline",
+            "revenue": 74405482,
+            "pct_of_total": 45.18
+          },
+          {
+            "name": "High Speed Diesel",
+            "revenue": 51716181,
+            "pct_of_total": 31.39
+          },
+          {
+            "name": "Furnace Fuel Oil",
+            "revenue": 21030943,
+            "pct_of_total": 12.77
+          },
+          {
+            "name": "Jet Petroleum",
+            "revenue": 9702193,
+            "pct_of_total": 5.89
+          },
+          {
+            "name": "Bitumen",
+            "revenue": 1298095,
+            "pct_of_total": 0.79
+          },
+          {
+            "name": "Others",
+            "revenue": 6543913,
+            "pct_of_total": 3.97
+          }
+        ],
+        "by_geography": [],
+        "extraction_notes": "Extracted from Note 25 (Segment Reporting) for the three month period ended September 30, 2026.",
+        "source_pages": [
+          31
+        ],
+        "report_type": "Quarterly"
+      }
+    },
+    "APOT": {
+      "status": "no_2026_pdf_found",
+      "message": "No 2026 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-29T15:17:01",
+      "data": null
+    },
+    "ANL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=287163",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-10-28",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:16:39",
+      "data": {
+        "symbol": "ANL",
+        "company_name": "Azgard Nine Limited",
+        "as_of_date": "2026-09-30",
+        "period_label": "Q1-2026",
+        "currency_unit": "Rupees",
+        "total_revenue": 10108028446,
+        "by_segment": [
+          {
+            "name": "Spinning segment",
+            "revenue": 500824841,
+            "pct_of_total": 4.96
+          },
+          {
+            "name": "Weaving segment",
+            "revenue": 2361605970,
+            "pct_of_total": 23.36
+          },
+          {
+            "name": "Garment segment",
+            "revenue": 7245597635,
+            "pct_of_total": 71.68
+          }
+        ],
+        "by_product": [],
+        "by_geography": [
+          {
+            "name": "Asia",
+            "revenue": 172487523,
+            "pct_of_total": 1.71
+          },
+          {
+            "name": "Europe",
+            "revenue": 7093132266,
+            "pct_of_total": 70.17
+          },
+          {
+            "name": "North America",
+            "revenue": 374106865,
+            "pct_of_total": 3.7
+          },
+          {
+            "name": "South America",
+            "revenue": 0,
+            "pct_of_total": 0.0
+          },
+          {
+            "name": "Africa",
+            "revenue": 6849312,
+            "pct_of_total": 0.07
+          },
+          {
+            "name": "Other countries",
+            "revenue": 1985820335,
+            "pct_of_total": 19.65
+          },
+          {
+            "name": "Pakistan",
+            "revenue": 475632145,
+            "pct_of_total": 4.71
+          }
+        ],
+        "extraction_notes": "Extracted from Note 8 (Segment information) for the period ended September 30, 2026. Segment revenues use external revenue figures. Geographical revenue splits are extracted from Note 8.1.6.",
+        "source_pages": [
+          9,
+          16,
+          17
+        ],
+        "report_type": "Quarterly"
+      }
+    },
+    "ARM": {
+      "status": "no_2026_pdf_found",
+      "message": "No 2026 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-29T15:17:03",
+      "data": null
+    },
+    "ARCTM": {
+      "status": "scanned_pdf",
+      "message": "Skipped: scanned_pdf",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=287995",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-10-30",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:17:02",
+      "data": null
+    },
+    "ARMG": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=287575",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-10-29",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:17:04",
+      "data": {
+        "symbol": "ARMG",
+        "company_name": "ARL Medi-Group Limited",
+        "as_of_date": "2026-09-30",
+        "period_label": "Q1-2026",
+        "currency_unit": "Rupees",
+        "total_revenue": 2132193,
+        "by_segment": [],
+        "by_product": [],
+        "by_geography": [],
+        "extraction_notes": "Revenue - net for the quarter ended September 30, 2026 is disclosed as 2,132,193 Rupees. No detailed breakdown by segment, product, or geography is provided in the financial report excerpt.",
+        "source_pages": [
+          6,
+          27
+        ],
+        "report_type": "Quarterly"
+      }
+    },
+    "ARPAK": {
+      "status": "scanned_pdf",
+      "message": "Skipped: scanned_pdf",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=287502",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-10-29",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:17:09",
+      "data": null
+    },
+    "ARUJ": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=288434",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-11-02",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:17:15",
+      "data": {
+        "symbol": "ARUJ",
+        "company_name": "Aruj Industries Ltd.",
+        "as_of_date": "2026-09-30",
+        "period_label": "Q1-2026",
+        "currency_unit": "Rupees",
+        "total_revenue": 0,
+        "by_segment": [],
+        "by_product": [],
+        "by_geography": [],
+        "extraction_notes": "Sales - net is reported as nil (-) for the period ended September 30, 2026. No segment, product, or geographic revenue breakdown is disclosed in the provided financial report excerpt.",
+        "source_pages": [
+          5
+        ],
+        "report_type": "Quarterly"
+      }
+    },
+    "ARPL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=290510",
+        "report_type": "Annual",
+        "period": "2026",
+        "posting_date": "2026-12-02",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:17:12",
+      "data": {
+        "symbol": "ARPL",
+        "company_name": "Archroma Pakistan Limited",
+        "as_of_date": "2026-09-30",
+        "period_label": "FY2026",
+        "currency_unit": "PKR in thousands",
+        "total_revenue": 29971688,
+        "by_segment": [
+          {
+            "name": "Textile Effect (TE)",
+            "revenue": 26803032,
+            "pct_of_total": 89.43
+          },
+          {
+            "name": "Packaging Technologies (PT)",
+            "revenue": 3168656,
+            "pct_of_total": 10.57
+          }
+        ],
+        "by_product": [],
+        "by_geography": [
+          {
+            "name": "Local",
+            "revenue": 23839156,
+            "pct_of_total": 79.54
+          },
+          {
+            "name": "Export",
+            "revenue": 6133532,
+            "pct_of_total": 20.46
+          }
+        ],
+        "extraction_notes": "Extracted net revenue (Sales - net) from Note 24 and Note 35 (Segment Information & Geographical information) for the year ended 30 September 2026. Local net revenue was derived by proportioning gross sales per geography against total net sales.",
+        "source_pages": [
+          96,
+          97,
+          105,
+          108,
+          114,
+          117,
+          121,
+          127,
+          128,
+          130
+        ],
+        "report_type": "Annual"
+      }
+    },
+    "ASC": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=276467",
+        "report_type": "Quarterly",
+        "period": "2026-03-31",
+        "posting_date": "2026-04-30",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:17:25",
+      "data": {
+        "symbol": "ASC",
+        "company_name": "Al Shaheer Corporation Limited",
+        "as_of_date": "2026-03-31",
+        "period_label": "9M-2026",
+        "currency_unit": "PKR",
+        "total_revenue": null,
+        "by_segment": [],
+        "by_product": [],
+        "by_geography": [],
+        "extraction_notes": "The financial report excerpt for the nine months ended 31st March 2026 provides qualitative information about operations, regulatory investigations, and going concern issues, but does not disclose numerical figures or tables for revenue breakdown by segment, product, or geography.",
+        "source_pages": [
+          15
+        ],
+        "report_type": "Quarterly"
+      }
+    },
+    "ASHT": {
+      "status": "no_revenue_notes_found",
+      "message": "Skipped: no_revenue_notes_found",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=287872",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-10-30",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:17:29",
+      "data": null
+    },
+    "ASIC": {
+      "status": "scanned_pdf",
+      "message": "Skipped: scanned_pdf",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=287301",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-10-28",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:17:34",
+      "data": null
+    },
+    "ASLCPS": {
+      "status": "no_2026_pdf_found",
+      "message": "No 2026 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-29T15:17:39",
+      "data": null
+    },
+    "ASRL": {
+      "status": "no_2026_pdf_found",
+      "message": "No 2026 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-29T15:17:41",
+      "data": null
+    },
+    "ASTL": {
+      "status": "scanned_pdf",
+      "message": "Skipped: scanned_pdf",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=288342",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-11-02",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:17:42",
+      "data": null
+    },
+    "ASTM": {
+      "status": "scanned_pdf",
+      "message": "Skipped: scanned_pdf",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=287904",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-10-30",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:17:47",
+      "data": null
+    },
+    "ASL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=287991",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-10-30",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:17:35",
+      "data": {
+        "symbol": "ASL",
+        "company_name": "Amreli Steels Limited",
+        "as_of_date": "2026-09-30",
+        "period_label": "Q1-2026",
+        "currency_unit": "Rupees \u2018000",
+        "total_revenue": 18039273,
+        "by_segment": [],
+        "by_product": [],
+        "by_geography": [
+          {
+            "name": "Local",
+            "revenue": 15684840,
+            "pct_of_total": 86.95
+          },
+          {
+            "name": "Exports",
+            "revenue": 2354433,
+            "pct_of_total": 13.05
+          }
+        ],
+        "extraction_notes": "Extracted from Note 12 'REVENUE FROM CONTRACTS WITH CUSTOMERS' for the period ended September 30, 2026. Local revenue represents net sales after sales tax and rebates/discounts.",
+        "source_pages": [
+          11,
+          19
+        ],
+        "report_type": "Quarterly"
+      }
+    },
+    "ATBA": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=287920",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-10-30",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:17:51",
+      "data": {
+        "symbol": "ATBA",
+        "company_name": "Atlas Battery Limited",
+        "as_of_date": "2026-09-30",
+        "period_label": "Q1-2026",
+        "currency_unit": "Rupees in \u2018000",
+        "total_revenue": 8087603,
+        "by_segment": [],
+        "by_product": [],
+        "by_geography": [],
+        "extraction_notes": "Net sales of 8,087,603 (Rupees in '000) extracted for the quarter ended September 30, 2026. Detailed breakdowns by segment, product, or geography are not disclosed in this excerpt.",
+        "source_pages": [
+          11
+        ],
+        "report_type": "Quarterly"
+      }
+    },
+    "ATIL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=287938",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-10-30",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:17:55",
+      "data": {
+        "symbol": "ATIL",
+        "company_name": "Adamjee Life Assurance Company Limited / Adamjee Insurance",
+        "as_of_date": "2026-09-30",
+        "period_label": "9M-2026",
+        "currency_unit": "PKR in thousands",
+        "total_revenue": 6666324,
+        "by_segment": [],
+        "by_product": [],
+        "by_geography": [],
+        "extraction_notes": "Segment and geographic breakdowns for revenue are not explicitly disclosed with numeric values for 2026 in the provided excerpt, though segment categories (fire and property damage, marine, aviation and transport, motor, miscellaneous) are mentioned in text notes. Total gross premium written is 6,666,324 thousand PKR.",
+        "source_pages": [
+          6,
+          10,
+          24,
+          26,
+          43
+        ],
+        "report_type": "Quarterly"
+      }
+    },
+    "ATRL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=288061",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-10-30",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:18:36",
+      "data": {
+        "symbol": "ATRL",
+        "company_name": "Attock Refinery Limited",
+        "as_of_date": "2026-09-30",
+        "period_label": "Q1-2026",
+        "currency_unit": "Rs '000",
+        "total_revenue": 143816193,
+        "by_segment": [],
+        "by_product": [
+          {
+            "name": "High Speed Diesel",
+            "revenue": 74197440,
+            "pct_of_total": 51.59
+          },
+          {
+            "name": "Premier Motor Gasoline",
+            "revenue": 81883399,
+            "pct_of_total": 56.94
+          },
+          {
+            "name": "Jet Petroleum",
+            "revenue": 13839324,
+            "pct_of_total": 9.62
+          },
+          {
+            "name": "Furnace Fuel Oil",
+            "revenue": 18593545,
+            "pct_of_total": 12.93
+          },
+          {
+            "name": "Export sales FFO",
+            "revenue": 10124584,
+            "pct_of_total": 7.04
+          },
+          {
+            "name": "Others",
+            "revenue": 4006366,
+            "pct_of_total": 2.79
+          }
+        ],
+        "by_geography": [
+          {
+            "name": "Local sales",
+            "revenue": 192520074,
+            "pct_of_total": 133.87
+          },
+          {
+            "name": "Export sales",
+            "revenue": 10124584,
+            "pct_of_total": 7.04
+          }
+        ],
+        "extraction_notes": "Extracted from ATRL un-consolidated financial statements for the first quarter ended September 30, 2026 (Note 18 for Gross Sales and Note 25 for Operating Segment product breakdown). Total revenue reflects net sales (gross sales of 202,644,658 minus taxes, duties, levies and price differential of 58,828,465).",
+        "source_pages": [
+          10,
+          25,
+          27,
+          36,
+          52,
+          55
+        ],
+        "report_type": "Quarterly"
+      }
+    },
+    "ATLH": {
+      "status": "extraction_error",
+      "message": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=288171",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-10-30",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-29T15:17:58",
+      "data": null
+    }
+  }
 }
