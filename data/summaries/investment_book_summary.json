@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-30T07:34:31.879763+00:00",
-  "total_companies": 291,
-  "hidden_asset_candidates": 89,
+  "updated_at_utc": "2026-12-30T15:34:48.700779+00:00",
+  "total_companies": 297,
+  "hidden_asset_candidates": 92,
   "items": [
     {
       "symbol": "FNBM",
@@ -1186,6 +1186,35 @@
       ]
     },
     {
+      "symbol": "UNITY",
+      "company_name": "Unity Foods Limited",
+      "sector": "Consumer Non-Cyclicals",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 8.24,
+      "market_cap_pkr_mln": 9958.38,
+      "long_term_inv_pkr_mln": 0.0,
+      "short_term_inv_pkr_mln": 8289.97,
+      "total_investments_pkr_mln": 8289.97,
+      "investments_to_mcap_pct": 83.25,
+      "is_hidden_asset_candidate": true,
+      "holdings_count": 2,
+      "top_holdings": [
+        {
+          "name": "Term deposit receipts - Islamic",
+          "psx_symbol": null,
+          "category": "term_deposit",
+          "value_pkr_mln": 6500.4
+        },
+        {
+          "name": "Mutual funds - conventional",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 1789.57
+        }
+      ]
+    },
+    {
       "symbol": "ALNRS",
       "company_name": "Al-Noor Sugar Mills Limited",
       "sector": "Consumer Non-Cyclicals",
@@ -1357,6 +1386,41 @@
           "psx_symbol": null,
           "category": "unlisted_equity",
           "value_pkr_mln": 1635.0
+        }
+      ]
+    },
+    {
+      "symbol": "UDLI",
+      "company_name": "UDL International Limited",
+      "sector": "MISCELLANEOUS",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 15.04,
+      "market_cap_pkr_mln": 549.29,
+      "long_term_inv_pkr_mln": 375.69,
+      "short_term_inv_pkr_mln": 59.06,
+      "total_investments_pkr_mln": 434.75,
+      "investments_to_mcap_pct": 79.15,
+      "is_hidden_asset_candidate": true,
+      "holdings_count": 20,
+      "top_holdings": [
+        {
+          "name": "Gillette Pakistan Limited",
+          "psx_symbol": "GLPL",
+          "category": "listed_equity",
+          "value_pkr_mln": 41.85
+        },
+        {
+          "name": "The Searle Company Limited",
+          "psx_symbol": "SEARL",
+          "category": "listed_equity",
+          "value_pkr_mln": 39.24
+        },
+        {
+          "name": "United Distributors (Pakistan) Limited",
+          "psx_symbol": "UDPL",
+          "category": "listed_equity",
+          "value_pkr_mln": 29.49
         }
       ]
     },
@@ -1992,6 +2056,41 @@
           "psx_symbol": null,
           "category": "term_deposit",
           "value_pkr_mln": 469.5
+        }
+      ]
+    },
+    {
+      "symbol": "UDPL",
+      "company_name": "Berger Paints Pakistan Limited",
+      "sector": "MISCELLANEOUS",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 92.81,
+      "market_cap_pkr_mln": 3161.35,
+      "long_term_inv_pkr_mln": 80.74,
+      "short_term_inv_pkr_mln": 1597.52,
+      "total_investments_pkr_mln": 1678.26,
+      "investments_to_mcap_pct": 53.09,
+      "is_hidden_asset_candidate": true,
+      "holdings_count": 12,
+      "top_holdings": [
+        {
+          "name": "UBL Al-Ameen Islamic Cash Plan",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 304.4
+        },
+        {
+          "name": "Meezan Rozana Amdani Fund",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 109.56
+        },
+        {
+          "name": "International Brands (Private) Limited",
+          "psx_symbol": null,
+          "category": "unlisted_equity",
+          "value_pkr_mln": 80.74
         }
       ]
     },
@@ -4027,6 +4126,41 @@
       ]
     },
     {
+      "symbol": "UNIC",
+      "company_name": "The United Insurance Company of Pakistan Limited",
+      "sector": "Financials",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 12.3,
+      "market_cap_pkr_mln": 5951.89,
+      "long_term_inv_pkr_mln": 841.55,
+      "short_term_inv_pkr_mln": 0.0,
+      "total_investments_pkr_mln": 841.55,
+      "investments_to_mcap_pct": 14.14,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 16,
+      "top_holdings": [
+        {
+          "name": "Pakistan investment bonds - 10 years",
+          "psx_symbol": null,
+          "category": "govt_securities",
+          "value_pkr_mln": 756.11
+        },
+        {
+          "name": "Al Meezan Soverign Fund",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 23.28
+        },
+        {
+          "name": "National Refinery Limited",
+          "psx_symbol": "NRL",
+          "category": "listed_equity",
+          "value_pkr_mln": 19.54
+        }
+      ]
+    },
+    {
       "symbol": "ISIL",
       "company_name": "Ismail Industries Limited",
       "sector": "FOOD & PERSONAL CARE PRODUCTS",
@@ -4702,6 +4836,35 @@
           "psx_symbol": "EFUL",
           "category": "listed_equity",
           "value_pkr_mln": 11.8
+        }
+      ]
+    },
+    {
+      "symbol": "ZAL",
+      "company_name": "Zarea Limited",
+      "sector": "TECHNOLOGY & COMMUNICATION",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 25.24,
+      "market_cap_pkr_mln": 8683.5,
+      "long_term_inv_pkr_mln": 0.0,
+      "short_term_inv_pkr_mln": 792.46,
+      "total_investments_pkr_mln": 792.46,
+      "investments_to_mcap_pct": 9.13,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 2,
+      "top_holdings": [
+        {
+          "name": "Investment in Shares",
+          "psx_symbol": null,
+          "category": "listed_equity",
+          "value_pkr_mln": 421.08
+        },
+        {
+          "name": "Investment in Mutual Funds",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 371.38
         }
       ]
     },
@@ -6357,6 +6520,35 @@
           "psx_symbol": null,
           "category": "mutual_fund",
           "value_pkr_mln": 0.01
+        }
+      ]
+    },
+    {
+      "symbol": "ZAHID",
+      "company_name": "Zahidjee Textile Mills Limited",
+      "sector": "Consumer Discretionary",
+      "is_financial_sector": false,
+      "period_label": "FY2025",
+      "spot_price_pkr": 61.0,
+      "market_cap_pkr_mln": 10849.75,
+      "long_term_inv_pkr_mln": 0.0,
+      "short_term_inv_pkr_mln": 225.47,
+      "total_investments_pkr_mln": 225.47,
+      "investments_to_mcap_pct": 2.08,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 2,
+      "top_holdings": [
+        {
+          "name": "Habib Metropolitan Bank Limited",
+          "psx_symbol": "HMB",
+          "category": "listed_equity",
+          "value_pkr_mln": 138.91
+        },
+        {
+          "name": "MCB Bank Limited",
+          "psx_symbol": "MCB",
+          "category": "listed_equity",
+          "value_pkr_mln": 19.98
         }
       ]
     },
