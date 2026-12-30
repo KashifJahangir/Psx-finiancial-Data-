@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-30T18:38:26.539212+00:00",
-  "as_of_date": "2026-12-30",
+  "updated_at_utc": "2026-12-30T21:45:00.985323+00:00",
+  "as_of_date": "2026-12-31",
   "local_prices": [
     {
       "code": "CEMENT_50KG",
@@ -100,8 +100,8 @@
     {
       "sector": "Oil & Gas E&P / OMCs",
       "signal": "NEUTRAL",
-      "key_spread": "Brent $85.0/bbl • HSD Rs 263.9/L",
-      "driver": "Natural Gas $2.74/MMBtu • Stable OMC inventory margins",
+      "key_spread": "Brent $85.1/bbl • HSD Rs 263.9/L",
+      "driver": "Natural Gas $2.76/MMBtu • Stable OMC inventory margins",
       "beneficiaries": [
         "OGDC",
         "PPL",
