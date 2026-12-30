@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
   "target_year": "2026",
-  "updated_at": "2026-12-29T18:24:28",
+  "updated_at": "2026-12-30T17:15:37",
   "summary": {
     "target_year": "2026",
-    "total_stocks": 113,
-    "completed": 48,
-    "failed_or_pending": 65
+    "total_stocks": 140,
+    "completed": 64,
+    "failed_or_pending": 76
   },
   "stocks": {
     "AABS": {
@@ -15,7 +15,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-29T18:19:30",
+      "updated_at": "2026-12-30T17:11:11",
       "data": null
     },
     "AAL": {
@@ -24,7 +24,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-29T18:19:30",
+      "updated_at": "2026-12-30T17:11:11",
       "data": null
     },
     "786": {
@@ -178,7 +178,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-29T18:19:31",
+      "updated_at": "2026-12-30T17:11:12",
       "data": null
     },
     "ABOT": {
@@ -264,7 +264,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-29T18:19:31",
+      "updated_at": "2026-12-30T17:11:13",
       "data": null
     },
     "ADMM": {
@@ -302,7 +302,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-29T18:19:32",
+      "updated_at": "2026-12-30T17:11:13",
       "data": null
     },
     "AGHA": {
@@ -311,7 +311,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-29T18:19:32",
+      "updated_at": "2026-12-30T17:11:14",
       "data": null
     },
     "AGIL": {
@@ -695,7 +695,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-29T18:19:32",
+      "updated_at": "2026-12-30T17:11:14",
       "data": null
     },
     "AKBL": {
@@ -801,7 +801,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-29T18:19:32",
+      "updated_at": "2026-12-30T17:11:15",
       "data": null
     },
     "AKDHL": {
@@ -851,7 +851,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-29T18:19:32",
+      "updated_at": "2026-12-30T17:11:15",
       "data": null
     },
     "ALQT": {
@@ -860,7 +860,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-29T18:19:32",
+      "updated_at": "2026-12-30T17:11:16",
       "data": null
     },
     "ALTN": {
@@ -978,7 +978,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-29T18:19:33",
+      "updated_at": "2026-12-30T17:11:17",
       "data": null
     },
     "ANTM": {
@@ -1059,7 +1059,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-29T18:19:33",
+      "updated_at": "2026-12-30T17:11:17",
       "data": null
     },
     "ANL": {
@@ -1150,7 +1150,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-29T18:19:33",
+      "updated_at": "2026-12-30T17:11:18",
       "data": null
     },
     "ARCTM": {
@@ -1355,7 +1355,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-29T18:19:33",
+      "updated_at": "2026-12-30T17:11:19",
       "data": null
     },
     "ASRL": {
@@ -1364,7 +1364,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-29T18:19:34",
+      "updated_at": "2026-12-30T17:11:20",
       "data": null
     },
     "ASTL": {
@@ -1615,7 +1615,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-29T18:19:40",
+      "updated_at": "2026-12-30T17:11:20",
       "data": null
     },
     "AYTM": {
@@ -1624,7 +1624,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-29T18:19:40",
+      "updated_at": "2026-12-30T17:11:21",
       "data": null
     },
     "AWTX": {
@@ -1646,7 +1646,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-29T18:19:43",
+      "updated_at": "2026-12-30T17:11:21",
       "data": null
     },
     "BAFL": {
@@ -1904,7 +1904,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-29T18:20:21",
+      "updated_at": "2026-12-30T17:11:23",
       "data": null
     },
     "BECO": {
@@ -2187,7 +2187,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-29T18:21:18",
+      "updated_at": "2026-12-30T17:11:23",
       "data": null
     },
     "BIPLS": {
@@ -2196,7 +2196,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-29T18:21:18",
+      "updated_at": "2026-12-30T17:11:24",
       "data": null
     },
     "BLUEX": {
@@ -2464,7 +2464,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-29T18:21:53",
+      "updated_at": "2026-12-30T17:11:25",
       "data": null
     },
     "BOP": {
@@ -2486,7 +2486,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-29T18:21:57",
+      "updated_at": "2026-12-30T17:11:25",
       "data": null
     },
     "BRR": {
@@ -2495,7 +2495,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-29T18:21:57",
+      "updated_at": "2026-12-30T17:11:26",
       "data": null
     },
     "BRRG": {
@@ -2624,7 +2624,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-29T18:22:13",
+      "updated_at": "2026-12-30T17:11:26",
       "data": null
     },
     "CASH": {
@@ -2633,7 +2633,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-29T18:22:13",
+      "updated_at": "2026-12-30T17:11:28",
       "data": null
     },
     "BWHL": {
@@ -2682,7 +2682,7 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-29T18:22:21",
+      "updated_at": "2026-12-30T17:11:28",
       "data": null
     },
     "CENI": {
@@ -2841,12 +2841,12 @@
       "psx_report_meta": {
         "pdf_url": ""
       },
-      "updated_at": "2026-12-29T18:22:51",
+      "updated_at": "2026-12-30T17:11:29",
       "data": null
     },
     "CHBL": {
-      "status": "extraction_error",
-      "message": "Non-PDF response from https://financials.psx.com.pk/lib/DownloadPDF.php?id=288693",
+      "status": "completed",
+      "message": "OK",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=288693",
         "report_type": "Annual",
@@ -2854,12 +2854,27 @@
         "posting_date": "2026-11-05",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-29T18:22:52",
-      "data": null
+      "updated_at": "2026-12-30T17:11:30",
+      "data": {
+        "symbol": "CHBL",
+        "company_name": "Chenab Limited",
+        "as_of_date": "2026-06-30",
+        "period_label": "FY2026",
+        "currency_unit": "PKR in millions",
+        "total_revenue": null,
+        "by_segment": [],
+        "by_product": [],
+        "by_geography": [],
+        "extraction_notes": "The provided financial report excerpt for the year ended June 30, 2026, contains general information, company background, and details regarding the scheme of arrangement and winding-up proceedings, but does not disclose revenue figures, segment reporting, product-wise breakdowns, or geographical splits.",
+        "source_pages": [
+          37
+        ],
+        "report_type": "Annual"
+      }
     },
     "CEPB": {
-      "status": "extraction_error",
-      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+      "status": "completed",
+      "message": "OK",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=287981",
         "report_type": "Quarterly",
@@ -2867,8 +2882,30 @@
         "posting_date": "2026-10-30",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-29T18:22:32",
-      "data": null
+      "updated_at": "2026-12-30T17:11:29",
+      "data": {
+        "symbol": "CEPB",
+        "company_name": "Century Paper & Board Mills Limited",
+        "as_of_date": "2026-09-30",
+        "period_label": "Q1-2026",
+        "currency_unit": "Rupees in thousands",
+        "total_revenue": 9716816,
+        "by_segment": [
+          {
+            "name": "Single reportable segment",
+            "revenue": 9716816,
+            "pct_of_total": 100.0
+          }
+        ],
+        "by_product": [],
+        "by_geography": [],
+        "extraction_notes": "Total net turnover of 9,716,816 thousand rupees for the quarter ended September 30, 2026 was obtained from Note 20 and the Profit or Loss statement. Note 30 states the company operates on the basis of a single reportable segment. No product or geographical breakdowns were disclosed in the provided excerpt.",
+        "source_pages": [
+          9,
+          26
+        ],
+        "report_type": "Quarterly"
+      }
     },
     "CJPL": {
       "status": "no_revenue_notes_found",
@@ -2924,8 +2961,8 @@
       }
     },
     "CHCC": {
-      "status": "extraction_error",
-      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+      "status": "completed",
+      "message": "OK",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=287895",
         "report_type": "Quarterly",
@@ -2933,12 +2970,39 @@
         "posting_date": "2026-10-30",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-29T18:22:58",
-      "data": null
+      "updated_at": "2026-12-30T17:11:40",
+      "data": {
+        "symbol": "CHCC",
+        "company_name": "Cherat Cement Company Limited",
+        "as_of_date": "2026-09-30",
+        "period_label": "Q1-2026",
+        "currency_unit": "Rupees in \u2018000",
+        "total_revenue": 10508849,
+        "by_segment": [],
+        "by_product": [],
+        "by_geography": [
+          {
+            "name": "Export",
+            "revenue": 0,
+            "pct_of_total": 0.0
+          },
+          {
+            "name": "Local",
+            "revenue": 10508849,
+            "pct_of_total": 100.0
+          }
+        ],
+        "extraction_notes": "Total net turnover is obtained from Note 9 and the Statement of Profit or Loss for the period ended 30 September 2026. Note 9 explicitly states export sales are Nil for the period due to continued closure of the Afghan border, implying 100% of revenue is local.",
+        "source_pages": [
+          7,
+          13
+        ],
+        "report_type": "Quarterly"
+      }
     },
     "CNERGY": {
       "status": "extraction_error",
-      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+      "message": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=287870",
         "report_type": "Quarterly",
@@ -2946,12 +3010,12 @@
         "posting_date": "2026-10-30",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-29T18:23:40",
+      "updated_at": "2026-12-30T17:11:50",
       "data": null
     },
     "CLVL": {
-      "status": "extraction_error",
-      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+      "status": "completed",
+      "message": "OK",
       "psx_report_meta": {
         "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=287744",
         "report_type": "Quarterly",
@@ -2959,7 +3023,778 @@
         "posting_date": "2026-10-29",
         "source": "financials.psx.com.pk"
       },
-      "updated_at": "2026-12-29T18:23:40",
+      "updated_at": "2026-12-30T17:11:41",
+      "data": {
+        "symbol": "CLVL",
+        "company_name": "Cordoba Logistics & Ventures Limited",
+        "as_of_date": null,
+        "period_label": null,
+        "currency_unit": null,
+        "total_revenue": null,
+        "by_segment": [],
+        "by_product": [],
+        "by_geography": [],
+        "extraction_notes": "No numeric 2026 revenue figures, segment breakdowns, product lines, or geographic splits were disclosed in the provided financial report excerpt.",
+        "source_pages": [
+          44,
+          46
+        ],
+        "report_type": "Quarterly"
+      }
+    },
+    "COLG": {
+      "status": "extraction_error",
+      "message": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=287978",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-10-30",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-30T17:11:52",
+      "data": null
+    },
+    "CPAL": {
+      "status": "no_2026_pdf_found",
+      "message": "No 2026 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-30T17:13:04",
+      "data": null
+    },
+    "CPPL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=287873",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-10-30",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-30T17:13:05",
+      "data": {
+        "symbol": "CPPL",
+        "company_name": "Cherat Packaging Limited",
+        "as_of_date": "2026-09-30",
+        "period_label": "9M-2026",
+        "currency_unit": "Rupees in \u2018000",
+        "total_revenue": 4357191,
+        "by_segment": [
+          {
+            "name": "Bags Manufacturing Division",
+            "revenue": 1545893,
+            "pct_of_total": 35.48
+          },
+          {
+            "name": "Flexible Packaging Division",
+            "revenue": 2811298,
+            "pct_of_total": 64.52
+          }
+        ],
+        "by_product": [],
+        "by_geography": [
+          {
+            "name": "Export",
+            "revenue": 1030,
+            "pct_of_total": 0.02
+          },
+          {
+            "name": "Local",
+            "revenue": 4356161,
+            "pct_of_total": 99.98
+          }
+        ],
+        "extraction_notes": "Total revenue and segment breakdown extracted from Note 12.1 (Segment analysis and reconciliation) for the period ended 30 September 2026. Export sales of Rs. 1.03 million extracted from Note 8 (Turnover - net), with Local sales derived as the balancing figure from total turnover.",
+        "source_pages": [
+          6,
+          11,
+          12
+        ],
+        "report_type": "Quarterly"
+      }
+    },
+    "CRTM": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=288166",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-10-30",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-30T17:13:21",
+      "data": {
+        "symbol": "CRTM",
+        "company_name": "Crescent Textile Mills Limited",
+        "as_of_date": "2026-09-30",
+        "period_label": "Q1-2026",
+        "currency_unit": "Rupees in '000",
+        "total_revenue": 2086640,
+        "by_segment": [
+          {
+            "name": "Spinning",
+            "revenue": 1175773,
+            "pct_of_total": 56.35
+          },
+          {
+            "name": "Weaving",
+            "revenue": 889775,
+            "pct_of_total": 42.64
+          },
+          {
+            "name": "Processing & Home Textile",
+            "revenue": 21092,
+            "pct_of_total": 1.01
+          }
+        ],
+        "by_product": [
+          {
+            "name": "Yarn",
+            "revenue": 2477850,
+            "pct_of_total": null
+          },
+          {
+            "name": "Fabric",
+            "revenue": 58144,
+            "pct_of_total": null
+          },
+          {
+            "name": "Made ups",
+            "revenue": 266762,
+            "pct_of_total": null
+          },
+          {
+            "name": "Processing income",
+            "revenue": 386122,
+            "pct_of_total": null
+          },
+          {
+            "name": "Weaving income",
+            "revenue": 0,
+            "pct_of_total": null
+          },
+          {
+            "name": "Waste",
+            "revenue": 0,
+            "pct_of_total": null
+          }
+        ],
+        "by_geography": [
+          {
+            "name": "Europe",
+            "revenue": 43741,
+            "pct_of_total": 2.09
+          },
+          {
+            "name": "America",
+            "revenue": 0,
+            "pct_of_total": 0.0
+          },
+          {
+            "name": "Asia, Africa and Australia",
+            "revenue": 0,
+            "pct_of_total": 0.0
+          },
+          {
+            "name": "Pakistan",
+            "revenue": 2042899,
+            "pct_of_total": 97.91
+          }
+        ],
+        "extraction_notes": "Revenue figures extracted from Note 9 (Segment Information), Note 9.3 (Products), and Note 9.4 (Geographical Information) for the 1st Quarter ended September 30, 2026. External segment revenues sum to 2,086,640.",
+        "source_pages": [
+          18,
+          20
+        ],
+        "report_type": "Quarterly"
+      }
+    },
+    "CSAP": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=287921",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-10-30",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-30T17:13:33",
+      "data": {
+        "symbol": "CSAP",
+        "company_name": "Confidence Steel And Engineering Company Limited",
+        "as_of_date": "2026-09-30",
+        "period_label": "Q1-2026",
+        "currency_unit": "PKR in thousands",
+        "total_revenue": 977174,
+        "by_segment": [
+          {
+            "name": "Steel segment",
+            "revenue": 977174,
+            "pct_of_total": 100.0
+          },
+          {
+            "name": "Energy segment",
+            "revenue": 0,
+            "pct_of_total": 0.0
+          },
+          {
+            "name": "IID segment",
+            "revenue": 0,
+            "pct_of_total": 0.0
+          },
+          {
+            "name": "Cotton segment",
+            "revenue": 0,
+            "pct_of_total": 0.0
+          },
+          {
+            "name": "Hadeed (Billet) segment",
+            "revenue": 0,
+            "pct_of_total": 0.0
+          }
+        ],
+        "by_product": [
+          {
+            "name": "Bare pipes",
+            "revenue": 943144,
+            "pct_of_total": 82.24
+          },
+          {
+            "name": "Pipe coating",
+            "revenue": 45221,
+            "pct_of_total": 3.94
+          },
+          {
+            "name": "Coated pipes",
+            "revenue": 86317,
+            "pct_of_total": 7.53
+          },
+          {
+            "name": "Others",
+            "revenue": 37264,
+            "pct_of_total": 3.25
+          },
+          {
+            "name": "Scrap / waste",
+            "revenue": 34859,
+            "pct_of_total": 3.04
+          }
+        ],
+        "by_geography": [
+          {
+            "name": "Local",
+            "revenue": 977174,
+            "pct_of_total": 100.0
+          },
+          {
+            "name": "Export",
+            "revenue": 0,
+            "pct_of_total": 0.0
+          }
+        ],
+        "extraction_notes": "Extracted from Note 18 (Sales) and Note 25/26 (Segment Reporting) for the period ended September 30, 2026. Total revenue represents net sales after deducting sales tax of Rs. 169,631 thousand from gross sales of Rs. 1,146,805 thousand. Geographic breakdown notes that all revenues were generated in Pakistan.",
+        "source_pages": [
+          33,
+          35,
+          36,
+          37,
+          55,
+          57,
+          58,
+          59
+        ],
+        "report_type": "Quarterly"
+      }
+    },
+    "CPHL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=288326",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-11-02",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-30T17:13:04",
+      "data": {
+        "symbol": "CPHL",
+        "company_name": "Citi Pharma Limited",
+        "as_of_date": "2026-09-30",
+        "period_label": "Q1-2026",
+        "currency_unit": "Rupees",
+        "total_revenue": 3514442888,
+        "by_segment": [
+          {
+            "name": "Pharmaceuticals",
+            "revenue": 3363459027,
+            "pct_of_total": 95.7
+          },
+          {
+            "name": "Veterinary",
+            "revenue": 150983861,
+            "pct_of_total": 4.3
+          }
+        ],
+        "by_product": [],
+        "by_geography": [
+          {
+            "name": "Local",
+            "revenue": 2348991890,
+            "pct_of_total": 66.84
+          },
+          {
+            "name": "Export",
+            "revenue": 1165450998,
+            "pct_of_total": 33.16
+          }
+        ],
+        "extraction_notes": "Total revenue and geography breakdown obtained from consolidated statement of profit or loss and note 18 (Sales - net, accounting for local sales minus sales tax plus export sales). Segment information obtained from note 21.1.",
+        "source_pages": [
+          11,
+          25,
+          33,
+          34
+        ],
+        "report_type": "Quarterly"
+      }
+    },
+    "CSM": {
+      "status": "no_2026_pdf_found",
+      "message": "No 2026 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-30T17:13:51",
+      "data": null
+    },
+    "CSIL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=287528",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-10-29",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-30T17:13:42",
+      "data": {
+        "symbol": "CSIL",
+        "company_name": "Crescent Star Insurance Limited",
+        "as_of_date": "2026-09-30",
+        "period_label": "9M-2026",
+        "currency_unit": "Rupees",
+        "total_revenue": 111106715,
+        "by_segment": [
+          {
+            "name": "Fire and property damage",
+            "revenue": 263102,
+            "pct_of_total": 0.24
+          },
+          {
+            "name": "Marine, aviation and transport",
+            "revenue": 6705089,
+            "pct_of_total": 6.03
+          },
+          {
+            "name": "Motor",
+            "revenue": 57271090,
+            "pct_of_total": 51.55
+          },
+          {
+            "name": "Accident & health",
+            "revenue": 0,
+            "pct_of_total": 0.0
+          },
+          {
+            "name": "Credit and suretyship",
+            "revenue": 2928418,
+            "pct_of_total": 2.64
+          },
+          {
+            "name": "Miscellaneous",
+            "revenue": 43939016,
+            "pct_of_total": 39.55
+          }
+        ],
+        "by_product": [],
+        "by_geography": [],
+        "extraction_notes": "Extracted from Note 23 Segment Information for the nine months period ended September 30, 2026, using Gross written premium figures as the revenue breakdown.",
+        "source_pages": [
+          19,
+          35
+        ],
+        "report_type": "Quarterly"
+      }
+    },
+    "CTM": {
+      "status": "scanned_pdf",
+      "message": "Skipped: scanned_pdf",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=288837",
+        "report_type": "Annual",
+        "period": "2026",
+        "posting_date": "2026-11-06",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-30T17:13:52",
+      "data": null
+    },
+    "CWSM": {
+      "status": "no_2026_pdf_found",
+      "message": "No 2026 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-30T17:13:57",
+      "data": null
+    },
+    "CYAN": {
+      "status": "no_2026_pdf_found",
+      "message": "No 2026 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-30T17:13:58",
+      "data": null
+    },
+    "CWHC": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=288339",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-11-02",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-30T17:13:54",
+      "data": {
+        "symbol": "CWHC",
+        "company_name": "Crestwell Healthcare Limited (formerly S. G. Power Limited)",
+        "as_of_date": "2026-09-30",
+        "period_label": "Q1-2026",
+        "currency_unit": "Rupees",
+        "total_revenue": 0,
+        "by_segment": [],
+        "by_product": [],
+        "by_geography": [],
+        "extraction_notes": "Revenue from continuing operations is nil (-) for the three months period ended September 30, 2026. No segment, product, or geographic breakdown is disclosed.",
+        "source_pages": [
+          11
+        ],
+        "report_type": "Quarterly"
+      }
+    },
+    "DAAG": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=288023",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-10-30",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-30T17:14:00",
+      "data": {
+        "symbol": "DAAG",
+        "company_name": "DATA AGRO LIMITED",
+        "as_of_date": "2026-09-30",
+        "period_label": "Q1-2026",
+        "currency_unit": "Rupees",
+        "total_revenue": 157072320,
+        "by_segment": [],
+        "by_product": [],
+        "by_geography": [],
+        "extraction_notes": "Total revenue extracted from Note 20 for the 3 months ended September 30, 2026. No segment, product, or geographic breakdown was disclosed in the provided excerpt.",
+        "source_pages": [
+          7
+        ],
+        "report_type": "Quarterly"
+      }
+    },
+    "DATM": {
+      "status": "no_2026_pdf_found",
+      "message": "No 2026 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-30T17:14:09",
+      "data": null
+    },
+    "DADX": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=287229",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-10-28",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-30T17:14:00",
+      "data": {
+        "symbol": "DADX",
+        "company_name": "Dadex Eternit Limited",
+        "as_of_date": "2026-09-30",
+        "period_label": "Q1-2026",
+        "currency_unit": "PKR in thousands",
+        "total_revenue": 220873,
+        "by_segment": [
+          {
+            "name": "Chrysotile Cement",
+            "revenue": 110080,
+            "pct_of_total": 49.84
+          },
+          {
+            "name": "Plastic",
+            "revenue": 110793,
+            "pct_of_total": 50.16
+          }
+        ],
+        "by_product": [],
+        "by_geography": [
+          {
+            "name": "Local",
+            "revenue": 220873,
+            "pct_of_total": 100.0
+          },
+          {
+            "name": "Export",
+            "revenue": 0,
+            "pct_of_total": 0.0
+          }
+        ],
+        "extraction_notes": "Note 14 (Sales) and Note 19 (Operating Segments) from the un-audited financial statements for the three months ended September 30, 2026 were used.",
+        "source_pages": [
+          7,
+          15,
+          18
+        ],
+        "report_type": "Quarterly"
+      }
+    },
+    "DCH": {
+      "status": "no_2026_pdf_found",
+      "message": "No 2026 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-30T17:14:11",
+      "data": null
+    },
+    "DAWH": {
+      "status": "no_2026_pdf_found",
+      "message": "No 2026 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-30T17:14:11",
+      "data": null
+    },
+    "DCL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=287183",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-10-28",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-30T17:14:12",
+      "data": {
+        "symbol": "DCL",
+        "company_name": "Dewan Cement Limited",
+        "as_of_date": "2026-09-30",
+        "period_label": "Q1-2027",
+        "currency_unit": "PKR in thousands",
+        "total_revenue": 6495770,
+        "by_segment": [],
+        "by_product": [],
+        "by_geography": [],
+        "extraction_notes": "Revenue (Sales - Net) extracted for the quarter ended September 30, 2026. No breakdown by segment, product, or geography was disclosed in the provided excerpt.",
+        "source_pages": [
+          9
+        ],
+        "report_type": "Quarterly"
+      }
+    },
+    "DCTL": {
+      "status": "no_2026_pdf_found",
+      "message": "No 2026 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-30T17:14:17",
+      "data": null
+    },
+    "DDCI": {
+      "status": "no_2026_pdf_found",
+      "message": "No 2026 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-30T17:14:18",
+      "data": null
+    },
+    "DDSL": {
+      "status": "no_2026_pdf_found",
+      "message": "No 2026 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-30T17:14:20",
+      "data": null
+    },
+    "DEL": {
+      "status": "no_revenue_notes_found",
+      "message": "Skipped: no_revenue_notes_found",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=287610",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-10-29",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-30T17:14:21",
+      "data": null
+    },
+    "DCR": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=287435",
+        "report_type": "Annual",
+        "period": "2026",
+        "posting_date": "2026-10-28",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-30T17:14:12",
+      "data": {
+        "symbol": "DCR",
+        "company_name": "Arif Habib Dolmen REIT Management Limited (Dolmen City REIT)",
+        "as_of_date": "2026-06-30",
+        "period_label": "FY2026",
+        "currency_unit": "PKR in thousands",
+        "total_revenue": null,
+        "by_segment": [],
+        "by_product": [],
+        "by_geography": [],
+        "extraction_notes": "The provided financial report excerpt contains disclosures on accounting standards, property valuations, and rent/marketing receivables, but does not disclose a comprehensive revenue breakdown (segment, product, or geographic) or total revenue figures for 2026.",
+        "source_pages": [
+          43,
+          48
+        ],
+        "report_type": "Annual"
+      }
+    },
+    "DFML": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=288009",
+        "report_type": "Quarterly",
+        "period": "2026-03-31",
+        "posting_date": "2026-10-30",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-30T17:14:24",
+      "data": {
+        "symbol": "DFML",
+        "company_name": "Dewan Farooque Motors Limited",
+        "as_of_date": "2026-03-31",
+        "period_label": "9M-2026",
+        "currency_unit": "Rupees in '000",
+        "total_revenue": 726409,
+        "by_segment": [],
+        "by_product": [],
+        "by_geography": [],
+        "extraction_notes": "Extracted net sales (revenue) of 726,409 thousand for the nine months ended 31 March 2026 from the condensed interim statement of profit or loss. Detailed breakdowns by segment, product, or geography were not disclosed in this excerpt.",
+        "source_pages": [
+          7
+        ],
+        "report_type": "Quarterly"
+      }
+    },
+    "DGKC": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=287896",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-10-30",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-30T17:14:32",
+      "data": {
+        "symbol": "DGKC",
+        "company_name": "D.G. Khan Cement Company Limited",
+        "as_of_date": "2026-09-30",
+        "period_label": "Q1-2026",
+        "currency_unit": "Rupees in thousands",
+        "total_revenue": 25046467,
+        "by_segment": [
+          {
+            "name": "Cement",
+            "revenue": 22959455,
+            "pct_of_total": 91.67
+          },
+          {
+            "name": "Packaging",
+            "revenue": 515309,
+            "pct_of_total": 2.06
+          },
+          {
+            "name": "Dairy",
+            "revenue": 1571703,
+            "pct_of_total": 6.27
+          }
+        ],
+        "by_product": [],
+        "by_geography": [
+          {
+            "name": "Pakistan",
+            "revenue": 25046467,
+            "pct_of_total": 100.0
+          }
+        ],
+        "extraction_notes": "Extracted from Note 13 (Operating segments) and Note 13.2 (Geographical segments) for the period ended September 30, 2026. Revenue figures represent external customer revenue from the 2026 column.",
+        "source_pages": [
+          49,
+          50
+        ],
+        "report_type": "Quarterly"
+      }
+    },
+    "DHPL": {
+      "status": "no_2026_pdf_found",
+      "message": "No 2026 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-30T17:14:54",
+      "data": null
+    },
+    "DFSM": {
+      "status": "extraction_error",
+      "message": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=287685",
+        "report_type": "Quarterly",
+        "period": "2026-09-30",
+        "posting_date": "2026-10-29",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-30T17:14:29",
       "data": null
     }
   }
