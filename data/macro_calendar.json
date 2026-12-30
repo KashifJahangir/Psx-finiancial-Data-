@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-29T22:03:36.304754+00:00",
+  "updated_at_utc": "2026-12-30T18:37:27.153672+00:00",
   "macro_events": [
     {
       "date": "2026-12-14",
@@ -60,6 +60,30 @@
   ],
   "upcoming_board_meetings": [
     {
+      "date": "2026-12-30",
+      "symbol": "SASML",
+      "company": "Sindh Abadgars Sugar Mills Limited",
+      "agenda": "Board Meeting in Progress"
+    },
+    {
+      "date": "2026-12-30",
+      "symbol": "BML",
+      "company": "Bank Makramah Limited",
+      "agenda": "Emergent Board Meeting"
+    },
+    {
+      "date": "2026-12-30",
+      "symbol": "SML",
+      "company": "Shakarganj Limited",
+      "agenda": "Board Meeting"
+    },
+    {
+      "date": "2026-12-30",
+      "symbol": "TSML",
+      "company": "Tandlianwala Sugar Mills Limited",
+      "agenda": "Board Meeting"
+    },
+    {
       "date": "2026-12-29",
       "symbol": "ADAMS",
       "company": "Adam Sugar Mills Limited",
@@ -94,18 +118,6 @@
       "symbol": "PMRS",
       "company": "The Premier Sugar Mills",
       "agenda": "Board Meeting"
-    },
-    {
-      "date": "2026-12-28",
-      "symbol": "CHAS",
-      "company": "Chashma Sugar Mills Limited",
-      "agenda": "Board Meeting"
-    },
-    {
-      "date": "2026-12-28",
-      "symbol": "SML",
-      "company": "Shakarganj Limited",
-      "agenda": "Board Meeting other than Financial Results"
     }
   ]
 }

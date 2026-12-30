@@ -1,156 +1,183 @@
 {
-  "updated_at_utc": "2026-12-29T22:04:30.618053+00:00",
+  "updated_at_utc": "2026-12-30T18:38:21.090828+00:00",
   "market_date": "2026-12-30",
   "data_mode": "LIVE_PSX_LOCKS",
-  "upper_lock_count": 9,
-  "lower_lock_count": 7,
+  "upper_lock_count": 14,
+  "lower_lock_count": 5,
   "ndm_block_count": 0,
   "upper_locks": [
-    {
-      "symbol": "FIMM",
-      "company_name": "First Imrooz Modaraba",
-      "sector": "MODARABAS",
-      "close": 298.23,
-      "change_pct": 10.0,
-      "volume": 1446,
-      "streak_days": 4
-    },
     {
       "symbol": "DMC",
       "company_name": "D.M. Corporation Limited.",
       "sector": "TEXTILE SPINNING",
-      "close": 214.84,
+      "close": 236.32,
       "change_pct": 10.0,
-      "volume": 772,
+      "volume": 5074,
       "streak_days": 4
     },
     {
-      "symbol": "MDTL",
-      "company_name": "Media Times Limited",
-      "sector": "TECHNOLOGY & COMMUNICATION",
-      "close": 6.96,
-      "change_pct": 16.19,
-      "volume": 19731807,
-      "streak_days": 2
+      "symbol": "FIMM",
+      "company_name": "First Imrooz Modaraba",
+      "sector": "MODARABAS",
+      "close": 328.05,
+      "change_pct": 10.0,
+      "volume": 696,
+      "streak_days": 4
     },
     {
       "symbol": "NGLEL",
       "company_name": "Ningbo Green Light Energy Limited",
       "sector": "POWER GENERATION & DISTRIBUTION",
-      "close": 11.43,
-      "change_pct": 10.01,
-      "volume": 4633308,
-      "streak_days": 2
-    },
-    {
-      "symbol": "UCAPM",
-      "company_name": "Unicap Modaraba",
-      "sector": "MODARABAS",
-      "close": 33.02,
-      "change_pct": 9.99,
-      "volume": 1761478,
-      "streak_days": 2
-    },
-    {
-      "symbol": "SAIF",
-      "company_name": "Saif Textile Mills Limited",
-      "sector": "TEXTILE SPINNING",
-      "close": 59.49,
-      "change_pct": 10.0,
-      "volume": 643369,
+      "close": 12.57,
+      "change_pct": 9.97,
+      "volume": 10227045,
       "streak_days": 2
     },
     {
       "symbol": "GCILR",
       "company_name": "Ghani Chemical Industries Limited Right",
       "sector": "CHEMICAL",
-      "close": 1.01,
-      "change_pct": 10000.0,
-      "volume": 472048,
-      "streak_days": 2
-    },
-    {
-      "symbol": "GRYL",
-      "company_name": "Grays Leasing Limited",
-      "sector": "LEASING COMPANIES",
-      "close": 34.35,
-      "change_pct": 9.99,
-      "volume": 203252,
+      "close": 2.01,
+      "change_pct": 99.01,
+      "volume": 6588381,
       "streak_days": 2
     },
     {
       "symbol": "AHTM",
       "company_name": "Ahmad Hassan Textile Mills Limited",
       "sector": "TEXTILE COMPOSITE",
-      "close": 90.59,
-      "change_pct": 9.83,
-      "volume": 29587,
+      "close": 99.65,
+      "change_pct": 10.0,
+      "volume": 45409,
       "streak_days": 2
+    },
+    {
+      "symbol": "TSPL",
+      "company_name": "Tri-Star Power Limited",
+      "sector": "POWER GENERATION & DISTRIBUTION",
+      "close": 25.87,
+      "change_pct": 9.99,
+      "volume": 3103429,
+      "streak_days": 1
+    },
+    {
+      "symbol": "DOL",
+      "company_name": "Descon Oxychem Limited",
+      "sector": "CHEMICAL",
+      "close": 32.03,
+      "change_pct": 9.99,
+      "volume": 1595824,
+      "streak_days": 1
+    },
+    {
+      "symbol": "GCWL",
+      "company_name": "Ghani Chemworld Limited",
+      "sector": "CHEMICAL",
+      "close": 11.23,
+      "change_pct": 9.99,
+      "volume": 1178873,
+      "streak_days": 1
+    },
+    {
+      "symbol": "BCL",
+      "company_name": "Bolan Castings Limited",
+      "sector": "ENGINEERING",
+      "close": 90.12,
+      "change_pct": 10.0,
+      "volume": 793424,
+      "streak_days": 1
+    },
+    {
+      "symbol": "SEL",
+      "company_name": "Sitara Energy Limited",
+      "sector": "POWER GENERATION & DISTRIBUTION",
+      "close": 32.31,
+      "change_pct": 9.75,
+      "volume": 228521,
+      "streak_days": 1
+    },
+    {
+      "symbol": "SSML",
+      "company_name": "Saritow Spinning Mills Limited",
+      "sector": "TEXTILE SPINNING",
+      "close": 30.03,
+      "change_pct": 9.76,
+      "volume": 196869,
+      "streak_days": 1
+    },
+    {
+      "symbol": "PAKL",
+      "company_name": "Pak Leather Crafts Limited",
+      "sector": "LEATHER & TANNERIES",
+      "close": 151.77,
+      "change_pct": 9.57,
+      "volume": 175983,
+      "streak_days": 1
+    },
+    {
+      "symbol": "LEUL",
+      "company_name": "Leather Up Limited",
+      "sector": "LEATHER & TANNERIES",
+      "close": 312.57,
+      "change_pct": 10.0,
+      "volume": 97078,
+      "streak_days": 1
+    },
+    {
+      "symbol": "ASIC",
+      "company_name": "Asia Insurance Company Limited",
+      "sector": "INSURANCE",
+      "close": 30.24,
+      "change_pct": 10.0,
+      "volume": 7686,
+      "streak_days": 1
     }
   ],
   "lower_locks": [
     {
-      "symbol": "ZUMA",
-      "company_name": "Zuma Resources Limited",
-      "sector": "TECHNOLOGY & COMMUNICATION",
-      "close": 32.72,
-      "change_pct": -9.99,
-      "volume": 7005626,
-      "streak_days": 2
-    },
-    {
-      "symbol": "UVIC",
-      "company_name": "The Universal Insurance Company Limited",
-      "sector": "INSURANCE",
-      "close": 9.55,
-      "change_pct": -9.99,
-      "volume": 315706,
-      "streak_days": 2
-    },
-    {
-      "symbol": "IDEAL",
-      "company_name": "Ideal Dynamics Limited",
-      "sector": "TEXTILE SPINNING",
-      "close": 77.92,
-      "change_pct": -10.0,
-      "volume": 232015,
-      "streak_days": 2
-    },
-    {
       "symbol": "ARMG",
       "company_name": "ARM Green Industries Limited",
       "sector": "INV. BANKS / INV. COS. / SECURITIES COS.",
-      "close": 65.1,
-      "change_pct": -10.0,
-      "volume": 198438,
-      "streak_days": 2
-    },
-    {
-      "symbol": "BML",
-      "company_name": "Bank Makramah Limited",
-      "sector": "COMMERCIAL BANKS",
-      "close": 45.21,
-      "change_pct": -9.99,
-      "volume": 171129,
-      "streak_days": 2
-    },
-    {
-      "symbol": "SASML",
-      "company_name": "Sindh Abadgars Sugar Mills Limited",
-      "sector": "SUGAR & ALLIED INDUSTRIES",
-      "close": 235.13,
-      "change_pct": -9.56,
-      "volume": 2321,
+      "close": 58.73,
+      "change_pct": -9.78,
+      "volume": 253368,
       "streak_days": 2
     },
     {
       "symbol": "EWIC",
       "company_name": "East West Insurance Company Limited",
       "sector": "INSURANCE",
-      "close": 94.53,
-      "change_pct": -9.83,
-      "volume": 1084,
+      "close": 85.12,
+      "change_pct": -9.95,
+      "volume": 1265,
       "streak_days": 2
+    },
+    {
+      "symbol": "UCAPM",
+      "company_name": "Unicap Modaraba",
+      "sector": "MODARABAS",
+      "close": 29.72,
+      "change_pct": -9.99,
+      "volume": 12557970,
+      "streak_days": 1
+    },
+    {
+      "symbol": "GRYL",
+      "company_name": "Grays Leasing Limited",
+      "sector": "LEASING COMPANIES",
+      "close": 30.96,
+      "change_pct": -9.87,
+      "volume": 2688899,
+      "streak_days": 1
+    },
+    {
+      "symbol": "GFIL",
+      "company_name": "Ghazi Fabrics International Limited",
+      "sector": "TEXTILE COMPOSITE",
+      "close": 21.91,
+      "change_pct": -9.91,
+      "volume": 357119,
+      "streak_days": 1
     }
   ],
   "ndm_block_deals": []

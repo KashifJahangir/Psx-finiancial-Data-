@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-29T22:04:40.371592+00:00",
+  "updated_at_utc": "2026-12-30T18:38:31.484344+00:00",
   "data_mode": "LIVE_PSX_MERGED",
   "live_filings_count": 50,
   "active_and_recent_buybacks": [
@@ -10,7 +10,7 @@
       "authorized_shares_mln": 23.8,
       "status": "COMPLETED_RECENT",
       "notes": "Repeated institutional share buybacks significantly reduced free float and boosted EPS.",
-      "spot_price_pkr": 404.76
+      "spot_price_pkr": 405.55
     },
     {
       "symbol": "KOHC",
@@ -19,7 +19,7 @@
       "authorized_shares_mln": 12.0,
       "status": "ACTIVE_WATCH",
       "notes": "Strong net-cash balance sheet backing periodic treasury share repurchases.",
-      "spot_price_pkr": 87.08
+      "spot_price_pkr": 86.53
     },
     {
       "symbol": "NML",
@@ -28,7 +28,7 @@
       "authorized_shares_mln": 20.0,
       "status": "ACTIVE_WATCH",
       "notes": "Deep discount to portfolio NAV driving buyback support.",
-      "spot_price_pkr": 119.11
+      "spot_price_pkr": 123.73
     },
     {
       "symbol": "HBL",
@@ -37,7 +37,7 @@
       "authorized_shares_mln": 15.0,
       "status": "ACTIVE_WATCH",
       "notes": "AKFED / sponsor open-market buying support tracked via Rule 5.6.4 filings.",
-      "spot_price_pkr": 285.06
+      "spot_price_pkr": 284.2
     },
     {
       "symbol": "NETSOL",
@@ -46,7 +46,7 @@
       "authorized_shares_mln": 10.0,
       "status": "COMPLETED_RECENT",
       "notes": "Completed treasury buyback program supporting EPS growth.",
-      "spot_price_pkr": 110.79
+      "spot_price_pkr": 109.33
     },
     {
       "symbol": "KTML",
@@ -55,7 +55,7 @@
       "authorized_shares_mln": 30.0,
       "status": "COMPLETED_RECENT",
       "notes": "Multi-tranche buyback program executed at deep discount to book value.",
-      "spot_price_pkr": 41.43
+      "spot_price_pkr": 40.63
     }
   ],
   "recent_and_upcoming_ipos": [
@@ -67,8 +67,8 @@
       "strike_price_pkr": 77.0,
       "oversubscription_x": 3.4,
       "status": "LISTED",
-      "spot_price_pkr": 124.82,
-      "post_ipo_return_pct": 62.1
+      "spot_price_pkr": 124.69,
+      "post_ipo_return_pct": 61.94
     },
     {
       "symbol": "FCL",
@@ -78,8 +78,8 @@
       "strike_price_pkr": 24.45,
       "oversubscription_x": 1.6,
       "status": "LISTED",
-      "spot_price_pkr": 22.7,
-      "post_ipo_return_pct": -7.16
+      "spot_price_pkr": 22.71,
+      "post_ipo_return_pct": -7.12
     },
     {
       "symbol": "SLGL",
@@ -89,8 +89,8 @@
       "strike_price_pkr": 12.0,
       "oversubscription_x": 1.1,
       "status": "LISTED",
-      "spot_price_pkr": 14.36,
-      "post_ipo_return_pct": 19.67
+      "spot_price_pkr": 14.25,
+      "post_ipo_return_pct": 18.75
     },
     {
       "symbol": "TPLRF1",
@@ -100,8 +100,8 @@
       "strike_price_pkr": 17.59,
       "oversubscription_x": 1.0,
       "status": "LISTED",
-      "spot_price_pkr": 8.07,
-      "post_ipo_return_pct": -54.12
+      "spot_price_pkr": 7.93,
+      "post_ipo_return_pct": -54.92
     },
     {
       "symbol": "IPA",
@@ -116,6 +116,14 @@
     }
   ],
   "live_buyback_and_ipo_filings": [
+    {
+      "date": "Dec 30, 2026",
+      "symbol": "ENGROH",
+      "company_name": "Engro Holdings Limited",
+      "title": "Reporting of shares purchased (buy-back) by Engro Holdings Limited",
+      "event_type": "BUYBACK_FILING",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291827.pdf"
+    },
     {
       "date": "Dec 29, 2026",
       "symbol": "NETSOL",
@@ -269,12 +277,36 @@
       "pdf_url": "https://dps.psx.com.pk/download/document/286972.pdf"
     },
     {
-      "date": "Oct 26, 2026",
-      "symbol": "CHCC",
-      "company_name": "Cherat Cement Company Limited",
-      "title": "Reporting of shares purchased (Buy-Back) by Cherat Cement Company Limited",
+      "date": "Dec 30, 2026",
+      "symbol": "PINL",
+      "company_name": "Premier Insurance Limited",
+      "title": "CREDIT OF BONUS SHARES IN CDS AND DISPATCH OF PHYSICAL SHARES",
       "event_type": "BUYBACK_FILING",
-      "pdf_url": "https://dps.psx.com.pk/download/document/286867.pdf"
+      "pdf_url": "https://dps.psx.com.pk/download/document/291875.pdf"
+    },
+    {
+      "date": "Dec 30, 2026",
+      "symbol": "BPL",
+      "company_name": "Burshane LPG (Pakistan) Limited",
+      "title": "Change of Share Registrar",
+      "event_type": "BUYBACK_FILING",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291868.pdf"
+    },
+    {
+      "date": "Dec 30, 2026",
+      "symbol": "SPCL",
+      "company_name": "Saudi Pak Consultancy Company Limited",
+      "title": "Material Information. Public Announcement of offer to acquire up to 14,662,549 Ordinary Shares.",
+      "event_type": "BUYBACK_FILING",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291857.pdf"
+    },
+    {
+      "date": "Dec 30, 2026",
+      "symbol": "GGL",
+      "company_name": "Ghani Global Holdings Limited",
+      "title": "DISTRIBUTION OF GCIL LETTERS OF RIGHT FOR CLASS-B TRACKING SHARES",
+      "event_type": "BUYBACK_FILING",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291854.pdf"
     },
     {
       "date": "Dec 29, 2026",
@@ -371,38 +403,6 @@
       "title": "Unusual Movement in volume of the shares of Imperial Limited",
       "event_type": "BUYBACK_FILING",
       "pdf_url": "https://dps.psx.com.pk/download/document/291680.pdf"
-    },
-    {
-      "date": "Dec 28, 2026",
-      "symbol": "GGGL",
-      "company_name": "Ghani Global Glass Limited",
-      "title": "UNUSUAL MOVEMENT IN VOLUME OF THE SHARES OF GHANI GLOBAL GLASS LIMITED (GGGL)",
-      "event_type": "BUYBACK_FILING",
-      "pdf_url": "https://dps.psx.com.pk/download/document/291678.pdf"
-    },
-    {
-      "date": "Dec 24, 2026",
-      "symbol": "UVIC",
-      "company_name": "The Universal Insurance Company Limited",
-      "title": "Request for Issuance of No Objection Certificate for release of Right Shares Subscription Money",
-      "event_type": "BUYBACK_FILING",
-      "pdf_url": "https://dps.psx.com.pk/download/document/291655.pdf"
-    },
-    {
-      "date": "Dec 24, 2026",
-      "symbol": "SPCL",
-      "company_name": "Saudi Pak Consultancy Company Limited",
-      "title": "Coorrigendum No. 2 to the public announcement of intention on May 16, 2026 for the acquisition of 35.06% Shares and Control of SPCL by JD Taurus PVT LTD - Change in Directorship ande shareholding of the Acquirer and correction of its date of incorporatio",
-      "event_type": "BUYBACK_FILING",
-      "pdf_url": "https://dps.psx.com.pk/download/document/291627.pdf"
-    },
-    {
-      "date": "Dec 24, 2026",
-      "symbol": "ABL",
-      "company_name": "Allied Bank Limited",
-      "title": "Unusual Movement in volume of the shares of Allied Bank Limited (ABL)",
-      "event_type": "BUYBACK_FILING",
-      "pdf_url": "https://dps.psx.com.pk/download/document/291599.pdf"
     },
     {
       "date": "Dec 28, 2026",

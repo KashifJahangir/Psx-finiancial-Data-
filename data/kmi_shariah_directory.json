@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-29T22:04:40.383352+00:00",
+  "updated_at_utc": "2026-12-30T18:38:31.498559+00:00",
   "data_mode": "LIVE_PSX_KMI_OFFICIAL",
-  "total_stocks_screened": 502,
+  "total_stocks_screened": 501,
   "kmi30_count": 30,
-  "kmi_all_share_count": 287,
+  "kmi_all_share_count": 288,
   "kmi30_symbols": [
     "AIRLINK",
     "ATRL",
@@ -449,15 +449,6 @@
       "is_kmi30": false,
       "is_kmi_all_share": true,
       "shariah_status": "KMI_ALL_SHARE",
-      "dividend_purification_pct": null
-    },
-    "ASLCPS": {
-      "symbol": "ASLCPS",
-      "company_name": "Aisha Steel Convt (Pref) Right",
-      "sector": "ENGINEERING",
-      "is_kmi30": false,
-      "is_kmi_all_share": false,
-      "shariah_status": "NON_COMPLIANT",
       "dividend_purification_pct": null
     },
     "ASLPS": {
@@ -1684,6 +1675,15 @@
       "shariah_status": "KMI_ALL_SHARE",
       "dividend_purification_pct": null
     },
+    "GEMBCEM": {
+      "symbol": "GEMBCEM",
+      "company_name": "Burj Clean Energy Modaraba(GEM)",
+      "sector": "MODARABAS",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
     "GEMMEL": {
       "symbol": "GEMMEL",
       "company_name": "Mughal Energy Limited(GEM)",
@@ -1691,15 +1691,6 @@
       "is_kmi30": false,
       "is_kmi_all_share": true,
       "shariah_status": "KMI_ALL_SHARE",
-      "dividend_purification_pct": null
-    },
-    "GEMNETS": {
-      "symbol": "GEMNETS",
-      "company_name": "Nets International Communication Limited",
-      "sector": "TECHNOLOGY & COMMUNICATION",
-      "is_kmi30": false,
-      "is_kmi_all_share": false,
-      "shariah_status": "NON_COMPLIANT",
       "dividend_purification_pct": null
     },
     "GEMPACRA": {
@@ -3826,6 +3817,15 @@
       "shariah_status": "NON_COMPLIANT",
       "dividend_purification_pct": null
     },
+    "SIEM": {
+      "symbol": "SIEM",
+      "company_name": "Siemens (Pakistan) Engineering",
+      "sector": "CABLE & ELECTRICAL GOODS",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
     "SINDM": {
       "symbol": "SINDM",
       "company_name": "Sindh Modaraba",
@@ -3884,15 +3884,6 @@
       "symbol": "SMCPL",
       "company_name": "Safe Mix Concrete Limited",
       "sector": "CEMENT",
-      "is_kmi30": false,
-      "is_kmi_all_share": true,
-      "shariah_status": "KMI_ALL_SHARE",
-      "dividend_purification_pct": null
-    },
-    "SML": {
-      "symbol": "SML",
-      "company_name": "Shakarganj Limited",
-      "sector": "SUGAR & ALLIED INDUSTRIES",
       "is_kmi30": false,
       "is_kmi_all_share": true,
       "shariah_status": "KMI_ALL_SHARE",
