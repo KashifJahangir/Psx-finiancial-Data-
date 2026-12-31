@@ -123,6 +123,7 @@ jobs:
             --yields yields.json \
             --corporate-graph output/psx_corporate_graph.json \
             --investments output/psx_investments_portfolio.json \
+            --defaulters data/defaulter_segment.json \
             --out-dir data || true
           python scripts/market/top_picks_engine.py --assets-dir data --max-eod 160 || true
           python scripts/ops/build_screener_summaries.py
