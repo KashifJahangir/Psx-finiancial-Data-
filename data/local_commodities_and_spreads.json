@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-30T21:45:00.985323+00:00",
+  "updated_at_utc": "2026-12-31T18:58:42.496438+00:00",
   "as_of_date": "2026-12-31",
   "local_prices": [
     {
@@ -100,8 +100,8 @@
     {
       "sector": "Oil & Gas E&P / OMCs",
       "signal": "NEUTRAL",
-      "key_spread": "Brent $85.1/bbl • HSD Rs 263.9/L",
-      "driver": "Natural Gas $2.76/MMBtu • Stable OMC inventory margins",
+      "key_spread": "Brent $89.5/bbl • HSD Rs 263.9/L",
+      "driver": "Natural Gas $2.68/MMBtu • Stable OMC inventory margins",
       "beneficiaries": [
         "OGDC",
         "PPL",
@@ -114,7 +114,7 @@
     {
       "sector": "Sugar & Ethanol",
       "signal": "NEUTRAL",
-      "key_spread": "World Sugar 16.9c/lb",
+      "key_spread": "World Sugar 17.0c/lb",
       "driver": "Export quota & ethanol realizations drive earnings",
       "beneficiaries": [
         "JDWS",

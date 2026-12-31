@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-30T21:45:10.388522+00:00",
+  "updated_at_utc": "2026-12-31T18:58:54.399784+00:00",
   "data_mode": "LIVE_YIELDS_DERIVED_AUCTION_MONITOR",
   "sbp_policy_rate_pct": 12.0,
   "spread_12m_tbill_vs_policy_bps": 35,
@@ -35,7 +35,7 @@
   ],
   "omo_operations": [
     {
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "operation": "INJECTION",
       "mode": "CONVENTIONAL_REVERSE_REPO",
       "tenor_days": 7,
@@ -44,7 +44,7 @@
       "summary": "7-day Reverse Repo liquidity injection into commercial banks"
     },
     {
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "operation": "INJECTION",
       "mode": "SHARIAH_MUDARABAH",
       "tenor_days": 7,

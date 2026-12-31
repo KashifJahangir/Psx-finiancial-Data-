@@ -1,183 +1,138 @@
 {
-  "updated_at_utc": "2026-12-30T21:44:55.355384+00:00",
+  "updated_at_utc": "2026-12-31T18:58:36.243747+00:00",
   "market_date": "2026-12-31",
   "data_mode": "LIVE_PSX_LOCKS",
-  "upper_lock_count": 14,
-  "lower_lock_count": 5,
+  "upper_lock_count": 11,
+  "lower_lock_count": 3,
   "ndm_block_count": 0,
   "upper_locks": [
     {
       "symbol": "DMC",
       "company_name": "D.M. Corporation Limited.",
       "sector": "TEXTILE SPINNING",
-      "close": 236.32,
+      "close": 259.95,
       "change_pct": 10.0,
-      "volume": 5074,
+      "volume": 4573,
       "streak_days": 5
-    },
-    {
-      "symbol": "FIMM",
-      "company_name": "First Imrooz Modaraba",
-      "sector": "MODARABAS",
-      "close": 328.05,
-      "change_pct": 10.0,
-      "volume": 696,
-      "streak_days": 5
-    },
-    {
-      "symbol": "NGLEL",
-      "company_name": "Ningbo Green Light Energy Limited",
-      "sector": "POWER GENERATION & DISTRIBUTION",
-      "close": 12.57,
-      "change_pct": 9.97,
-      "volume": 10227045,
-      "streak_days": 3
     },
     {
       "symbol": "GCILR",
       "company_name": "Ghani Chemical Industries Limited Right",
       "sector": "CHEMICAL",
-      "close": 2.01,
-      "change_pct": 99.01,
-      "volume": 6588381,
+      "close": 2.33,
+      "change_pct": 15.92,
+      "volume": 20093824,
       "streak_days": 3
     },
     {
       "symbol": "AHTM",
       "company_name": "Ahmad Hassan Textile Mills Limited",
       "sector": "TEXTILE COMPOSITE",
-      "close": 99.65,
-      "change_pct": 10.0,
-      "volume": 45409,
+      "close": 109.62,
+      "change_pct": 10.01,
+      "volume": 20523,
       "streak_days": 3
     },
     {
-      "symbol": "TSPL",
-      "company_name": "Tri-Star Power Limited",
-      "sector": "POWER GENERATION & DISTRIBUTION",
-      "close": 25.87,
+      "symbol": "ASIC",
+      "company_name": "Asia Insurance Company Limited",
+      "sector": "INSURANCE",
+      "close": 33.26,
       "change_pct": 9.99,
-      "volume": 3103429,
+      "volume": 819,
       "streak_days": 2
     },
     {
-      "symbol": "DOL",
-      "company_name": "Descon Oxychem Limited",
-      "sector": "CHEMICAL",
-      "close": 32.03,
-      "change_pct": 9.99,
-      "volume": 1595824,
-      "streak_days": 2
+      "symbol": "LSECL",
+      "company_name": "LSE Capital Limited.",
+      "sector": "INV. BANKS / INV. COS. / SECURITIES COS.",
+      "close": 1.25,
+      "change_pct": 16.82,
+      "volume": 112716477,
+      "streak_days": 1
     },
     {
-      "symbol": "GCWL",
-      "company_name": "Ghani Chemworld Limited",
-      "sector": "CHEMICAL",
-      "close": 11.23,
-      "change_pct": 9.99,
-      "volume": 1178873,
-      "streak_days": 2
+      "symbol": "PIL",
+      "company_name": "PICIC Insurance Limited",
+      "sector": "INSURANCE",
+      "close": 6.66,
+      "change_pct": 17.05,
+      "volume": 7139827,
+      "streak_days": 1
     },
     {
-      "symbol": "BCL",
-      "company_name": "Bolan Castings Limited",
-      "sector": "ENGINEERING",
-      "close": 90.12,
+      "symbol": "DBCI",
+      "company_name": "Dadabhoy Cement Industries Limited",
+      "sector": "CEMENT",
+      "close": 9.11,
+      "change_pct": 12.33,
+      "volume": 1454021,
+      "streak_days": 1
+    },
+    {
+      "symbol": "FCEL",
+      "company_name": "First Capital Equities Limited",
+      "sector": "INV. BANKS / INV. COS. / SECURITIES COS.",
+      "close": 4.84,
+      "change_pct": 9.75,
+      "volume": 244555,
+      "streak_days": 1
+    },
+    {
+      "symbol": "TATM",
+      "company_name": "Tata Textile Mills Limited",
+      "sector": "TEXTILE SPINNING",
+      "close": 118.49,
       "change_pct": 10.0,
-      "volume": 793424,
+      "volume": 238312,
+      "streak_days": 1
+    },
+    {
+      "symbol": "GEMMEL",
+      "company_name": "Mughal Energy Limited(GEM)",
+      "sector": "POWER GENERATION & DISTRIBUTION",
+      "close": 89.44,
+      "change_pct": 9.77,
+      "volume": 552,
+      "streak_days": 1
+    },
+    {
+      "symbol": "GEMNETS",
+      "company_name": "Nets International Communication Limited",
+      "sector": "TECHNOLOGY & COMMUNICATION",
+      "close": 24.2,
+      "change_pct": 10.0,
+      "volume": 502,
+      "streak_days": 1
+    }
+  ],
+  "lower_locks": [
+    {
+      "symbol": "UCAPM",
+      "company_name": "Unicap Modaraba",
+      "sector": "MODARABAS",
+      "close": 26.75,
+      "change_pct": -9.99,
+      "volume": 10985010,
       "streak_days": 2
     },
     {
       "symbol": "SEL",
       "company_name": "Sitara Energy Limited",
       "sector": "POWER GENERATION & DISTRIBUTION",
-      "close": 32.31,
-      "change_pct": 9.75,
-      "volume": 228521,
-      "streak_days": 2
+      "close": 29.08,
+      "change_pct": -10.0,
+      "volume": 435527,
+      "streak_days": 1
     },
     {
-      "symbol": "SSML",
-      "company_name": "Saritow Spinning Mills Limited",
-      "sector": "TEXTILE SPINNING",
-      "close": 30.03,
-      "change_pct": 9.76,
-      "volume": 196869,
-      "streak_days": 2
-    },
-    {
-      "symbol": "PAKL",
-      "company_name": "Pak Leather Crafts Limited",
-      "sector": "LEATHER & TANNERIES",
-      "close": 151.77,
-      "change_pct": 9.57,
-      "volume": 175983,
-      "streak_days": 2
-    },
-    {
-      "symbol": "LEUL",
-      "company_name": "Leather Up Limited",
-      "sector": "LEATHER & TANNERIES",
-      "close": 312.57,
-      "change_pct": 10.0,
-      "volume": 97078,
-      "streak_days": 2
-    },
-    {
-      "symbol": "ASIC",
-      "company_name": "Asia Insurance Company Limited",
-      "sector": "INSURANCE",
-      "close": 30.24,
-      "change_pct": 10.0,
-      "volume": 7686,
-      "streak_days": 2
-    }
-  ],
-  "lower_locks": [
-    {
-      "symbol": "ARMG",
-      "company_name": "ARM Green Industries Limited",
-      "sector": "INV. BANKS / INV. COS. / SECURITIES COS.",
-      "close": 58.73,
-      "change_pct": -9.78,
-      "volume": 253368,
-      "streak_days": 3
-    },
-    {
-      "symbol": "EWIC",
-      "company_name": "East West Insurance Company Limited",
-      "sector": "INSURANCE",
-      "close": 85.12,
-      "change_pct": -9.95,
-      "volume": 1265,
-      "streak_days": 3
-    },
-    {
-      "symbol": "UCAPM",
-      "company_name": "Unicap Modaraba",
-      "sector": "MODARABAS",
-      "close": 29.72,
-      "change_pct": -9.99,
-      "volume": 12557970,
-      "streak_days": 2
-    },
-    {
-      "symbol": "GRYL",
-      "company_name": "Grays Leasing Limited",
-      "sector": "LEASING COMPANIES",
-      "close": 30.96,
-      "change_pct": -9.87,
-      "volume": 2688899,
-      "streak_days": 2
-    },
-    {
-      "symbol": "GFIL",
-      "company_name": "Ghazi Fabrics International Limited",
-      "sector": "TEXTILE COMPOSITE",
-      "close": 21.91,
-      "change_pct": -9.91,
-      "volume": 357119,
-      "streak_days": 2
+      "symbol": "PRWM",
+      "company_name": "Prosperity Weaving Mills Limited",
+      "sector": "TEXTILE WEAVING",
+      "close": 105.29,
+      "change_pct": -9.9,
+      "volume": 43866,
+      "streak_days": 1
     }
   ],
   "ndm_block_deals": []

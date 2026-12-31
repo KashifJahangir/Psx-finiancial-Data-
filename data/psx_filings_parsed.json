@@ -1,9 +1,501 @@
 {
-  "updated_at_utc": "2026-12-30T21:44:44.266420+00:00",
+  "updated_at_utc": "2026-12-31T18:58:24.285975+00:00",
   "data_mode": "LIVE_PSX_PDF_EXTRACTED",
   "pdfplumber_available": true,
   "count": 80,
   "filings": [
+    {
+      "symbol": "GGL",
+      "company_name": "Ghani Global Holdings Limited",
+      "date": "Dec 31, 2026",
+      "category": "OTHER",
+      "title": "GGL | Ghani Global Holdings Limited NOTICE OF SUPPLEMENTAR EOGM January 23 2027",
+      "pdf_url": "https://dps.psx.com.pk/download/attachment/291930-1.pdf",
+      "extracted_metrics": {
+        "event_category": "OTHER"
+      },
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "AKDSL",
+      "company_name": "AKD Securities Limited",
+      "date": "Dec 31, 2026",
+      "category": "MATERIAL_INFO",
+      "title": "Material Information",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291929.pdf",
+      "extracted_metrics": {
+        "event_category": "MATERIAL_INFO"
+      },
+      "extracted_text_snippet": "AC) AKD Securities Limited December 31, 2026 The General Manager Pakistan Stock Exchange Limited Stock Exchange Building, Stock Exchange Road, Karachi. SUBJECT: MATERIAL INFORMATION Respected Sir, In accordance with Sections 96 and 131 of the Securities Act, 2015, read with Clause 5.6.1(a) of the PSX Regulations, we hereby convey the following information: On December 31, 2026, the Board of Directors of AKD Securities Limited (the \"Company\" or \"AKDSL\") approved the proposed Scheme of Amalgamation (the \"Scheme\") for the amalgamation of its wholly owned subsidiary, AKD Ventures (Private) Limited (\"AKDVL\"), with and into the Company, pursuant to Section 284(1) of the Companies Act, 2017, read with other applicable provisions thereof. Under the Scheme, subject to obtaining all requisite regulatory approvals, permissions and sanctions from the competent authorities, and fulfilment of the conditions stipulated therein, the entire undertaking of AKDVL shall be transferred to and vested in the Company in accordance with the terms of the Scheme. The principal objective of the Scheme is to effect the amalgamation of AKDVL, a wholly owned subsidiary of the Company, with and into AKDSL through"
+    },
+    {
+      "symbol": "PINL",
+      "company_name": "Premier Insurance Limited",
+      "date": "Dec 31, 2026",
+      "category": "RIGHTS_BONUS",
+      "title": "NEWSPAPER CLIPPINGS OF CREDIT OF BONUS SHARES IN CDS AND DISPATCH OF PHYSICAL SHARE CERTIFICATES",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291928.pdf",
+      "extracted_metrics": {
+        "event_category": "RIGHTS_BONUS"
+      },
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "ASIC",
+      "company_name": "Asia Insurance Company Limited",
+      "date": "Dec 31, 2026",
+      "category": "OTHER",
+      "title": "Notice under Section 159(4) of the Companies Act 2017-Election of Directors",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291927.pdf",
+      "extracted_metrics": {
+        "event_category": "OTHER"
+      },
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "BML",
+      "company_name": "Bank Makramah Limited",
+      "date": "Dec 31, 2026",
+      "category": "BOARD_MEETING",
+      "title": "Board Meeting in Progress",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291925.pdf",
+      "extracted_metrics": {
+        "event_category": "BOARD_MEETING"
+      },
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "SANE",
+      "company_name": "Salman Noman Enterprises Limited",
+      "date": "Dec 31, 2026",
+      "category": "OTHER",
+      "title": "Shahria Compliance Disclosure",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291924.pdf",
+      "extracted_metrics": {
+        "event_category": "OTHER"
+      },
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "BAFS",
+      "company_name": "Baba Farid Sugar Mills Limited",
+      "date": "Dec 31, 2026",
+      "category": "OTHER",
+      "title": "Transmission of Annual Report for the Year Ended 30th September 2026.",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291923.pdf",
+      "extracted_metrics": {
+        "event_category": "OTHER"
+      },
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "ABHI",
+      "company_name": "ABHI Microfinance Bank Limited",
+      "date": "Dec 31, 2026",
+      "category": "MATERIAL_INFO",
+      "title": "Material Information-Request for 90 days extension for issuance of shares",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291922.pdf",
+      "extracted_metrics": {
+        "event_category": "MATERIAL_INFO"
+      },
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "NGLEL",
+      "company_name": "Ningbo Green Light Energy Limited",
+      "date": "Dec 31, 2026",
+      "category": "EARNINGS",
+      "title": "Conclusion of Board Meeting Other Than Financial Results (Appointment of Chairman and Chief Executive Officer)",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291921.pdf",
+      "extracted_metrics": {
+        "event_category": "EARNINGS"
+      },
+      "extracted_text_snippet": "Ref: NGLE/CS/00236 December 31, 2026 The General Manager Pakistan Stock Exchange Limited Stock Exchange Building, Stock Exchange Road Karachi SUBJECT: APPOINTMENT OF CHAIRMAN AND CHIEF EXECUTIVE OFFICER Dear Sir, This is to inform you that, following the election of Directors of Ningbo Green Light Energy Limited (the “Company”) held on December 21, 2026, the Board of Directors of the Company, in its meeting held on December 31, 2026, has: 1. elected Mr. Li Haoyi (Howie Lee) as Chairman of the Board; and 2. appointed Mr. Muhammad Qasim as Chief Executive Officer of the Company for a term of three years with immediate effect. Brief profiles of the appointees are given below. Mr. Li Haoyi (Howie Lee), Chairman. Mr. Li Haoyi is an international business executive and entrepreneur with over 16 years of leadership experience in the renewable energy sector. He is the Founder and Chairman of Ningbo Green Light Energy Group Co., Ltd., China, established in 2010, and was instrumental in establishing its operations in Pakistan in 2017. Under his leadership the Group has expanded across Pakistan, Bangladesh, Uzbekistan, Egypt and Nigeria, with a global photovoltaic project portfolio exceeding "
+    },
+    {
+      "symbol": "HICL",
+      "company_name": "Habib Insurance Company Limited",
+      "date": "Dec 31, 2026",
+      "category": "OTHER",
+      "title": "Appointment of Company Secretary",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291920.pdf",
+      "extracted_metrics": {
+        "event_category": "OTHER"
+      },
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "TCORP",
+      "company_name": "Tariq Corporation Limited",
+      "date": "Dec 31, 2026",
+      "category": "EARNINGS",
+      "title": "Financial Results for the Year Ended September 30,2026",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291918.pdf",
+      "extracted_metrics": {
+        "event_category": "EARNINGS"
+      },
+      "extracted_text_snippet": "Ref: TCORP/FR-Annual/PSX/1 Dated: December 31, 2026 The General Manager, Pakistan Stock Exchange Limited, Stock Exchange Building, Karachi FINANCIAL RESULTS FOR THE YEAR ENDED SEPTEMBER 30, 2026 Dear Sir, We have to inform you that the Board of Directors of our Company in their meeting held on December 31, 2026, at 02:30 P.M., at its registered office, 28-C, Block E-1, Gulberg - III, Lahore, recommended the following: (i) CASH DIVIDEND: NIL (ii) BONUS ISSUE: NIL (iii) RIGHT SHARES: NIL (iv) ANY OTHER ENTITLEMENT/CORPORATE ACTION: NIL (v) ANY OTHER PRICE-SENSITIVE INFORMATION: NIL The Annual General Meeting of the Company will be held on January 28, 2027 at 11:30 a.m. at the Registered Office at 28-C, Block E-1, Gulberg - III, Lahore. The Share Transfer Books of the Company will remain closed from January 21, 2027 to January 28, 2027 (both days inclusive). The financial results of the Company for the financial year ended on September 30, 2026 are attached. The Annual Report of the Company will be transmitted through PUCARS at least 21 days before holding of the Annual General Meeting. Thanking you. Sincerely yours, For Tariq Corporation Limited KHALID MAHMOOD COMPANY SECRETARY Tariq"
+    },
+    {
+      "symbol": "UPFL",
+      "company_name": "Unilever Pakistan Foods Limited",
+      "date": "Dec 31, 2026",
+      "category": "BOARD_MEETING",
+      "title": "Notice of Board Meeting for the year ended 31 December 2026",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291917.pdf",
+      "extracted_metrics": {
+        "event_category": "BOARD_MEETING"
+      },
+      "extracted_text_snippet": "Unilever Pakistan Foods Ltd. Unilever Pakistan Foods Ltd. Registered in Pakistan Avari Plaza Company No 0038545 Fatima Jinnah Road Karachi, 75530, Pakistan Registered office AVARI PLAZA, FATIMA JINNAH ROAD, +0800-13000 KARACHI - 75530 unilever.pk December 30th, 2026 The General Manager Pakistan Stock Exchange Limited, By Hands & PUCARS Stock Exchange Building, Stock Exchange Road, Karachi. Dear Sir, Board Meeting and Closed Period - Unilever Pakistan Foods Limited This is with reference to the subject above, the Meeting of the Board of Directors of the Company will be held on February 23th, 2027 at 12:00 Hrs. at the Company’s Head Office, Avari Plaza, Fatima Jinnah Road, Karachi, to consider such proposals and actions as may be deemed appropriate, based on the financial results for the year ended December 31st, 2026. The Financial Results and decisions taken by the Board will be communicated to you after the Board Meeting. Please note that “Closed Period” for dealing in Company’s shares by its Directors and Executives has been fixed from December 31st, 2026 to February 24th, 2027. Yours faithfully, UNILEVER PAKISTAN FOODS LIMITED AMAN GHANCHI COMPANY SECRETARY Copy to: - The Securi"
+    },
+    {
+      "symbol": "PIAHCLA",
+      "company_name": "PIA Holding Company Limited",
+      "date": "Dec 31, 2026",
+      "category": "MATERIAL_INFO",
+      "title": "Material Information",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291916.pdf",
+      "extracted_metrics": {
+        "event_category": "MATERIAL_INFO"
+      },
+      "extracted_text_snippet": "FORM-25 The General Manager CS/PSX/PIAHCL/MAT-INFO/26 Pakistan Stock Exchange Limited December 31, 2026 Stock Exchange Building Stock Exchange Road Karachi. MATERIAL INFORMATION Dear Sir, 1. In accordance with Section 96 of the Securities Act, 2015 and Clause 5.6.1(a) of the PSX Regulations, we hereby disclose the following material information: 2. The Cabinet Committee on State-Owned Enterprises (CCoSOEs), in its meeting held on December 31, 2026, has considered and approved the proposed change of names of PIA Holding Company Limited and its wholly owned subsidiary PIA Investments Ltd to exclude “PIA” from their respective names. 3. The change of names shall take effect upon completion of the requisite statutory and regulatory formalities. 4. This information is being disseminated through PUCARS for the information of all concerned. Yours truly, Adil Jamal Company Secretary Registered Address: 7th Floor, Annex Building, ZTBL Head Office, 01 Faisal Avenue, Sector G-7/1 Islamabad"
+    },
+    {
+      "symbol": "WAHN",
+      "company_name": "Wah Noble Chemicals Limited",
+      "date": "Dec 31, 2026",
+      "category": "OTHER",
+      "title": "Miscellaneous Inmormation",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291914.pdf",
+      "extracted_metrics": {
+        "event_category": "OTHER"
+      },
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "FFL",
+      "company_name": "Fauji Foods Limited",
+      "date": "Dec 31, 2026",
+      "category": "OTHER",
+      "title": "Appointment of Chief Financial Officer",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291913.pdf",
+      "extracted_metrics": {
+        "event_category": "OTHER"
+      },
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "PIL",
+      "company_name": "PICIC Insurance Limited",
+      "date": "Dec 31, 2026",
+      "category": "OTHER",
+      "title": "Credit of Shares into CDS",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291911.pdf",
+      "extracted_metrics": {
+        "event_category": "OTHER"
+      },
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "FFL",
+      "company_name": "Fauji Foods Limited",
+      "date": "Dec 31, 2026",
+      "category": "OTHER",
+      "title": "Resignation of Acting Chief Executive Officer",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291910.pdf",
+      "extracted_metrics": {
+        "event_category": "OTHER"
+      },
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "PIL",
+      "company_name": "PICIC Insurance Limited",
+      "date": "Dec 31, 2026",
+      "category": "OTHER",
+      "title": "Auditors Certificate Pursuant to The Scheme of Amalgamation",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291909.pdf",
+      "extracted_metrics": {
+        "event_category": "OTHER"
+      },
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "SANSM",
+      "company_name": "Sanghar Sugar Mills Limited",
+      "date": "Dec 31, 2026",
+      "category": "EARNINGS",
+      "title": "Financial Results for the Year Ended September 30, 2026",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291906.pdf",
+      "extracted_metrics": {
+        "event_category": "EARNINGS"
+      },
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "ALNRS",
+      "company_name": "Al-Noor Sugar Mills Limited",
+      "date": "Dec 31, 2026",
+      "category": "EARNINGS",
+      "title": "FINANCIAL RESULTS FOR THE YEAR ENDED 3OTH SEPTEMBER 2026",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291905.pdf",
+      "extracted_metrics": {
+        "event_category": "EARNINGS"
+      },
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "FIBLM",
+      "company_name": "First IBL Modaraba",
+      "date": "Dec 31, 2026",
+      "category": "CORPORATE_BRIEFING",
+      "title": "Notice of Corporate Briefing Session",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291904.pdf",
+      "extracted_metrics": {
+        "event_category": "CORPORATE_BRIEFING"
+      },
+      "extracted_text_snippet": "31 December 2026 The General Manager Pakistan Stock Exchange Limited Karachi. Dear Sir, NOTICE OF CORPORATE BRIEFING SESSION Notice is hereby given that the Corporate Briefing Session (CBS) of First IBL Modaraba is scheduled to be held on Monday, January 04, 2027 at 04:00 p.m. at principal place of business, T-29, Gulberg-II, Lahore as well as through video conference (Google Meet) to provide information about the Modaraba’s performance and outlook for the period ended June 30, 2026. Those persons who are interested in attending the session electronically are requested to registered themselves at least 24 hours before the session by email following details at ceo@firstibl.com: Name Institution name CNIC # Cell No. Email For joining the meeting virtually following is the Google meet link. Video link: https://meet.google.com/crx-yxdf-zya Presentation of CBS will be unloaded through PUCARS in due course You may kindly inform the TRE Certificate Holders of the Exchange accordingly. Thanking you. Yours truly, __________________ Muhammad Ilyas Chief Executive"
+    },
+    {
+      "symbol": "LEUL",
+      "company_name": "Leather Up Limited",
+      "date": "Dec 31, 2026",
+      "category": "OTHER",
+      "title": "Notice of Extraordinary General Meeting (After publication in newspaper)",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291903.pdf",
+      "extracted_metrics": {
+        "event_category": "OTHER"
+      },
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "GWLC",
+      "company_name": "Gharibwal Cement Limited",
+      "date": "Dec 31, 2026",
+      "category": "OTHER",
+      "title": "Resumption of Kiln Operations",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291902.pdf",
+      "extracted_metrics": {
+        "event_category": "OTHER"
+      },
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "INKL",
+      "company_name": "International Knitwear Limited",
+      "date": "Dec 31, 2026",
+      "category": "INSIDER_TRADE",
+      "title": "Disclosure of Interest by a Director CEO, or Executive of a listed company and their Spouses and the Substantial Shareholders u/c 5.6.1.(d) of PSX Regulations",
+      "pdf_url": null,
+      "extracted_metrics": {
+        "event_category": "INSIDER_TRADE"
+      },
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "BAFS",
+      "company_name": "Baba Farid Sugar Mills Limited",
+      "date": "Dec 31, 2026",
+      "category": "OTHER",
+      "title": "Notice of Annual General Meeting",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291899.pdf",
+      "extracted_metrics": {
+        "event_category": "OTHER"
+      },
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "SEARL",
+      "company_name": "The Searle Company Limited",
+      "date": "Dec 31, 2026",
+      "category": "OTHER",
+      "title": "Appointment of Chief Financial Officer (CFO)",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291898.pdf",
+      "extracted_metrics": {
+        "event_category": "OTHER"
+      },
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "ZAL",
+      "company_name": "Zarea Limited",
+      "date": "Dec 31, 2026",
+      "category": "RIGHTS_BONUS",
+      "title": "Issuance of No Objection Certificate (NOC) for release of 45.71% Right Shares subscription money - Zarea Limited",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291897.pdf",
+      "extracted_metrics": {
+        "event_category": "RIGHTS_BONUS"
+      },
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "CSIL",
+      "company_name": "Crescent Star Insurance Limited",
+      "date": "Dec 31, 2026",
+      "category": "MATERIAL_INFO",
+      "title": "Material Informaiton- Credit of 5,615,911,193 Ordinary Shares of PICIC Insurance Limited",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291896.pdf",
+      "extracted_metrics": {
+        "event_category": "MATERIAL_INFO"
+      },
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "PIL",
+      "company_name": "PICIC Insurance Limited",
+      "date": "Dec 31, 2026",
+      "category": "MATERIAL_INFO",
+      "title": "Material Information- Successful Completion  of Issuance and Credit of Shares Pursuant to the Court-Sactioned Scheme of Arrangement",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291895.pdf",
+      "extracted_metrics": {
+        "event_category": "MATERIAL_INFO"
+      },
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "JSBLTFC3",
+      "company_name": "JSBLTFC3",
+      "date": "Dec 31, 2026",
+      "category": "OTHER",
+      "title": "Letter for delisting of JSBLTFC3 along with Auditor Certificate",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291894.pdf",
+      "extracted_metrics": {
+        "event_category": "OTHER"
+      },
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "SASML",
+      "company_name": "Sindh Abadgars Sugar Mills Limited",
+      "date": "Dec 31, 2026",
+      "category": "EARNINGS",
+      "title": "Financial Results for the year 2026-12-30",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291893.pdf",
+      "extracted_metrics": {
+        "event_category": "EARNINGS"
+      },
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "CHCC",
+      "company_name": "Cherat Cement Company Limited",
+      "date": "Dec 31, 2026",
+      "category": "OTHER",
+      "title": "COMMISSIONING OF SOLAR POWER PLANT",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291892.pdf",
+      "extracted_metrics": {
+        "event_category": "OTHER"
+      },
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "RUBY",
+      "company_name": "Ruby Textile Mills Limited",
+      "date": "Dec 31, 2026",
+      "category": "OTHER",
+      "title": "PROGRESS REPORT FOR THE QUARTER ENDED DECEMBER 31, 2026",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291889.pdf",
+      "extracted_metrics": {
+        "event_category": "OTHER"
+      },
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "MCBIM-FUNDS",
+      "company_name": "MCBIM-FUNDS",
+      "date": "Dec 31, 2026",
+      "category": "DIVIDEND",
+      "title": "ALHAMRA ISLAMIC MONEY MARKET FUND (ALHIMMF) Daily Dividend Distribution for 30-DEC-26",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291887.pdf",
+      "extracted_metrics": {
+        "event_category": "DIVIDEND"
+      },
+      "extracted_text_snippet": "31-DEC-2026 The General Manager, Pakistan Stock Exchange Limited, Stock Exchange Road, Karachi. Dear Sir, Daily Dividend Distribution for 30-DEC-26 It is to inform you that the Chief Executive Officer MCB Investment Management Limited , the management company of ALHAMRA ISLAMIC MONEY MARKET FUND (ALHIMMF), on behalf of Board of Directors, approved the following payout: DAILY DISTRIBUTION: A dividend of Re. .0294 per unit will be paid to the unit holders whose names appeared in the unit holder register at the close of 30-DEC-26. Yours faithfully Sd/- Muhammad Rehan Khan Company Secretary This is a system generated document and does not require any signature."
+    },
+    {
+      "symbol": "MCBIM-FUNDS",
+      "company_name": "MCBIM-FUNDS",
+      "date": "Dec 31, 2026",
+      "category": "DIVIDEND",
+      "title": "ALHAMRA DAILY DIVIDEND FUND (ALHDDF) Daily Dividend Distribution for 30-DEC-26",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291886.pdf",
+      "extracted_metrics": {
+        "event_category": "DIVIDEND"
+      },
+      "extracted_text_snippet": "31-DEC-2026 The General Manager, Pakistan Stock Exchange Limited, Stock Exchange Road, Karachi. Dear Sir, Daily Dividend Distribution for 30-DEC-26 It is to inform you that the Chief Executive Officer MCB Investment Management Limited , the management company of ALHAMRA DAILY DIVIDEND FUND (ALHDDF), on behalf of Board of Directors, approved the following payout: DAILY DISTRIBUTION: A dividend of Re. .0296 per unit will be paid to the unit holders whose names appeared in the unit holder register at the close of 30-DEC-26. Yours faithfully Sd/- Muhammad Rehan Khan Company Secretary This is a system generated document and does not require any signature."
+    },
+    {
+      "symbol": "MCBIM-FUNDS",
+      "company_name": "MCBIM-FUNDS",
+      "date": "Dec 31, 2026",
+      "category": "DIVIDEND",
+      "title": "PAKISTAN CASH MANAGEMENT FUND (PCF) Daily Dividend Distribution for 30-DEC-26",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291885.pdf",
+      "extracted_metrics": {
+        "event_category": "DIVIDEND"
+      },
+      "extracted_text_snippet": "31-DEC-2026 The General Manager, Pakistan Stock Exchange Limited, Stock Exchange Road, Karachi. Dear Sir, Daily Dividend Distribution for 30-DEC-26 It is to inform you that the Chief Executive Officer MCB Investment Management Limited , the management company of PAKISTAN CASH MANAGEMENT FUND (PCF), on behalf of Board of Directors, approved the following payout: DAILY DISTRIBUTION: A dividend of Re. .0164 per unit will be paid to the unit holders whose names appeared in the unit holder register at the close of 30-DEC-26. Yours faithfully Sd/- Muhammad Rehan Khan Company Secretary This is a system generated document and does not require any signature."
+    },
+    {
+      "symbol": "PIAHCLA",
+      "company_name": "PIA Holding Company Limited",
+      "date": "Dec 31, 2026",
+      "category": "OTHER",
+      "title": "APPOINTMENT OF COMPANY SECRETARY",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291882.pdf",
+      "extracted_metrics": {
+        "event_category": "OTHER"
+      },
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "ZAL",
+      "company_name": "Zarea Limited",
+      "date": "Dec 31, 2026",
+      "category": "RIGHTS_BONUS",
+      "title": "Right Issue Subscription Status - Zarea Limited",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291881.pdf",
+      "extracted_metrics": {
+        "event_category": "RIGHTS_BONUS"
+      },
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "GGL",
+      "company_name": "Ghani Global Holdings Limited",
+      "date": "Dec 31, 2026",
+      "category": "RIGHTS_BONUS",
+      "title": "PUBLICATION IN NEWSPAPER - DISTRIBUTION OF GCIL LETTERS OF RIGHT FOR CLASS-B TRACKING SHARES",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291880.pdf",
+      "extracted_metrics": {
+        "event_category": "RIGHTS_BONUS"
+      },
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "DWSM",
+      "company_name": "Dewan Sugar Mills Limited",
+      "date": "Dec 31, 2026",
+      "category": "EARNINGS",
+      "title": "Financial Results for the Year Ended September 30,2026",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291879.pdf",
+      "extracted_metrics": {
+        "event_category": "EARNINGS"
+      },
+      "extracted_text_snippet": ""
+    },
+    {
+      "symbol": "UBL",
+      "company_name": "United Bank Limited",
+      "date": "Dec 31, 2026",
+      "category": "BOARD_MEETING",
+      "title": "EMERGENT BOARD MEETING OF UNITED BANK LIMITED",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291878.pdf",
+      "extracted_metrics": {
+        "event_category": "BOARD_MEETING"
+      },
+      "extracted_text_snippet": "UBL Classification: Public Secretary’s Department UBL/PSX/BOD-Emergent/26 31 December 2026 The General Manager Pakistan Stock Exchange Limited Stock Exchange Building Stock Exchange Road Karachi Dear Sir, EMERGENT BOARD MEETING OF UNITED BANK LIMITED (“UBL”) We would like to inform you that an emergent meeting of the Board of Directors of UBL was held on 30 December 2026 at 6:30 p.m. (Pakistan Standard Time) through video conference call. There is no announcement regarding the dissemination of any price-sensitive information. You are requested to kindly inform the TRE Certificate Holders of the Exchange accordingly. Yours faithfully, Shoukat Ali Company Secretary C.C to: 1- London Stock Exchange, London UK. 2- The Commissioner, Enforcement E Monitoring Division, SECP, Islamabad. UBL Classification: Public Head Office: 2nd Floor, UBL Building, I.I. Chundrigar Road, Karachi. Ph. 990332103-2576"
+    },
     {
       "symbol": "SASML",
       "company_name": "Sindh Abadgars Sugar Mills Limited",
@@ -458,30 +950,6 @@
       "extracted_metrics": {
         "event_category": "EARNINGS"
       },
-      "extracted_text_snippet": "CamScanner CamScanner CamScanner"
-    },
-    {
-      "symbol": "TPLRF1",
-      "company_name": "TPL REIT Fund I",
-      "date": "Dec 29, 2026",
-      "category": "INSIDER_TRADE",
-      "title": "Disclosure of Interest by a Director CEO, or Executive of a listed company and their Spouses and the Substantial Shareholders u/c 5.6.1.(d) of PSX Regulations",
-      "pdf_url": null,
-      "extracted_metrics": {
-        "event_category": "INSIDER_TRADE"
-      },
-      "extracted_text_snippet": ""
-    },
-    {
-      "symbol": "TPL",
-      "company_name": "TPL Corp Limited",
-      "date": "Dec 29, 2026",
-      "category": "INSIDER_TRADE",
-      "title": "Disclosure of Interest by a Director CEO, or Executive of a listed company and their Spouses and the Substantial Shareholders u/c 5.6.1.(d) of PSX Regulations",
-      "pdf_url": null,
-      "extracted_metrics": {
-        "event_category": "INSIDER_TRADE"
-      },
       "extracted_text_snippet": ""
     },
     {
@@ -493,474 +961,6 @@
       "pdf_url": null,
       "extracted_metrics": {
         "event_category": "INSIDER_TRADE"
-      },
-      "extracted_text_snippet": ""
-    },
-    {
-      "symbol": "GAMON",
-      "company_name": "Gammon Pakistan Limited",
-      "date": "Dec 29, 2026",
-      "category": "OTHER",
-      "title": "Resignation of Humayun Malik as Independent Director - Gammon Pakistan Limited",
-      "pdf_url": "https://dps.psx.com.pk/download/document/291819.pdf",
-      "extracted_metrics": {
-        "event_category": "OTHER"
-      },
-      "extracted_text_snippet": ""
-    },
-    {
-      "symbol": "HABSM",
-      "company_name": "Habib Sugar Mills Limited",
-      "date": "Dec 29, 2026",
-      "category": "MATERIAL_INFO",
-      "title": "Material Information",
-      "pdf_url": "https://dps.psx.com.pk/download/document/291818.pdf",
-      "extracted_metrics": {
-        "event_category": "MATERIAL_INFO"
-      },
-      "extracted_text_snippet": ""
-    },
-    {
-      "symbol": "TPLP",
-      "company_name": "TPL Properties Limited",
-      "date": "Dec 29, 2026",
-      "category": "INSIDER_TRADE",
-      "title": "Disclosure of Interest by a Director CEO, or Executive of a listed company and their Spouses and the Substantial Shareholders u/c 5.6.1.(d) of PSX Regulations",
-      "pdf_url": null,
-      "extracted_metrics": {
-        "event_category": "INSIDER_TRADE"
-      },
-      "extracted_text_snippet": ""
-    },
-    {
-      "symbol": "TPLP",
-      "company_name": "TPL Properties Limited",
-      "date": "Dec 29, 2026",
-      "category": "INSIDER_TRADE",
-      "title": "Disclosure of Interest by a Director CEO, or Executive of a listed company and their Spouses and the Substantial Shareholders u/c 5.6.1.(d) of PSX Regulations",
-      "pdf_url": null,
-      "extracted_metrics": {
-        "event_category": "INSIDER_TRADE"
-      },
-      "extracted_text_snippet": ""
-    },
-    {
-      "symbol": "HPL",
-      "company_name": "Hoechst Pakistan Limited",
-      "date": "Dec 29, 2026",
-      "category": "OTHER",
-      "title": "Notice to Shareholders in Pursuance of Section 244 of the Companies Act, 2017 (Pre-Publication)",
-      "pdf_url": "https://dps.psx.com.pk/download/document/291815.pdf",
-      "extracted_metrics": {
-        "event_category": "OTHER"
-      },
-      "extracted_text_snippet": ""
-    },
-    {
-      "symbol": "ASIC",
-      "company_name": "Asia Insurance Company Limited",
-      "date": "Dec 29, 2026",
-      "category": "RIGHTS_BONUS",
-      "title": "Credit of Right Securities into CDS",
-      "pdf_url": "https://dps.psx.com.pk/download/document/291814.pdf",
-      "extracted_metrics": {
-        "event_category": "RIGHTS_BONUS"
-      },
-      "extracted_text_snippet": ""
-    },
-    {
-      "symbol": "AGL",
-      "company_name": "Agritech Limited",
-      "date": "Dec 29, 2026",
-      "category": "OTHER",
-      "title": "Suspension of RLNG Supply to Urea Plant",
-      "pdf_url": "https://dps.psx.com.pk/download/document/291810.pdf",
-      "extracted_metrics": {
-        "event_category": "OTHER"
-      },
-      "extracted_text_snippet": ""
-    },
-    {
-      "symbol": "AGL",
-      "company_name": "Agritech Limited",
-      "date": "Dec 29, 2026",
-      "category": "OTHER",
-      "title": "Unusual Movement in Volume of the Shares of Agritech Limited",
-      "pdf_url": "https://dps.psx.com.pk/download/document/291809.pdf",
-      "extracted_metrics": {
-        "event_category": "OTHER"
-      },
-      "extracted_text_snippet": ""
-    },
-    {
-      "symbol": "TSBL",
-      "company_name": "Trust Securities & Brokerage Limited",
-      "date": "Dec 29, 2026",
-      "category": "OTHER",
-      "title": "Unusual Movement in Trading Volume of the Shares of Trust Securities & Brokerage Limited",
-      "pdf_url": "https://dps.psx.com.pk/download/document/291808.pdf",
-      "extracted_metrics": {
-        "event_category": "OTHER"
-      },
-      "extracted_text_snippet": ""
-    },
-    {
-      "symbol": "HABSM",
-      "company_name": "Habib Sugar Mills Limited",
-      "date": "Dec 29, 2026",
-      "category": "EARNINGS",
-      "title": "Financial Results for the year ended September 30, 2026",
-      "pdf_url": "https://dps.psx.com.pk/download/document/291805.pdf",
-      "extracted_metrics": {
-        "event_category": "EARNINGS"
-      },
-      "extracted_text_snippet": ""
-    },
-    {
-      "symbol": "AKBL",
-      "company_name": "Askari Bank Limited",
-      "date": "Dec 29, 2026",
-      "category": "OTHER",
-      "title": "Certified Resolutions - EOGM",
-      "pdf_url": "https://dps.psx.com.pk/download/document/291804.pdf",
-      "extracted_metrics": {
-        "event_category": "OTHER"
-      },
-      "extracted_text_snippet": ""
-    },
-    {
-      "symbol": "HIFA",
-      "company_name": "HBL Investment Fund",
-      "date": "Dec 29, 2026",
-      "category": "OTHER",
-      "title": "HIFA | HBL Investment Fund Unusual Movement in Volume of the Units of HBL Investment Fund A (HIFA) .",
-      "pdf_url": "https://dps.psx.com.pk/download/attachment/291803-1.pdf",
-      "extracted_metrics": {
-        "event_category": "OTHER"
-      },
-      "extracted_text_snippet": ""
-    },
-    {
-      "symbol": "ADAMS",
-      "company_name": "Adam Sugar Mills Limited",
-      "date": "Dec 29, 2026",
-      "category": "BOARD_MEETING",
-      "title": "Board Meetings",
-      "pdf_url": "https://dps.psx.com.pk/download/document/291802.pdf",
-      "extracted_metrics": {
-        "event_category": "BOARD_MEETING"
-      },
-      "extracted_text_snippet": ""
-    },
-    {
-      "symbol": "ATIL",
-      "company_name": "Atlas Insurance Limited",
-      "date": "Dec 29, 2026",
-      "category": "OTHER",
-      "title": "Approval of Annual Budget for the Year 2027",
-      "pdf_url": "https://dps.psx.com.pk/download/document/291800.pdf",
-      "extracted_metrics": {
-        "event_category": "OTHER"
-      },
-      "extracted_text_snippet": ""
-    },
-    {
-      "symbol": "PAKL",
-      "company_name": "Pak Leather Crafts Limited",
-      "date": "Dec 29, 2026",
-      "category": "INSIDER_TRADE",
-      "title": "Disclosure of Interest by a Director CEO, or Executive of a listed company and their Spouses and the Substantial Shareholders u/c 5.6.1.(d) of PSX Regulations",
-      "pdf_url": null,
-      "extracted_metrics": {
-        "event_category": "INSIDER_TRADE"
-      },
-      "extracted_text_snippet": ""
-    },
-    {
-      "symbol": "NONS",
-      "company_name": "Noon Sugar Mills Limited",
-      "date": "Dec 29, 2026",
-      "category": "EARNINGS",
-      "title": "Financial Results for the Year Ended September 30, 2026",
-      "pdf_url": "https://dps.psx.com.pk/download/document/291798.pdf",
-      "extracted_metrics": {
-        "event_category": "EARNINGS"
-      },
-      "extracted_text_snippet": ""
-    },
-    {
-      "symbol": "FPRM",
-      "company_name": "First Paramount Modaraba",
-      "date": "Dec 29, 2026",
-      "category": "CORPORATE_BRIEFING",
-      "title": "Dissemination of Video Recording of Corporate Briefing Session 2026",
-      "pdf_url": "https://dps.psx.com.pk/download/document/291795.pdf",
-      "extracted_metrics": {
-        "event_category": "CORPORATE_BRIEFING"
-      },
-      "extracted_text_snippet": "December 29, 2026 Ref: PSX-393/26 The General Manager Pakistan Stock Exchange Limited. Stock Exchange Building Stock Exchange Road Karachi Subject: Dissemination of Video Recording of Corporate Briefing Session – 30 June 2026 Dear Sir / Madam, This is to inform you that First Paramount Modaraba conducted its Corporate Briefing Session (CBS) on Thursday, December 24, 2026, at 03:30 p.m., in respect of its Annual Financial Statements for the year ended June 30, 2026. The video recording of the CBS has been uploaded to the Company's website and can be accessed through the following link: https://www.fpm.com.pk/assets/documents/cbs-video-2026.mp4 You may kindly inform the TREC Holders of the Exchange, accordingly. Yours faithfully, Syed Mudassir Ali Company Secretary Head Office: Suite No. 107-108, P.E.C.H.S. Community Office Complex, Block No. 2, P.E.C.H.S., Sharah-e-Quaideen, Karachi. Tel: (021) 34381037-8, 34381052, 34381101 Fax: 34534410 Email: info@fpm.com.pk Web: www.fpm.com.pk"
-    },
-    {
-      "symbol": "GCIL",
-      "company_name": "Ghani Chemical Industries Limited",
-      "date": "Dec 29, 2026",
-      "category": "RIGHTS_BONUS",
-      "title": "CREDIT OF UNPAID RIGHTS INTO CDS AND DISPATCH OF PHYSICAL LETTER OF RIGHTS",
-      "pdf_url": "https://dps.psx.com.pk/download/document/291794.pdf",
-      "extracted_metrics": {
-        "event_category": "RIGHTS_BONUS"
-      },
-      "extracted_text_snippet": ""
-    },
-    {
-      "symbol": "LEUL",
-      "company_name": "Leather Up Limited",
-      "date": "Dec 29, 2026",
-      "category": "OTHER",
-      "title": "Notice of Extraordinary General Meeting (Prior to Publication)",
-      "pdf_url": "https://dps.psx.com.pk/download/document/291793.pdf",
-      "extracted_metrics": {
-        "event_category": "OTHER"
-      },
-      "extracted_text_snippet": ""
-    },
-    {
-      "symbol": "CPHL",
-      "company_name": "Citi Pharma Ltd.",
-      "date": "Dec 29, 2026",
-      "category": "OTHER",
-      "title": "Certified Copy of the Resolutions Adopted in the Extraordinary General Meeting held on 29 December 2026",
-      "pdf_url": "https://dps.psx.com.pk/download/document/291792.pdf",
-      "extracted_metrics": {
-        "event_category": "OTHER"
-      },
-      "extracted_text_snippet": ""
-    },
-    {
-      "symbol": "BATA",
-      "company_name": "Bata Pakistan Limited",
-      "date": "Dec 29, 2026",
-      "category": "OTHER",
-      "title": "Approval of the Annual Budget of the Company for the FY-2027",
-      "pdf_url": "https://dps.psx.com.pk/download/document/291790.pdf",
-      "extracted_metrics": {
-        "event_category": "OTHER"
-      },
-      "extracted_text_snippet": ""
-    },
-    {
-      "symbol": "SITC",
-      "company_name": "Sitara Chemical Industries Limited",
-      "date": "Dec 29, 2026",
-      "category": "OTHER",
-      "title": "Clarification regarding news item published in electronic media on December 24, 2026",
-      "pdf_url": "https://dps.psx.com.pk/download/document/291788.pdf",
-      "extracted_metrics": {
-        "event_category": "OTHER"
-      },
-      "extracted_text_snippet": ""
-    },
-    {
-      "symbol": "SANE",
-      "company_name": "Salman Noman Enterprises Limited",
-      "date": "Dec 29, 2026",
-      "category": "OTHER",
-      "title": "Transmission of Quarterly Report for the Period Ended",
-      "pdf_url": "https://dps.psx.com.pk/download/document/291787.pdf",
-      "extracted_metrics": {
-        "event_category": "OTHER"
-      },
-      "extracted_text_snippet": ""
-    },
-    {
-      "symbol": "UNITY",
-      "company_name": "Unity Foods Limited",
-      "date": "Dec 29, 2026",
-      "category": "OTHER",
-      "title": "UNITY | Unity Foods Limited - NOTICE OF EXTRAORDINARY GENERAL MEETING",
-      "pdf_url": "https://dps.psx.com.pk/download/attachment/291786-1.pdf",
-      "extracted_metrics": {
-        "event_category": "OTHER"
-      },
-      "extracted_text_snippet": ""
-    },
-    {
-      "symbol": "QUET",
-      "company_name": "Quetta Textile Mills Limited",
-      "date": "Dec 29, 2026",
-      "category": "OTHER",
-      "title": "Change of Registered Office",
-      "pdf_url": "https://dps.psx.com.pk/download/document/291785.pdf",
-      "extracted_metrics": {
-        "event_category": "OTHER"
-      },
-      "extracted_text_snippet": ""
-    },
-    {
-      "symbol": "UVIC",
-      "company_name": "The Universal Insurance Company Limited",
-      "date": "Dec 29, 2026",
-      "category": "RIGHTS_BONUS",
-      "title": "Credit/Delivery of Shares -Right Issue of UVIC",
-      "pdf_url": "https://dps.psx.com.pk/download/document/291784.pdf",
-      "extracted_metrics": {
-        "event_category": "RIGHTS_BONUS"
-      },
-      "extracted_text_snippet": ""
-    },
-    {
-      "symbol": "CSIL",
-      "company_name": "Crescent Star Insurance Limited",
-      "date": "Dec 29, 2026",
-      "category": "INSIDER_TRADE",
-      "title": "Disclosure of Interest by a Director CEO, or Executive of a listed company and their Spouses and the Substantial Shareholders u/c 5.6.1.(d) of PSX Regulations",
-      "pdf_url": "https://dps.psx.com.pk/download/document/291783.pdf",
-      "extracted_metrics": {
-        "event_category": "INSIDER_TRADE"
-      },
-      "extracted_text_snippet": ""
-    },
-    {
-      "symbol": "GCIL",
-      "company_name": "Ghani Chemical Industries Limited",
-      "date": "Dec 29, 2026",
-      "category": "OTHER",
-      "title": "GCIL | Ghani Chemical Industries Limited-CDC",
-      "pdf_url": "https://dps.psx.com.pk/download/attachment/291782-1.pdf",
-      "extracted_metrics": {
-        "event_category": "OTHER"
-      },
-      "extracted_text_snippet": ""
-    },
-    {
-      "symbol": "FNEL",
-      "company_name": "First National Equities Limited",
-      "date": "Dec 29, 2026",
-      "category": "OTHER",
-      "title": "FNEL | First National Equities Limited UNUSUAL MOVEMENT IN VOLUME OF THE SHARES OF FIRST NATIONAL EQUITIES LIMITED (FNEL)",
-      "pdf_url": "https://dps.psx.com.pk/download/attachment/291781-1.pdf",
-      "extracted_metrics": {
-        "event_category": "OTHER"
-      },
-      "extracted_text_snippet": ""
-    },
-    {
-      "symbol": "MCBIM-FUNDS",
-      "company_name": "MCBIM-FUNDS",
-      "date": "Dec 29, 2026",
-      "category": "DIVIDEND",
-      "title": "ALHAMRA ISLAMIC MONEY MARKET FUND (ALHIMMF) Daily Dividend Distribution for 28-DEC-26",
-      "pdf_url": "https://dps.psx.com.pk/download/document/291780.pdf",
-      "extracted_metrics": {
-        "event_category": "DIVIDEND"
-      },
-      "extracted_text_snippet": "29-DEC-2026 The General Manager, Pakistan Stock Exchange Limited, Stock Exchange Road, Karachi. Dear Sir, Daily Dividend Distribution for 28-DEC-26 It is to inform you that the Chief Executive Officer MCB Investment Management Limited , the management company of ALHAMRA ISLAMIC MONEY MARKET FUND (ALHIMMF), on behalf of Board of Directors, approved the following payout: DAILY DISTRIBUTION: A dividend of Re. .0298 per unit will be paid to the unit holders whose names appeared in the unit holder register at the close of 28-DEC-26. Yours faithfully Sd/- Muhammad Rehan Khan Company Secretary This is a system generated document and does not require any signature."
-    },
-    {
-      "symbol": "MCBIM-FUNDS",
-      "company_name": "MCBIM-FUNDS",
-      "date": "Dec 29, 2026",
-      "category": "DIVIDEND",
-      "title": "PAKISTAN CASH MANAGEMENT FUND (PCF) Daily Dividend Distribution for 28-DEC-26",
-      "pdf_url": "https://dps.psx.com.pk/download/document/291779.pdf",
-      "extracted_metrics": {
-        "event_category": "DIVIDEND"
-      },
-      "extracted_text_snippet": "29-DEC-2026 The General Manager, Pakistan Stock Exchange Limited, Stock Exchange Road, Karachi. Dear Sir, Daily Dividend Distribution for 28-DEC-26 It is to inform you that the Chief Executive Officer MCB Investment Management Limited , the management company of PAKISTAN CASH MANAGEMENT FUND (PCF), on behalf of Board of Directors, approved the following payout: DAILY DISTRIBUTION: A dividend of Re. .0172 per unit will be paid to the unit holders whose names appeared in the unit holder register at the close of 28-DEC-26. Yours faithfully Sd/- Muhammad Rehan Khan Company Secretary This is a system generated document and does not require any signature."
-    },
-    {
-      "symbol": "MCBIM-FUNDS",
-      "company_name": "MCBIM-FUNDS",
-      "date": "Dec 29, 2026",
-      "category": "DIVIDEND",
-      "title": "ALHAMRA DAILY DIVIDEND FUND (ALHDDF) Daily Dividend Distribution for 28-DEC-26",
-      "pdf_url": "https://dps.psx.com.pk/download/document/291778.pdf",
-      "extracted_metrics": {
-        "event_category": "DIVIDEND"
-      },
-      "extracted_text_snippet": "29-DEC-2026 The General Manager, Pakistan Stock Exchange Limited, Stock Exchange Road, Karachi. Dear Sir, Daily Dividend Distribution for 28-DEC-26 It is to inform you that the Chief Executive Officer MCB Investment Management Limited , the management company of ALHAMRA DAILY DIVIDEND FUND (ALHDDF), on behalf of Board of Directors, approved the following payout: DAILY DISTRIBUTION: A dividend of Re. .0288 per unit will be paid to the unit holders whose names appeared in the unit holder register at the close of 28-DEC-26. Yours faithfully Sd/- Muhammad Rehan Khan Company Secretary This is a system generated document and does not require any signature."
-    },
-    {
-      "symbol": "KSTM",
-      "company_name": "Khalid Siraj Textile Mills Limited",
-      "date": "Dec 29, 2026",
-      "category": "OTHER",
-      "title": "UNUSUAL MOVEMENT IN THE PRICE OF THE SHARES OF M/S KHALID SIRAJ TEXTILE MILLS LIMITED (KSTM)",
-      "pdf_url": "https://dps.psx.com.pk/download/document/291776.pdf",
-      "extracted_metrics": {
-        "event_category": "OTHER"
-      },
-      "extracted_text_snippet": ""
-    },
-    {
-      "symbol": "FRSM",
-      "company_name": "Faran Sugar Mills Limited",
-      "date": "Dec 29, 2026",
-      "category": "BOARD_MEETING",
-      "title": "Board Meeting",
-      "pdf_url": "https://dps.psx.com.pk/download/document/291775.pdf",
-      "extracted_metrics": {
-        "event_category": "BOARD_MEETING"
-      },
-      "extracted_text_snippet": ""
-    },
-    {
-      "symbol": "HPL",
-      "company_name": "Hoechst Pakistan Limited",
-      "date": "Dec 29, 2026",
-      "category": "INSIDER_TRADE",
-      "title": "Disclosure of Interest by a Director CEO, or Executive of a listed company and their Spouses and the Substantial Shareholders u/c 5.6.1.(d) of PSX Regulations",
-      "pdf_url": null,
-      "extracted_metrics": {
-        "event_category": "INSIDER_TRADE"
-      },
-      "extracted_text_snippet": ""
-    },
-    {
-      "symbol": "SANE",
-      "company_name": "Salman Noman Enterprises Limited",
-      "date": "Dec 29, 2026",
-      "category": "EARNINGS",
-      "title": "Financial Results for the Quarter Ended",
-      "pdf_url": "https://dps.psx.com.pk/download/document/291773.pdf",
-      "extracted_metrics": {
-        "event_category": "EARNINGS"
-      },
-      "extracted_text_snippet": "SALMAN NOMAN ENTERPRISES LTD. 41-L Gulberg III, Lahore. Ph#:042-35969486, Email: snel36@hotmail.com Dated: 28-12-2026 REF.NO. SANE/S/28/2026 General Manager, Pakistan Stock Exchange Ltd. Stock Exchange Building Stock Exchange Road, Karachi Subject:- FINANCIAL RESULTS FOR THE PERIOD ENDED SEPTEMBER 30, 2026 Dear Sir, We would like to inform you that Board of Directors in their meeting held on Monday, 28th December, 2026 at 05:30 P.M at Lahore has approved the Financial Statements for the period ended September 30, 2026 and recommended the following: 1. Cash Dividend: NIL 2. Bonus Shares: NIL 3. Right Shares: NIL 4. Any Other Price-Sensitive Information: NIL The financial results of the Company are attached along with the following documents: Statement of Financial Position; Statement of Profit & Loss; Statement of Changes in Equity; and Statement of Cash Flows. The quarterly report of the company will be transmitted through PUCARS in due course of time. Thanking you, Yours Truly, For Salman Noman Enterprises Ltd. Muhammad Saeed (Company Secretary) ____________________________________________________________________________________ Registered Office: 03-Km, Balloki Road, Bhai Pheru, "
-    },
-    {
-      "symbol": "HTL",
-      "company_name": "Hi-Tech Lubricants Limited",
-      "date": "Dec 29, 2026",
-      "category": "OTHER",
-      "title": "Approvals of Shareholders in EOGM of HTL",
-      "pdf_url": "https://dps.psx.com.pk/download/document/291772.pdf",
-      "extracted_metrics": {
-        "event_category": "OTHER"
-      },
-      "extracted_text_snippet": ""
-    },
-    {
-      "symbol": "SPAC2",
-      "company_name": "LSE SPAC-II Limited",
-      "date": "Dec 28, 2026",
-      "category": "CORPORATE_BRIEFING",
-      "title": "Notice of Corporate Briefing Session",
-      "pdf_url": "https://dps.psx.com.pk/download/document/291768.pdf",
-      "extracted_metrics": {
-        "event_category": "CORPORATE_BRIEFING"
-      },
-      "extracted_text_snippet": "December 28, 2026 The General Manager Pakistan Stock Exchange Limited Stock Exchange Building Stock Exchange Road Karachi. Subject: CORPORATE BRIEFING SESSION. Dear sir, This is to inform you that Corporate Briefing Session of the Company will be held on Thursday, December 31, 2026 at 03:40 pm at the registered office of the Company i.e. The Exchange Hub, LSE Plaza, 19-Kashmir Egerton Road, Lahore and also through video link facility. The shareholders who are interested in attending the CBS are requested to email the below mentioned particulars with the subject \"Registration for SPAC2-CBS-2026 to ameer.hamza@lse.com.pk before 5:00 pm on December 30, 2026: 1. Name of participant 2. Folio/CDC account number (if shareholder) 3. Contact Number 4. Email ID The video link and login details will be shared with the registered participants before CBS. You may please inform the TRE Certificate Holders of the Exchange accordingly. Yours faithfully, For and on behalf of LSE SPAC-II LIMITED Company Secretary Page 1 of 1 LSE SPAC – II LIMITED The Exchange Hub | LSE Plaza | Kashmir Egerton Road | Lahore - 54000 | Pakistan Tel: +92 42 36368000-4 | Email: info@lse.com.pk"
-    },
-    {
-      "symbol": "PTL",
-      "company_name": "Panther Tyres Ltd.",
-      "date": "Dec 28, 2026",
-      "category": "OTHER",
-      "title": "Issuance of Short-Term Sukuk-2 Rupees 3 billion",
-      "pdf_url": "https://dps.psx.com.pk/download/document/291767.pdf",
-      "extracted_metrics": {
-        "event_category": "OTHER"
       },
       "extracted_text_snippet": ""
     }

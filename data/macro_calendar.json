@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-30T21:44:11.976330+00:00",
+  "updated_at_utc": "2026-12-31T18:57:45.274488+00:00",
   "macro_events": [
     {
       "date": "2026-12-14",
@@ -60,6 +60,30 @@
   ],
   "upcoming_board_meetings": [
     {
+      "date": "2026-12-31",
+      "symbol": "BML",
+      "company": "Bank Makramah Limited",
+      "agenda": "Board Meeting in Progress"
+    },
+    {
+      "date": "2026-12-31",
+      "symbol": "NGLEL",
+      "company": "Ningbo Green Light Energy Limited",
+      "agenda": "Conclusion of Board Meeting Other Than Financial Results (Appointment of Chairman and Chief Executive Officer)"
+    },
+    {
+      "date": "2026-12-31",
+      "symbol": "UPFL",
+      "company": "Unilever Pakistan Foods Limited",
+      "agenda": "Notice of Board Meeting for the year ended 31 December 2026"
+    },
+    {
+      "date": "2026-12-31",
+      "symbol": "UBL",
+      "company": "United Bank Limited",
+      "agenda": "EMERGENT BOARD MEETING OF UNITED BANK LIMITED"
+    },
+    {
       "date": "2026-12-30",
       "symbol": "SASML",
       "company": "Sindh Abadgars Sugar Mills Limited",
@@ -88,36 +112,6 @@
       "symbol": "ADAMS",
       "company": "Adam Sugar Mills Limited",
       "agenda": "Board Meetings"
-    },
-    {
-      "date": "2026-12-29",
-      "symbol": "FRSM",
-      "company": "Faran Sugar Mills Limited",
-      "agenda": "Board Meeting"
-    },
-    {
-      "date": "2026-12-28",
-      "symbol": "SHJS",
-      "company": "Shahtaj Sugar Mills Limited",
-      "agenda": "Board Meeting"
-    },
-    {
-      "date": "2026-12-28",
-      "symbol": "SEARL",
-      "company": "The Searle Company Limited",
-      "agenda": "Board Meeting Other Than Financial Results"
-    },
-    {
-      "date": "2026-12-28",
-      "symbol": "AABS",
-      "company": "Al-Abbas Sugar Mills Limited",
-      "agenda": "Board Meeting"
-    },
-    {
-      "date": "2026-12-28",
-      "symbol": "PMRS",
-      "company": "The Premier Sugar Mills",
-      "agenda": "Board Meeting"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-30T21:45:05.517401+00:00",
+  "updated_at_utc": "2026-12-31T18:58:47.313064+00:00",
   "data_mode": "LIVE_PSX_KMI_OFFICIAL",
-  "total_stocks_screened": 501,
+  "total_stocks_screened": 498,
   "kmi30_count": 30,
   "kmi_all_share_count": 288,
   "kmi30_symbols": [
@@ -239,15 +239,6 @@
       "symbol": "AKBL",
       "company_name": "Askari Bank Limited",
       "sector": "COMMERCIAL BANKS",
-      "is_kmi30": false,
-      "is_kmi_all_share": false,
-      "shariah_status": "NON_COMPLIANT",
-      "dividend_purification_pct": null
-    },
-    "AKDHL": {
-      "symbol": "AKDHL",
-      "company_name": "AKD Hospitality Limited",
-      "sector": "MISCELLANEOUS",
       "is_kmi30": false,
       "is_kmi_all_share": false,
       "shariah_status": "NON_COMPLIANT",
@@ -1306,15 +1297,6 @@
       "shariah_status": "KMI_ALL_SHARE",
       "dividend_purification_pct": null
     },
-    "FASM": {
-      "symbol": "FASM",
-      "company_name": "Faisal Spinning Mills Limited",
-      "sector": "TEXTILE COMPOSITE",
-      "is_kmi30": false,
-      "is_kmi_all_share": false,
-      "shariah_status": "NON_COMPLIANT",
-      "dividend_purification_pct": null
-    },
     "FATIMA": {
       "symbol": "FATIMA",
       "company_name": "Fatima Fertilizer Company Limited",
@@ -1675,15 +1657,6 @@
       "shariah_status": "KMI_ALL_SHARE",
       "dividend_purification_pct": null
     },
-    "GEMBCEM": {
-      "symbol": "GEMBCEM",
-      "company_name": "Burj Clean Energy Modaraba(GEM)",
-      "sector": "MODARABAS",
-      "is_kmi30": false,
-      "is_kmi_all_share": true,
-      "shariah_status": "KMI_ALL_SHARE",
-      "dividend_purification_pct": null
-    },
     "GEMMEL": {
       "symbol": "GEMMEL",
       "company_name": "Mughal Energy Limited(GEM)",
@@ -1691,6 +1664,15 @@
       "is_kmi30": false,
       "is_kmi_all_share": true,
       "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "GEMNETS": {
+      "symbol": "GEMNETS",
+      "company_name": "Nets International Communication Limited",
+      "sector": "TECHNOLOGY & COMMUNICATION",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
       "dividend_purification_pct": null
     },
     "GEMPACRA": {
@@ -2170,15 +2152,6 @@
       "shariah_status": "KMI_ALL_SHARE",
       "dividend_purification_pct": null
     },
-    "INKL": {
-      "symbol": "INKL",
-      "company_name": "International Knitwear Limited",
-      "sector": "APPAREL",
-      "is_kmi30": false,
-      "is_kmi_all_share": false,
-      "shariah_status": "NON_COMPLIANT",
-      "dividend_purification_pct": null
-    },
     "IPAK": {
       "symbol": "IPAK",
       "company_name": "International Packaging Films Limited",
@@ -2277,15 +2250,6 @@
       "is_kmi_all_share": false,
       "shariah_status": "NON_COMPLIANT",
       "dividend_purification_pct": null
-    },
-    "JKSM": {
-      "symbol": "JKSM",
-      "company_name": "J.K. Spinning Mills Limited",
-      "sector": "TEXTILE SPINNING",
-      "is_kmi30": false,
-      "is_kmi_all_share": false,
-      "shariah_status": "NON_COMPLIANT",
-      "dividend_purification_pct": 0.17
     },
     "JLICL": {
       "symbol": "JLICL",
@@ -2393,6 +2357,15 @@
       "is_kmi30": false,
       "is_kmi_all_share": true,
       "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "JVDCPS": {
+      "symbol": "JVDCPS",
+      "company_name": "Javedan Corporation (Pref)",
+      "sector": "PROPERTY",
+      "is_kmi30": false,
+      "is_kmi_all_share": false,
+      "shariah_status": "NON_COMPLIANT",
       "dividend_purification_pct": null
     },
     "KAPCO": {
@@ -3385,15 +3358,6 @@
       "shariah_status": "KMI_ALL_SHARE",
       "dividend_purification_pct": null
     },
-    "POWERPS": {
-      "symbol": "POWERPS",
-      "company_name": "Power Cement (Pref)",
-      "sector": "CEMENT",
-      "is_kmi30": false,
-      "is_kmi_all_share": false,
-      "shariah_status": "NON_COMPLIANT",
-      "dividend_purification_pct": null
-    },
     "PPL": {
       "symbol": "PPL",
       "company_name": "Pakistan Petroleum Limited",
@@ -3884,6 +3848,15 @@
       "symbol": "SMCPL",
       "company_name": "Safe Mix Concrete Limited",
       "sector": "CEMENT",
+      "is_kmi30": false,
+      "is_kmi_all_share": true,
+      "shariah_status": "KMI_ALL_SHARE",
+      "dividend_purification_pct": null
+    },
+    "SML": {
+      "symbol": "SML",
+      "company_name": "Shakarganj Limited",
+      "sector": "SUGAR & ALLIED INDUSTRIES",
       "is_kmi30": false,
       "is_kmi_all_share": true,
       "shariah_status": "KMI_ALL_SHARE",
