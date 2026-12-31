@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-31T18:58:36.243747+00:00",
-  "market_date": "2026-12-31",
+  "updated_at_utc": "2026-12-31T21:40:08.483138+00:00",
+  "market_date": "2027-01-01",
   "data_mode": "LIVE_PSX_LOCKS",
   "upper_lock_count": 11,
   "lower_lock_count": 3,
@@ -13,7 +13,7 @@
       "close": 259.95,
       "change_pct": 10.0,
       "volume": 4573,
-      "streak_days": 5
+      "streak_days": 6
     },
     {
       "symbol": "GCILR",
@@ -22,7 +22,7 @@
       "close": 2.33,
       "change_pct": 15.92,
       "volume": 20093824,
-      "streak_days": 3
+      "streak_days": 4
     },
     {
       "symbol": "AHTM",
@@ -31,7 +31,7 @@
       "close": 109.62,
       "change_pct": 10.01,
       "volume": 20523,
-      "streak_days": 3
+      "streak_days": 4
     },
     {
       "symbol": "ASIC",
@@ -40,7 +40,7 @@
       "close": 33.26,
       "change_pct": 9.99,
       "volume": 819,
-      "streak_days": 2
+      "streak_days": 3
     },
     {
       "symbol": "LSECL",
@@ -49,7 +49,7 @@
       "close": 1.25,
       "change_pct": 16.82,
       "volume": 112716477,
-      "streak_days": 1
+      "streak_days": 2
     },
     {
       "symbol": "PIL",
@@ -58,7 +58,7 @@
       "close": 6.66,
       "change_pct": 17.05,
       "volume": 7139827,
-      "streak_days": 1
+      "streak_days": 2
     },
     {
       "symbol": "DBCI",
@@ -67,7 +67,7 @@
       "close": 9.11,
       "change_pct": 12.33,
       "volume": 1454021,
-      "streak_days": 1
+      "streak_days": 2
     },
     {
       "symbol": "FCEL",
@@ -76,7 +76,7 @@
       "close": 4.84,
       "change_pct": 9.75,
       "volume": 244555,
-      "streak_days": 1
+      "streak_days": 2
     },
     {
       "symbol": "TATM",
@@ -85,7 +85,7 @@
       "close": 118.49,
       "change_pct": 10.0,
       "volume": 238312,
-      "streak_days": 1
+      "streak_days": 2
     },
     {
       "symbol": "GEMMEL",
@@ -94,7 +94,7 @@
       "close": 89.44,
       "change_pct": 9.77,
       "volume": 552,
-      "streak_days": 1
+      "streak_days": 2
     },
     {
       "symbol": "GEMNETS",
@@ -103,7 +103,7 @@
       "close": 24.2,
       "change_pct": 10.0,
       "volume": 502,
-      "streak_days": 1
+      "streak_days": 2
     }
   ],
   "lower_locks": [
@@ -114,7 +114,7 @@
       "close": 26.75,
       "change_pct": -9.99,
       "volume": 10985010,
-      "streak_days": 2
+      "streak_days": 3
     },
     {
       "symbol": "SEL",
@@ -123,7 +123,7 @@
       "close": 29.08,
       "change_pct": -10.0,
       "volume": 435527,
-      "streak_days": 1
+      "streak_days": 2
     },
     {
       "symbol": "PRWM",
@@ -132,7 +132,7 @@
       "close": 105.29,
       "change_pct": -9.9,
       "volume": 43866,
-      "streak_days": 1
+      "streak_days": 2
     }
   ],
   "ndm_block_deals": []

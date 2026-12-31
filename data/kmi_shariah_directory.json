@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-31T18:58:47.313064+00:00",
+  "updated_at_utc": "2026-12-31T21:40:23.806978+00:00",
   "data_mode": "LIVE_PSX_KMI_OFFICIAL",
   "total_stocks_screened": 498,
   "kmi30_count": 30,
@@ -2771,7 +2771,7 @@
       "is_kmi30": false,
       "is_kmi_all_share": true,
       "shariah_status": "KMI_ALL_SHARE",
-      "dividend_purification_pct": null
+      "dividend_purification_pct": 0.13
     },
     "MUGHALC": {
       "symbol": "MUGHALC",
@@ -3707,7 +3707,7 @@
       "is_kmi30": false,
       "is_kmi_all_share": true,
       "shariah_status": "KMI_ALL_SHARE",
-      "dividend_purification_pct": null
+      "dividend_purification_pct": 0.52
     },
     "SHCM": {
       "symbol": "SHCM",
