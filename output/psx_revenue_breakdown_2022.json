@@ -1,0 +1,3141 @@
+{
+  "schema_version": "1.0",
+  "target_year": "2022",
+  "updated_at": "2026-12-31T15:19:05",
+  "summary": {
+    "target_year": "2022",
+    "total_stocks": 97,
+    "completed": 41,
+    "failed_or_pending": 56
+  },
+  "stocks": {
+    "786": {
+      "status": "no_revenue_notes_found",
+      "message": "Skipped: no_revenue_notes_found",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=193306",
+        "report_type": "Annual",
+        "period": "2022",
+        "posting_date": "2022-09-30",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-31T15:08:19",
+      "data": null
+    },
+    "AABS": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=199990",
+        "report_type": "Annual",
+        "period": "2022",
+        "posting_date": "2023-01-02",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-31T15:08:19",
+      "data": {
+        "symbol": "AABS",
+        "company_name": "Al-Abbas Sugar Mills Limited",
+        "as_of_date": "2022-09-30",
+        "period_label": "FY2022",
+        "currency_unit": "Rupees in thousand",
+        "total_revenue": 10362184,
+        "by_segment": [
+          {
+            "name": "Sugar",
+            "revenue": 3008363,
+            "pct_of_total": 29.03
+          },
+          {
+            "name": "Ethanol",
+            "revenue": 7299283,
+            "pct_of_total": 70.44
+          },
+          {
+            "name": "Other reportable segments",
+            "revenue": 54538,
+            "pct_of_total": 0.53
+          }
+        ],
+        "by_product": [
+          {
+            "name": "Sugar",
+            "revenue": 3008363,
+            "pct_of_total": 29.03
+          },
+          {
+            "name": "Ethanol",
+            "revenue": 7299283,
+            "pct_of_total": 70.44
+          },
+          {
+            "name": "Services - Local",
+            "revenue": 22252,
+            "pct_of_total": 0.21
+          }
+        ],
+        "by_geography": [
+          {
+            "name": "Local",
+            "revenue": 3062895,
+            "pct_of_total": 29.56
+          },
+          {
+            "name": "Export",
+            "revenue": 7299289,
+            "pct_of_total": 70.44
+          }
+        ],
+        "extraction_notes": "Revenue breakdown figures were extracted from Note 35 (Sales - Net) and Note 49 (Segment Reporting) for the year ended September 30, 2022. Net local services revenue and net local/export sales were derived from gross sales less sales tax.",
+        "source_pages": [
+          12,
+          49,
+          52,
+          54,
+          74,
+          87
+        ],
+        "report_type": "Annual"
+      }
+    },
+    "AAL": {
+      "status": "no_2022_pdf_found",
+      "message": "No 2022 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-31T15:08:24",
+      "data": null
+    },
+    "AASM": {
+      "status": "scanned_pdf",
+      "message": "Skipped: scanned_pdf",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=194337",
+        "report_type": "Annual",
+        "period": "2022",
+        "posting_date": "2022-10-07",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-31T15:08:26",
+      "data": null
+    },
+    "AATM": {
+      "status": "no_revenue_notes_found",
+      "message": "Skipped: no_revenue_notes_found",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=194327",
+        "report_type": "Annual",
+        "period": "2022",
+        "posting_date": "2022-10-07",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-31T15:08:29",
+      "data": null
+    },
+    "ABOT": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=204837",
+        "report_type": "Annual",
+        "period": "2022",
+        "posting_date": "2023-03-29",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-31T15:08:35",
+      "data": {
+        "symbol": "ABOT",
+        "company_name": "Abbott Laboratories (Pakistan) Limited",
+        "as_of_date": "2022-12-31",
+        "period_label": "FY2022",
+        "currency_unit": "PKR in thousands",
+        "total_revenue": 49257722,
+        "by_segment": [
+          {
+            "name": "Pharmaceutical",
+            "revenue": 31486290,
+            "pct_of_total": 63.92
+          },
+          {
+            "name": "Nutritional",
+            "revenue": 12364998,
+            "pct_of_total": 25.1
+          },
+          {
+            "name": "Diagnostics",
+            "revenue": 4132558,
+            "pct_of_total": 8.39
+          },
+          {
+            "name": "Others",
+            "revenue": 1273876,
+            "pct_of_total": 2.59
+          }
+        ],
+        "by_product": [],
+        "by_geography": [
+          {
+            "name": "Pakistan",
+            "revenue": 47203094,
+            "pct_of_total": 95.83
+          },
+          {
+            "name": "Afghanistan",
+            "revenue": 797453,
+            "pct_of_total": 1.62
+          },
+          {
+            "name": "Sri Lanka",
+            "revenue": 36018,
+            "pct_of_total": 0.07
+          },
+          {
+            "name": "Bangladesh",
+            "revenue": 48756,
+            "pct_of_total": 0.1
+          },
+          {
+            "name": "Switzerland",
+            "revenue": 1172401,
+            "pct_of_total": 2.38
+          }
+        ],
+        "extraction_notes": "Segment results and geographical information were extracted from Note 37 (Segment Wise Operating Results) of the 2022 annual report financial statements.",
+        "source_pages": [
+          164,
+          182,
+          192,
+          196,
+          211,
+          228,
+          229
+        ],
+        "report_type": "Annual"
+      }
+    },
+    "ABL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=203850",
+        "report_type": "Annual",
+        "period": "2022",
+        "posting_date": "2023-03-07",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-31T15:08:31",
+      "data": {
+        "symbol": "ABL",
+        "company_name": "Allied Bank Limited",
+        "as_of_date": "2022-12-31",
+        "period_label": "FY2022",
+        "currency_unit": "Rupees in \u2018000",
+        "total_revenue": 87394213,
+        "by_segment": [
+          {
+            "name": "Corporate & Investment Banking",
+            "revenue": 3841425,
+            "pct_of_total": 4.4
+          },
+          {
+            "name": "Commercial and Retail Banking",
+            "revenue": 85667277,
+            "pct_of_total": 98.03
+          },
+          {
+            "name": "Trading & Sale (Treasury)",
+            "revenue": 5947547,
+            "pct_of_total": 6.81
+          },
+          {
+            "name": "Islamic Banking",
+            "revenue": 4117931,
+            "pct_of_total": 4.71
+          },
+          {
+            "name": "Other",
+            "revenue": -12179967,
+            "pct_of_total": -13.94
+          }
+        ],
+        "by_product": [],
+        "by_geography": [
+          {
+            "name": "Domestic Operations",
+            "revenue": 86495248,
+            "pct_of_total": 98.97
+          },
+          {
+            "name": "Middle East",
+            "revenue": 898965,
+            "pct_of_total": 1.03
+          },
+          {
+            "name": "China",
+            "revenue": 0,
+            "pct_of_total": 0.0
+          }
+        ],
+        "extraction_notes": "Extracted from Note 39.1 (Business Segments) and Note 39.2 (Geographical Segments) of the Unconsolidated Financial Statements for the year ended December 31, 2022. Total revenue corresponds to 'Total Income' of Rs. 87,394,213 thousand.",
+        "source_pages": [
+          140,
+          184,
+          202,
+          240,
+          241,
+          242,
+          243,
+          282,
+          301,
+          341,
+          342,
+          347
+        ],
+        "report_type": "Annual"
+      }
+    },
+    "ACPL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=192965",
+        "report_type": "Annual",
+        "period": "2022",
+        "posting_date": "2022-09-28",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-31T15:08:45",
+      "data": {
+        "symbol": "ACPL",
+        "company_name": "Attock Cement Pakistan Limited",
+        "as_of_date": "2022-06-30",
+        "period_label": "FY2022",
+        "currency_unit": "PKR in thousands",
+        "total_revenue": 20479142,
+        "by_segment": [],
+        "by_product": [],
+        "by_geography": [
+          {
+            "name": "Local",
+            "revenue": 15837231,
+            "pct_of_total": 77.33
+          },
+          {
+            "name": "Export",
+            "revenue": 5632400,
+            "pct_of_total": 27.5
+          }
+        ],
+        "extraction_notes": "Extracted from Note 24 'Revenue from contracts with customers' of the unconsolidated financial statements for the year ended June 30, 2022. Net local sale of goods is 15,837,231 thousand and Export sales is 5,632,400 thousand (before freight deduction of 990,489 thousand arriving at total net revenue of 20,479,142 thousand).",
+        "source_pages": [
+          41,
+          58,
+          59,
+          79,
+          90,
+          101,
+          108,
+          109,
+          127,
+          149,
+          156,
+          157
+        ],
+        "report_type": "Annual"
+      }
+    },
+    "ADAMS": {
+      "status": "scanned_pdf",
+      "message": "Skipped: scanned_pdf",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=200305",
+        "report_type": "Annual",
+        "period": "2022",
+        "posting_date": "2023-01-09",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-31T15:08:54",
+      "data": null
+    },
+    "ADMM": {
+      "status": "no_revenue_notes_found",
+      "message": "Skipped: no_revenue_notes_found",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=193587",
+        "report_type": "Annual",
+        "period": "2022",
+        "posting_date": "2022-10-04",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-31T15:08:55",
+      "data": null
+    },
+    "ADOS": {
+      "status": "no_revenue_notes_found",
+      "message": "Skipped: no_revenue_notes_found",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=194628",
+        "report_type": "Annual",
+        "period": "2022",
+        "posting_date": "2022-10-11",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-31T15:08:59",
+      "data": null
+    },
+    "AEL": {
+      "status": "no_revenue_notes_found",
+      "message": "Skipped: no_revenue_notes_found",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=194428",
+        "report_type": "Annual",
+        "period": "2022",
+        "posting_date": "2022-10-07",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-31T15:09:00",
+      "data": null
+    },
+    "AGHA": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=193432",
+        "report_type": "Annual",
+        "period": "2022",
+        "posting_date": "2022-10-03",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-31T15:09:05",
+      "data": {
+        "symbol": "AGHA",
+        "company_name": "Agha Steel Industries Limited",
+        "as_of_date": "2022-06-30",
+        "period_label": "FY2022",
+        "currency_unit": "PKR in thousands",
+        "total_revenue": 25647947,
+        "by_segment": [],
+        "by_product": [
+          {
+            "name": "Deformed bars",
+            "revenue": 23596111,
+            "pct_of_total": 92.0
+          },
+          {
+            "name": "Billets",
+            "revenue": 2051836,
+            "pct_of_total": 8.0
+          }
+        ],
+        "by_geography": [
+          {
+            "name": "Local",
+            "revenue": 25647947,
+            "pct_of_total": 100.0
+          }
+        ],
+        "extraction_notes": "Total net revenue is extracted from Note 24 and Statement of Profit or Loss. Product breakdown percentages are extracted from Note 37(iii) and applied to total net revenue. Geographic breakdown is extracted from Note 37(i) indicating all sales are local.",
+        "source_pages": [
+          96,
+          115,
+          129,
+          145,
+          158
+        ],
+        "report_type": "Annual"
+      }
+    },
+    "AGIC": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=205427",
+        "report_type": "Annual",
+        "period": "2022",
+        "posting_date": "2023-04-07",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-31T15:09:05",
+      "data": {
+        "symbol": "AGIC",
+        "company_name": "Askari General Insurance Company Limited",
+        "as_of_date": "2022-12-31",
+        "period_label": "FY2022",
+        "currency_unit": "PKR in thousands",
+        "total_revenue": 2427949,
+        "by_segment": [
+          {
+            "name": "Fire and property damage",
+            "revenue": 54351,
+            "pct_of_total": 2.24
+          },
+          {
+            "name": "Marine, aviation and transport",
+            "revenue": 83197,
+            "pct_of_total": 3.43
+          },
+          {
+            "name": "Motor",
+            "revenue": 995489,
+            "pct_of_total": 41.0
+          },
+          {
+            "name": "Accident and health",
+            "revenue": 1077007,
+            "pct_of_total": 44.36
+          },
+          {
+            "name": "Miscellaneous",
+            "revenue": 217905,
+            "pct_of_total": 8.97
+          }
+        ],
+        "by_product": [],
+        "by_geography": [],
+        "extraction_notes": "Extracted from Note 39.1 Segment Information (Net insurance premium) for the year ended 31 December 2022.",
+        "source_pages": [
+          25,
+          35,
+          60,
+          61,
+          62,
+          63,
+          64,
+          93,
+          132,
+          169,
+          208,
+          257
+        ],
+        "report_type": "Annual"
+      }
+    },
+    "AGIL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=192494",
+        "report_type": "Annual",
+        "period": "2022",
+        "posting_date": "2022-09-22",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-31T15:09:11",
+      "data": {
+        "symbol": "AGIL",
+        "company_name": "Agriauto Industries Limited",
+        "as_of_date": "2022-06-30",
+        "period_label": "FY2022",
+        "currency_unit": "PKR in thousands",
+        "total_revenue": 15397684,
+        "by_segment": [
+          {
+            "name": "Manufacture and sale of automotive parts",
+            "revenue": 15397684,
+            "pct_of_total": 100.0
+          }
+        ],
+        "by_product": [],
+        "by_geography": [
+          {
+            "name": "Sindh",
+            "revenue": 14314923,
+            "pct_of_total": 92.97
+          },
+          {
+            "name": "Punjab",
+            "revenue": 1082761,
+            "pct_of_total": 7.03
+          }
+        ],
+        "extraction_notes": "Extracted from consolidated financial statements for the year ended June 30, 2022 (Note 25 'Turnover - net', Note 25.2 'Disaggregation of revenue', and Note 45 'Operating segments'). Total revenue reflects net turnover of PKR 15,397,684 thousand.",
+        "source_pages": [
+          32,
+          35,
+          36,
+          40,
+          52,
+          55,
+          60,
+          65
+        ],
+        "report_type": "Annual"
+      }
+    },
+    "AGP": {
+      "status": "scanned_pdf",
+      "message": "Skipped: scanned_pdf",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=204742",
+        "report_type": "Annual",
+        "period": "2022",
+        "posting_date": "2023-03-28",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-31T15:09:21",
+      "data": null
+    },
+    "AGL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=205297",
+        "report_type": "Annual",
+        "period": "2022",
+        "posting_date": "2023-04-06",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-31T15:09:16",
+      "data": {
+        "symbol": "AGL",
+        "company_name": "Agritech Limited",
+        "as_of_date": "2022-12-31",
+        "period_label": "FY2022",
+        "currency_unit": "Rupees",
+        "total_revenue": 17296183225,
+        "by_segment": [
+          {
+            "name": "Urea fertilizer segment",
+            "revenue": 14158170006,
+            "pct_of_total": 81.86
+          },
+          {
+            "name": "Phosphate fertilizer segment",
+            "revenue": 3138013219,
+            "pct_of_total": 18.14
+          }
+        ],
+        "by_product": [
+          {
+            "name": "Sale of fertilizers - Local",
+            "revenue": 17422373584,
+            "pct_of_total": null
+          },
+          {
+            "name": "Other products",
+            "revenue": 162924537,
+            "pct_of_total": null
+          }
+        ],
+        "by_geography": [
+          {
+            "name": "Pakistan",
+            "revenue": 17296183225,
+            "pct_of_total": 100.0
+          }
+        ],
+        "extraction_notes": "Segment revenue figures extracted from Note 47.3, product-level gross sales from Note 30, and geographical breakdown from Note 47.6.",
+        "source_pages": [
+          12,
+          44,
+          57,
+          86,
+          103,
+          104
+        ],
+        "report_type": "Annual"
+      }
+    },
+    "AGSML": {
+      "status": "scanned_pdf",
+      "message": "Skipped: scanned_pdf",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=200234",
+        "report_type": "Annual",
+        "period": "2022",
+        "posting_date": "2023-01-06",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-31T15:09:27",
+      "data": null
+    },
+    "AGTL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=205218",
+        "report_type": "Annual",
+        "period": "2022",
+        "posting_date": "2023-04-05",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-31T15:09:28",
+      "data": {
+        "symbol": "AGTL",
+        "company_name": "Al-Ghazi Tractors Ltd",
+        "as_of_date": "2022-12-31",
+        "period_label": "FY2022",
+        "currency_unit": "PKR",
+        "total_revenue": null,
+        "by_segment": [],
+        "by_product": [],
+        "by_geography": [],
+        "extraction_notes": "The financial report excerpt mentions that the financial statements are prepared on the basis of a single reportable segment and notes that revenue is derived from the sale of agricultural tractors, implements, and spare parts (Refer note 21). However, exact numeric revenue figures and breakdowns were not disclosed in the provided text excerpt.",
+        "source_pages": [
+          124,
+          135
+        ],
+        "report_type": "Annual"
+      }
+    },
+    "AHCL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=194369",
+        "report_type": "Annual",
+        "period": "2022",
+        "posting_date": "2022-10-07",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-31T15:09:32",
+      "data": {
+        "symbol": "AHCL",
+        "company_name": "Arif Habib Corporation Limited",
+        "as_of_date": "2022-06-30",
+        "period_label": "FY2022",
+        "currency_unit": "PKR",
+        "total_revenue": 5381499909,
+        "by_segment": [
+          {
+            "name": "Capital market operations",
+            "revenue": 170199881,
+            "pct_of_total": 3.16
+          },
+          {
+            "name": "Brokerage",
+            "revenue": 1181614777,
+            "pct_of_total": 21.96
+          },
+          {
+            "name": "Energy Development",
+            "revenue": 4000287983,
+            "pct_of_total": 74.33
+          },
+          {
+            "name": "Others",
+            "revenue": 29397268,
+            "pct_of_total": 0.55
+          }
+        ],
+        "by_product": [],
+        "by_geography": [],
+        "extraction_notes": "Extracted from Note 50 'Segment Information' (Consolidated Financial Statements) for the year ended 30 June 2022. Total revenue represents the sum of business segment revenues under the 2022 column.",
+        "source_pages": [
+          121,
+          163,
+          215
+        ],
+        "report_type": "Annual"
+      }
+    },
+    "AHTM": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=194383",
+        "report_type": "Annual",
+        "period": "2022",
+        "posting_date": "2022-10-07",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-31T15:09:46",
+      "data": {
+        "symbol": "AHTM",
+        "company_name": "Ahmad Hassan Textile Mills Limited",
+        "as_of_date": "2022-06-30",
+        "period_label": "FY2022",
+        "currency_unit": "PKR",
+        "total_revenue": null,
+        "by_segment": [],
+        "by_product": [],
+        "by_geography": [],
+        "extraction_notes": "The provided financial report excerpt for Ahmad Hassan Textile Mills Limited contains note disclosures, tax provisions, contingencies, and credit risk details, but does not include the income statement or revenue breakdown notes disclosing explicit revenue figures for 2022.",
+        "source_pages": [
+          42,
+          53,
+          59
+        ],
+        "report_type": "Annual"
+      }
+    },
+    "AHL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=192659",
+        "report_type": "Annual",
+        "period": "2022",
+        "posting_date": "2022-09-23",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-31T15:09:37",
+      "data": {
+        "symbol": "AHL",
+        "company_name": "Arif Habib Limited",
+        "as_of_date": "2022-06-30",
+        "period_label": "FY2022",
+        "currency_unit": "Rupees",
+        "total_revenue": 1161233023,
+        "by_segment": [],
+        "by_product": [
+          {
+            "name": "Equity brokerage revenue",
+            "revenue": 422099652,
+            "pct_of_total": 36.35
+          },
+          {
+            "name": "Inter bank brokerage revenue",
+            "revenue": 94638538,
+            "pct_of_total": 8.15
+          },
+          {
+            "name": "Commodity brokerage revenue",
+            "revenue": 27103130,
+            "pct_of_total": 2.33
+          },
+          {
+            "name": "Advisory and consultancy fee",
+            "revenue": 408342385,
+            "pct_of_total": 35.16
+          },
+          {
+            "name": "Markup on margin financing",
+            "revenue": 51955294,
+            "pct_of_total": 4.47
+          },
+          {
+            "name": "Dividend income on investment in equity securities",
+            "revenue": 141682795,
+            "pct_of_total": 12.2
+          },
+          {
+            "name": "Markup on corporate debt securities",
+            "revenue": 15411229,
+            "pct_of_total": 1.33
+          }
+        ],
+        "by_geography": [],
+        "extraction_notes": "Extracted from Note 25 'Operating Revenue' for the year ended June 30, 2022. Total operating revenue is 1,161,233,023 Rupees.",
+        "source_pages": [
+          141
+        ],
+        "report_type": "Annual"
+      }
+    },
+    "AIRLINK": {
+      "status": "no_revenue_notes_found",
+      "message": "Skipped: no_revenue_notes_found",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=194433",
+        "report_type": "Annual",
+        "period": "2022",
+        "posting_date": "2022-10-07",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-31T15:09:57",
+      "data": null
+    },
+    "AICL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=205408",
+        "report_type": "Annual",
+        "period": "2022",
+        "posting_date": "2023-04-07",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-31T15:09:53",
+      "data": {
+        "symbol": "AICL",
+        "company_name": "Adamjee Insurance Company Limited",
+        "as_of_date": "2022-12-31",
+        "period_label": "FY2022",
+        "currency_unit": "PKR in thousands",
+        "total_revenue": 22442428,
+        "by_segment": [
+          {
+            "name": "Fire & property damage",
+            "revenue": 3616976,
+            "pct_of_total": 16.12
+          },
+          {
+            "name": "Marine, aviation & transport",
+            "revenue": 2040393,
+            "pct_of_total": 9.09
+          },
+          {
+            "name": "Motor",
+            "revenue": 7953549,
+            "pct_of_total": 35.44
+          },
+          {
+            "name": "Accident & health",
+            "revenue": 3013217,
+            "pct_of_total": 13.43
+          },
+          {
+            "name": "Miscellaneous",
+            "revenue": 1299612,
+            "pct_of_total": 5.79
+          }
+        ],
+        "by_product": [],
+        "by_geography": [
+          {
+            "name": "Inside Pakistan",
+            "revenue": 22442428,
+            "pct_of_total": 100.0
+          },
+          {
+            "name": "Outside Pakistan",
+            "revenue": 10234352,
+            "pct_of_total": null
+          }
+        ],
+        "extraction_notes": "Extracted from Note 41 Segment Information (Unconsolidated Financial Statements for the year ended 31 December 2022). Total revenue represents Insurance premium earned of 22,442,428 thousand. Inside/Outside Pakistan split is based on Insurance premium earned geography totals (Inside: 22,442,428, Outside: 10,234,352).",
+        "source_pages": [
+          78,
+          79,
+          199,
+          235,
+          236,
+          281,
+          333,
+          334,
+          377,
+          378,
+          383,
+          393
+        ],
+        "report_type": "Annual"
+      }
+    },
+    "AKDCL": {
+      "status": "no_2022_pdf_found",
+      "message": "No 2022 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-31T15:10:03",
+      "data": null
+    },
+    "AKBL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=203889",
+        "report_type": "Annual",
+        "period": "2022",
+        "posting_date": "2023-03-08",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-31T15:10:02",
+      "data": {
+        "symbol": "AKBL",
+        "company_name": "Askari Bank Limited",
+        "as_of_date": "2022-12-31",
+        "period_label": "FY2022",
+        "currency_unit": "PKR in thousands",
+        "total_revenue": 51581558,
+        "by_segment": [
+          {
+            "name": "Branch banking",
+            "revenue": 28197322,
+            "pct_of_total": 54.67
+          },
+          {
+            "name": "Corporate banking",
+            "revenue": 9167724,
+            "pct_of_total": 17.77
+          },
+          {
+            "name": "Treasury",
+            "revenue": 1354280,
+            "pct_of_total": 2.63
+          },
+          {
+            "name": "Consumer banking",
+            "revenue": 1855449,
+            "pct_of_total": 3.6
+          },
+          {
+            "name": "Islamic banking",
+            "revenue": 5831456,
+            "pct_of_total": 11.31
+          },
+          {
+            "name": "Foreign operations",
+            "revenue": 1180219,
+            "pct_of_total": 2.29
+          },
+          {
+            "name": "Head office / others",
+            "revenue": 3995109,
+            "pct_of_total": 7.75
+          }
+        ],
+        "by_product": [],
+        "by_geography": [
+          {
+            "name": "Pakistan",
+            "revenue": 50401339,
+            "pct_of_total": 97.71
+          },
+          {
+            "name": "Middle East",
+            "revenue": 1180219,
+            "pct_of_total": 2.29
+          }
+        ],
+        "extraction_notes": "Extracted from Note 41 (Segment Information) of the 2022 Unconsolidated Financial Statements. Total revenue corresponds to Total income (Total mark-up / return / profit and non mark-up / return / interest income).",
+        "source_pages": [
+          37,
+          38,
+          70,
+          90,
+          114,
+          129,
+          131,
+          174,
+          194,
+          219,
+          234,
+          236
+        ],
+        "report_type": "Annual"
+      }
+    },
+    "AKDHL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=194208",
+        "report_type": "Annual",
+        "period": "2022",
+        "posting_date": "2022-10-07",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-31T15:10:04",
+      "data": {
+        "symbol": "AKDHL",
+        "company_name": "A.K. Dadu Holding Limited",
+        "as_of_date": "2022-06-30",
+        "period_label": "FY2022",
+        "currency_unit": "PKR",
+        "total_revenue": null,
+        "by_segment": [],
+        "by_product": [],
+        "by_geography": [],
+        "extraction_notes": "The provided financial report excerpt contains accounting policies (Note 5.13 to 5.16) and does not disclose numerical financial figures or revenue breakdown for the 2022 period.",
+        "source_pages": [
+          27
+        ],
+        "report_type": "Annual"
+      }
+    },
+    "AKGL": {
+      "status": "scanned_pdf",
+      "message": "Skipped: scanned_pdf",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=194509",
+        "report_type": "Annual",
+        "period": "2022",
+        "posting_date": "2022-10-10",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-31T15:10:14",
+      "data": null
+    },
+    "AKZO": {
+      "status": "no_2022_pdf_found",
+      "message": "No 2022 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-31T15:10:18",
+      "data": null
+    },
+    "ALAC": {
+      "status": "scanned_pdf",
+      "message": "Skipped: scanned_pdf",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=205333",
+        "report_type": "Annual",
+        "period": "2022",
+        "posting_date": "2023-04-06",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-31T15:10:19",
+      "data": null
+    },
+    "AKDSL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=194492",
+        "report_type": "Annual",
+        "period": "2022",
+        "posting_date": "2022-10-10",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-31T15:10:08",
+      "data": {
+        "symbol": "AKDSL",
+        "company_name": "AKD Securities Limited",
+        "as_of_date": "2022-06-30",
+        "period_label": "FY2022",
+        "currency_unit": "PKR",
+        "total_revenue": 1808464076,
+        "by_segment": [
+          {
+            "name": "Brokerage",
+            "revenue": 1361975209,
+            "pct_of_total": 75.0
+          },
+          {
+            "name": "Financial Advisory",
+            "revenue": 338657544,
+            "pct_of_total": 19.0
+          },
+          {
+            "name": "Underwriting",
+            "revenue": 45244837,
+            "pct_of_total": 3.0
+          },
+          {
+            "name": "Other Operation",
+            "revenue": 62586485,
+            "pct_of_total": 3.0
+          }
+        ],
+        "by_product": [],
+        "by_geography": [],
+        "extraction_notes": "Segment revenues were extracted from Note 38 'Operating Segments' for the year ended 30 June 2022.",
+        "source_pages": [
+          12,
+          37,
+          59
+        ],
+        "report_type": "Annual"
+      }
+    },
+    "ALIFE": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=205272",
+        "report_type": "Annual",
+        "period": "2022",
+        "posting_date": "2023-04-06",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-31T15:10:24",
+      "data": {
+        "symbol": "ALIFE",
+        "company_name": "Adamjee Life Assurance Company Limited",
+        "as_of_date": "2022-12-31",
+        "period_label": "FY2022",
+        "currency_unit": "PKR in thousands",
+        "total_revenue": 20315452,
+        "by_segment": [
+          {
+            "name": "Individual life distributed through banks",
+            "revenue": 18349242,
+            "pct_of_total": 90.32
+          },
+          {
+            "name": "Other lines of business",
+            "revenue": 1966210,
+            "pct_of_total": 9.68
+          }
+        ],
+        "by_product": [
+          {
+            "name": "First year individual regular premiums / contributions",
+            "revenue": 3080911,
+            "pct_of_total": 14.71
+          },
+          {
+            "name": "Individual renewal premiums / contributions",
+            "revenue": 9806551,
+            "pct_of_total": 46.81
+          },
+          {
+            "name": "Individual single premiums / contributions",
+            "revenue": 7339582,
+            "pct_of_total": 35.04
+          },
+          {
+            "name": "Group premiums / contributions",
+            "revenue": 721757,
+            "pct_of_total": 3.45
+          }
+        ],
+        "by_geography": [
+          {
+            "name": "Pakistan",
+            "revenue": 20315452,
+            "pct_of_total": 100.0
+          }
+        ],
+        "extraction_notes": "Total revenue represents Net premium revenue/contributions from Note 42.4 (Segmental results by line of business). Product level breakdown represents Total gross premiums before reinsurance from Note 42.4 summing to 20,948,801.",
+        "source_pages": [
+          74,
+          109,
+          113,
+          115,
+          116,
+          151,
+          175,
+          188,
+          196,
+          198,
+          231,
+          244
+        ],
+        "report_type": "Annual"
+      }
+    },
+    "ALNRS": {
+      "status": "scanned_pdf",
+      "message": "Skipped: scanned_pdf",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=200109",
+        "report_type": "Annual",
+        "period": "2022",
+        "posting_date": "2023-01-04",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-31T15:10:34",
+      "data": null
+    },
+    "ALQT": {
+      "status": "no_2022_pdf_found",
+      "message": "No 2022 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-31T15:10:37",
+      "data": null
+    },
+    "AMBL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=210350",
+        "report_type": "Annual",
+        "period": "2022",
+        "posting_date": "2023-06-13",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-31T15:10:39",
+      "data": {
+        "symbol": "AMBL",
+        "company_name": "Apna Micro Finance Bank Limited",
+        "as_of_date": "2022-12-31",
+        "period_label": "FY2022",
+        "currency_unit": "Rupees",
+        "total_revenue": 2265996265,
+        "by_segment": [],
+        "by_product": [
+          {
+            "name": "Mark-up on Advances - Net",
+            "revenue": 1745353141,
+            "pct_of_total": 77.02
+          },
+          {
+            "name": "Mark-up on balance in Deposit Accounts",
+            "revenue": 324440482,
+            "pct_of_total": 14.32
+          },
+          {
+            "name": "Mark-up on Investments in Government Securities",
+            "revenue": 196202642,
+            "pct_of_total": 8.66
+          }
+        ],
+        "by_geography": [],
+        "extraction_notes": "Total revenue corresponds to Mark-up / Return / Interest Earned from Note 16 of the financial statements for the year ended 31 December 2022.",
+        "source_pages": [
+          9,
+          50,
+          74
+        ],
+        "report_type": "Annual"
+      }
+    },
+    "ALTN": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=193049",
+        "report_type": "Annual",
+        "period": "2022",
+        "posting_date": "2022-09-29",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-31T15:10:38",
+      "data": {
+        "symbol": "ALTN",
+        "company_name": "Altern Energy Limited",
+        "as_of_date": "2022-06-30",
+        "period_label": "FY2022",
+        "currency_unit": "Rupees in thousand",
+        "total_revenue": 18581888,
+        "by_segment": [],
+        "by_product": [],
+        "by_geography": [],
+        "extraction_notes": "Total revenue - net of 18,581,888 (Rupees in thousand) extracted from the summarised consolidated statement of comprehensive income for 2022. No breakdown by segment, product, or geography was available in the provided excerpt.",
+        "source_pages": [
+          146
+        ],
+        "report_type": "Annual"
+      }
+    },
+    "AMTEX": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=194365",
+        "report_type": "Annual",
+        "period": "2022",
+        "posting_date": "2022-10-07",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-31T15:10:49",
+      "data": {
+        "symbol": "AMTEX",
+        "company_name": "Amtex Limited",
+        "as_of_date": "2022-06-30",
+        "period_label": "FY2022",
+        "currency_unit": "Rupees",
+        "total_revenue": 1250878389,
+        "by_segment": [],
+        "by_product": [
+          {
+            "name": "Fabrics / made ups / garments (Export)",
+            "revenue": 973514502,
+            "pct_of_total": 77.83
+          },
+          {
+            "name": "Processing (Indirect export)",
+            "revenue": 147952905,
+            "pct_of_total": 11.83
+          },
+          {
+            "name": "Stitching (Indirect export)",
+            "revenue": 9786205,
+            "pct_of_total": 0.78
+          },
+          {
+            "name": "Made ups (Local)",
+            "revenue": 43029514,
+            "pct_of_total": 3.44
+          },
+          {
+            "name": "Cloth (Local)",
+            "revenue": 51336429,
+            "pct_of_total": 4.1
+          },
+          {
+            "name": "Export rebate / duty drawback",
+            "revenue": 25258834,
+            "pct_of_total": 2.02
+          }
+        ],
+        "by_geography": [
+          {
+            "name": "Export Sales (Direct & Indirect)",
+            "revenue": 1131253612,
+            "pct_of_total": 90.44
+          },
+          {
+            "name": "Local Sales",
+            "revenue": 94365943,
+            "pct_of_total": 7.54
+          }
+        ],
+        "extraction_notes": "Extracted from Note 27 'Revenue from contract with customers-Net' for the year ended June 30, 2022.",
+        "source_pages": [
+          49,
+          55,
+          66,
+          69,
+          71
+        ],
+        "report_type": "Annual"
+      }
+    },
+    "ANL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=193877",
+        "report_type": "Annual",
+        "period": "2022",
+        "posting_date": "2022-10-05",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-31T15:11:01",
+      "data": {
+        "symbol": "ANL",
+        "company_name": "Azgard Nine Limited",
+        "as_of_date": "2022-06-30",
+        "period_label": "FY2022",
+        "currency_unit": "Rupees",
+        "total_revenue": 33768785938,
+        "by_segment": [
+          {
+            "name": "Spinning segment",
+            "revenue": 3454203212,
+            "pct_of_total": 10.23
+          },
+          {
+            "name": "Weaving segment",
+            "revenue": 14524540149,
+            "pct_of_total": 43.01
+          },
+          {
+            "name": "Garment segment",
+            "revenue": 15790042579,
+            "pct_of_total": 46.76
+          }
+        ],
+        "by_product": [],
+        "by_geography": [
+          {
+            "name": "Asia",
+            "revenue": 3872907947,
+            "pct_of_total": 11.47
+          },
+          {
+            "name": "Europe",
+            "revenue": 19434200426,
+            "pct_of_total": 57.55
+          },
+          {
+            "name": "South America",
+            "revenue": 21086513,
+            "pct_of_total": 0.06
+          },
+          {
+            "name": "North America",
+            "revenue": 31637762,
+            "pct_of_total": 0.09
+          },
+          {
+            "name": "Africa",
+            "revenue": 16773577,
+            "pct_of_total": 0.05
+          },
+          {
+            "name": "Other countries (including indirect exports)",
+            "revenue": 8103685358,
+            "pct_of_total": 24.0
+          },
+          {
+            "name": "Pakistan (Local revenue)",
+            "revenue": 2082985872,
+            "pct_of_total": 6.17
+          }
+        ],
+        "extraction_notes": "Segments extracted from Note 46.1.1 (External revenues). Geographical split extracted from Note 46.1.6. Total revenue verified from Note 31 and segment totals.",
+        "source_pages": [
+          46,
+          57,
+          68,
+          69,
+          87,
+          90,
+          105,
+          106
+        ],
+        "report_type": "Annual"
+      }
+    },
+    "ANSM": {
+      "status": "no_revenue_notes_found",
+      "message": "Skipped: no_revenue_notes_found",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=233018",
+        "report_type": "Annual",
+        "period": "2022",
+        "posting_date": "2024-06-14",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-31T15:11:10",
+      "data": null
+    },
+    "ANTM": {
+      "status": "scanned_pdf",
+      "message": "Skipped: scanned_pdf",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=193178",
+        "report_type": "Annual",
+        "period": "2022",
+        "posting_date": "2022-09-30",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-31T15:11:12",
+      "data": null
+    },
+    "APOT": {
+      "status": "no_2022_pdf_found",
+      "message": "No 2022 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-31T15:11:17",
+      "data": null
+    },
+    "APL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=191377",
+        "report_type": "Annual",
+        "period": "2022",
+        "posting_date": "2022-08-30",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-31T15:11:16",
+      "data": {
+        "symbol": "APL",
+        "company_name": "Attock Petroleum Limited",
+        "as_of_date": "2022-06-30",
+        "period_label": "FY2022",
+        "currency_unit": "PKR in thousands",
+        "total_revenue": 398383517,
+        "by_segment": [],
+        "by_product": [
+          {
+            "name": "Premier Motor Gasoline",
+            "revenue": 144891502,
+            "pct_of_total": 36.37
+          },
+          {
+            "name": "High Speed Diesel",
+            "revenue": 128758657,
+            "pct_of_total": 32.32
+          },
+          {
+            "name": "Furnace Fuel Oil",
+            "revenue": 84991083,
+            "pct_of_total": 21.33
+          },
+          {
+            "name": "Bitumen",
+            "revenue": 15766887,
+            "pct_of_total": 3.96
+          },
+          {
+            "name": "Jet Petroleum",
+            "revenue": 13784107,
+            "pct_of_total": 3.46
+          },
+          {
+            "name": "Others",
+            "revenue": 10191281,
+            "pct_of_total": 2.56
+          }
+        ],
+        "by_geography": [
+          {
+            "name": "Local sales",
+            "revenue": 398177671,
+            "pct_of_total": 99.95
+          },
+          {
+            "name": "Export sales",
+            "revenue": 253633,
+            "pct_of_total": 0.06
+          }
+        ],
+        "extraction_notes": "Note 4.3 states the company operates as a single reportable segment. Product-wise revenue was extracted from Note 37.1 and geographic sales split from Note 23. Total revenue is based on net sales after rebates/discounts in Note 23 (Rupees 398,383,517 thousand).",
+        "source_pages": [
+          150,
+          183,
+          184,
+          206,
+          207,
+          208
+        ],
+        "report_type": "Annual"
+      }
+    },
+    "ARCTM": {
+      "status": "scanned_pdf",
+      "message": "Skipped: scanned_pdf",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=193772",
+        "report_type": "Annual",
+        "period": "2022",
+        "posting_date": "2022-10-05",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-31T15:11:18",
+      "data": null
+    },
+    "ARMG": {
+      "status": "no_2022_pdf_found",
+      "message": "No 2022 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-31T15:11:24",
+      "data": null
+    },
+    "ARM": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=193938",
+        "report_type": "Annual",
+        "period": "2022",
+        "posting_date": "2022-10-05",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-31T15:11:23",
+      "data": {
+        "symbol": "ARM",
+        "company_name": "Allied Rental Modaraba",
+        "as_of_date": "2022-06-30",
+        "period_label": "FY2022",
+        "currency_unit": "PKR in thousands",
+        "total_revenue": 4474967,
+        "by_segment": [],
+        "by_product": [],
+        "by_geography": [
+          {
+            "name": "Local",
+            "revenue": 4474967,
+            "pct_of_total": 100.0
+          }
+        ],
+        "extraction_notes": "Net Sales Revenue extracted from Financial Highlights on page 44 (Rs. 4,474,967 thousands). Segment note on page 113 states that all income is from activities within Pakistan (Local).",
+        "source_pages": [
+          44,
+          82,
+          98,
+          113
+        ],
+        "report_type": "Annual"
+      }
+    },
+    "ARPAK": {
+      "status": "no_revenue_notes_found",
+      "message": "Skipped: no_revenue_notes_found",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=193809",
+        "report_type": "Annual",
+        "period": "2022",
+        "posting_date": "2022-10-05",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-31T15:11:25",
+      "data": null
+    },
+    "ARPL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=198748",
+        "report_type": "Annual",
+        "period": "2022",
+        "posting_date": "2022-12-05",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-31T15:11:28",
+      "data": {
+        "symbol": "ARPL",
+        "company_name": "Archroma Pakistan Limited",
+        "as_of_date": "2022-09-30",
+        "period_label": "FY2022",
+        "currency_unit": "Rupees in '000",
+        "total_revenue": 25154026,
+        "by_segment": [
+          {
+            "name": "Brand & Performance Textile Specialties",
+            "revenue": 22675775,
+            "pct_of_total": 90.15
+          },
+          {
+            "name": "Others",
+            "revenue": 2478251,
+            "pct_of_total": 9.85
+          }
+        ],
+        "by_product": [],
+        "by_geography": [
+          {
+            "name": "Domestic sales",
+            "revenue": 23606724,
+            "pct_of_total": 80.21
+          },
+          {
+            "name": "Export sales",
+            "revenue": 5823395,
+            "pct_of_total": 19.79
+          }
+        ],
+        "extraction_notes": "Total revenue is taken as Net Sales (Total) from Note 23 / Segment Information Note 33.1 amounting to Rs 25,154,026 thousand for the year ended 30 September 2022. Segment breakdown retrieved from Note 33.1 (Net sales of Brand & Performance Textile Specialties and Others). Geographical breakdown retrieved from Note 33.5 (Gross revenue from external customers by geographical location).",
+        "source_pages": [
+          145,
+          152,
+          157,
+          167,
+          168
+        ],
+        "report_type": "Annual"
+      }
+    },
+    "ARUJ": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=198506",
+        "report_type": "Annual",
+        "period": "2022",
+        "posting_date": "2022-11-28",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-31T15:11:29",
+      "data": {
+        "symbol": "ARUJ",
+        "company_name": "ARUJ INDUSTRIES LTD.",
+        "as_of_date": "2022-06-30",
+        "period_label": "FY2022",
+        "currency_unit": "Rupees",
+        "total_revenue": 1298732954,
+        "by_segment": [],
+        "by_product": [],
+        "by_geography": [
+          {
+            "name": "Local",
+            "revenue": 48416984,
+            "pct_of_total": 3.73
+          },
+          {
+            "name": "Export",
+            "revenue": 497775064,
+            "pct_of_total": 38.33
+          },
+          {
+            "name": "Local: Processing and coating",
+            "revenue": 741831669,
+            "pct_of_total": 57.12
+          },
+          {
+            "name": "Rebate and DLT on export",
+            "revenue": 10709237,
+            "pct_of_total": 0.82
+          }
+        ],
+        "extraction_notes": "Extracted from Note 26 'SALES - NET' for the year ended June 30, 2022.",
+        "source_pages": [
+          23,
+          30,
+          41,
+          43
+        ],
+        "report_type": "Annual"
+      }
+    },
+    "ASHT": {
+      "status": "scanned_pdf",
+      "message": "Skipped: scanned_pdf",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=193076",
+        "report_type": "Annual",
+        "period": "2022",
+        "posting_date": "2022-09-29",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-31T15:11:42",
+      "data": null
+    },
+    "ASC": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=197536",
+        "report_type": "Annual",
+        "period": "2022",
+        "posting_date": "2022-11-07",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-31T15:11:39",
+      "data": {
+        "symbol": "ASC",
+        "company_name": "Al Shaheer Corporation Limited",
+        "as_of_date": "2022-06-30",
+        "period_label": "FY2022",
+        "currency_unit": "PKR in thousands",
+        "total_revenue": 6043329,
+        "by_segment": [
+          {
+            "name": "Raw Meat",
+            "revenue": 5459798,
+            "pct_of_total": 90.34
+          },
+          {
+            "name": "Frozen and Processed Meat",
+            "revenue": 583531,
+            "pct_of_total": 9.66
+          }
+        ],
+        "by_product": [],
+        "by_geography": [],
+        "extraction_notes": "Total revenue and net sales obtained from Note 28. Segment revenue breakdown obtained from Note 37 (Segment Reporting).",
+        "source_pages": [
+          69,
+          75,
+          85,
+          87,
+          88,
+          103,
+          109,
+          119,
+          121,
+          122
+        ],
+        "report_type": "Annual"
+      }
+    },
+    "ASIC": {
+      "status": "scanned_pdf",
+      "message": "Skipped: scanned_pdf",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=205240",
+        "report_type": "Annual",
+        "period": "2022",
+        "posting_date": "2023-04-05",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-31T15:11:47",
+      "data": null
+    },
+    "ASLCPS": {
+      "status": "no_2022_pdf_found",
+      "message": "No 2022 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-31T15:11:52",
+      "data": null
+    },
+    "ASRL": {
+      "status": "no_2022_pdf_found",
+      "message": "No 2022 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-31T15:11:53",
+      "data": null
+    },
+    "ASTL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=193099",
+        "report_type": "Annual",
+        "period": "2022",
+        "posting_date": "2022-09-29",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-31T15:11:54",
+      "data": {
+        "symbol": "ASTL",
+        "company_name": "Amreli Steels Limited",
+        "as_of_date": "2022-06-30",
+        "period_label": "FY2022",
+        "currency_unit": "PKR in thousands",
+        "total_revenue": 58184282,
+        "by_segment": [
+          {
+            "name": "Single Reportable Segment",
+            "revenue": 58184282,
+            "pct_of_total": 100.0
+          }
+        ],
+        "by_product": [],
+        "by_geography": [
+          {
+            "name": "Local",
+            "revenue": 58126339,
+            "pct_of_total": 99.9
+          },
+          {
+            "name": "Export",
+            "revenue": 57943,
+            "pct_of_total": 0.1
+          }
+        ],
+        "extraction_notes": "Note 30 (Sales - net) was used for net revenue figures (Total net revenue: 58,184,282 thousands; Local net sales: 58,126,339 thousands; Export sales: 57,943 thousands). Note 46 confirms single reportable operating segment.",
+        "source_pages": [
+          104,
+          142,
+          157,
+          168
+        ],
+        "report_type": "Annual"
+      }
+    },
+    "ASTM": {
+      "status": "scanned_pdf",
+      "message": "Skipped: scanned_pdf",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=194454",
+        "report_type": "Annual",
+        "period": "2022",
+        "posting_date": "2022-10-10",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-31T15:12:01",
+      "data": null
+    },
+    "ASL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=194358",
+        "report_type": "Annual",
+        "period": "2022",
+        "posting_date": "2022-10-07",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-31T15:11:48",
+      "data": {
+        "symbol": "ASL",
+        "company_name": "Aisha Steel Mills Limited",
+        "as_of_date": "2022-06-30",
+        "period_label": "FY2022",
+        "currency_unit": "Rupees '000",
+        "total_revenue": 64830418,
+        "by_segment": [],
+        "by_product": [
+          {
+            "name": "Cold roll coil",
+            "revenue": 33942965,
+            "pct_of_total": 52.36
+          },
+          {
+            "name": "Galvanized iron",
+            "revenue": 62703754,
+            "pct_of_total": 96.72
+          }
+        ],
+        "by_geography": [
+          {
+            "name": "Local",
+            "revenue": 58569927,
+            "pct_of_total": 90.34
+          },
+          {
+            "name": "North America",
+            "revenue": 5015649,
+            "pct_of_total": 7.74
+          },
+          {
+            "name": "Middle East",
+            "revenue": 844819,
+            "pct_of_total": 1.3
+          },
+          {
+            "name": "Europe",
+            "revenue": 212429,
+            "pct_of_total": 0.33
+          },
+          {
+            "name": "Asia",
+            "revenue": 139293,
+            "pct_of_total": 0.21
+          },
+          {
+            "name": "Africa",
+            "revenue": 48301,
+            "pct_of_total": 0.07
+          }
+        ],
+        "extraction_notes": "Total revenue and geographic disaggregation sourced from Note 22 and Note 22.4 respectively. Product breakdown sourced from Note 34 (Results of Operations).",
+        "source_pages": [
+          113,
+          114,
+          131,
+          136,
+          151,
+          155,
+          165,
+          173,
+          190,
+          196,
+          202,
+          222
+        ],
+        "report_type": "Annual"
+      }
+    },
+    "ATBA": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=191829",
+        "report_type": "Annual",
+        "period": "2022",
+        "posting_date": "2022-09-08",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-31T15:12:05",
+      "data": {
+        "symbol": "ATBA",
+        "company_name": "Atlas Battery Limited",
+        "as_of_date": "2022-06-30",
+        "period_label": "FY2022",
+        "currency_unit": "PKR in thousands",
+        "total_revenue": 25092924,
+        "by_segment": [],
+        "by_product": [
+          {
+            "name": "Battery and allied products",
+            "revenue": 24355554,
+            "pct_of_total": 97.06
+          }
+        ],
+        "by_geography": [
+          {
+            "name": "Local",
+            "revenue": 24973299,
+            "pct_of_total": 99.52
+          },
+          {
+            "name": "Export",
+            "revenue": 119625,
+            "pct_of_total": 0.48
+          }
+        ],
+        "extraction_notes": "Note 28 (Sales - Net) provides gross sales breakdown into local manufacturing activity (32,306,890), local trading activity (859,719), and export sales (119,625), totaling 33,286,234 gross, less sales tax (4,810,745) and discounts (3,446,245) yielding net revenue of 25,029,244 (Note: Total net sales figure from Note 28 is 25,029,244). Geographical split is derived from local gross/net context and export sales of 119,625. Product info is based on Note 41.1 stating battery and allied products represent 97.06% of total revenue.",
+        "source_pages": [
+          139,
+          155,
+          164
+        ],
+        "report_type": "Annual"
+      }
+    },
+    "ATLH": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=188209",
+        "report_type": "Annual",
+        "period": "2022",
+        "posting_date": "2022-06-03",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-31T15:12:11",
+      "data": {
+        "symbol": "ATLH",
+        "company_name": "Atlas Honda Limited",
+        "as_of_date": "2022-03-31",
+        "period_label": "FY2022",
+        "currency_unit": "PKR in thousands",
+        "total_revenue": 131930193,
+        "by_segment": [],
+        "by_product": [
+          {
+            "name": "Motorcycles",
+            "revenue": 121271489,
+            "pct_of_total": 91.92
+          },
+          {
+            "name": "Spare parts",
+            "revenue": 10658704,
+            "pct_of_total": 8.08
+          }
+        ],
+        "by_geography": [
+          {
+            "name": "Pakistan",
+            "revenue": 131293434,
+            "pct_of_total": 99.52
+          },
+          {
+            "name": "Other countries",
+            "revenue": 636759,
+            "pct_of_total": 0.48
+          }
+        ],
+        "extraction_notes": "Total revenue and product breakdown obtained from Note 26 and Note 39.1. Geographic breakdown obtained from Note 39.2. Segment reporting (Note 4.29) states the company is a single reportable segment.",
+        "source_pages": [
+          137,
+          153,
+          162,
+          164
+        ],
+        "report_type": "Annual"
+      }
+    },
+    "ATRL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=191358",
+        "report_type": "Annual",
+        "period": "2022",
+        "posting_date": "2022-08-30",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-31T15:12:22",
+      "data": {
+        "symbol": "ATRL",
+        "company_name": "Attock Refinery Limited",
+        "as_of_date": "2022-06-30",
+        "period_label": "FY2022",
+        "currency_unit": "PKR in thousands",
+        "total_revenue": 305396404,
+        "by_segment": [],
+        "by_product": [
+          {
+            "name": "High speed diesel",
+            "revenue": 103939471,
+            "pct_of_total": 34.03
+          },
+          {
+            "name": "Premier Motor Gasoline",
+            "revenue": 116244396,
+            "pct_of_total": 38.06
+          },
+          {
+            "name": "Furnace fuel oil",
+            "revenue": 45530127,
+            "pct_of_total": 14.91
+          },
+          {
+            "name": "Jet petroleum",
+            "revenue": 25823376,
+            "pct_of_total": 8.46
+          },
+          {
+            "name": "Naphtha",
+            "revenue": 1731233,
+            "pct_of_total": 0.57
+          },
+          {
+            "name": "Others",
+            "revenue": 12127801,
+            "pct_of_total": 3.97
+          }
+        ],
+        "by_geography": [
+          {
+            "name": "Local sales",
+            "revenue": 303167945,
+            "pct_of_total": 99.27
+          },
+          {
+            "name": "Naphtha export sales",
+            "revenue": 1731233,
+            "pct_of_total": 0.57
+          }
+        ],
+        "extraction_notes": "Extracted from Note 23 (Gross Sales) and Note 36 (Operating Segments) of the financial statements for the year ended June 30, 2022. Total revenue is based on Gross Sales of Rs 305,396,404 thousand.",
+        "source_pages": [
+          55,
+          128,
+          136,
+          142,
+          157,
+          165,
+          171,
+          188,
+          196,
+          203,
+          220,
+          228
+        ],
+        "report_type": "Annual"
+      }
+    },
+    "AVN": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=208689",
+        "report_type": "Annual",
+        "period": "2022",
+        "posting_date": "2023-05-22",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-31T15:13:03",
+      "data": {
+        "symbol": "AVN",
+        "company_name": "Avanceon Limited",
+        "as_of_date": "2022-12-31",
+        "period_label": "FY2022",
+        "currency_unit": "PKR in thousands",
+        "total_revenue": 9538499,
+        "by_segment": [
+          {
+            "name": "Core Business",
+            "revenue": 584929,
+            "pct_of_total": 5.09
+          },
+          {
+            "name": "Manufacturing and Assembling",
+            "revenue": 361969,
+            "pct_of_total": 3.15
+          },
+          {
+            "name": "Specialized Business",
+            "revenue": 493650,
+            "pct_of_total": 4.3
+          },
+          {
+            "name": "Engineering and Back Office",
+            "revenue": 752300,
+            "pct_of_total": 6.55
+          },
+          {
+            "name": "Middle East and USA",
+            "revenue": 7607473,
+            "pct_of_total": 66.26
+          },
+          {
+            "name": "After Market Support",
+            "revenue": 1681374,
+            "pct_of_total": 14.64
+          }
+        ],
+        "by_product": [
+          {
+            "name": "Sale of goods",
+            "revenue": 671461,
+            "pct_of_total": 7.04
+          },
+          {
+            "name": "Services",
+            "revenue": 676538,
+            "pct_of_total": 7.09
+          },
+          {
+            "name": "Project revenue",
+            "revenue": 8190500,
+            "pct_of_total": 85.87
+          }
+        ],
+        "by_geography": [
+          {
+            "name": "Qatar",
+            "revenue": 4215303,
+            "pct_of_total": 44.19
+          },
+          {
+            "name": "The Islamic Republic of Pakistan",
+            "revenue": 2209897,
+            "pct_of_total": 23.17
+          },
+          {
+            "name": "Kingdom of Saudi Arabia",
+            "revenue": 1736745,
+            "pct_of_total": 18.21
+          },
+          {
+            "name": "The United Arab Emirates",
+            "revenue": 1376554,
+            "pct_of_total": 14.43
+          }
+        ],
+        "extraction_notes": "Extracted from Consolidated Financial Statements Notes 33.1 and 33.2.1 for the year ended December 31, 2022. Segment percentages are calculated using total gross revenue before intersegment elimination (11,481,695 thousand) as disclosed in Note 33.2.1. Product and geography percentages are calculated using net total revenue (9,538,499 thousand).",
+        "source_pages": [
+          76,
+          106,
+          115,
+          138,
+          139,
+          149,
+          164,
+          180,
+          199,
+          200,
+          205,
+          208
+        ],
+        "report_type": "Annual"
+      }
+    },
+    "AWTX": {
+      "status": "no_revenue_notes_found",
+      "message": "Skipped: no_revenue_notes_found",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=194465",
+        "report_type": "Annual",
+        "period": "2022",
+        "posting_date": "2022-10-10",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-31T15:13:16",
+      "data": null
+    },
+    "ATIL": {
+      "status": "extraction_error",
+      "message": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=205234",
+        "report_type": "Annual",
+        "period": "2022",
+        "posting_date": "2023-04-05",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-31T15:12:09",
+      "data": null
+    },
+    "AYTM": {
+      "status": "no_2022_pdf_found",
+      "message": "No 2022 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-31T15:13:27",
+      "data": null
+    },
+    "BAFL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=202833",
+        "report_type": "Annual",
+        "period": "2022",
+        "posting_date": "2023-02-27",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-31T15:13:28",
+      "data": {
+        "symbol": "BAFL",
+        "company_name": "Bank Alfalah Limited",
+        "as_of_date": "2022-12-31",
+        "period_label": "FY2022",
+        "currency_unit": "PKR in thousands",
+        "total_revenue": 99125584,
+        "by_segment": [
+          {
+            "name": "Retail banking",
+            "revenue": 48375189,
+            "pct_of_total": 48.8
+          },
+          {
+            "name": "Corporate banking",
+            "revenue": 12180174,
+            "pct_of_total": 12.29
+          },
+          {
+            "name": "Islamic banking (Domestic)",
+            "revenue": 15350591,
+            "pct_of_total": 15.49
+          },
+          {
+            "name": "Treasury",
+            "revenue": 16135762,
+            "pct_of_total": 16.28
+          },
+          {
+            "name": "Digital banking",
+            "revenue": 1334583,
+            "pct_of_total": 1.35
+          },
+          {
+            "name": "International operations",
+            "revenue": 5749285,
+            "pct_of_total": 5.8
+          }
+        ],
+        "by_product": [],
+        "by_geography": [
+          {
+            "name": "Pakistan",
+            "revenue": 93376299,
+            "pct_of_total": 94.2
+          },
+          {
+            "name": "Middle East",
+            "revenue": 2740739,
+            "pct_of_total": 2.77
+          },
+          {
+            "name": "Bangladesh",
+            "revenue": 2576801,
+            "pct_of_total": 2.6
+          },
+          {
+            "name": "Afghanistan",
+            "revenue": 431745,
+            "pct_of_total": 0.44
+          }
+        ],
+        "extraction_notes": "Extracted from Note 41 'Segment Information' (pages 407 and 409 of the annual report), utilizing Total Income figures for business and geographical segments for the year ended December 31, 2022.",
+        "source_pages": [
+          298,
+          303,
+          304,
+          334,
+          370,
+          409,
+          411,
+          415,
+          471,
+          512,
+          514,
+          518
+        ],
+        "report_type": "Annual"
+      }
+    },
+    "BAFS": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=200217",
+        "report_type": "Annual",
+        "period": "2022",
+        "posting_date": "2023-01-06",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-31T15:13:37",
+      "data": {
+        "symbol": "BAFS",
+        "company_name": "Baba Farid Sugar Mills Limited",
+        "as_of_date": "2022-09-30",
+        "period_label": "FY2022",
+        "currency_unit": "Rupees",
+        "total_revenue": null,
+        "by_segment": [],
+        "by_product": [
+          {
+            "name": "Sugar Sales",
+            "revenue": null,
+            "pct_of_total": 85.67
+          }
+        ],
+        "by_geography": [
+          {
+            "name": "Pakistan",
+            "revenue": null,
+            "pct_of_total": 100.0
+          }
+        ],
+        "extraction_notes": "Total numeric revenue figures were not explicitly disclosed in the provided excerpt, but product and geographical percentages were available under Note 59 (Operating Segments).",
+        "source_pages": [
+          55,
+          56,
+          88,
+          90,
+          98
+        ],
+        "report_type": "Annual"
+      }
+    },
+    "AWWAL": {
+      "status": "extraction_error",
+      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=195779",
+        "report_type": "Annual",
+        "period": "2022",
+        "posting_date": "2022-10-25",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-31T15:13:23",
+      "data": null
+    },
+    "BAPL": {
+      "status": "no_revenue_notes_found",
+      "message": "Skipped: no_revenue_notes_found",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=197383",
+        "report_type": "Annual",
+        "period": "2022",
+        "posting_date": "2022-11-04",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-31T15:14:04",
+      "data": null
+    },
+    "BATA": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=204870",
+        "report_type": "Annual",
+        "period": "2022",
+        "posting_date": "2023-03-30",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-31T15:14:10",
+      "data": {
+        "symbol": "BATA",
+        "company_name": "Bata Pakistan Limited",
+        "as_of_date": "2022-12-31",
+        "period_label": "FY2022",
+        "currency_unit": "Rupees in \u2019000",
+        "total_revenue": 17733994,
+        "by_segment": [
+          {
+            "name": "Retail",
+            "revenue": 15501727,
+            "pct_of_total": 87.41
+          },
+          {
+            "name": "Wholesale",
+            "revenue": 2109542,
+            "pct_of_total": 11.9
+          },
+          {
+            "name": "Export",
+            "revenue": 50911,
+            "pct_of_total": 0.29
+          },
+          {
+            "name": "Others",
+            "revenue": 71814,
+            "pct_of_total": 0.4
+          }
+        ],
+        "by_product": [
+          {
+            "name": "Shoes and accessories",
+            "revenue": 1765853,
+            "pct_of_total": 99.55
+          },
+          {
+            "name": "Sundry articles and scrap material",
+            "revenue": 79041,
+            "pct_of_total": 0.45
+          }
+        ],
+        "by_geography": [
+          {
+            "name": "Local",
+            "revenue": 21658940,
+            "pct_of_total": null
+          },
+          {
+            "name": "Export",
+            "revenue": 50911,
+            "pct_of_total": null
+          }
+        ],
+        "extraction_notes": "Revenue segments and totals extracted from Note 32 (Sales) and Note 41 (Segment Reporting) for the year ended December 31, 2022. Total revenue represents external net sales of 17,733,994 thousand PKR.",
+        "source_pages": [
+          70,
+          88,
+          93,
+          98
+        ],
+        "report_type": "Annual"
+      }
+    },
+    "BBFL": {
+      "status": "no_2022_pdf_found",
+      "message": "No 2022 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-31T15:14:21",
+      "data": null
+    },
+    "BCL": {
+      "status": "no_revenue_notes_found",
+      "message": "Skipped: no_revenue_notes_found",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=193403",
+        "report_type": "Annual",
+        "period": "2022",
+        "posting_date": "2022-10-03",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-31T15:14:22",
+      "data": null
+    },
+    "BCML": {
+      "status": "no_2022_pdf_found",
+      "message": "No 2022 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-31T15:14:27",
+      "data": null
+    },
+    "BAHL": {
+      "status": "extraction_error",
+      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=202894",
+        "report_type": "Annual",
+        "period": "2022",
+        "posting_date": "2023-02-27",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-31T15:14:01",
+      "data": null
+    },
+    "BELA": {
+      "status": "scanned_pdf",
+      "message": "Skipped: scanned_pdf",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=203247",
+        "report_type": "Annual",
+        "period": "2022",
+        "posting_date": "2023-02-28",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-31T15:14:49",
+      "data": null
+    },
+    "BECO": {
+      "status": "extraction_error",
+      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=194692",
+        "report_type": "Annual",
+        "period": "2022",
+        "posting_date": "2022-10-12",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-31T15:14:28",
+      "data": null
+    },
+    "BFAGRO": {
+      "status": "no_2022_pdf_found",
+      "message": "No 2022 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-31T15:15:08",
+      "data": null
+    },
+    "BFBIO": {
+      "status": "no_2022_pdf_found",
+      "message": "No 2022 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-31T15:15:10",
+      "data": null
+    },
+    "BERG": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=193881",
+        "report_type": "Annual",
+        "period": "2022",
+        "posting_date": "2022-10-05",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-31T15:14:55",
+      "data": {
+        "symbol": "BERG",
+        "company_name": "Berger Paints Pakistan Limited",
+        "as_of_date": "2022-06-30",
+        "period_label": "FY2022",
+        "currency_unit": "PKR in thousands",
+        "total_revenue": null,
+        "by_segment": [
+          {
+            "name": "Single reportable segment",
+            "revenue": null,
+            "pct_of_total": 100.0
+          }
+        ],
+        "by_product": [
+          {
+            "name": "Paints and allied",
+            "revenue": null,
+            "pct_of_total": 100.0
+          }
+        ],
+        "by_geography": [
+          {
+            "name": "Pakistan",
+            "revenue": null,
+            "pct_of_total": 99.88
+          }
+        ],
+        "extraction_notes": "Extracted from Note 49 (Operating segments) of the financial report. Absolute revenue figures were not disclosed, only percentages.",
+        "source_pages": [
+          98,
+          174
+        ],
+        "report_type": "Annual"
+      }
+    },
+    "BFMOD": {
+      "status": "extraction_error",
+      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=194387",
+        "report_type": "Annual",
+        "period": "2022",
+        "posting_date": "2022-10-07",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-31T15:15:11",
+      "data": null
+    },
+    "BGL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=194044",
+        "report_type": "Annual",
+        "period": "2022",
+        "posting_date": "2022-10-06",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-31T15:15:17",
+      "data": {
+        "symbol": "BGL",
+        "company_name": "Balochistan Glass Limited",
+        "as_of_date": "2022-06-30",
+        "period_label": "FY2022",
+        "currency_unit": "Rupees in Thousands",
+        "total_revenue": 1346050,
+        "by_segment": [],
+        "by_product": [],
+        "by_geography": [
+          {
+            "name": "Pakistan",
+            "revenue": 1346050,
+            "pct_of_total": 100.0
+          },
+          {
+            "name": "Exports (Asia)",
+            "revenue": 0,
+            "pct_of_total": 0.0
+          },
+          {
+            "name": "Africa",
+            "revenue": 0,
+            "pct_of_total": 0.0
+          }
+        ],
+        "extraction_notes": "Total revenue and geographical breakdown obtained from Note 26 (Sales - Net) and Note 38.2 (Geographical Information) for the year ended June 30, 2022. Business segment breakdown revenue numbers were not explicitly disclosed in Note 38.1.",
+        "source_pages": [
+          11,
+          39,
+          50,
+          63,
+          70,
+          72
+        ],
+        "report_type": "Annual"
+      }
+    },
+    "BHAT": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=193778",
+        "report_type": "Annual",
+        "period": "2022",
+        "posting_date": "2022-10-05",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-31T15:15:55",
+      "data": {
+        "symbol": "BHAT",
+        "company_name": "Bhanero Textile Mills Limited",
+        "as_of_date": "2022-06-30",
+        "period_label": "FY2022",
+        "currency_unit": "Rupees",
+        "total_revenue": 17252509050,
+        "by_segment": [
+          {
+            "name": "Spinning",
+            "revenue": 11003003104,
+            "pct_of_total": 63.78
+          },
+          {
+            "name": "Weaving",
+            "revenue": 6249505946,
+            "pct_of_total": 36.22
+          }
+        ],
+        "by_product": [],
+        "by_geography": [
+          {
+            "name": "Portugal",
+            "revenue": 1467476668,
+            "pct_of_total": 8.51
+          },
+          {
+            "name": "Korea",
+            "revenue": 433250498,
+            "pct_of_total": 2.51
+          },
+          {
+            "name": "Japan",
+            "revenue": 828138694,
+            "pct_of_total": 4.8
+          },
+          {
+            "name": "Italy",
+            "revenue": 642617987,
+            "pct_of_total": 3.72
+          },
+          {
+            "name": "Belgium",
+            "revenue": 235380794,
+            "pct_of_total": 1.36
+          },
+          {
+            "name": "Spain",
+            "revenue": 415088305,
+            "pct_of_total": 2.41
+          },
+          {
+            "name": "Bangladesh",
+            "revenue": 440897228,
+            "pct_of_total": 2.56
+          },
+          {
+            "name": "Other Countries",
+            "revenue": 704251563,
+            "pct_of_total": 4.08
+          },
+          {
+            "name": "Pakistan",
+            "revenue": 14140600538,
+            "pct_of_total": 81.96
+          }
+        ],
+        "extraction_notes": "Revenue figures extracted from Note 28 (Sales - Net), Note 41/42 (Segment Information), and Note 43 (Geographical information) for the year ended June 30, 2022. Geographical revenues sum to gross total before contra entries (Export Rebate, Discount, Sales tax) which reconcile to net total revenue of 17,252,509,050.",
+        "source_pages": [
+          46,
+          50,
+          57,
+          58,
+          61,
+          62,
+          63,
+          66
+        ],
+        "report_type": "Annual"
+      }
+    },
+    "BILF": {
+      "status": "scanned_pdf",
+      "message": "Skipped: scanned_pdf",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=194367",
+        "report_type": "Annual",
+        "period": "2022",
+        "posting_date": "2022-10-07",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-31T15:16:10",
+      "data": null
+    },
+    "BIPL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=204018",
+        "report_type": "Annual",
+        "period": "2022",
+        "posting_date": "2023-03-09",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-31T15:16:14",
+      "data": {
+        "symbol": "BIPL",
+        "company_name": "BankIslami Pakistan Limited",
+        "as_of_date": "2022-12-31",
+        "period_label": "FY2022",
+        "currency_unit": "PKR in thousands",
+        "total_revenue": 46345194,
+        "by_segment": [],
+        "by_product": [
+          {
+            "name": "Financing",
+            "revenue": 24605808,
+            "pct_of_total": 53.09
+          },
+          {
+            "name": "Investments",
+            "revenue": 17113947,
+            "pct_of_total": 36.93
+          },
+          {
+            "name": "Placements",
+            "revenue": 4460053,
+            "pct_of_total": 9.62
+          },
+          {
+            "name": "Others",
+            "revenue": 165386,
+            "pct_of_total": 0.36
+          }
+        ],
+        "by_geography": [
+          {
+            "name": "Pakistan",
+            "revenue": 46345194,
+            "pct_of_total": 100.0
+          }
+        ],
+        "extraction_notes": "Extracted from Note 26 'Profit / return earned' in the 2022 annual report. Geographical segment note states the bank operates only in Pakistan. Business segments describe activities (Trading & sales, Retail banking, Commercial banking, Support centre) but do not break down total revenue by operating segments.",
+        "source_pages": [
+          118,
+          141,
+          167,
+          179,
+          180,
+          212,
+          236,
+          262,
+          274,
+          275
+        ],
+        "report_type": "Annual"
+      }
+    },
+    "BIPLS": {
+      "status": "no_revenue_notes_found",
+      "message": "Skipped: no_revenue_notes_found",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=185810",
+        "report_type": "Quarterly",
+        "period": "2022-03-31",
+        "posting_date": "2022-04-25",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-31T15:16:37",
+      "data": null
+    },
+    "BLUEX": {
+      "status": "no_2022_pdf_found",
+      "message": "No 2022 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-31T15:16:41",
+      "data": null
+    },
+    "BML": {
+      "status": "no_2022_pdf_found",
+      "message": "No 2022 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-31T15:16:42",
+      "data": null
+    },
+    "BIFO": {
+      "status": "extraction_error",
+      "message": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=193578",
+        "report_type": "Annual",
+        "period": "2022",
+        "posting_date": "2022-10-04",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-31T15:16:05",
+      "data": null
+    },
+    "BNWM": {
+      "status": "no_revenue_notes_found",
+      "message": "Skipped: no_revenue_notes_found",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=192796",
+        "report_type": "Annual",
+        "period": "2022",
+        "posting_date": "2022-09-26",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-31T15:17:21",
+      "data": null
+    },
+    "BNL": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=194279",
+        "report_type": "Annual",
+        "period": "2022",
+        "posting_date": "2022-10-07",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-31T15:16:44",
+      "data": {
+        "symbol": "BNL",
+        "company_name": "Bunny's Limited",
+        "as_of_date": "2022-06-30",
+        "period_label": "FY2022",
+        "currency_unit": "Rupees",
+        "total_revenue": 4468902597,
+        "by_segment": [],
+        "by_product": [],
+        "by_geography": [],
+        "extraction_notes": "Note 22 (Revenue - net) provides total net revenue of Rs. 4,468,902,597 for 2022 (comprising gross revenue of Rs. 4,927,026,470 less trade discounts and sales tax). Note 22.1 mentions local sales made during the year, but no quantitative geographic or segment/product revenue breakdown is disclosed in the financial report excerpts.",
+        "source_pages": [
+          29,
+          41,
+          48
+        ],
+        "report_type": "Annual"
+      }
+    },
+    "BOK": {
+      "status": "completed",
+      "message": "OK",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=204042",
+        "report_type": "Annual",
+        "period": "2022",
+        "posting_date": "2023-03-09",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-31T15:17:25",
+      "data": {
+        "symbol": "BOK",
+        "company_name": "The Bank of Khyber",
+        "as_of_date": "2022-12-31",
+        "period_label": "FY2022",
+        "currency_unit": "Rupees in '000",
+        "total_revenue": 8533252,
+        "by_segment": [
+          {
+            "name": "Corporate Finance",
+            "revenue": 2941188,
+            "pct_of_total": 34.47
+          },
+          {
+            "name": "Trading and Sales",
+            "revenue": 1403839,
+            "pct_of_total": 16.45
+          },
+          {
+            "name": "Retail Banking",
+            "revenue": 626331,
+            "pct_of_total": 7.34
+          },
+          {
+            "name": "Commercial Banking",
+            "revenue": 3561894,
+            "pct_of_total": 41.74
+          }
+        ],
+        "by_product": [],
+        "by_geography": [],
+        "extraction_notes": "Total revenue is based on 'Total income' from the Profit and Loss Account and business segment total income from Note 38.1 for the year ended December 31, 2022. Geographical segments are not presented as operations are concentrated in Pakistan only (Note 38.2).",
+        "source_pages": [
+          39,
+          60,
+          89,
+          105,
+          106,
+          107,
+          108,
+          127
+        ],
+        "report_type": "Annual"
+      }
+    },
+    "BPBL": {
+      "status": "no_2022_pdf_found",
+      "message": "No 2022 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-31T15:17:33",
+      "data": null
+    },
+    "BOP": {
+      "status": "extraction_error",
+      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=203945",
+        "report_type": "Annual",
+        "period": "2022",
+        "posting_date": "2023-03-08",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-31T15:17:32",
+      "data": null
+    },
+    "BROT": {
+      "status": "no_2022_pdf_found",
+      "message": "No 2022 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-31T15:18:15",
+      "data": null
+    },
+    "BPL": {
+      "status": "extraction_error",
+      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=193314",
+        "report_type": "Annual",
+        "period": "2022",
+        "posting_date": "2022-09-30",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-31T15:17:34",
+      "data": null
+    },
+    "BRR": {
+      "status": "no_revenue_notes_found",
+      "message": "Skipped: no_revenue_notes_found",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=192626",
+        "report_type": "Annual",
+        "period": "2022",
+        "posting_date": "2022-09-23",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-31T15:18:16",
+      "data": null
+    },
+    "BRRG": {
+      "status": "no_2022_pdf_found",
+      "message": "No 2022 report posted on financials.psx.com.pk yet",
+      "psx_report_meta": {
+        "pdf_url": ""
+      },
+      "updated_at": "2026-12-31T15:18:20",
+      "data": null
+    },
+    "BUXL": {
+      "status": "scanned_pdf",
+      "message": "Skipped: scanned_pdf",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=203908",
+        "report_type": "Annual",
+        "period": "2022",
+        "posting_date": "2023-03-08",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-31T15:18:21",
+      "data": null
+    },
+    "BTL": {
+      "status": "extraction_error",
+      "message": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+      "psx_report_meta": {
+        "pdf_url": "https://financials.psx.com.pk/lib/DownloadPDF.php?id=193784",
+        "report_type": "Annual",
+        "period": "2022",
+        "posting_date": "2022-10-05",
+        "source": "financials.psx.com.pk"
+      },
+      "updated_at": "2026-12-31T15:18:21",
+      "data": null
+    }
+  }
+}
