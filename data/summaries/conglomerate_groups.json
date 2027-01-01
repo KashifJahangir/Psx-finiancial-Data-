@@ -1,21 +1,14 @@
 {
-  "updated_at_utc": "2027-01-01T07:51:03.581431+00:00",
+  "updated_at_utc": "2027-01-01T10:39:31.954462+00:00",
   "total_groups": 14,
   "groups": [
     {
       "group_name": "Fauji Group",
       "listed_count": 7,
-      "combined_market_cap_pkr_bln": 116806.89,
+      "combined_market_cap_pkr_bln": 2006.89,
       "total_subsidiaries": 15,
       "total_associates": 25,
       "members": [
-        {
-          "symbol": "FFBL",
-          "name": "Fauji Fertilizer Bin Qasim Limited (Merged into FFC)",
-          "sector": "Fertilizer",
-          "spot_price_pkr": null,
-          "market_cap_pkr_mln": 114800000.0
-        },
         {
           "symbol": "FFC",
           "name": "Fauji Fertilizer Company Ltd.",
@@ -57,124 +50,10 @@
           "sector": "CABLE & ELECTRICAL GOODS",
           "spot_price_pkr": 22.75,
           "market_cap_pkr_mln": 15166.86
-        }
-      ]
-    },
-    {
-      "group_name": "Arif Habib Group",
-      "listed_count": 16,
-      "combined_market_cap_pkr_bln": 115307.51,
-      "total_subsidiaries": 14,
-      "total_associates": 41,
-      "members": [
+        },
         {
           "symbol": "FFBL",
-          "name": "Fauji Fertilizer Bin Qasim Limited (Merged into FFC)",
-          "sector": "Fertilizer",
-          "spot_price_pkr": null,
-          "market_cap_pkr_mln": 114800000.0
-        },
-        {
-          "symbol": "FATIMA",
-          "name": "Fatima Fertilizer Company Ltd.",
-          "sector": "Materials",
-          "spot_price_pkr": 145.08,
-          "market_cap_pkr_mln": 312816.0
-        },
-        {
-          "symbol": "AHCL",
-          "name": "Arif Habib Corporation Ltd.",
-          "sector": "Financials",
-          "spot_price_pkr": 13.07,
-          "market_cap_pkr_mln": 57941.13
-        },
-        {
-          "symbol": "JVDC",
-          "name": "Javedan Corporation Ltd.",
-          "sector": "Real Estate",
-          "spot_price_pkr": 130.46,
-          "market_cap_pkr_mln": 51598.97
-        },
-        {
-          "symbol": "PAEL",
-          "name": "Pak Elektron Ltd.",
-          "sector": "Consumer Discretionary",
-          "spot_price_pkr": 27.91,
-          "market_cap_pkr_mln": 32734.14
-        },
-        {
-          "symbol": "POWER",
-          "name": "Power Cement Ltd.",
-          "sector": "Materials",
-          "spot_price_pkr": 20.52,
-          "market_cap_pkr_mln": 29089.83
-        },
-        {
-          "symbol": "ASL",
-          "name": "Aisha Steel Mills Limited",
-          "sector": "Materials",
-          "spot_price_pkr": 14.41,
-          "market_cap_pkr_mln": 13794.23
-        },
-        {
-          "symbol": "AHL",
-          "name": "Arif Habib Limited",
-          "sector": "Financials",
-          "spot_price_pkr": 101.5,
-          "market_cap_pkr_mln": 7190.01
-        },
-        {
-          "symbol": "GRR",
-          "name": "Globe Residency REIT",
-          "sector": "REAL ESTATE INVESTMENT TRUST",
-          "spot_price_pkr": 16.92,
-          "market_cap_pkr_mln": 2342.2
-        },
-        {
-          "symbol": "JVDCPS",
-          "name": "Javedan Corporation (Pref)",
-          "sector": "PROPERTY",
-          "spot_price_pkr": 50.0,
-          "market_cap_pkr_mln": 2.74
-        },
-        {
-          "symbol": "MCBAH",
-          "name": "MCBAH",
-          "sector": "",
-          "spot_price_pkr": null,
-          "market_cap_pkr_mln": null
-        },
-        {
-          "symbol": "OEFPCMF",
-          "name": "OEFPCMF",
-          "sector": "",
-          "spot_price_pkr": null,
-          "market_cap_pkr_mln": null
-        },
-        {
-          "symbol": "OEFPIEIF",
-          "name": "OEFPIEIF",
-          "sector": "",
-          "spot_price_pkr": null,
-          "market_cap_pkr_mln": null
-        },
-        {
-          "symbol": "OEFPIF",
-          "name": "OEFPIF",
-          "sector": "",
-          "spot_price_pkr": null,
-          "market_cap_pkr_mln": null
-        },
-        {
-          "symbol": "OEFPSAF",
-          "name": "OEFPSAF",
-          "sector": "",
-          "spot_price_pkr": null,
-          "market_cap_pkr_mln": null
-        },
-        {
-          "symbol": "OEFPSMF",
-          "name": "OEFPSMF",
+          "name": "FFBL",
           "sector": "",
           "spot_price_pkr": null,
           "market_cap_pkr_mln": null
@@ -393,6 +272,120 @@
         {
           "symbol": "ICI",
           "name": "ICI",
+          "sector": "",
+          "spot_price_pkr": null,
+          "market_cap_pkr_mln": null
+        }
+      ]
+    },
+    {
+      "group_name": "Arif Habib Group",
+      "listed_count": 15,
+      "combined_market_cap_pkr_bln": 507.51,
+      "total_subsidiaries": 14,
+      "total_associates": 41,
+      "members": [
+        {
+          "symbol": "FATIMA",
+          "name": "Fatima Fertilizer Company Ltd.",
+          "sector": "Materials",
+          "spot_price_pkr": 145.08,
+          "market_cap_pkr_mln": 312816.0
+        },
+        {
+          "symbol": "AHCL",
+          "name": "Arif Habib Corporation Ltd.",
+          "sector": "Financials",
+          "spot_price_pkr": 13.07,
+          "market_cap_pkr_mln": 57941.13
+        },
+        {
+          "symbol": "JVDC",
+          "name": "Javedan Corporation Ltd.",
+          "sector": "Real Estate",
+          "spot_price_pkr": 130.46,
+          "market_cap_pkr_mln": 51598.97
+        },
+        {
+          "symbol": "PAEL",
+          "name": "Pak Elektron Ltd.",
+          "sector": "Consumer Discretionary",
+          "spot_price_pkr": 27.91,
+          "market_cap_pkr_mln": 32734.14
+        },
+        {
+          "symbol": "POWER",
+          "name": "Power Cement Ltd.",
+          "sector": "Materials",
+          "spot_price_pkr": 20.52,
+          "market_cap_pkr_mln": 29089.83
+        },
+        {
+          "symbol": "ASL",
+          "name": "Aisha Steel Mills Limited",
+          "sector": "Materials",
+          "spot_price_pkr": 14.41,
+          "market_cap_pkr_mln": 13794.23
+        },
+        {
+          "symbol": "AHL",
+          "name": "Arif Habib Limited",
+          "sector": "Financials",
+          "spot_price_pkr": 101.5,
+          "market_cap_pkr_mln": 7190.01
+        },
+        {
+          "symbol": "GRR",
+          "name": "Globe Residency REIT",
+          "sector": "REAL ESTATE INVESTMENT TRUST",
+          "spot_price_pkr": 16.92,
+          "market_cap_pkr_mln": 2342.2
+        },
+        {
+          "symbol": "JVDCPS",
+          "name": "Javedan Corporation (Pref)",
+          "sector": "PROPERTY",
+          "spot_price_pkr": 50.0,
+          "market_cap_pkr_mln": 2.74
+        },
+        {
+          "symbol": "MCBAH",
+          "name": "MCBAH",
+          "sector": "",
+          "spot_price_pkr": null,
+          "market_cap_pkr_mln": null
+        },
+        {
+          "symbol": "OEFPCMF",
+          "name": "OEFPCMF",
+          "sector": "",
+          "spot_price_pkr": null,
+          "market_cap_pkr_mln": null
+        },
+        {
+          "symbol": "OEFPIEIF",
+          "name": "OEFPIEIF",
+          "sector": "",
+          "spot_price_pkr": null,
+          "market_cap_pkr_mln": null
+        },
+        {
+          "symbol": "OEFPIF",
+          "name": "OEFPIF",
+          "sector": "",
+          "spot_price_pkr": null,
+          "market_cap_pkr_mln": null
+        },
+        {
+          "symbol": "OEFPSAF",
+          "name": "OEFPSAF",
+          "sector": "",
+          "spot_price_pkr": null,
+          "market_cap_pkr_mln": null
+        },
+        {
+          "symbol": "OEFPSMF",
+          "name": "OEFPSMF",
           "sector": "",
           "spot_price_pkr": null,
           "market_cap_pkr_mln": null

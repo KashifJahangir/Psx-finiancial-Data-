@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2027-01-01T07:51:03.546272+00:00",
+  "updated_at_utc": "2027-01-01T10:39:31.923811+00:00",
   "total_companies": 297,
   "hidden_asset_candidates": 92,
   "items": [
@@ -7515,41 +7515,6 @@
       ]
     },
     {
-      "symbol": "FFBL",
-      "company_name": "Fauji Fertilizer Bin Qasim Limited",
-      "sector": "Fertilizer",
-      "is_financial_sector": false,
-      "period_label": "FY2023",
-      "spot_price_pkr": null,
-      "market_cap_pkr_mln": 114800000.0,
-      "long_term_inv_pkr_mln": 25139.28,
-      "short_term_inv_pkr_mln": 33685.52,
-      "total_investments_pkr_mln": 58824.8,
-      "investments_to_mcap_pct": 0.05,
-      "is_hidden_asset_candidate": false,
-      "holdings_count": 5,
-      "top_holdings": [
-        {
-          "name": "Islamic fund",
-          "psx_symbol": null,
-          "category": "mutual_fund",
-          "value_pkr_mln": 20693.32
-        },
-        {
-          "name": "Money market funds",
-          "psx_symbol": null,
-          "category": "mutual_fund",
-          "value_pkr_mln": 12992.17
-        },
-        {
-          "name": "Askari Bank Limited",
-          "psx_symbol": "AKBL",
-          "category": "listed_equity",
-          "value_pkr_mln": 5230.99
-        }
-      ]
-    },
-    {
       "symbol": "NSRM",
       "company_name": "The National Silk & Rayon Mills Ltd.",
       "sector": "SYNTHETIC & RAYON",
@@ -7738,6 +7703,41 @@
           "psx_symbol": null,
           "category": "govt_securities",
           "value_pkr_mln": 1716.39
+        }
+      ]
+    },
+    {
+      "symbol": "FFBL",
+      "company_name": "Fauji Fertilizer Bin Qasim Limited",
+      "sector": "",
+      "is_financial_sector": false,
+      "period_label": "FY2023",
+      "spot_price_pkr": null,
+      "market_cap_pkr_mln": null,
+      "long_term_inv_pkr_mln": 25139.28,
+      "short_term_inv_pkr_mln": 33685.52,
+      "total_investments_pkr_mln": 58824.8,
+      "investments_to_mcap_pct": null,
+      "is_hidden_asset_candidate": false,
+      "holdings_count": 5,
+      "top_holdings": [
+        {
+          "name": "Islamic fund",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 20693.32
+        },
+        {
+          "name": "Money market funds",
+          "psx_symbol": null,
+          "category": "mutual_fund",
+          "value_pkr_mln": 12992.17
+        },
+        {
+          "name": "Askari Bank Limited",
+          "psx_symbol": "AKBL",
+          "category": "listed_equity",
+          "value_pkr_mln": 5230.99
         }
       ]
     },
@@ -8603,15 +8603,15 @@
     {
       "symbol": "PSMC",
       "company_name": "Pak Suzuki Motor Company Limited",
-      "sector": "Automobile Assembler",
+      "sector": "",
       "is_financial_sector": false,
       "period_label": "FY2022",
       "spot_price_pkr": null,
-      "market_cap_pkr_mln": 50100000.0,
+      "market_cap_pkr_mln": null,
       "long_term_inv_pkr_mln": 84.55,
       "short_term_inv_pkr_mln": 0.0,
       "total_investments_pkr_mln": 84.55,
-      "investments_to_mcap_pct": 0.0,
+      "investments_to_mcap_pct": null,
       "is_hidden_asset_candidate": false,
       "holdings_count": 1,
       "top_holdings": [
