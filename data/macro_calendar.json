@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-31T21:38:59.239950+00:00",
+  "updated_at_utc": "2027-01-01T20:05:07.443374+00:00",
   "macro_events": [
     {
       "date": "2026-12-14",
@@ -60,6 +60,24 @@
   ],
   "upcoming_board_meetings": [
     {
+      "date": "2027-01-01",
+      "symbol": "SKRS",
+      "company": "Sakrand Sugar Mills Limited",
+      "agenda": "Board Meeting In Progress"
+    },
+    {
+      "date": "2027-01-01",
+      "symbol": "LSECL",
+      "company": "LSE Capital Limited.",
+      "agenda": "Board Meeting Other Than Financial Results"
+    },
+    {
+      "date": "2027-01-01",
+      "symbol": "BML",
+      "company": "Bank Makramah Limited",
+      "agenda": "EMERGENT BOARD MEETING"
+    },
+    {
       "date": "2026-12-31",
       "symbol": "BML",
       "company": "Bank Makramah Limited",
@@ -100,18 +118,6 @@
       "symbol": "SML",
       "company": "Shakarganj Limited",
       "agenda": "Board Meeting"
-    },
-    {
-      "date": "2026-12-30",
-      "symbol": "TSML",
-      "company": "Tandlianwala Sugar Mills Limited",
-      "agenda": "Board Meeting"
-    },
-    {
-      "date": "2026-12-29",
-      "symbol": "ADAMS",
-      "company": "Adam Sugar Mills Limited",
-      "agenda": "Board Meetings"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-31T21:40:23.792007+00:00",
+  "updated_at_utc": "2027-01-01T20:06:08.081570+00:00",
   "data_mode": "LIVE_PSX_MERGED",
   "live_filings_count": 50,
   "active_and_recent_buybacks": [
@@ -10,7 +10,7 @@
       "authorized_shares_mln": 23.8,
       "status": "COMPLETED_RECENT",
       "notes": "Repeated institutional share buybacks significantly reduced free float and boosted EPS.",
-      "spot_price_pkr": 411.72
+      "spot_price_pkr": 407.14
     },
     {
       "symbol": "KOHC",
@@ -19,7 +19,7 @@
       "authorized_shares_mln": 12.0,
       "status": "ACTIVE_WATCH",
       "notes": "Strong net-cash balance sheet backing periodic treasury share repurchases.",
-      "spot_price_pkr": 88.78
+      "spot_price_pkr": 88.75
     },
     {
       "symbol": "NML",
@@ -28,7 +28,7 @@
       "authorized_shares_mln": 20.0,
       "status": "ACTIVE_WATCH",
       "notes": "Deep discount to portfolio NAV driving buyback support.",
-      "spot_price_pkr": 124.09
+      "spot_price_pkr": 125.0
     },
     {
       "symbol": "HBL",
@@ -37,7 +37,7 @@
       "authorized_shares_mln": 15.0,
       "status": "ACTIVE_WATCH",
       "notes": "AKFED / sponsor open-market buying support tracked via Rule 5.6.4 filings.",
-      "spot_price_pkr": 285.96
+      "spot_price_pkr": 286.72
     },
     {
       "symbol": "NETSOL",
@@ -46,7 +46,7 @@
       "authorized_shares_mln": 10.0,
       "status": "COMPLETED_RECENT",
       "notes": "Completed treasury buyback program supporting EPS growth.",
-      "spot_price_pkr": 109.72
+      "spot_price_pkr": 109.19
     },
     {
       "symbol": "KTML",
@@ -55,7 +55,7 @@
       "authorized_shares_mln": 30.0,
       "status": "COMPLETED_RECENT",
       "notes": "Multi-tranche buyback program executed at deep discount to book value.",
-      "spot_price_pkr": 42.71
+      "spot_price_pkr": 41.66
     }
   ],
   "recent_and_upcoming_ipos": [
@@ -67,8 +67,8 @@
       "strike_price_pkr": 77.0,
       "oversubscription_x": 3.4,
       "status": "LISTED",
-      "spot_price_pkr": 122.72,
-      "post_ipo_return_pct": 59.38
+      "spot_price_pkr": 123.75,
+      "post_ipo_return_pct": 60.71
     },
     {
       "symbol": "FCL",
@@ -78,8 +78,8 @@
       "strike_price_pkr": 24.45,
       "oversubscription_x": 1.6,
       "status": "LISTED",
-      "spot_price_pkr": 22.75,
-      "post_ipo_return_pct": -6.95
+      "spot_price_pkr": 22.85,
+      "post_ipo_return_pct": -6.54
     },
     {
       "symbol": "SLGL",
@@ -89,8 +89,8 @@
       "strike_price_pkr": 12.0,
       "oversubscription_x": 1.1,
       "status": "LISTED",
-      "spot_price_pkr": 14.05,
-      "post_ipo_return_pct": 17.08
+      "spot_price_pkr": 14.21,
+      "post_ipo_return_pct": 18.42
     },
     {
       "symbol": "TPLRF1",
@@ -100,8 +100,8 @@
       "strike_price_pkr": 17.59,
       "oversubscription_x": 1.0,
       "status": "LISTED",
-      "spot_price_pkr": 8.26,
-      "post_ipo_return_pct": -53.04
+      "spot_price_pkr": 8.13,
+      "post_ipo_return_pct": -53.78
     },
     {
       "symbol": "IPA",
@@ -116,6 +116,14 @@
     }
   ],
   "live_buyback_and_ipo_filings": [
+    {
+      "date": "Jan 1, 2027",
+      "symbol": "ENGROH",
+      "company_name": "Engro Holdings Limited",
+      "title": "Reporting of shares purchased (buy-back) by Engro Holdings Limited",
+      "event_type": "BUYBACK_FILING",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291933.pdf"
+    },
     {
       "date": "Dec 30, 2026",
       "symbol": "ENGROH",
@@ -269,12 +277,20 @@
       "pdf_url": "https://dps.psx.com.pk/download/document/288184.pdf"
     },
     {
-      "date": "Oct 27, 2026",
-      "symbol": "ENGROH",
-      "company_name": "Engro Holdings Limited",
-      "title": "Submission of Newspaper Clippings of Public Announcement of Closure of Buy-Back of Shares by Engro Holdings Limited",
+      "date": "Jan 1, 2027",
+      "symbol": "CSIL",
+      "company_name": "Crescent Star Insurance Limited",
+      "title": "New Year Message 2027 - Celebrating Two Corporate Legacies and a Shared Vision for Growth Following the Successful Completion of the Merger",
       "event_type": "BUYBACK_FILING",
-      "pdf_url": "https://dps.psx.com.pk/download/document/286972.pdf"
+      "pdf_url": "https://dps.psx.com.pk/download/document/291950.pdf"
+    },
+    {
+      "date": "Jan 1, 2027",
+      "symbol": "ANL",
+      "company_name": "Azgard Nine Limited",
+      "title": "Payment in respect of Outstanding/Overdue Preference Shares",
+      "event_type": "BUYBACK_FILING",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291936.pdf"
     },
     {
       "date": "Dec 31, 2026",
@@ -397,20 +413,12 @@
       "pdf_url": "https://dps.psx.com.pk/download/attachment/291781-1.pdf"
     },
     {
-      "date": "Dec 29, 2026",
-      "symbol": "KSTM",
-      "company_name": "Khalid Siraj Textile Mills Limited",
-      "title": "UNUSUAL MOVEMENT IN THE PRICE OF THE SHARES OF M/S KHALID SIRAJ TEXTILE MILLS LIMITED (KSTM)",
-      "event_type": "BUYBACK_FILING",
-      "pdf_url": "https://dps.psx.com.pk/download/document/291776.pdf"
-    },
-    {
-      "date": "Dec 28, 2026",
-      "symbol": "SMCPL",
-      "company_name": "Safe Mix Concrete Limited",
-      "title": "Unusual Movement in Volume of the Shares of Safe Mix Concrete Limited",
-      "event_type": "BUYBACK_FILING",
-      "pdf_url": "https://dps.psx.com.pk/download/document/291752.pdf"
+      "date": "Jan 1, 2027",
+      "symbol": "BAFLTFC6",
+      "company_name": "BAFLTFC6",
+      "title": "BAFLTFC9- Book Closure for 1st Coupon Payment due on 8th Jan 2027",
+      "event_type": "IPO_BOOK_BUILDING",
+      "pdf_url": "https://dps.psx.com.pk/download/document/291963.pdf"
     },
     {
       "date": "Dec 28, 2026",
@@ -507,14 +515,6 @@
       "title": "Placement of Schedule-I (Offer Document), Entitlement Date and Book Closure for Right Issue of Class B Tracking Shares, constituted as Preference Shares under Article No. 19(b)",
       "event_type": "IPO_BOOK_BUILDING",
       "pdf_url": "https://dps.psx.com.pk/download/document/291115.pdf"
-    },
-    {
-      "date": "Dec 14, 2026",
-      "symbol": "AKBL",
-      "company_name": "Askari Bank Limited",
-      "title": "Notice of Book Closure for 17th Semi Annual Profit Payment of TFC VI",
-      "event_type": "IPO_BOOK_BUILDING",
-      "pdf_url": "https://dps.psx.com.pk/download/document/291004.pdf"
     }
   ]
 }
