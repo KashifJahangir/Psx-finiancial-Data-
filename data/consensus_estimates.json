@@ -1,17 +1,19 @@
 {
-  "updated_at_utc": "2026-12-26T18:42:28.489742+00:00",
-  "covered_symbols": 86,
+  "updated_at_utc": "2027-01-01T21:59:27.221973+00:00",
+  "covered_symbols": 87,
+  "kse100_broker_target_index": 210200,
+  "broker_houses_surveyed": 15,
   "estimates": {
     "ABL": {
       "symbol": "ABL",
       "source": "PakX Fundamental Run-Rate",
       "consensus_rating": "Accumulate",
       "target_price_pkr": 215.25,
-      "implied_upside_pct": 25.01,
+      "implied_upside_pct": 24.99,
       "eps_fy1_pkr": 31.57,
       "eps_fy2_pkr": 35.01,
       "updated_at_utc": "2026-12-14T04:54:35.242042+00:00",
-      "spot_price_pkr": 172.19
+      "spot_price_pkr": 172.22
     },
     "ABOT": {
       "symbol": "ABOT",
@@ -68,7 +70,7 @@
       "target_price_pkr": 266.67,
       "min_target_pkr": 250.0,
       "max_target_pkr": 285.0,
-      "implied_upside_pct": 81.82,
+      "implied_upside_pct": 78.64,
       "eps_fy1_pkr": null,
       "eps_fy2_pkr": null,
       "broker_picks_count": 5,
@@ -101,7 +103,7 @@
         }
       ],
       "updated_at_utc": "2026-12-19T18:12:27.901615+00:00",
-      "spot_price_pkr": 146.67
+      "spot_price_pkr": 149.28
     },
     "AIRLINK": {
       "symbol": "AIRLINK",
@@ -110,7 +112,7 @@
       "target_price_pkr": 230.76,
       "min_target_pkr": 151.0,
       "max_target_pkr": 268.8,
-      "implied_upside_pct": 142.14,
+      "implied_upside_pct": 137.65,
       "eps_fy1_pkr": null,
       "eps_fy2_pkr": null,
       "broker_picks_count": 6,
@@ -148,7 +150,7 @@
         }
       ],
       "updated_at_utc": "2026-12-19T18:12:27.901615+00:00",
-      "spot_price_pkr": 95.3
+      "spot_price_pkr": 97.1
     },
     "AKBL": {
       "symbol": "AKBL",
@@ -157,7 +159,7 @@
       "target_price_pkr": 130.0,
       "min_target_pkr": 130.0,
       "max_target_pkr": 130.0,
-      "implied_upside_pct": 18.07,
+      "implied_upside_pct": 14.27,
       "eps_fy1_pkr": null,
       "eps_fy2_pkr": null,
       "broker_picks_count": 3,
@@ -180,7 +182,7 @@
         }
       ],
       "updated_at_utc": "2026-12-19T18:12:27.901615+00:00",
-      "spot_price_pkr": 110.1
+      "spot_price_pkr": 113.77
     },
     "APL": {
       "symbol": "APL",
@@ -190,7 +192,7 @@
       "implied_upside_pct": null,
       "eps_fy1_pkr": 136.31,
       "eps_fy2_pkr": 91.03,
-      "updated_at_utc": "2026-12-26T18:41:33.832027+00:00"
+      "updated_at_utc": "2027-01-01T21:58:41.593239+00:00"
     },
     "ATLH": {
       "symbol": "ATLH",
@@ -231,7 +233,7 @@
       "implied_upside_pct": null,
       "eps_fy1_pkr": 244.55,
       "eps_fy2_pkr": 331.69,
-      "updated_at_utc": "2026-12-26T18:41:31.648544+00:00"
+      "updated_at_utc": "2027-01-01T21:58:41.947730+00:00"
     },
     "BAFL": {
       "symbol": "BAFL",
@@ -241,7 +243,7 @@
       "implied_upside_pct": null,
       "eps_fy1_pkr": 8.81,
       "eps_fy2_pkr": 12.29,
-      "updated_at_utc": "2026-12-26T18:41:28.108809+00:00"
+      "updated_at_utc": "2027-01-01T21:58:38.629050+00:00"
     },
     "BAHL": {
       "symbol": "BAHL",
@@ -250,7 +252,7 @@
       "target_price_pkr": 269.0,
       "min_target_pkr": 220.0,
       "max_target_pkr": 318.0,
-      "implied_upside_pct": 64.52,
+      "implied_upside_pct": 64.61,
       "eps_fy1_pkr": null,
       "eps_fy2_pkr": null,
       "broker_picks_count": 2,
@@ -268,7 +270,7 @@
         }
       ],
       "updated_at_utc": "2026-12-19T18:12:27.901615+00:00",
-      "spot_price_pkr": 163.51
+      "spot_price_pkr": 163.42
     },
     "BBFL": {
       "symbol": "BBFL",
@@ -308,7 +310,7 @@
       "target_price_pkr": 57.0,
       "min_target_pkr": 57.0,
       "max_target_pkr": 57.0,
-      "implied_upside_pct": 109.1,
+      "implied_upside_pct": 103.14,
       "eps_fy1_pkr": null,
       "eps_fy2_pkr": null,
       "broker_picks_count": 1,
@@ -321,7 +323,7 @@
         }
       ],
       "updated_at_utc": "2026-12-19T18:12:27.901615+00:00",
-      "spot_price_pkr": 27.26
+      "spot_price_pkr": 28.06
     },
     "BOP": {
       "symbol": "BOP",
@@ -330,7 +332,7 @@
       "target_price_pkr": 46.0,
       "min_target_pkr": 46.0,
       "max_target_pkr": 46.0,
-      "implied_upside_pct": 67.09,
+      "implied_upside_pct": 62.77,
       "eps_fy1_pkr": null,
       "eps_fy2_pkr": null,
       "broker_picks_count": 2,
@@ -348,7 +350,7 @@
         }
       ],
       "updated_at_utc": "2026-12-19T18:12:27.901615+00:00",
-      "spot_price_pkr": 27.53
+      "spot_price_pkr": 28.26
     },
     "BWHL": {
       "symbol": "BWHL",
@@ -357,7 +359,7 @@
       "target_price_pkr": 58.0,
       "min_target_pkr": 58.0,
       "max_target_pkr": 58.0,
-      "implied_upside_pct": -73.75,
+      "implied_upside_pct": -73.77,
       "eps_fy1_pkr": null,
       "eps_fy2_pkr": null,
       "broker_picks_count": 1,
@@ -370,7 +372,7 @@
         }
       ],
       "updated_at_utc": "2026-12-19T18:12:27.901615+00:00",
-      "spot_price_pkr": 220.94
+      "spot_price_pkr": 221.11
     },
     "CHCC": {
       "symbol": "CHCC",
@@ -380,7 +382,7 @@
       "implied_upside_pct": null,
       "eps_fy1_pkr": 37.34,
       "eps_fy2_pkr": 42.31,
-      "updated_at_utc": "2026-12-26T18:41:29.844115+00:00"
+      "updated_at_utc": "2027-01-01T21:58:40.597705+00:00"
     },
     "CNERGY": {
       "symbol": "CNERGY",
@@ -389,7 +391,7 @@
       "target_price_pkr": 12.0,
       "min_target_pkr": 12.0,
       "max_target_pkr": 12.0,
-      "implied_upside_pct": 16.17,
+      "implied_upside_pct": 16.73,
       "eps_fy1_pkr": null,
       "eps_fy2_pkr": null,
       "broker_picks_count": 1,
@@ -402,18 +404,18 @@
         }
       ],
       "updated_at_utc": "2026-12-19T18:12:27.901615+00:00",
-      "spot_price_pkr": 10.33
+      "spot_price_pkr": 10.28
     },
     "COLG": {
       "symbol": "COLG",
       "source": "PakX Fundamental Run-Rate",
       "consensus_rating": "Accumulate",
       "target_price_pkr": 586.8,
-      "implied_upside_pct": -55.01,
+      "implied_upside_pct": -55.08,
       "eps_fy1_pkr": 86.06,
       "eps_fy2_pkr": 95.45,
       "updated_at_utc": "2026-12-16T06:04:33.313765+00:00",
-      "spot_price_pkr": 1304.25
+      "spot_price_pkr": 1306.45
     },
     "CPHL": {
       "symbol": "CPHL",
@@ -444,7 +446,7 @@
       "implied_upside_pct": null,
       "eps_fy1_pkr": 26.08,
       "eps_fy2_pkr": 23.31,
-      "updated_at_utc": "2026-12-26T18:41:29.407728+00:00"
+      "updated_at_utc": "2027-01-01T21:58:39.968954+00:00"
     },
     "EFERT": {
       "symbol": "EFERT",
@@ -454,7 +456,7 @@
       "implied_upside_pct": null,
       "eps_fy1_pkr": 16.95,
       "eps_fy2_pkr": 21.5,
-      "updated_at_utc": "2026-12-26T18:41:29.548193+00:00"
+      "updated_at_utc": "2027-01-01T21:58:39.080485+00:00"
     },
     "ENGROH": {
       "symbol": "ENGROH",
@@ -463,7 +465,7 @@
       "target_price_pkr": 351.0,
       "min_target_pkr": 351.0,
       "max_target_pkr": 351.0,
-      "implied_upside_pct": 18.22,
+      "implied_upside_pct": 11.67,
       "eps_fy1_pkr": null,
       "eps_fy2_pkr": null,
       "broker_picks_count": 3,
@@ -486,7 +488,7 @@
         }
       ],
       "updated_at_utc": "2026-12-19T18:12:27.901615+00:00",
-      "spot_price_pkr": 296.91
+      "spot_price_pkr": 314.31
     },
     "EPCL": {
       "symbol": "EPCL",
@@ -495,7 +497,7 @@
       "target_price_pkr": 32.0,
       "min_target_pkr": 32.0,
       "max_target_pkr": 32.0,
-      "implied_upside_pct": -3.67,
+      "implied_upside_pct": -7.06,
       "eps_fy1_pkr": null,
       "eps_fy2_pkr": null,
       "broker_picks_count": 1,
@@ -508,7 +510,7 @@
         }
       ],
       "updated_at_utc": "2026-12-19T18:12:27.901615+00:00",
-      "spot_price_pkr": 33.22
+      "spot_price_pkr": 34.43
     },
     "FABL": {
       "symbol": "FABL",
@@ -517,7 +519,7 @@
       "target_price_pkr": 120.0,
       "min_target_pkr": 120.0,
       "max_target_pkr": 120.0,
-      "implied_upside_pct": 32.07,
+      "implied_upside_pct": 32.92,
       "eps_fy1_pkr": null,
       "eps_fy2_pkr": null,
       "broker_picks_count": 2,
@@ -535,7 +537,7 @@
         }
       ],
       "updated_at_utc": "2026-12-19T18:12:27.901615+00:00",
-      "spot_price_pkr": 90.86
+      "spot_price_pkr": 90.28
     },
     "FATIMA": {
       "symbol": "FATIMA",
@@ -545,7 +547,7 @@
       "implied_upside_pct": null,
       "eps_fy1_pkr": 20.03,
       "eps_fy2_pkr": 21.16,
-      "updated_at_utc": "2026-12-26T18:41:28.831421+00:00"
+      "updated_at_utc": "2027-01-01T21:58:39.436751+00:00"
     },
     "FCCL": {
       "symbol": "FCCL",
@@ -554,7 +556,8 @@
       "target_price_pkr": 77.74,
       "min_target_pkr": 68.0,
       "max_target_pkr": 89.0,
-      "implied_upside_pct": 35.53,
+      "spot_price_pkr": 57.54,
+      "implied_upside_pct": 35.11,
       "eps_fy1_pkr": 6.6,
       "eps_fy2_pkr": 7.82,
       "broker_picks_count": 11,
@@ -616,8 +619,7 @@
           "rating": "ALPHA STOCK"
         }
       ],
-      "updated_at_utc": "2026-12-26T18:41:58.492958+00:00",
-      "spot_price_pkr": 57.36
+      "updated_at_utc": "2027-01-01T21:59:11.200764+00:00"
     },
     "FFC": {
       "symbol": "FFC",
@@ -626,7 +628,8 @@
       "target_price_pkr": 691.6,
       "min_target_pkr": 634.0,
       "max_target_pkr": 801.0,
-      "implied_upside_pct": 20.19,
+      "spot_price_pkr": 581.35,
+      "implied_upside_pct": 18.96,
       "eps_fy1_pkr": 51.69,
       "eps_fy2_pkr": 62.36,
       "broker_picks_count": 11,
@@ -688,8 +691,7 @@
           "rating": "ALPHA STOCK"
         }
       ],
-      "updated_at_utc": "2026-12-26T18:41:58.492958+00:00",
-      "spot_price_pkr": 575.4
+      "updated_at_utc": "2027-01-01T21:59:11.200764+00:00"
     },
     "GAL": {
       "symbol": "GAL",
@@ -698,7 +700,7 @@
       "target_price_pkr": 787.5,
       "min_target_pkr": 780.0,
       "max_target_pkr": 795.0,
-      "implied_upside_pct": 58.75,
+      "implied_upside_pct": 62.07,
       "eps_fy1_pkr": null,
       "eps_fy2_pkr": null,
       "broker_picks_count": 4,
@@ -726,7 +728,7 @@
         }
       ],
       "updated_at_utc": "2026-12-19T18:12:27.901615+00:00",
-      "spot_price_pkr": 496.06
+      "spot_price_pkr": 485.91
     },
     "GATM": {
       "symbol": "GATM",
@@ -737,7 +739,7 @@
       "eps_fy1_pkr": 0.76,
       "eps_fy2_pkr": 0.84,
       "updated_at_utc": "2026-12-16T21:20:30.508748+00:00",
-      "spot_price_pkr": 21.26
+      "spot_price_pkr": 22.46
     },
     "GCIL": {
       "symbol": "GCIL",
@@ -818,7 +820,7 @@
       "target_price_pkr": 58.0,
       "min_target_pkr": 58.0,
       "max_target_pkr": 58.0,
-      "implied_upside_pct": 56.88,
+      "implied_upside_pct": 54.79,
       "eps_fy1_pkr": null,
       "eps_fy2_pkr": null,
       "broker_picks_count": 1,
@@ -831,7 +833,7 @@
         }
       ],
       "updated_at_utc": "2026-12-19T18:12:27.901615+00:00",
-      "spot_price_pkr": 36.97
+      "spot_price_pkr": 37.47
     },
     "GHNI": {
       "symbol": "GHNI",
@@ -866,7 +868,7 @@
       "target_price_pkr": 600.0,
       "min_target_pkr": 600.0,
       "max_target_pkr": 600.0,
-      "implied_upside_pct": 82.97,
+      "implied_upside_pct": 79.09,
       "eps_fy1_pkr": null,
       "eps_fy2_pkr": null,
       "broker_picks_count": 3,
@@ -889,7 +891,7 @@
         }
       ],
       "updated_at_utc": "2026-12-19T18:12:27.901615+00:00",
-      "spot_price_pkr": 327.93
+      "spot_price_pkr": 335.02
     },
     "GWLC": {
       "symbol": "GWLC",
@@ -898,7 +900,7 @@
       "target_price_pkr": 87.0,
       "min_target_pkr": 87.0,
       "max_target_pkr": 87.0,
-      "implied_upside_pct": 107.34,
+      "implied_upside_pct": 100.74,
       "eps_fy1_pkr": null,
       "eps_fy2_pkr": null,
       "broker_picks_count": 3,
@@ -921,7 +923,7 @@
         }
       ],
       "updated_at_utc": "2026-12-19T18:12:27.901615+00:00",
-      "spot_price_pkr": 41.96
+      "spot_price_pkr": 43.34
     },
     "HALEON": {
       "symbol": "HALEON",
@@ -930,7 +932,7 @@
       "target_price_pkr": 1246.0,
       "min_target_pkr": 1174.0,
       "max_target_pkr": 1318.0,
-      "implied_upside_pct": 86.39,
+      "implied_upside_pct": 86.4,
       "eps_fy1_pkr": null,
       "eps_fy2_pkr": null,
       "broker_picks_count": 5,
@@ -963,7 +965,7 @@
         }
       ],
       "updated_at_utc": "2026-12-19T18:12:27.901615+00:00",
-      "spot_price_pkr": 668.48
+      "spot_price_pkr": 668.47
     },
     "HBL": {
       "symbol": "HBL",
@@ -973,7 +975,7 @@
       "implied_upside_pct": null,
       "eps_fy1_pkr": 45.48,
       "eps_fy2_pkr": 50.62,
-      "updated_at_utc": "2026-12-26T18:41:28.268503+00:00"
+      "updated_at_utc": "2027-01-01T21:58:38.428199+00:00"
     },
     "HCAR": {
       "symbol": "HCAR",
@@ -983,7 +985,7 @@
       "implied_upside_pct": null,
       "eps_fy1_pkr": 22.64,
       "eps_fy2_pkr": 44.27,
-      "updated_at_utc": "2026-12-26T18:41:32.130637+00:00"
+      "updated_at_utc": "2027-01-01T21:58:42.937665+00:00"
     },
     "HINOON": {
       "symbol": "HINOON",
@@ -1013,7 +1015,7 @@
       "target_price_pkr": 130.0,
       "min_target_pkr": 130.0,
       "max_target_pkr": 130.0,
-      "implied_upside_pct": 27.5,
+      "implied_upside_pct": 24.33,
       "eps_fy1_pkr": null,
       "eps_fy2_pkr": null,
       "broker_picks_count": 1,
@@ -1026,7 +1028,7 @@
         }
       ],
       "updated_at_utc": "2026-12-19T18:12:27.901615+00:00",
-      "spot_price_pkr": 101.96
+      "spot_price_pkr": 104.56
     },
     "HTL": {
       "symbol": "HTL",
@@ -1062,7 +1064,7 @@
       "implied_upside_pct": null,
       "eps_fy1_pkr": 38.26,
       "eps_fy2_pkr": 37.28,
-      "updated_at_utc": "2026-12-26T18:41:26.920458+00:00"
+      "updated_at_utc": "2027-01-01T21:58:37.393523+00:00"
     },
     "ICL": {
       "symbol": "ICL",
@@ -1093,7 +1095,7 @@
       "implied_upside_pct": null,
       "eps_fy1_pkr": 9.38,
       "eps_fy2_pkr": 13.11,
-      "updated_at_utc": "2026-12-26T18:41:32.641109+00:00"
+      "updated_at_utc": "2027-01-01T21:58:44.285173+00:00"
     },
     "INDU": {
       "symbol": "INDU",
@@ -1103,7 +1105,7 @@
       "implied_upside_pct": null,
       "eps_fy1_pkr": 324.5,
       "eps_fy2_pkr": 337.94,
-      "updated_at_utc": "2026-12-26T18:41:32.016842+00:00"
+      "updated_at_utc": "2027-01-01T21:58:42.698029+00:00"
     },
     "INIL": {
       "symbol": "INIL",
@@ -1125,7 +1127,7 @@
         }
       ],
       "updated_at_utc": "2026-12-19T18:12:27.901615+00:00",
-      "spot_price_pkr": 138.45
+      "spot_price_pkr": 138.27
     },
     "ISL": {
       "symbol": "ISL",
@@ -1135,7 +1137,7 @@
       "implied_upside_pct": null,
       "eps_fy1_pkr": 8.44,
       "eps_fy2_pkr": 11.8,
-      "updated_at_utc": "2026-12-26T18:41:33.306431+00:00"
+      "updated_at_utc": "2027-01-01T21:58:43.929352+00:00"
     },
     "KAPCO": {
       "symbol": "KAPCO",
@@ -1145,7 +1147,7 @@
       "implied_upside_pct": null,
       "eps_fy1_pkr": 2.86,
       "eps_fy2_pkr": 4.46,
-      "updated_at_utc": "2026-12-26T18:41:27.327476+00:00"
+      "updated_at_utc": "2027-01-01T21:58:37.685231+00:00"
     },
     "KOHC": {
       "symbol": "KOHC",
@@ -1155,7 +1157,18 @@
       "implied_upside_pct": null,
       "eps_fy1_pkr": 11.64,
       "eps_fy2_pkr": 13.82,
-      "updated_at_utc": "2026-12-26T18:41:30.376742+00:00"
+      "updated_at_utc": "2027-01-01T21:58:40.803512+00:00"
+    },
+    "KTML": {
+      "symbol": "KTML",
+      "source": "PakX Fundamental Run-Rate",
+      "consensus_rating": "Accumulate",
+      "target_price_pkr": 52.57,
+      "implied_upside_pct": 26.19,
+      "eps_fy1_pkr": 7.71,
+      "eps_fy2_pkr": 8.55,
+      "updated_at_utc": "2027-01-01T21:58:44.946305+00:00",
+      "spot_price_pkr": 41.66
     },
     "LUCK": {
       "symbol": "LUCK",
@@ -1164,7 +1177,8 @@
       "target_price_pkr": 715.6,
       "min_target_pkr": 72.0,
       "max_target_pkr": 1359.2,
-      "implied_upside_pct": 77.86,
+      "spot_price_pkr": 407.14,
+      "implied_upside_pct": null,
       "eps_fy1_pkr": 60.78,
       "eps_fy2_pkr": 67.95,
       "broker_picks_count": 1,
@@ -1175,7 +1189,7 @@
           "target_price_pkr": 1359.2,
           "rating": "BUY",
           "target_horizon": "Dec 2026",
-          "report_date": "2026-12-26",
+          "report_date": "2027-01-01",
           "pdf_url": "https://www.arifhabibltd.com/downloads/Daily_Call/LuckyCementLimited-2021-02-16.pdf"
         },
         {
@@ -1184,18 +1198,17 @@
           "rating": "BUY"
         }
       ],
-      "updated_at_utc": "2026-12-26T18:42:28.489742+00:00",
-      "spot_price_pkr": 402.33
+      "updated_at_utc": "2027-01-01T21:59:27.221973+00:00"
     },
     "MARI": {
       "symbol": "MARI",
       "source": "Multi-Broker (Arif Habib Limited)",
       "consensus_rating": "Buy",
       "target_price_pkr": 1962.5,
-      "implied_upside_pct": 191.94,
+      "implied_upside_pct": null,
       "eps_fy1_pkr": 72.36,
       "eps_fy2_pkr": 69.02,
-      "updated_at_utc": "2026-12-26T18:42:28.489742+00:00",
+      "updated_at_utc": "2027-01-01T21:59:27.221973+00:00",
       "min_target_pkr": 1962.5,
       "max_target_pkr": 1962.5,
       "broker_targets": [
@@ -1204,11 +1217,10 @@
           "target_price_pkr": 1962.5,
           "rating": "HOLD",
           "target_horizon": "Dec 2026",
-          "report_date": "2026-12-26",
+          "report_date": "2027-01-01",
           "pdf_url": "https://www.arifhabibltd.com/downloads/Daily_Call/MARI-DecappingofDividends-2021-02-04.pdf"
         }
-      ],
-      "spot_price_pkr": 672.22
+      ]
     },
     "MCB": {
       "symbol": "MCB",
@@ -1217,7 +1229,7 @@
       "target_price_pkr": 456.17,
       "min_target_pkr": 435.0,
       "max_target_pkr": 487.0,
-      "implied_upside_pct": 18.51,
+      "implied_upside_pct": 16.66,
       "eps_fy1_pkr": null,
       "eps_fy2_pkr": null,
       "broker_picks_count": 7,
@@ -1260,7 +1272,7 @@
         }
       ],
       "updated_at_utc": "2026-12-19T18:12:27.901615+00:00",
-      "spot_price_pkr": 384.93
+      "spot_price_pkr": 391.03
     },
     "MEBL": {
       "symbol": "MEBL",
@@ -1269,8 +1281,8 @@
       "target_price_pkr": null,
       "implied_upside_pct": null,
       "eps_fy1_pkr": 50.15,
-      "eps_fy2_pkr": 55.0,
-      "updated_at_utc": "2026-12-26T18:41:27.654851+00:00"
+      "eps_fy2_pkr": 55.53,
+      "updated_at_utc": "2027-01-01T21:58:37.807387+00:00"
     },
     "MLCF": {
       "symbol": "MLCF",
@@ -1279,7 +1291,8 @@
       "target_price_pkr": 158.3,
       "min_target_pkr": 150.0,
       "max_target_pkr": 172.0,
-      "implied_upside_pct": 61.14,
+      "spot_price_pkr": 99.17,
+      "implied_upside_pct": 59.62,
       "eps_fy1_pkr": 11.34,
       "eps_fy2_pkr": 15.1,
       "broker_picks_count": 11,
@@ -1341,19 +1354,18 @@
           "rating": "ALPHA STOCK"
         }
       ],
-      "updated_at_utc": "2026-12-26T18:41:58.492958+00:00",
-      "spot_price_pkr": 98.24
+      "updated_at_utc": "2027-01-01T21:59:11.200764+00:00"
     },
     "MTL": {
       "symbol": "MTL",
       "source": "PakX Fundamental Run-Rate",
       "consensus_rating": "Accumulate",
       "target_price_pkr": 155.47,
-      "implied_upside_pct": -47.46,
+      "implied_upside_pct": -47.14,
       "eps_fy1_pkr": 22.8,
       "eps_fy2_pkr": 25.29,
       "updated_at_utc": "2026-12-17T18:00:46.192367+00:00",
-      "spot_price_pkr": 295.9
+      "spot_price_pkr": 294.13
     },
     "MUGHAL": {
       "symbol": "MUGHAL",
@@ -1363,7 +1375,7 @@
       "implied_upside_pct": null,
       "eps_fy1_pkr": 5.95,
       "eps_fy2_pkr": 15.6,
-      "updated_at_utc": "2026-12-26T18:41:34.067665+00:00"
+      "updated_at_utc": "2027-01-01T21:58:44.087315+00:00"
     },
     "NATF": {
       "symbol": "NATF",
@@ -1405,7 +1417,7 @@
         }
       ],
       "updated_at_utc": "2026-12-19T18:12:27.901615+00:00",
-      "spot_price_pkr": 68.29
+      "spot_price_pkr": 67.44
     },
     "NBP": {
       "symbol": "NBP",
@@ -1415,7 +1427,7 @@
       "implied_upside_pct": null,
       "eps_fy1_pkr": 2026.0,
       "eps_fy2_pkr": 2027.0,
-      "updated_at_utc": "2026-12-26T18:41:28.520003+00:00"
+      "updated_at_utc": "2027-01-01T21:58:38.951176+00:00"
     },
     "NCPL": {
       "symbol": "NCPL",
@@ -1449,11 +1461,11 @@
       "source": "PakX Fundamental Run-Rate",
       "consensus_rating": "Accumulate",
       "target_price_pkr": 2923.05,
-      "implied_upside_pct": -58.92,
+      "implied_upside_pct": -58.99,
       "eps_fy1_pkr": 428.71,
       "eps_fy2_pkr": 475.48,
       "updated_at_utc": "2026-12-17T18:00:46.192400+00:00",
-      "spot_price_pkr": 7114.68
+      "spot_price_pkr": 7127.19
     },
     "NEXT": {
       "symbol": "NEXT",
@@ -1484,7 +1496,7 @@
       "implied_upside_pct": null,
       "eps_fy1_pkr": 15.59,
       "eps_fy2_pkr": 18.2,
-      "updated_at_utc": "2026-12-26T18:41:32.827988+00:00"
+      "updated_at_utc": "2027-01-01T21:58:43.227656+00:00"
     },
     "NPL": {
       "symbol": "NPL",
@@ -1493,7 +1505,7 @@
       "target_price_pkr": 90.0,
       "min_target_pkr": 90.0,
       "max_target_pkr": 90.0,
-      "implied_upside_pct": 98.94,
+      "implied_upside_pct": 96.25,
       "eps_fy1_pkr": null,
       "eps_fy2_pkr": null,
       "broker_picks_count": 2,
@@ -1511,7 +1523,7 @@
         }
       ],
       "updated_at_utc": "2026-12-19T18:12:27.901615+00:00",
-      "spot_price_pkr": 45.24
+      "spot_price_pkr": 45.86
     },
     "NRL": {
       "symbol": "NRL",
@@ -1533,7 +1545,7 @@
         }
       ],
       "updated_at_utc": "2026-12-19T18:12:27.901615+00:00",
-      "spot_price_pkr": 400.8
+      "spot_price_pkr": 398.48
     },
     "OGDC": {
       "symbol": "OGDC",
@@ -1542,7 +1554,8 @@
       "target_price_pkr": 374.75,
       "min_target_pkr": 331.0,
       "max_target_pkr": 522.0,
-      "implied_upside_pct": 34.26,
+      "spot_price_pkr": 275.25,
+      "implied_upside_pct": 36.15,
       "eps_fy1_pkr": 56.35,
       "eps_fy2_pkr": 52.25,
       "broker_picks_count": 11,
@@ -1604,8 +1617,7 @@
           "rating": "ALPHA STOCK"
         }
       ],
-      "updated_at_utc": "2026-12-26T18:41:58.492958+00:00",
-      "spot_price_pkr": 279.12
+      "updated_at_utc": "2027-01-01T21:59:11.200764+00:00"
     },
     "PABC": {
       "symbol": "PABC",
@@ -1614,7 +1626,7 @@
       "target_price_pkr": 129.0,
       "min_target_pkr": 129.0,
       "max_target_pkr": 129.0,
-      "implied_upside_pct": 41.14,
+      "implied_upside_pct": 37.48,
       "eps_fy1_pkr": null,
       "eps_fy2_pkr": null,
       "broker_picks_count": 1,
@@ -1627,7 +1639,7 @@
         }
       ],
       "updated_at_utc": "2026-12-19T18:12:27.901615+00:00",
-      "spot_price_pkr": 91.4
+      "spot_price_pkr": 93.83
     },
     "PAEL": {
       "symbol": "PAEL",
@@ -1636,7 +1648,7 @@
       "target_price_pkr": 77.25,
       "min_target_pkr": 74.5,
       "max_target_pkr": 80.0,
-      "implied_upside_pct": 173.45,
+      "implied_upside_pct": 172.68,
       "eps_fy1_pkr": null,
       "eps_fy2_pkr": null,
       "broker_picks_count": 5,
@@ -1669,7 +1681,7 @@
         }
       ],
       "updated_at_utc": "2026-12-19T18:12:27.901615+00:00",
-      "spot_price_pkr": 28.25
+      "spot_price_pkr": 28.33
     },
     "PAKOXY": {
       "symbol": "PAKOXY",
@@ -1762,7 +1774,7 @@
       "implied_upside_pct": null,
       "eps_fy1_pkr": 29.03,
       "eps_fy2_pkr": 33.96,
-      "updated_at_utc": "2026-12-26T18:41:30.224778+00:00"
+      "updated_at_utc": "2027-01-01T21:58:40.404635+00:00"
     },
     "PKGS": {
       "symbol": "PKGS",
@@ -1798,7 +1810,7 @@
       "implied_upside_pct": null,
       "eps_fy1_pkr": 112.45,
       "eps_fy2_pkr": 109.7,
-      "updated_at_utc": "2026-12-26T18:41:27.507515+00:00"
+      "updated_at_utc": "2027-01-01T21:58:36.704235+00:00"
     },
     "PPL": {
       "symbol": "PPL",
@@ -1807,7 +1819,8 @@
       "target_price_pkr": 307.8,
       "min_target_pkr": 258.4,
       "max_target_pkr": 419.0,
-      "implied_upside_pct": 54.28,
+      "spot_price_pkr": 196.56,
+      "implied_upside_pct": 56.59,
       "eps_fy1_pkr": 35.9,
       "eps_fy2_pkr": 36.8,
       "broker_picks_count": 14,
@@ -1884,8 +1897,7 @@
           "rating": "ALPHA STOCK"
         }
       ],
-      "updated_at_utc": "2026-12-26T18:41:58.492958+00:00",
-      "spot_price_pkr": 199.51
+      "updated_at_utc": "2027-01-01T21:59:11.200764+00:00"
     },
     "PRL": {
       "symbol": "PRL",
@@ -1896,7 +1908,7 @@
       "eps_fy1_pkr": 50.16,
       "eps_fy2_pkr": 55.63,
       "updated_at_utc": "2026-12-18T17:49:43.876211+00:00",
-      "spot_price_pkr": 72.29
+      "spot_price_pkr": 72.31
     },
     "PSO": {
       "symbol": "PSO",
@@ -1905,7 +1917,8 @@
       "target_price_pkr": 667.88,
       "min_target_pkr": 570.0,
       "max_target_pkr": 900.0,
-      "implied_upside_pct": 95.15,
+      "spot_price_pkr": 342.72,
+      "implied_upside_pct": 94.88,
       "eps_fy1_pkr": 32.1,
       "eps_fy2_pkr": 92.11,
       "broker_picks_count": 12,
@@ -1972,8 +1985,7 @@
           "rating": "ALPHA STOCK"
         }
       ],
-      "updated_at_utc": "2026-12-26T18:41:58.492958+00:00",
-      "spot_price_pkr": 342.24
+      "updated_at_utc": "2027-01-01T21:59:11.200764+00:00"
     },
     "PTC": {
       "symbol": "PTC",
@@ -2025,7 +2037,7 @@
         }
       ],
       "updated_at_utc": "2026-12-19T18:12:27.901615+00:00",
-      "spot_price_pkr": 40.29
+      "spot_price_pkr": 44.24
     },
     "SAZEW": {
       "symbol": "SAZEW",
@@ -2035,7 +2047,7 @@
       "implied_upside_pct": null,
       "eps_fy1_pkr": 390.51,
       "eps_fy2_pkr": 238.82,
-      "updated_at_utc": "2026-12-26T18:41:32.527494+00:00"
+      "updated_at_utc": "2027-01-01T21:58:43.040519+00:00"
     },
     "SEARL": {
       "symbol": "SEARL",
@@ -2044,7 +2056,7 @@
       "target_price_pkr": 240.0,
       "min_target_pkr": 150.0,
       "max_target_pkr": 330.0,
-      "implied_upside_pct": 227.78,
+      "implied_upside_pct": 225.87,
       "eps_fy1_pkr": null,
       "eps_fy2_pkr": null,
       "broker_picks_count": 4,
@@ -2072,7 +2084,7 @@
         }
       ],
       "updated_at_utc": "2026-12-19T18:12:27.901615+00:00",
-      "spot_price_pkr": 73.22
+      "spot_price_pkr": 73.65
     },
     "SHFA": {
       "symbol": "SHFA",
@@ -2112,7 +2124,7 @@
       "target_price_pkr": 1441.0,
       "min_target_pkr": 1441.0,
       "max_target_pkr": 1441.0,
-      "implied_upside_pct": 191.71,
+      "implied_upside_pct": 178.2,
       "eps_fy1_pkr": null,
       "eps_fy2_pkr": null,
       "broker_picks_count": 2,
@@ -2130,7 +2142,7 @@
         }
       ],
       "updated_at_utc": "2026-12-19T18:12:27.901615+00:00",
-      "spot_price_pkr": 493.99
+      "spot_price_pkr": 517.98
     },
     "SRVI": {
       "symbol": "SRVI",
@@ -2166,7 +2178,7 @@
       "implied_upside_pct": null,
       "eps_fy1_pkr": 7.44,
       "eps_fy2_pkr": 8.0,
-      "updated_at_utc": "2026-12-26T18:41:30.623745+00:00"
+      "updated_at_utc": "2027-01-01T21:58:40.935549+00:00"
     },
     "TOMCL": {
       "symbol": "TOMCL",
@@ -2175,7 +2187,7 @@
       "target_price_pkr": 69.0,
       "min_target_pkr": 69.0,
       "max_target_pkr": 69.0,
-      "implied_upside_pct": 151.18,
+      "implied_upside_pct": 157.46,
       "eps_fy1_pkr": null,
       "eps_fy2_pkr": null,
       "broker_picks_count": 4,
@@ -2203,7 +2215,7 @@
         }
       ],
       "updated_at_utc": "2026-12-19T18:12:27.901615+00:00",
-      "spot_price_pkr": 27.47
+      "spot_price_pkr": 26.8
     },
     "UBL": {
       "symbol": "UBL",
@@ -2213,21 +2225,19 @@
       "implied_upside_pct": null,
       "eps_fy1_pkr": 52.13,
       "eps_fy2_pkr": 58.6,
-      "updated_at_utc": "2026-12-26T18:41:27.797877+00:00"
+      "updated_at_utc": "2027-01-01T21:58:38.182175+00:00"
     },
     "UNITY": {
       "symbol": "UNITY",
       "source": "PakX Fundamental Run-Rate",
       "consensus_rating": "Accumulate",
       "target_price_pkr": 12.0,
-      "implied_upside_pct": 39.05,
+      "implied_upside_pct": 44.58,
       "eps_fy1_pkr": 1.76,
       "eps_fy2_pkr": 1.95,
       "updated_at_utc": "2026-12-18T17:49:43.876243+00:00",
-      "spot_price_pkr": 8.63
+      "spot_price_pkr": 8.3
     }
   },
-  "kse100_broker_target_index": 210200,
-  "broker_houses_surveyed": 15,
-  "avg_implied_upside_pct": 61.39
+  "avg_implied_upside_pct": 55.54
 }
