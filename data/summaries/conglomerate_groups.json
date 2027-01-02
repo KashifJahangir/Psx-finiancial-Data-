@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2027-01-02T06:45:54.297716+00:00",
+  "updated_at_utc": "2027-01-02T07:31:02.127655+00:00",
   "total_groups": 14,
   "groups": [
     {
@@ -53,8 +53,8 @@
         },
         {
           "symbol": "FFBL",
-          "name": "FFBL",
-          "sector": "",
+          "name": "Fauji Fertilizer Bin Qasim Limited (Merged into FFC)",
+          "sector": "Fertilizer",
           "spot_price_pkr": null,
           "market_cap_pkr_mln": null
         }
@@ -280,7 +280,7 @@
     },
     {
       "group_name": "Arif Habib Group",
-      "listed_count": 15,
+      "listed_count": 16,
       "combined_market_cap_pkr_bln": 507.51,
       "total_subsidiaries": 14,
       "total_associates": 41,
@@ -347,6 +347,13 @@
           "sector": "",
           "spot_price_pkr": null,
           "market_cap_pkr_mln": 2.74
+        },
+        {
+          "symbol": "FFBL",
+          "name": "Fauji Fertilizer Bin Qasim Limited (Merged into FFC)",
+          "sector": "Fertilizer",
+          "spot_price_pkr": null,
+          "market_cap_pkr_mln": null
         },
         {
           "symbol": "MCBAH",
